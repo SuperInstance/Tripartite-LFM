@@ -332,6 +332,90 @@ That last point is the sharpest constraint the papers place on this project, and
 rather than trained, while the trunk's NVFP4 weights stay floating-point. The corpus has now
 measured, rather than assumed, where exact arithmetic pays and where it does not.
 
+### 2.11 The triad is not in the corpus; only the mechanisms are
+
+The most useful negative result of the sweep: **an org-wide search for `hardware-centric` /
+`application-centric` / `user-centric` returns exactly one file, and it is not in the papers.** That
+single hit uses "user-centric" to mean something else entirely — a directive about backends. And
+`UNIFIED-TRIPARTITE-SIMULATION.md` uses "tripartite" for three *room agents* (Ground Truth / Physicist,
+Engineer, Diplomat), which is not the triad either. The three-minds framing is ours. The corpus has to
+be mined for mechanisms per role.
+
+That mining changes one mapping. System Three's parties — desiring party / certifier / executing party
+— map cleanly onto **user** and **application**, and badly onto hardware: the certifier is a standards
+body holding a standing specification, not the instance the mind resides on. The hardware leg's real
+mechanisms are elsewhere:
+
+- **Predict → confirm → recalibrate.** The folding-order crate "builds temporal models of hardware
+  behavior. It knows, *before an operation runs*, what the expected timing should be"; a room files
+  "Expected: 4.3ms ± 0.08ms at 52°C, RTX 4050"; on mismatch the prediction is superseded and the
+  profile recalibrated after three consecutive mismatches. The consequence is that "the live
+  measurement is no longer discovery — it's confirmation", and PLATO writes drop ~95% because only
+  surprises generate tiles.
+- **Empirically learned dispatch thresholds** (`seed-arch.md`): a `Dispatcher` over
+  `Backend { CpuScalar, CpuSimd, Gpu(wgpu), Wasm, Embedded }` whose rule is "Below this, use CPU.
+  Above, use GPU."
+- **A Hodge decomposition of drift** (`paper_40.md` §6): `ω = dα + δβ + γ` splits a substrate's
+  behavioural difference into *resolvable* drift — precision, timing and resource usage that do not
+  change semantic content — and *unresolvable* drift — output types, the set of handled inputs, the
+  semantic contract. That is the formal statement of when a learned route has stopped being valid,
+  and it is the hardware mind's failure detector.
+
+The user leg has the corpus's **only measured user-side result**: 50 trials × 5 agents, *"Timing-aware
+agents beat blind agents 50 out of 50 times"*, median advantage 2.46×, with the sharpest datum being
+that "a mediocre agent (quality 0.48) with timing awareness beat a high-quality agent (0.83) without
+it". For a mind whose job is custom-fitting output to a consumer, that says timing is not a detail —
+it can outweigh quality.
+
+The delivery machinery is real and verified: `quilt-engine` @ `b36d67c`, 28 tests green — a
+`TransmissionEnvelope` and `JevPair` with a SPEC v1.1 deadband, sovereign log and ledger state, and a
+two-process demo. Its anatomy is the corpus's concrete answer to custom-fit output without a shared
+store: two active items (a log of dated readings, a ledger of crossings), no third item, shared
+reality minted only by agreement, disagreements kept verbatim and unaveraged, the receiver judging
+comparatively rather than absolutely, and a three-outcome steering deadband (Hold / HoldWatch / Act).
+
+### 2.12 Four conservation laws share one symbol, and none of them is a law
+
+The design inherited "the conservation law" from the estate. There is no such single thing. There are
+four different objects sharing the letter γ:
+
+| | γ means | form | status |
+|---|---|---|---|
+| Paper 01 | mean certainty `c̄` | `γ+η = 1−c̄(1−c̄) ∈ [0.75,1]` | conjecture; the deviation carries meaning; derivation rests on code that is not findable |
+| PLATO | normalised algebraic connectivity | `γ+H = 1.283 − 0.159 ln V`, R²=0.9602 | empirical fit on random coupling matrices |
+| Quilt / seed | coordination cost over committed compute | `γ+η ≤ C`, C = log₂(3) ≈ 1.585 bits | CI-enforced by a real `conservation-action` |
+| seed4 | Fisher–Rao kinetic energy | `γ+η ≤ log₂(3)` on the simplex | field-theoretic derivation with a definitional bound |
+
+The corpus's own critics are blunter than any outside reading. `PAPER-REVIEWS.md` on the PLATO law:
+*"an empirical fit, not a derived theorem … Rename 'conservation law' to 'scaling relation'."*
+`TERNARY-DESIGN-PATTERN.md` on the ternary family: *"The identity γ + η = C holds by definition. It is
+an accounting discipline … Nobody calls double-entry bookkeeping a 'conservation law' or a 'theorem.'"*
+
+**One finding here is not in the corpus, and it matters most.** In `seed4.md` the bound `C = log₂(3)`
+is entailed by the model's own choice of output cardinality: `η ≤ log₂(N)` by construction, and the
+derivation is explicitly conditioned on "a single qutrit (N = 3)". So C is a property of the alphabet
+that was chosen, not a discovered constant — change the vocabulary and the law rescales to `log₂ N`.
+For a language model with N ≫ 3 the constraint as stated is vacuous. Any use of "conservation" in this
+design must re-derive C from something that is not the output alphabet's entropy ceiling.
+
+The defensible claim is narrow: **a bounded resource budget with a meaningful deviation signal,
+enforced by an implementation** — not a law of nature.
+
+### 2.13 Frozen weights are δ = 0
+
+`papers/57-anomalous-conservation` inverts Paper 01's deviation. δ = 1 − (γ+η) is not noise but "the
+primary signal encoding a system's adaptive capacity", with `E[T_recovery] ∝ 1/δ` and the Adaptation
+Theorem's consequence that δ = 0 implies infinite recovery time. It identifies Gumbel-Softmax
+temperature annealing as an implicit optimisation of δ — explaining a 5.3× recovery speedup — and
+derives an optimal `δ*` with `δ*(0)=0` and `δ*(∞)→1/4`.
+
+**This conflicts directly with the plan to keep expert bodies frozen or LoRA-only**, and it is the
+corpus's own argument rather than an outside objection. A compiled model whose weights are frozen sits
+at δ = 0: zero adaptive capacity, infinite recovery time. Whatever this project freezes, it must leave
+a live, non-crystallised channel with a measurable δ — and the natural candidates are exactly the
+private per-mind states of §2.2 and §4. That reframes the private state from "memory the minds keep"
+to **the only adaptive capacity the system has**.
+
 ## 3. The architecture that follows
 
 ```
@@ -440,6 +524,17 @@ That pattern sets a stricter standard than the one in §11, and this project has
    deadband on its own compiler** (§2.9). Unbounded re-compilation made the loop worse. Whatever this
    model does to grow knowledge of its instance, its purpose and its audience, the growth mechanism
    itself has to stop when marginal purpose-per-token falls below a floor.
+
+**The fourth scout supplies the strongest evidence yet that the contribution is real: the corpus has
+no answer to it.** Nothing in `SuperInstance-papers` proposes three heads or three routing regions
+inside one network, or any objective that mixes them. The nearest candidate is an
+orthographic-projection pattern in `paper_38.md` §3.1 — "Object = Top ⊕ Front ⊕ Side", three
+projections of the same data where "no single view is sufficient, all three are necessary". And
+`seed4.md`'s own "What We're Missing" section lists ten absent theories headed by **"We Have No Theory
+of Desire"** and **"We Have No Theory of the Observer"** — which are, precisely, the
+application-centric and user-centric roles. The triad is ahead of the corpus, not behind it. That is
+the honest position to publish from: the estate built the algebra, the ledger, the pre-registrations
+and the verification ceremony, and left the three-minds objective unclaimed.
 
 ## 6. Real-world situations, and the mechanism for each
 
@@ -612,8 +707,9 @@ What is worth publishing from this work, in order of durability:
   `tencent/Hy4.1-flash` (both model ids confirmed present in the live model list), so nothing was run
   and no substitute model was used. The prompt is saved at `research/ideation/prompt.md`; re-running
   it needs balance on the account behind that key, not a code change.
-- The spreadsheet/SMP, theory and engineering paper scouts are integrated in §2.1–§2.10, §4, §5, §7
-  and §12. The fourth (core ideas) was still running when this was written.
+- All four paper-corpus scouts are integrated: §2.1–§2.13, §4, §5, §7 and §12. Two follow-ups the
+  core scout named remain open — re-derive or drop the conservation framing (§2.12), and resolve the
+  conflict between frozen expert bodies and δ = 0 adaptive headroom (§2.13).
 - The veto policy, role canon, and wire-format questions from v0.1 remain open. §7 answers the
   arbitration question; the other three still need a decision.
 
