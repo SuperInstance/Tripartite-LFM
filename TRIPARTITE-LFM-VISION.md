@@ -612,9 +612,8 @@ What is worth publishing from this work, in order of durability:
   `tencent/Hy4.1-flash` (both model ids confirmed present in the live model list), so nothing was run
   and no substitute model was used. The prompt is saved at `research/ideation/prompt.md`; re-running
   it needs balance on the account behind that key, not a code change.
-- The spreadsheet/SMP scout's findings are integrated in §2.1–§2.6, §5 and §7. Three further
-  paper-corpus scouts (core ideas, theory, engineering) were still running when this was written;
-  their findings belong in the same sections.
+- The spreadsheet/SMP, theory and engineering paper scouts are integrated in §2.1–§2.10, §4, §5, §7
+  and §12. The fourth (core ideas) was still running when this was written.
 - The veto policy, role canon, and wire-format questions from v0.1 remain open. §7 answers the
   arbitration question; the other three still need a decision.
 
