@@ -1,0 +1,4 @@
+# Scout working artifacts — cloned repositories and scratch listings, not deliverables.
+.research-cache/
+research/_repos/
+research/_all_repos.tsv

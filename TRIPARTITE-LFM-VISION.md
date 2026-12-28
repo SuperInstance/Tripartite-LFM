@@ -4,6 +4,17 @@
 `TRIPARTITE-LFM-DESIGN.md` §2.2. Written after the user explained that Pathos / Logos / Ethos are
 mnemonics for hardware-centric, application-centric, and user-centric minds.
 
+**Evidence weighting.** The primary evidence for this design is the working code: `synesis` — the
+harness actually being compiled — the tripartite lineage (`tripartite-rs`, `tripartite-rs-archive`,
+`tripartite-agent`, `Tripartite1`, `Equipment-Consensus-Engine`, `tripartite-room`, `baton-system`),
+`sunset-ecosystem`, and the code-ingestion work (`open-mind`, `engine-ensign`). The paper corpus —
+`SuperInstance-papers`, `plato-papers`, `quilt-whitepapers` — is **secondary**: it is rough, much of it
+is notation or metaphor by its own reviewers' account, and it is worth reading only for nuggets the
+code does not state and negative results the code does not record. Two exceptions are load-bearing
+and are *not* sketches: `constraint-native-papers` (executed pre-registrations, a bit-identical
+lattice trainer across five devices) and the `plato-papers/series` proofs. Where §2 cites a paper,
+read it as a pointer to be checked against code — not as the finding itself.
+
 ---
 
 ## 1. The reframe, and why it matters
@@ -710,6 +721,11 @@ What is worth publishing from this work, in order of durability:
 - All four paper-corpus scouts are integrated: §2.1–§2.13, §4, §5, §7 and §12. Two follow-ups the
   core scout named remain open — re-derive or drop the conservation framing (§2.12), and resolve the
   conflict between frozen expert bodies and δ = 0 adaptive headroom (§2.13).
+- **The paper corpus was over-weighted and the working repos under-weighted.** Four scouts are now
+  reading the code that actually matters: `synesis` and its satellites (the harness being compiled —
+  until now we had read one file of it), the tripartite lineage and its competing role canons,
+  `sunset-ecosystem`, and the code-ingestion work (`open-mind`, `engine-ensign`). Expect §2 to be
+  revised against what they find; the paper-derived subsections are the ones most likely to move.
 - The veto policy, role canon, and wire-format questions from v0.1 remain open. §7 answers the
   arbitration question; the other three still need a decision.
 
