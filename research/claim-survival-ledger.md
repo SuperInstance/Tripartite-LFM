@@ -58,9 +58,10 @@ Recorded before the scouts reported, so the revision could not be rationalised a
    first scoring of this was wrong.** We initially recorded it as refuted, having read only
    `synesis-core/src/agents/*` — where the hardware checks are stubs reading an unpopulated manifest.
    The lineage sweep found the real thing in a different crate: `crates/synesis-models/src/hardware.rs`
-   does real detection with an explicit tier ladder. The *tiering* half of the expectation holds; the
-   *cost model* half does not, because nothing fits anything and the agent that should use the detector
-   does not.
+   does real detection with an explicit tier ladder. The *tiering* half of the expectation holds — and the synesis sweep then found the repo it
+   named, `synesis-manifests`, shipping a real per-device `jetson-orin-nano.json`. The *cost model*
+   half does not hold: nothing fits anything, the agent that should use the detector does not, and the
+   manifest and the check contradict each other.
 
 4. **"§2.7, §2.8 and the `papers/09-exact-training` half of §2.10 should survive intact."** — **Two of
    three.** §2.7 and §2.10 survive; §2.8 narrows, because the refusal stream has no implementation at
@@ -107,6 +108,46 @@ to things we believed.
   LLM narrator. The latter is the only repo here with real inference — and its "world model" is an
   untrained identity matrix with a no-op `update()`. Do not let it contaminate the triad analysis; do
   steal its testing discipline.
+
+---
+
+## What the synesis sweep added
+
+From `research/synesis-council.md` §7. The sweep built the workspace and ran both paths, so these are
+measurements rather than readings.
+
+- **It builds, once `privox` is supplied.** Upstream `SuperInstance/privox` exists — "PII/PHI
+  redaction library for LLM pipelines (Rust)", `size: 0` — and its tree returns `Git Repository is
+  empty` with status 409. With a shim built from the workspace's own `crates/synesis-privacy`,
+  `cargo check --workspace` checks all six crates clean and `cargo test -p synesis-core --lib`
+  passes **92 tests**. The blocker is packaging, not correctness.
+- **The tests do not cover the interesting path.** All 24 `consensus::tests::*` call
+  `engine.evaluate(...)` with mock `AgentOutput` values; **no test calls `ConsensusEngine::run`**.
+  The algorithm is tested as a pure function over three floats while the plumbing that connects it to
+  the agents is untested — which is exactly why the broken path survived.
+- **Row 2.1's kill condition is met verbatim in `synesis`.** `pathos.rs:565` and `logos.rs:545` are
+  `vote: None`, and grepping `synesis-core` for `forecast`, `Brier` or `calibrat` returns nothing.
+- **Row 2.5 dies for `synesis`.** No pattern induction, no crystallisation, no specialist routing, no
+  outcome recording, no re-weighting. What stands in its place is Pathos's keyword classifier and
+  Logos's empty vault.
+- **`synesis-manifests` is real, and it is the mechanism expectation 3 predicted**: per-device JSON
+  with per-agent model recommendations and thermal limits, shipping `jetson-orin-nano.json`. The
+  profile says 8 GB unified, 15 W and 85 °C — while Ethos's hardcoded check assumes 8192 MB, 30 W and
+  45 °C, so the manifest and the check contradict each other. The schema has no fields for power mode,
+  NPU scheduling or thermal derating, so an AGX Thor manifest must be authored rather than derived.
+- **Row 2.13 takes a small qualification.** In `synesis` the weights are frozen constants, but the
+  agents' confidences *do* vary with the input — so there is a live channel at the level of scalar
+  confidences, with no learning rule anywhere to update it.
+- **`synesis`'s Ethos blends two of our three minds**: hardware constraints *and* truth-checking *and*
+  the veto, in one agent.
+- **Provenance risk.** `privox` cannot be obtained from upstream at all, so anyone building `synesis`
+  needs a private copy — a real risk for a project whose premise is to compile this harness.
+- **What survives:** the triad vocabulary is pervasive in code; the weighted-aggregate-with-threshold
+  mechanism is real, tested and configurable; the veto precedence is a genuine three-tier rule
+  (veto → threshold → rounds) worth compiling; and the manifest/round/feedback loop is a clean protocol
+  skeleton. **What does not:** any claim that `synesis` demonstrates a working three-mind consensus,
+  that its Ethos gate is live in the consensus path, that its minds are models, that its hardware mind
+  observes the machine, or that the harness runs at all as shipped.
 
 ---
 

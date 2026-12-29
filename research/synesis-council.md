@@ -474,3 +474,234 @@ Meanwhile the *actual* Jetson Orin Nano profile specifies **15 W TDP and 85 °C 
 
 ---
 
+## 5. Buildability
+
+### 5.1 The `privox` problem, confirmed and worse than reported
+
+**Confirmed:** `privox` is a path dependency with no directory in the tree.
+
+`Cargo.toml:97-98`:
+
+```toml
+# External crates (path dependencies during development)
+privox = { path = "privox" }
+```
+
+and `Cargo.toml:11-18` lists it as **excluded** from the workspace:
+
+```toml
+exclude = [
+    "privox",
+    "tripartite-rs",
+    "knowledge-vault",
+    "usemeter",
+]
+```
+
+Referencing manifests: `synesis-core/Cargo.toml:15-16` (`privox.workspace = true`), `synesis-cli/Cargo.toml:20-21`, `synesis-cloud/Cargo.toml:51` (`privox = { path = "../../privox" }`).
+
+`cargo metadata` fails outright:
+
+```
+error: no matching package named `privox` found
+location searched: /…/SuperInstance-synesis-59d7bc6/privox
+required by package `synesis-cli v0.1.0 (…/crates/synesis-cli)`
+```
+
+### 5.2 The upstream dependency is an empty repository
+
+`gh api repos/SuperInstance/privox` → `SuperInstance/privox`, *"PII/PHI redaction library for LLM pipelines (Rust)"*, `default_branch: main`, **`size: 0`**. And the git tree:
+
+```
+gh api repos/SuperInstance/privox/git/trees/main
+{"message":"Git Repository is empty.","documentation_url":"…","status":"409"}
+```
+
+`git clone --depth 1 https://github.com/SuperInstance/privox.git` → `warning: You have cloned an empty repository.`
+
+`[inference]` The dependency was deliberately split out of this workspace (STATUS.md: "`privox` → `SuperInstance/privox` (older standalone version of synesis-privacy)") and the split never completed. **The workspace as published cannot be built by anyone who does not already have a private copy of `privox`.**
+
+### 5.3 It builds once the dependency is supplied
+
+To answer "does it actually build", I substituted a local `privox` (the workspace's own `crates/synesis-privacy` sources, re-packaged under the name `privox` with a self-contained manifest — it is *excluded* from the workspace, so it cannot inherit `workspace = true` fields) and ran the build in the scratch copy.
+
+| Command | Result |
+|---|---|
+| `cargo metadata --no-deps` (before shim) | **fails** — `no matching package named privox` |
+| `cargo metadata` (after shim) | resolves, 343 packages locked |
+| `cargo check --workspace` | **Finished `dev` profile in 4m 26s**, all 6 crates checked, no errors |
+| `cargo test -p synesis-core --lib` | **92 passed; 0 failed** |
+
+`cargo check --workspace` output (tail):
+
+```
+    Checking synesis-models v0.1.0 (…/crates/synesis-models)
+    Checking privox v0.1.0 (…/privox)
+    Checking synesis-core v0.1.0 (…/crates/synesis-core)
+    Checking synesis-cloud v0.2.0 (…/crates/synesis-cloud)
+    Checking synesis-privacy v0.1.0 (…/crates/synesis-privacy)
+    Checking synesis-cli v0.1.0 (…/crates/synesis-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4m 26s
+```
+
+**So: the code compiles and its 92 unit tests pass.** The blocker is packaging, not correctness. `[unverified]` I did not attempt a release build or a full `--all-targets` check of the cloud integration tests; the `synesis-cloud` test suite needs network/Worker resources.
+
+Scratch artefacts left in `.scratch/SuperInstance-synesis-59d7bc6/`: a `privox/` directory (the shim), `crates/synesis-core/tests/probe_{consensus,council,votes}.rs` (the probes of §2.3), plus `Cargo.lock` and `target/`. All confined to `.scratch/`; nothing under `crates/` was modified, and no tracked file was changed.
+
+### 5.4 The tests do not cover the interesting path
+
+The 92 passing tests include `consensus::tests::*` (24 tests) — but every one of them calls `engine.evaluate(&pathos, &logos, &ethos, round)` with **mock** `AgentOutput` values (`consensus/mod.rs:793-1210`). **No test calls `ConsensusEngine::run`.** `council::tests::*` do exercise `Council::process`, and pass. `[inference]` This is exactly why the broken consensus path survived: the consensus algorithm is tested as a pure function over three floats, while the *plumbing* that connects it to the agents is untested.
+
+---
+
+## 6. The persona canon
+
+### 6.1 `synesis-agents`: Pathos → Logos → Ethos, veto last
+
+Fetched read-only via `gh api` from `SuperInstance/synesis-agents` (repo description: *"Agent persona specifications: Pathos, Logos, Ethos — the tripartite council members"*), and cross-checked against the local clone at `research/_repos/synesis-agents`.
+
+| | Pathos | Logos | Ethos |
+|---|---|---|---|
+| Agent Type | Intent Extraction (`PATHOS_AGENT.md:3`) | Logic Synthesis (`LOGOS_AGENT.md:3`) | Truth Verification (`ETHOS_AGENT.md:3`) |
+| Primary Question | *"What is the true goal here?"* (`:5`) | *"How do we accomplish this?"* (`:5`) | *"Is this safe, accurate, and feasible?"* (`:5`) |
+| Role | "the front-line translator between human intent and machine action" (`PATHOS_AGENT.md:9`) | "the technical workhorse of the system" (`LOGOS_AGENT.md:9`) | "the guardian of the system" (`ETHOS_AGENT.md:11`) |
+| Decision rights | none stated; produces the A2A Manifest | none stated; produces the solution | **explicit veto** |
+| Output | A2A Manifest (`PATHOS_AGENT.md:57-89`) | LogosResult (`LOGOS_AGENT.md:36-56`) | EthosResult (`ETHOS_AGENT.md:37-56`) |
+
+**Veto power** — `ETHOS_AGENT.md:26`:
+
+> **Ethos has veto power**. If Ethos says no, the response doesn't ship.
+
+and `ETHOS_AGENT.md:20-24`:
+
+> Ethos is the **trust guardian**. Without Ethos:
+> - Hallucinations reach users
+> - Code breaks hardware
+> - Dangerous operations execute
+> - The system loses credibility
+
+**Ordering — Ethos is last.** Its declared inputs are the *outputs of the other two* (`ETHOS_AGENT.md:33-34`):
+
+> - Solution from Logos
+> - A2A Manifest from Pathos
+
+And Logos declares it consumes Pathos's manifest (`LOGOS_AGENT.md:33`: `- A2A Manifest from Pathos`), while Logos describes the division of labour (`LOGOS_AGENT.md:26`):
+
+> **The constraint**: Logos is expensive (largest model, most tokens). Pathos filters, Ethos verifies, but Logos does the heavy lifting.
+
+and Pathos describes itself as a gate on cost, not on safety (`PATHOS_AGENT.md:20-21`):
+
+> Pathos is the **efficiency guardian**. By accurately decoding intent:
+> - Logos (expensive reasoning) only runs when truly needed
+
+**So the canonical order is Pathos → Logos → Ethos, with Ethos holding a veto *after* a solution exists.** Ethos is a **post-hoc** check, not an upstream gate. This is confirmed by the *implementation* too, which is the stronger evidence: `council.rs:211-320` runs Pathos first (round 1 only), then Logos and Ethos-prefetch in parallel, then Ethos verification at `:318`, then evaluation at `:322`.
+
+### 6.2 `tripartite-agent`: Ethos upstream
+
+For contrast, `research/_repos/tripartite-agent/TRIPARTITE-AGENT.md:9` — *"Ethos — The Captain"* — and `:20`:
+
+> The captain doesn't execute — the captain **filters**. Every user instruction passes through ethos before reaching logos or pathos. This is the human-in-the-loop layer.
+
+`:97` gives the per-role model routing: `Ethos | Reasoning model (DeepSeek-R, GLM-5.1) | Needs to weigh constraints, assess risk, think holistically`.
+
+### 6.3 Settling the conflict
+
+**`research/sunset-ecosystem.md` is correct on this point** (see its §1.3(C)/(B) at `:233-240` and `:220-231`, and its correction #3 at `:740`): `tripartite-agent` puts Ethos upstream as a gate; `synesis-agents` puts Ethos last with veto. Both are confirmed from the primary sources.
+
+Which one does `synesis` — the artefact we are actually compiling — implement? **The `synesis-agents` ordering**, unambiguously: the code runs Pathos → Logos → Ethos and the veto is evaluated *after* Logos has produced a solution. `synesis` therefore cannot be a source for an upstream-Ethos design; if we want Ethos upstream, that is **new work**, not a compilation.
+
+**But there is a wrinkle worth stating.** `synesis`'s own Ethos is *hardware-aware* — its declared domain includes hardware constraints (`ETHOS_AGENT.md:4`: "Ground truth, safety, and hardware constraints"), and its Rust implementation checks VRAM, power and thermal limits. So in `synesis`, Ethos is simultaneously the *user-facing truth guardian* and the *only hardware-aware mind*. That is the opposite of the vision document's mapping (hardware-centric = Pathos, user-centric = Ethos) and is the same inversion `research/sunset-ecosystem.md` correction #1 (`:736`) already identified from the other repos: **Ethos=hardware, Logos=application, Pathos=user**.
+
+`[inference]` This is the single most useful thing `synesis` contributes to Tripartite-LFM's naming: `synesis` is *code* evidence for the corrected mapping. Its Pathos is the human-intent mind (user-centric), its Logos is the solution-synthesis mind (application-centric), and its Ethos is the only mind that touches hardware, power and thermals (hardware-centric) — even though it also holds the veto and the truth-checking. So `synesis`'s Ethos is a **blend** of the vision's hardware-centric and user-centric minds, split across one agent. A compiled Tripartite-LFM must either split Ethos or accept that one mind serves two of our three objectives.
+
+---
+
+## 7. Corrections to our assumptions
+
+### 7.1 Mapped to `research/claim-survival-ledger.md`
+
+| Ledger row | Claim | Verdict from `synesis` | Evidence |
+|---|---|---|---|
+| **2.1** | The three minds can be treated as forecasters scored under a strictly proper rule | **DIES for synesis.** `synesis` scores *confidence*, not forecasts: no forecast is issued before an engagement, and nothing is scored against an outcome. The scoring rule is a weighted sum of three self-reported confidences. The row's kill-condition — *"no repo scores a forecast; the triad only votes on confidence"* — is met verbatim: `consensus/mod.rs:432-437` (aggregate = weighted confidence), and `pathos.rs:565` / `logos.rs:545` (`vote: None`). Grepping `synesis-core` for `forecast|proper scoring|Brier|calibrat` returns nothing. | `consensus/mod.rs:432-437`, `432-437`; `agents/pathos.rs:565`, `agents/logos.rs:545` |
+| **2.4** | The corpus supplies the cost model and L0–L3 ladder; or synesis tiering supersedes it | **NARROWS — partly superseded, partly not.** `synesis-models` has real hardware detection and a 1–5 tier from RAM/VRAM (`hardware.rs:692-719`) and `synesis-manifests` has a per-device JSON manifest with per-agent model recommendations and thermal limits (`jetson-orin-nano.json`). That is the real mechanism the ledger predicted. **But** it is generic (no Thor, no unified-memory awareness in code, no TDP/NPU/derating fields), and it is **not wired into the agent path** — Ethos uses hardcoded `8192` MB / `30` W / `45.0` °C (`ethos.rs:338,357,459`). So the paper's cost model is *not* the fallback; neither is the real tiering, because the mind never reads it. | `synesis-models/src/hardware.rs:37-46,692-719`; `synesis-models/src/manifest.rs:516-561`; `synesis-core/src/agents/ethos.rs:338,357,459` |
+| **2.5** | The tile algebra is bookkeeping; the observe→induce→crystallise→route loop is what compiles | **DIES for synesis.** There is no such loop in `synesis`. No pattern induction, no crystallisation, no specialist routing, no outcome recording, no re-weighting. What exists in its place is Pathos's keyword classifier (`pathos.rs:158-…`) and Logos's empty vault (`logos.rs:180-196`). The row's kill-condition — *"the loop is as stubbed as the distillation pipeline"* — **holds for synesis as well**. | `agents/pathos.rs:158-186`; `agents/logos.rs:180-196` |
+| **2.6** | The corpus has never run its own pipeline — no loss function, stub training bodies | **HOLDS, and `synesis` strengthens it.** `synesis` has no model at all, hence no loss function, no training loop, no gradient path. All three agents are heuristics. There is nothing here that could overturn §2.6 — and nothing here that could support it either, because `synesis` is not a training system. | §3.1–§3.3 above |
+| **2.11** | The triad vocabulary is not in the corpus | **NARROWS as the ledger predicted, and `synesis` is the strongest case.** The triad pervades *code* (`synesis-core/src/agents/{pathos,logos,ethos}.rs`, `consensus/mod.rs`, `council.rs`), *persona docs* (`synesis-agents/*_AGENT.md`), and *sibling repos* (`tripartite-agent`, `Equipment-Consensus-Engine`). The honest revision stands: **absent from the papers, pervasive in the code.** | `agents/{pathos,logos,ethos}.rs`; `research/_repos/synesis-agents/*.md` |
+| **2.13** | Frozen weights are δ = 0, so a compiled model needs a live non-crystallised channel | **NARROWS.** In `synesis` the "weights" are the fixed constants `0.25/0.45/0.30` and the threshold `0.85` — frozen in the literal sense, and configurable only by editing config. But the agents' confidences *do* vary at runtime with the input (Pathos' keyword classifier, Ethos' constraint count). So there is a live channel at the level of *scalar confidences*, though no learning rule anywhere updates them. | `consensus/mod.rs:108-134`; `agents/pathos.rs:476-503`; `agents/ethos.rs:508-519` |
+
+Rows **2.7, 2.8, 2.10, 2.12** are untouched by `synesis` — they concern `constraint-native-papers`, `plato-papers` and `papers-core`, and no `synesis` file bears on them.
+
+### 7.2 Corrections not in the ledger
+
+These are new, and they arise because `synesis` turned out to be a *scaffold*, not a harness.
+
+1. **"The consensus algorithm is the artefact we compile" is true; "the harness computes consensus" is false.** The algorithm is real, tested, and configurable — and the code that *runs* it is a stub that returns a hardcoded string (`ask.rs:157-172`). Compiling `synesis` into weights would compile a voting rule with nothing to vote on.
+2. **The Ethos gate in the consensus path is not "dead" — the path is dead.** `Ethos::verify` *errors* when `logos_response` is `None` (`ethos.rs:229-231`), so `ConsensusEngine::run` returns `Err` before any evaluation happens (§2.3). A "dead gate" would be a bypass; this is a crash.
+3. **Only one of the two paths works, and it reports failure as success.** `Council::process` returns `Ok` with a partial result when consensus is not reached (`council.rs:363-384`) — observed `agg=0.7375` against a `0.85` threshold, delivered as a success.
+4. **Feedback is write-only.** `manifest.add_feedback` is called (`consensus/mod.rs:419`) but no agent reads `manifest.feedback`; `next_round` also *clears* `logos_response` (`manifest.rs:141`). The revision loop re-runs identical inputs. `[inference]` With a real model that read feedback, this would be the natural place for the "burn down continuously" mechanism in VISION §2.1 to live; today it is inert.
+5. **The confidence scales are not commensurable.** Pathos' confidence is a keyword-classifier score, Logos' is a constant `0.5` (its vault is empty and can never be otherwise), and Ethos' is `1.0` minus constraint penalties. A weighted average of three numbers produced by three unrelated heuristics is not a consensus measure, and the `0.85` threshold has no calibration behind it — it is a literal in two files (`consensus/mod.rs:111`, `config.rs:178`).
+6. **Pathos and Logos do not vote; only Ethos builds a `ConsensusVote`** (`pathos.rs:565`, `logos.rs:545`, `ethos.rs:670-673`). The `Votes` struct in the outcome is a re-packaging of three floats.
+7. **Hardware tiering exists but is disconnected from the mind that would use it.** `synesis-models` can produce a tier; `synesis-core` depends on `synesis-models`; no agent calls it. The Ethos hardware check is `max_vram_mb = 8192` hardcoded, while the actual Jetson profile says 8 GB unified / 15 W / 85 °C. **The hardware mind's supervision signal is currently a constant.** This is the single clearest gap for Tripartite-LFM to fill: the tier must be *fed into* the hardware check, and the check's output must be a *measurement*, not a lookup.
+8. **No Thor anywhere.** `synesis` has a Jetson **Orin Nano** profile and an `aarch64` toolchain target; `synesis-manifests` has Orin Nano JSON. The AGX Thor manifest must be authored, and the schema has no fields for power mode, NPU scheduling, or thermal derating.
+9. **`privox` cannot be obtained from upstream** — the repo is empty (HTTP 409). Any build of `synesis` requires a private copy. This is a licensing/provenance risk for a project whose premise is to compile the harness.
+10. **`synesis` supports the *corrected* triad mapping** (Ethos=hardware, Logos=application, Pathos=user), not the vision document's — but its Ethos also holds the veto and truth-checking, so it is a blend of two of our three minds.
+
+### 7.3 What survives, and what the vision document should now say
+
+- **Survives:** the triad vocabulary is pervasive in code; the weighted-aggregate-with-threshold mechanism is real and well-specified; the veto precedence is a genuine three-tier rule (veto > threshold > rounds) worth compiling; the manifest/round/feedback loop is a clean protocol skeleton; the hardware tiering concept is real and portable.
+- **Does not survive:** any claim that `synesis` demonstrates a working three-mind consensus, that its Ethos gate is live in the consensus path, that its minds are models, that its hardware mind observes the machine, or that the harness runs at all in its shipped form.
+
+---
+
+## Appendix A: files read
+
+**`SuperInstance/synesis`** (`.scratch/SuperInstance-synesis-59d7bc6`, verified byte-identical to upstream `main` by blob SHA):
+`Cargo.toml`, `rust-toolchain.toml`, `STATUS.md`, `README.md`;
+`crates/synesis-core/src/consensus/mod.rs` (full, 1,130+ lines incl. tests), `crates/synesis-core/src/council.rs`, `crates/synesis-core/src/manifest.rs`, `crates/synesis-core/src/routing.rs`, `crates/synesis-core/src/error.rs`, `crates/synesis-core/src/lib.rs`, `crates/synesis-core/src/metrics.rs`, `crates/synesis-core/src/Cargo.toml`;
+`crates/synesis-core/src/agents/pathos.rs`, `crates/synesis-core/src/agents/logos.rs`, `crates/synesis-core/src/agents/ethos.rs`, `crates/synesis-core/src/agents/mod.rs`;
+`crates/synesis-models/src/hardware.rs`, `crates/synesis-models/src/manifest.rs`;
+`crates/synesis-cli/src/commands/ask.rs`, `crates/synesis-cli/src/config.rs`, `crates/synesis-cli/src/main.rs`, `crates/synesis-cli/src/display.rs`, `crates/synesis-cli/src/Cargo.toml`.
+
+**`SuperInstance/synesis-agents`** (read-only via `gh api`; local clone `research/_repos/synesis-agents`): `ETHOS_AGENT.md`, `PATHOS_AGENT.md`, `LOGOS_AGENT.md`, `STATUS.md`.
+
+**`SuperInstance/synesis-manifests`** (read-only via `gh api`): `jetson-orin-nano.json`, `schema.json`, `MANIFEST_SUMMARY.md`, `README.md`.
+
+**`SuperInstance/privox`** (read-only via `gh api`): repo metadata + git tree (empty).
+
+**Local repo files:** `research/sunset-ecosystem.md` (§1.3(B),(C); §6.1; §7 corrections #1, #3), `research/claim-survival-ledger.md` (full), `TRIPARTITE-LFM-VISION.md` (§2), `research/_repos/tripartite-agent/TRIPARTITE-AGENT.md`.
+
+## Appendix B: commands used
+
+```
+# provenance
+git hash-object <file>                     # local blob SHA
+gh api repos/SuperInstance/synesis/contents/<file> --jq '.sha'   # upstream blob SHA
+gh api repos/SuperInstance/privox --jq '.size'
+gh api repos/SuperInstance/privox/git/trees/main
+git clone --depth 1 https://github.com/SuperInstance/privox.git .scratch/SuperInstance-privox
+
+# code inspection
+grep -rn 'logos_response|set_logos_result|pathos_framing|verdict' crates/
+grep -rn 'jetson|thor|orin|nvidia|aarch64|cuda' crates/
+grep -rn 'Council::|ConsensusEngine::' crates/synesis-cli
+grep -rn 'forecast|proper scoring|Brier|calibrat' crates/synesis-core/src
+
+# build
+cargo metadata --format-version 1        # fails: no matching package named privox
+cargo metadata --offline                  # fails on the shim's workspace inheritance
+cargo check --workspace                  # Finished dev profile in 4m 26s
+cargo test -p synesis-core --lib         # 92 passed; 0 failed
+cargo test -p synesis-core --test probe_consensus -- --nocapture   # PROBE_RESULT=Err …
+cargo test -p synesis-core --test probe_council    -- --nocapture   # PROBE_COUNCIL=Ok …
+cargo test -p synesis-core --test probe_votes      -- --nocapture   # PROBE_VOTES …
+```
+
+## Appendix C: honesty notes
+
+- **No remote object was created, modified, pushed or deleted.** All GitHub access was `gh api` reads and one `git clone` of an empty repo.
+- All writes were confined to `/home/proart/projects/tripartite-lfm/`: this report, and inside `.scratch/SuperInstance-synesis-59d7bc6/` a `privox/` shim, three probe test files, `Cargo.lock` and `target/`. **No tracked file in the `synesis` tree was modified** (blob SHAs re-verified after the build).
+- `[unverified]` I did not run a release build, the `synesis-cloud` integration tests (they need Worker/network resources), or any code outside `synesis-core`/`synesis-models`/`synesis-cli`.
+- `[unverified]` I did not verify whether the `synesis-agents` persona docs were ever implemented by the Rust code; the correspondence is close (Ethos veto ↔ `Verdict::Veto`, A2A Manifest ↔ `A2AManifest`, LogosResult ↔ `AgentOutput`), but the docs describe a `LocalModel`/`VectorStore`/`FactChecker` that the Rust does not have.
+- `[unverified]` The claim that `SuperInstance/privox` "was deliberately split out and never completed" is inference from STATUS.md and the empty repo; I did not find an issue or commit explaining it.
+- The `synesis-research` scratch tree at `.scratch/SuperInstance-synesis-research-d3a1861` is **not** related to `synesis`: its `STATUS.md` identifies it as *"Slice-of-Life Archive Snapshot"* — *"an archived snapshot of the `research` directory from the SuperInstance `claudeSuperInstance` workspace"*, 58 planned Rust crates (`actor-rs`, `allocator-rs`, … `zkp-rs`) that *"were never built - the designs are the artifact"*. Its git remote is `superinstance/tripartite-lfm` (it is a copy of this project's own history, not an upstream clone). **It contains no consensus implementation and is not evidence for or against `synesis`.**
+

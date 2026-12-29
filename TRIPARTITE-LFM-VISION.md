@@ -135,8 +135,14 @@ same aggregate from the same inputs.
 Pathos and Logos do not vote at all — `vote: None, // Pathos doesn't vote in consensus`
 (`pathos.rs:565`) and the same in `logos.rs:545`. Only Ethos builds a `ConsensusVote`
 (`ethos.rs:670-673`), so the `Votes` struct in the outcome is three floats repackaged, not a record
-of votes. There is no dissent, no disagreement detection and no minority report anywhere in the
 engine.
+
+Two details close the loop on why this survived. The workspace *does* build once `privox` is supplied
+as a shim — `cargo check --workspace` checks all six crates clean and `cargo test -p synesis-core
+--lib` passes 92 tests — but **no test calls `ConsensusEngine::run`**. All 24 `consensus::tests::*`
+call `engine.evaluate(...)` with mock `AgentOutput` values, so the algorithm is tested as a pure
+function over three floats while the plumbing that connects it to the agents is untested.
+`council::tests::*` do exercise `Council::process`, and pass.
 
 ### 2.1 The three minds are three forecasters
 
@@ -312,6 +318,13 @@ The ladder is also generic where this project is not: a 1–5 tier from RAM and 
 against hardcoded placeholders, `8192` MB of VRAM, `30` W and `45.0` °C (`ethos.rs:338, 357, 459`).
 A hardware-centric mind on a Thor would be the first thing in this lineage that reads the machine
 rather than a constant.
+
+`synesis-manifests` is the other half, and it is the mechanism this document's ledger predicted:
+per-device JSON with per-agent model recommendations and thermal limits, shipping
+`jetson-orin-nano.json`. The profile says 8 GB unified, 15 W and 85 °C — while Ethos's hardcoded check
+assumes 8192 MB, 30 W and 45 °C, so the manifest and the check contradict each other. The schema has
+no fields for power mode, NPU scheduling or thermal derating, so **an AGX Thor manifest would have to
+be authored, not derived**.
 
 learned coefficients, which no repository does.
 
@@ -698,7 +711,10 @@ frozen (`compiled_policy.h:27-40`, a const table). `frozen-model-rl` is a whole 
 weight-compilation, and it should be read before committing to the weights path. The sharpest datum is
 `sunset-ecosystem/nerve/room_grid.py`: a 3.4K-parameter forward-only MLP per room, random-initialised
 (`:117-129`), with no training and no backprop — and **nothing connects the three minds to that forward
-pass**. That missing link is precisely this project's job.
+pass**. That missing link is precisely this project's job. `synesis` adds a small but real
+qualification: its weights are frozen constants, but its agents' *confidences* do vary with the input
+— Pathos's keyword classifier, Ethos's constraint count — so there is a live channel at the level of
+scalar confidences, with no learning rule anywhere to update it.
 
 ### 2.14 Three corrections to our own runtime-wiring assumptions
 
