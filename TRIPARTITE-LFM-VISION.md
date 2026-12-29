@@ -110,6 +110,34 @@ only in genericity (`P: Agent, L: Agent, E: Agent` versus three concrete agents)
 redaction plumbing. The earlier reading of "a second, different implementation" was a genericisation,
 not a divergence.
 
+The synesis sweep then proved it by running it. Building the workspace in an isolated copy —
+the only way it builds at all, because `SuperInstance/privox` exists but is an **empty repository**
+(HTTP 409) and has to be substituted — and calling both paths on the same prompt gives:
+
+```
+consensus path:  Err(AgentError("No Logos response to verify"))
+council path:    Ok  confidence=0.7375  rounds=3
+                 content="[Solution generation not yet implemented]…"
+                 votes pathos=0.85  logos=0.5  ethos=1.0   aggregate=0.7375 < 0.85
+```
+
+Three things follow, and each is worse than it looks. The council returns `Ok` on a **failed**
+consensus — `council.rs:363-384` returns the partial result rather than an error, so a caller cannot
+tell success from `NotReached`. The three confidences share no scale: Pathos is keyword heuristics on
+query length, expertise, domain and telos length (`pathos.rs:476-503`), Logos is a base `0.5` plus
+RAG bonuses that never apply because the vault is empty (`logos.rs:397-445`), Ethos is `1.0` minus
+penalties per constraint (`ethos.rs:508-519`) — and the weights sum to 1.0 (asserted at
+`consensus/mod.rs:1094`), so the 0.85 threshold compares a convex combination of three
+incommensurable numbers. And the revision loop cannot revise: `next_round()` clears the results
+(`manifest.rs:138-146`) and **no agent reads `manifest.feedback`**, so rounds 2 and 3 recompute the
+same aggregate from the same inputs.
+
+Pathos and Logos do not vote at all — `vote: None, // Pathos doesn't vote in consensus`
+(`pathos.rs:565`) and the same in `logos.rs:545`. Only Ethos builds a `ConsensusVote`
+(`ethos.rs:670-673`), so the `Votes` struct in the outcome is three floats repackaged, not a record
+of votes. There is no dissent, no disagreement detection and no minority report anywhere in the
+engine.
+
 ### 2.1 The three minds are three forecasters
 
 The paper corpus supplies something the code corpus never did: a **decision-theoretic definition of
@@ -277,6 +305,14 @@ heading.
 
 §2.4's instruction therefore narrows: the instrumentation layer exists and is worth inheriting, and
 what is unclaimed is *fitting* it — turning measured detection into a per-instance cost model with
+learned coefficients, which no repository does.
+
+The ladder is also generic where this project is not: a 1–5 tier from RAM and VRAM, shipping a Jetson
+**Orin Nano** profile and no Thor anywhere. And Ethos does not use it — its own hardware check compares
+against hardcoded placeholders, `8192` MB of VRAM, `30` W and `45.0` °C (`ethos.rs:338, 357, 459`).
+A hardware-centric mind on a Thor would be the first thing in this lineage that reads the machine
+rather than a constant.
+
 learned coefficients, which no repository does.
 
 **In code: the cost model exists but is frozen, and the ladder exists but is disconnected.** The
@@ -573,6 +609,11 @@ Two consequences this design must own. First, in `sunset-ecosystem` the hardware
 rights — it only scores — and the human-confirmation veto over destructive actions lives in **Logos**
 (`logos/intent_protocol.py:19-25`), while in `synesis` the veto lives in **Ethos**
 (`agents/ethos.rs:241-256`). §2.11's "hardware leg ≠ certifier" holds in one repository and is
+(§7). The veto's *semantics* differ by path even inside `synesis`: the consensus path returns the
+vetoed content as the final answer with the reasoning "Response vetoed by Ethos", while the council
+path returns `Err(CoreError::EthosVeto)` (`council.rs:355-357`). A design that inherits "Ethos holds
+the veto" inherits an ambiguity about what a veto *does*.
+
 contradicted by the other, so the veto's home has to be stated by this design rather than inherited
 (§7).
 
