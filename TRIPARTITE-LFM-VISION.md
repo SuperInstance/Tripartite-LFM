@@ -622,13 +622,13 @@ Two consequences this design must own. First, in `sunset-ecosystem` the hardware
 rights — it only scores — and the human-confirmation veto over destructive actions lives in **Logos**
 (`logos/intent_protocol.py:19-25`), while in `synesis` the veto lives in **Ethos**
 (`agents/ethos.rs:241-256`). §2.11's "hardware leg ≠ certifier" holds in one repository and is
+contradicted by the other, so the veto's home has to be stated by this design rather than inherited
 (§7). The veto's *semantics* differ by path even inside `synesis`: the consensus path returns the
 vetoed content as the final answer with the reasoning "Response vetoed by Ethos", while the council
 path returns `Err(CoreError::EthosVeto)` (`council.rs:355-357`). A design that inherits "Ethos holds
-the veto" inherits an ambiguity about what a veto *does*.
-
-contradicted by the other, so the veto's home has to be stated by this design rather than inherited
-(§7).
+the veto" inherits an ambiguity about what a veto *does*. And `synesis`'s Ethos is not purely hardware:
+it also holds truth-checking and the veto, so it blends two of this design's three minds into a single
+agent.
 
 Second, **this document adopts the estate's canon: Ethos = hardware, Logos = application,
 Pathos = user** — and the code confirms the prose rather than resolving it. `agents/mod.rs:8-46` puts
