@@ -119,10 +119,14 @@ to things we believed.
   rename applies there, and its open question about the canon is answered by this decision. What
   remains unsettled is the veto's *home*: `sunset-ecosystem` puts it in Logos, `synesis` in Ethos, and
   §7 has to state this design's own.
-- **One sweep has not reported.** `research/synesis-council.md` was launched and has produced no
-  output. The lineage sweep covered most of its scope — it fetched `synesis`'s `consensus/mod.rs` and
-  `logos.rs` directly and confirmed the stub survived into `synesis` HEAD — so rows 2.0 and 2.11 do
-  not depend on it. If it lands, fold it in; if it never does, nothing here is waiting on it.
+- **All four sweeps have now reported.** `research/synesis-council.md` landed last and added the
+  empirical proof behind row 2.0: built in an isolated copy with `privox` substituted — the upstream
+  repository exists but is empty (HTTP 409) — the consensus path returns
+  `Err(AgentError("No Logos response to verify"))` while the council path returns `Ok` with an
+  aggregate of 0.7375, below the 0.85 threshold, so a *failed* consensus is returned to the caller as a
+  success. It also established that the three confidences share no scale, that Pathos and Logos do not
+  vote, and that the revision loop cannot revise because no agent reads `manifest.feedback`. No further
+  sweeps are outstanding.
 - `TRIPARTITE-LFM-DESIGN.md` (v0.1) still leans on the PLATO conservation law as a law. §2.12 shows
   it is a scaling relation over ecosystem statistics. The design doc's corrections table needs an
   entry.
