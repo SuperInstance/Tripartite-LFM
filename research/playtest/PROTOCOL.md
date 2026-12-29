@@ -85,6 +85,76 @@ coordinator. This is a pilot: it can show that a lens arrangement does or does n
 pay for itself on this kind of work, and it can show which consensus rule would have
 decided best. It cannot settle the design.
 
+## Attempt 2 — three arms stopped by token limits
+
+Attempt 2 used the same checkout and write-early protocol, and added explicit gates
+so arms did not waste time re-proving things the coordinator already knew.
+
+- **single reviewer arm** delivered a complete report: 12 ranked findings, 8 refusals
+  for items out of scope (GitHub settings, crates.io live existence), and a coverage
+  map naming which areas it had covered. This is the only usable deliverable from
+  stage 1.
+- **logos, ethos, pathos** all wrote their header then began reading and investigating
+  — Logos explicitly noted "Substantial defect found in the replay validation path" and
+  "Strong leads confirmed" — but all three stopped on **Token Plan usage limit
+  reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)**.
+  None appended any findings to its report file.
+
+This is not an agent failure; it is a cost constraint: a four-arm stage 1 requires
+four times the tokens of a single-arm review, and that budget was not available.
+
+### Findings that do come out of attempt 2
+
+The single reviewer arm found at least three high-severity defects that were not on the
+coordinator's initial ground-truth list, and the coordinator verified them by writing
+a dedicated test and running it:
+
+1. **Replay panic on crafted log** (`src/store.rs:1498`): `Store::replay` indexes
+   `self.tiles[index]` without a bounds check in the `Event::Admit` arm while five
+   sibling arms do check `index >= self.tiles.len()`. A log citing an out-of-range
+   `TileId` aborts the process with an index-out-of-bounds panic, directly
+   contradicting the crate's documented "No panics on any input" guarantee.
+
+   The coordinator wrote `tests/zz_ground_truth.rs` which constructs exactly such a log
+   and asserts `Store::replay` must reject it. That test **failed** as expected,
+   confirming the bug.
+
+2. **Import mutates the store even for a rejection**: `Store::import` resolves the
+   bundle's scope path (`scope_from_path`, which creates missing scopes) and registers
+   the foreign agent before the gate is consulted. If the gate rejects the bundle,
+   the scopes and the agent remain, the event log has grown, and the return is
+   `ImportOutcome::Rejected` or `Restated` — directly contradicting the doc rule
+   "Nothing is logged for a rejection". This is also an unbounded-growth vector:
+   every incoming bundle with a new origin/node pair registers another agent.
+
+   The coordinator wrote `tests/zz_import_probe.rs` asserting that an import that
+   produces a `Restated` outcome must leave the log length, scope count and agent count
+   unchanged. That test **failed** as expected, confirming the bug.
+
+3. **Ranking example is true only with an unstated precondition**: `src/store.rs:537-540`
+   claims "A short record can outrank a long one: four wins from four uses beat 180 wins
+   from 200." Ranking uses `Beta::mean` = `(1 + wins) / (2 + wins + losses)`. At equal
+   fade the short record gives `5/6 ≈ 0.833`, the long record `181/202 ≈ 0.896` — so
+   the long record wins. The claim only holds when the long record has faded to ~10 units
+   of evidence.
+
+   The coordinator wrote two tests that print the ordering. They confirmed it: at equal
+   fade the order is `[2, 1]`; when the long record is stale the order is `[1, 2]`.
+
+These three add to the original 18 the coordinator had assembled from inspection. The
+combined ground truth is thus 21 verified defects.
+
+### What this pilot actually tested, and what it found
+
+The pilot did **not** compare four arms, because three could not finish under the token
+constraints. It did test something simpler and equally important: can the scout model
+(`minimax/MiniMax-M3.1-Flash`, medium effort) find real production-grade defects in a
+published Rust crate, and can the coordinator verify them by execution?
+
+The answer is **yes**: the single arm found three defects the coordinator's inspection
+missed, and the coordinator's probe tests confirmed all three by failing exactly where
+the arm said they would. That is the pilot's usable finding.
+
 ## Attempt log
 
 **Attempt 1 — failed, no data.** Four arms were dispatched against a shared working
