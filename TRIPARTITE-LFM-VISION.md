@@ -15,6 +15,13 @@ and are *not* sketches: `constraint-native-papers` (executed pre-registrations, 
 lattice trainer across five devices) and the `plato-papers/series` proofs. Where §2 cites a paper,
 read it as a pointer to be checked against code — not as the finding itself.
 
+**Code scouts, 2026-12-28.** Two read-only sweeps over the working repositories now back §2 and are
+committed alongside it: `research/compile-lineage.md` (what "compiled" actually means in `open-mind`,
+`engine-ensign` and the estate's trainers) and `research/sunset-ecosystem.md` (the role canon, the
+lifecycle, and the conservation claims). The harness findings in §2.0 were verified directly against
+the `synesis` source rather than taken from a report. Every §2 subsection below now carries an
+**In code:** verdict. The largest correction is §2.0.
+
 ---
 
 ## 1. The reframe, and why it matters
@@ -47,6 +54,46 @@ but the *stream* is not. The system does not need a big training set; it needs i
 turns its own operation into supervision. That is how a model grows knowledge of the instance it
 inhabits, and it is why "the ideal system does not exist yet" is a solvable problem rather than a
 data problem.
+
+### 2.0 The harness we are compiling has no behaviour to compile
+
+This is the first thing the code says, and it reframes everything below. `synesis` — the harness this
+project proposes to compile into weights — has never produced a decision.
+
+- **None of the three minds calls a model.** Pathos holds `model: Arc<Option<ModelPlaceholder>>`
+  (`agents/pathos.rs:28-33`) and falls back to `heuristic_intent_extraction` after building a system
+  prompt it then discards (`pathos.rs:84-92`). Logos has its model field commented out
+  (`// model: LocalModel`, `logos.rs:22-27`) and `generate_solution` returns
+  `"[Solution generation not yet implemented]"` with `tokens_used: 500 // Placeholder`
+  (`logos.rs:374-394`). Ethos logs `"Model loading placeholder - phi-3-mini-4k will be integrated"`
+  (`ethos.rs:182-184`) and its fact-checker is a stub (`ethos.rs:374-378`).
+- **The orchestration path is unreachable.** `ConsensusEngine::run` has no call site anywhere in the
+  repository. `Council` is `#[allow(dead_code)]` (`council.rs:158`) and is never constructed outside
+  a doc comment. The CLI's main command returns a constant — *"TODO: Implement actual council
+  orchestration with consensus engine"* → `"[Council processing not yet implemented]"`, with
+  `rounds: 1`, `confidence: 0.95` and `agent_votes: {pathos: 0.90, logos: 0.95, ethos: 0.92}`
+  (`commands/ask.rs:157-172`).
+- **The workspace does not build.** `privox` is a path dependency of `synesis-core`, `synesis-cli` and
+  `synesis-cloud` (`Cargo.toml:98`, `crates/synesis-core/Cargo.toml:16`,
+  `crates/synesis-cloud/Cargo.toml:51`) and has **zero entries in the upstream tree**;
+  `cargo check` fails with `no matching package named 'privox' found`.
+- **Even if it built, the consensus loop would fail in round 1.** `Ethos::verify` returns a hard error
+  unless `manifest.logos_response` is set (`ethos.rs:227-231`), and the only code that sets it is
+  `council.rs:304`. The loop at `consensus/mod.rs:287-331` runs Pathos → Logos → Ethos and never calls
+  `set_logos_result`, so Ethos aborts with *"No Logos response to verify"*.
+
+What exists to compile is therefore a **specification**: a consensus arithmetic —
+`AgentWeights::default()` is pathos 0.25 / logos 0.45 / ethos 0.30 (`consensus/mod.rs:126-133`),
+threshold 0.85 and at most 3 rounds (`:108-116`), aggregated as a plain weighted sum (`:432-436`),
+with the veto carried out-of-band through `ethos.metadata["verdict"]` (`:452-463`) — plus a manifest
+schema, a redaction contract, and three heuristic agents.
+
+Two consequences. The teacher is a *documented intent*, not a running system: there is no behaviour to
+distil, so the loss function is the whole job rather than the last mile. And the estate's most quotable
+number is a literal — `ask.rs` prints `confidence: 0.95` from a constant, which is the same failure the
+paper corpus has with its hard-coded `accuracy: 0.95` (§2.6). Both halves of the evidence base
+overstate themselves in the same way, which is worth knowing before trusting any headline figure from
+either.
 
 ### 2.1 The three minds are three forecasters
 
@@ -86,6 +133,13 @@ System Three also supplies a *timing* requirement that most designs miss: the fo
 burned down **continuously**, with the delta surfaced *while correction is still cheap* — *"the only
 resource that cannot be re-purchased is schedule time, and so delay is interest paid in time."*
 
+**In code: nothing implements it — which strengthens the claim.** No repository in the estate
+scores a forecast against an outcome, and no strictly proper scoring rule appears anywhere. What exists
+instead is confidence reported as a constant (`commands/ask.rs:166-171`) or computed by a hand-written
+formula (`agents/logos.rs:397-430`: base 0.5 plus RAG-relevance and source-quality bonuses). §2.1 is
+therefore not a description of anything the estate does; it is a proposal with no prior art to collide
+with.
+
 ### 2.2 Private state is already written in weight form
 
 `docs/research/spreadsheet/WEIGHT_SYSTEM_SPECS.md` states the rule verbatim — *"The intelligence is
@@ -109,6 +163,13 @@ statistical reliability, and applicability constraints. Gates are explicit: `min
 `similarityThreshold 0.85`, `confidenceThreshold 0.7`. The loop is
 **observe → induce pattern → crystallise into a specialist → route → record outcome → re-weight**,
 and it is the concrete mechanism behind "grows knowledge of its own instance."
+
+**In code: narrows.** Hebbian weight graphs do exist — `flux-tensor-midi/hebbian_layer.py:708-709,
+767-774, 880-884` implements `w_new[i,j] = w[i,j] + lr*pre[i]*post[j] - decay*w[i,j]` with a CUDA
+kernel and a numpy fallback, and `papers/simulations/meta/plasticity.py:115-127` does the same inside
+the paper repo; `sunset-ecosystem` calls its `swarm/hebbian_mesh.py:44-48` the only learning rule in
+the estate. But every implementation decays **linearly** (`- decay*w`), not by `w(0)e^(−λt)`. Restate
+§2.2 as: *Hebbian weight graphs exist in code; the exponential-decay form in the specs does not.*
 
 ### 2.3 The hardware mind needs no global clock
 
@@ -136,6 +197,10 @@ an unstated "well-connected network" hypothesis; and the 10,000-node benchmark i
 stated 100-node AWS cluster. The algebraic core survives all three; the distributed-systems claims
 do not.
 
+**In code: no implementation.** Nothing in the estate carries origin-relative frames or the cycle
+constraint `T_{i→j}∘T_{j→k}∘T_{k→i}=I`. The nearest hardware-side artefact is a frozen scorer rather
+than a clock-free state model — see §2.4. §2.3 stays a paper argument.
+
 ### 2.4 The corpus already specifies the ladder and the cost model
 
 The hardware mind's objective is written down already. `docs/research/smp-paper/TILE_COMPILATION_RESEARCH.md`
@@ -159,6 +224,18 @@ reasoning step has earned the right to become a reusable cell rather than one-of
 real deconstruction mechanism — not the paper's rhetorical "tokenize / embed / attend / reason /
 generate".
 
+**In code: the cost model exists but is frozen, and the ladder exists but is disconnected.** The
+closest thing to `Cost(Tile)` is `sunset-ecosystem/ethos/trinity_connection.py:143-147` — a fixed blend
+of hardware efficiency (0.30), latency fit (0.25), thermal fit (0.25) and memory fit (0.20) over
+hand-tuned threshold rules (`:68-76`, `:111-124`: >30 W → 1.0, >15 W → 0.6, >5 W → 0.3, else 0.1). The
+ladder is real in `open-mind`, which profiles each parsed function (`openmind/muscle.py:201-273`:
+10 ms hot / 200 ms cold, accuracy 0.95 with tests / 0.7 without, safety-critical at ≥5 callers) and
+routes to HARDCODE / CACHED / MODEL / HYBRID (`:151-197`). Neither fits anything: coefficients and
+thresholds are constants. `synesis` does **not** supersede this — its hardware checks read limits from
+a manifest that is never populated (`agents/ethos.rs:337`, `:356`, `:458` all say "TODO: Get actual …
+from hardware manifest"). §2.4's instruction — instrument the instance and fit the coefficients per
+instance — is unclaimed work.
+
 ### 2.5 What survives compilation, and what does not
 
 The scout's central judgement is worth stating plainly, because it contradicts the obvious reading of
@@ -180,6 +257,15 @@ flow plus I/O), constraint strengthening (set-intersection semantics that a lear
 loses), cryptographic provenance and content addressing, CRDT merges and clocks, static analysis,
 sandboxing, compiler passes, the L4 long-term store, and the calibration ledger — a weight cannot hold
 an append-only record of realised-versus-forecast, only be informed by it.
+
+**In code: the loop exists, minus its learned stage.** `zeroclaw-arena/experiments/tile_compiler.py`
+implements observe → induce → crystallise → route with evaluation and edge-case tests (`:208-217`,
+`:525-560`), and `compiled-policy-c/compiled_policy.h:27-40` is the deployed half — a frozen
+BLAKE2b-64 → FNV-1a → action table. Two defects travel with it. The induction is Monte-Carlo statistics,
+not gradient learning; and `open-mind`'s routing half never consults its own compiled artefact —
+`search_input` and `VectorBuilder` appear only in demos and tests, so the "compile" step is a side-car
+with no product integration. Adopt the four stages as the compile contract, and say plainly that the
+estate's version has no learned stage.
 
 ### 2.6 The corpus has never run its own pipeline
 
@@ -209,6 +295,18 @@ The honest reading of the whole papers repository: **a well-specified architectu
 algebraic substrate, an under-specified learning substrate, and no end-to-end validation.** That makes
 the learning substrate — the loss, the gradient path, the three objectives — the actual research
 contribution available here, not the algebra.
+
+**In code: narrows, and this is the most important correction in the sweep.** The claim is true
+of the distillation pipeline and false of the estate. `agent-world/gym/agent_world_gym/student.py:149-159`
+trains a softmax linear policy by maximum likelihood on 48,163 recorded frames, with a cross-entropy
+loss, gradient steps, checkpointed weights (`:204`, `:225`), episode-wise held-out evaluation and a
+measured held-out agreement of 0.951 (`NOTES.md:615-618`). `SuperInstance-papers/simulations` holds
+real gradient code — VAE+KL, MAML meta-loss, MBRL policy/value, FedAvg cross-entropy, LoRA-composition
+reconstruction, Hebbian/Oja plasticity. So the design must stop claiming that *a* loss function is
+unclaimed. The honest claim is narrower and still defensible: **no one has specified the loss for
+compiling a multi-agent orchestration harness into one native model on a Thor.** The estate has trained
+individual models — a behaviour-cloning student, VAEs, meta-learners, Hebbian weight graphs — and has
+one distillation-shaped pipeline with a stub trainer, but nothing that compiles a harness.
 
 ### 2.7 The private-state question is already pre-registered — and unrun
 
@@ -250,6 +348,10 @@ state is what makes path dependence visible; aggregation is what erases it. That
 giving each mind a substantive private state, and a warning against letting the three collapse into
 one shared readout.
 
+**In code: unchanged.** The pre-registrations live in `constraint-native-papers`, which stays a
+load-bearing exception to the sketch rule. No repository runs them: there is still no `RB1/`, no freeze
+log, no `score.py`. The one *executed* sibling result is the Q4 mesh kill quoted above.
+
 ### 2.8 What makes three minds commensurable: budget, law, floor, and the refusal stream
 
 `constraint-native-papers` frames every component with three declarations: a **budget** that is spent
@@ -269,6 +371,12 @@ hardware-level (tokens, watts, milliseconds), application-level (which constrain
 user-level (what was declined and why). With the programme's own correction attached: raw refusal
 counts are biased by the verifier's false-accept rate and must be corrected (`R̂ = Σ_c R_c/(1−φ_c)`)
 before being used as evidence.
+
+**In code: the vocabulary is real, the law is not, and the refusal stream has no implementation.**
+The nearest artefact is a gate rather than a counted stream: `sunset-ecosystem/logos/intent_protocol.py:19-25`
+holds a `DESTRUCTIVE_ACTIONS` set — `sunset`, `kill`, `terminate`, `destroy`, `purge`, `delete` —
+that requires human confirmation before a fleet-wide action. Nothing counts refusals and nothing
+corrects them by a verifier false-accept rate, so §2.8's `R̂ = Σ_c R_c/(1−φ_c)` is unclaimed.
 
 ### 2.9 The band law gives three verdicts, and the third is the one designs get wrong
 
@@ -298,6 +406,13 @@ cheap path. And WP-08's preserved honest failure is the most transferable warnin
 **unbounded re-compilation is anti-RSI.** A purpose-loop that rethought everything every iteration
 got *worse* (679→655→693 prompt characters) until the deadband law was applied to its own compiler
 (679→653→646). The compiler is subject to the same law as the thing it compiles.
+
+**In code: the null case is absent everywhere.** Every threshold in the estate is a constant with no
+null branch — `open-mind`'s 10 ms / 200 ms and 0.95 / 0.7, `sunset-ecosystem`'s thermal steps (>30 W →
+1.0, >15 W → 0.6, >5 W → 0.3, else 0.1), `synesis`'s 0.85. Nothing anywhere distinguishes *no priors*
+from *low confidence*. That makes OPEN the most portable idea in §2.9 and the one with zero prior art:
+a model that must grow knowledge of a new instance meets empty priors constantly, and every existing
+comparator would silently take the cheap path.
 
 ### 2.10 Exactness where it buys agreement, and nowhere else
 
@@ -343,6 +458,11 @@ That last point is the sharpest constraint the papers place on this project, and
 rather than trained, while the trunk's NVFP4 weights stay floating-point. The corpus has now
 measured, rather than assumed, where exact arithmetic pays and where it does not.
 
+**In code: consistent, with one deployed witness.** The measurements stand — they come from
+`papers/09-exact-training`, a working repository. The estate's one *deployed* exact artefact is
+`compiled-policy-c/compiled_policy.h:27-40`, a frozen integer hash table, which is exactly the rule
+§2.10 arrives at: exactness in addresses and decision boundaries, not in weights.
+
 ### 2.11 The triad is not in the corpus; only the mechanisms are
 
 The most useful negative result of the sweep: **an org-wide search for `hardware-centric` /
@@ -385,6 +505,24 @@ store: two active items (a log of dated readings, a ledger of crossings), no thi
 reality minted only by agreement, disagreements kept verbatim and unaveraged, the receiver judging
 comparatively rather than absolutely, and a three-outcome steering deadband (Hold / HoldWatch / Act).
 
+**In code: the triad vocabulary is everywhere — as documents and scores, not as minds.**
+`sunset-ecosystem` implements all three as measurement channels (`ethos/`, `pathos/`,
+`logos/trinity_connection.py`) and composes them as a product (`sunset/trinity_scorer.py:23`:
+`ethos_conn * pathos_conn * logos_conn`), where a zero in any channel kills the agent.
+`engine-ensign/tripartite/{ethos,logos,pathos}.md` are three prose files with no code behind them. The
+*decomposition* reading — three minds with separate I/O and separate decision rights — exists only in
+`tripartite-agent` and `synesis-agents`, and both are documentation-only. **Three minds with separate
+decision rights is therefore new work, not a port.**
+
+Two consequences this design must own. First, in `sunset-ecosystem` the hardware leg has *no* decision
+rights — it only scores — and the human-confirmation veto over destructive actions lives in **Logos**
+(`logos/intent_protocol.py:19-25`), while in `synesis` the veto lives in **Ethos**
+(`agents/ethos.rs:241-256`). §2.11's "hardware leg ≠ certifier" holds in one repository and is
+contradicted by the other: the canon is not settled, and this design has to state its own. Second, the
+estate's dominant canon assigns **Ethos = hardware, Logos = code, Pathos = human**, which is *inverted*
+relative to this document's mnemonic (Pathos = hardware, Logos = application, Ethos = user). Logos is
+the only axis the two agree on. The mapping is recorded here rather than silently resolved.
+
 ### 2.12 Four conservation laws share one symbol, and none of them is a law
 
 The design inherited "the conservation law" from the estate. There is no such single thing. There are
@@ -412,6 +550,20 @@ design must re-derive C from something that is not the output alphabet's entropy
 The defensible claim is narrow: **a bounded resource budget with a meaningful deviation signal,
 enforced by an implementation** — not a law of nature.
 
+**In code: worse than the papers suggest — the symbol collides in the code too, with three meanings.**
+`sunset-ecosystem` uses γ for normalised algebraic connectivity (`lessons/03`, `lessons/17`) *and* for
+compute entropy (`README.md:1128`); `conservation-languages` uses γ for mutual information (coupling)
+and η for conditional entropy (noise), and states `γ + η = C` as an **equality**; and
+`sunset-ecosystem/lessons/17-conservation-law-proof.md:15` states `γ + H ≤ log₂(K)` with a different γ
+and a different H. η is worse still: headroom (`README.md:1128`), Fisher efficiency
+(`docs/MATHEMATICAL_STRUCTURES.md:82`), and noise (`conservation-languages`). The 1.283 constant is
+prose about a regression over *ecosystem statistics* — Gini of crate sizes, Shannon entropy of the
+dependency distribution, crate count — and the estate's own essay says the `-0.159 log V` term "is
+probably just regression dilution". `lau-agent-lifecycle`'s "conservation" is not a law at all but a
+monotonicity predicate (`src/lib.rs:648-663`: knowledge count non-decreasing, domains non-shrinking),
+whose two "adjunctions" are verified vacuously (`:786-789`, `:990-992`). **Do not compile any of them
+into weights.** §2.12's narrow claim survives, and gets narrower.
+
 ### 2.13 Frozen weights are δ = 0
 
 `papers/57-anomalous-conservation` inverts Paper 01's deviation. δ = 1 − (γ+η) is not noise but "the
@@ -426,6 +578,33 @@ at δ = 0: zero adaptive capacity, infinite recovery time. Whatever this project
 a live, non-crystallised channel with a measurable δ — and the natural candidates are exactly the
 private per-mind states of §2.2 and §4. That reframes the private state from "memory the minds keep"
 to **the only adaptive capacity the system has**.
+
+**In code: survives, with three new witnesses and one sharp datum.** `agent-world`'s student is *not*
+frozen — it is retrained from recorded frames and re-scored. `compiled-policy-c`'s policy is *exactly*
+frozen (`compiled_policy.h:27-40`, a const table). `frozen-model-rl` is a whole repository built on
+"optimize navigation, not territory": contextual bandits (LinUCB, Thompson), IRO and KPO that learn
+**constraint weights instead of model weights** — the cleanest available statement of the alternative to
+weight-compilation, and it should be read before committing to the weights path. The sharpest datum is
+`sunset-ecosystem/nerve/room_grid.py`: a 3.4K-parameter forward-only MLP per room, random-initialised
+(`:117-129`), with no training and no backprop — and **nothing connects the three minds to that forward
+pass**. That missing link is precisely this project's job.
+
+### 2.14 Three corrections to our own runtime-wiring assumptions
+
+The code scouts also contradicted things this document assumed about the estate's *running* systems.
+
+- **`open-mind`'s compiled artefact is a side-car.** Its induction output is never consumed by the
+  interpreter: `search_input` and `VectorBuilder` appear only in demos and tests. "Compile" there ends
+  at a SQLite table nobody queries.
+- **`engine-ensign`'s firmware cannot link as committed.** Every sensor and display function is
+  declared and called but never defined, so "the firmware" must be cited as a specification with a
+  buildable surface, not as a working artefact. Its Python suite passes (217 tests); the C does not build.
+- **`cog-lab` is the model for how this project should report.** Pre-registered rules committed with
+  the code (`RULES.md`), measured numbers, an explicit "what wave 1 does NOT claim" section, and a
+  recorded negative result. Its warning applies directly: a learner over exact-match traces falls back
+  to the prior on unseen points, so a transfer-gap measurement means nothing unless the *generalising*
+  model class is pre-registered first. For Tripartite-LFM that means pre-registering the student model
+  class and its loss in the same commit as the harness compiler.
 
 ## 3. The architecture that follows
 
@@ -486,8 +665,10 @@ today, and it is the one worth building toward.
 
 **The papers sharpen what "new" means here.** The estate already owns the algebra — tile composition,
 confidence laws, cycle constraints — and already owns the loop, in the weight system and pattern
-induction of §2.2. What it does not own is a **loss function**. It specified everything around one and
-never specified the thing itself. So the genuinely new contribution is narrower, and far more
+induction of §2.2. What it does not own is a **loss function for compiling a harness**. It has trained individual models —
+§2.6's behaviour-cloning student, VAEs, meta-learners — and it specified everything around a harness loss
+without ever specifying the thing itself. So the genuinely new contribution is narrower, and far more
+defensible, than "compile the harness into weights": So the genuinely new contribution is narrower, and far more
 defensible, than "compile the harness into weights":
 
 1. **A loss for the whole thing.** Three objectives — measured cost, loop outcome, consumption

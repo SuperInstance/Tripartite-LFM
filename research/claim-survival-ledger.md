@@ -1,73 +1,86 @@
 # Claim survival ledger — paper-derived claims in TRIPARTITE-LFM-VISION.md §2
 
 **Purpose.** The paper corpus was over-weighted relative to the working repositories. This ledger
-records, for every paper-derived claim currently standing in §2 of the vision document, what would
-confirm it against code and what would kill it. When the code scouts land, the revision is mechanical:
-walk the table, mark each row, and rewrite §2 accordingly.
+recorded, for every paper-derived claim standing in §2, what would confirm it against code and what
+would kill it. The code scouts have now landed, so the table below carries the verdict rather than the
+prediction. §2 of the vision document has been revised to match.
 
-**Status key.** `PENDING` — awaiting a code scout. `HOLDS` — confirmed against code.
-`NARROWS` — true but needs restating in narrower terms. `DIES` — contradicted by code.
+**Status key.** `HOLDS` — confirmed against code. `NARROWS` — true, but must be restated more
+narrowly. `DIES` — contradicted by code. `UNCLAIMED` — no repository implements it; the claim is a
+proposal with no prior art, which is a stronger position than a claim that collides with existing code.
 
 **Source type.** *sketch* = `SuperInstance-papers` / `plato-papers` / `quilt-whitepapers` design
 documents. *working* = a repository with real commits, experiments or CI.
 
----
-
-## The claims
-
-| # | Claim in §2 | Source | Type | Confirms if | Kills if | Settled by |
-|---|---|---|---|---|---|---|
-| 2.1 | The three minds can be treated as forecasters scored under a strictly proper rule | `mcode-pack.md`, `05-system-three.md` | sketch | synesis or the lineage already scores forecasts against outcomes | no repo scores a forecast; the triad only votes on confidence | synesis scout, lineage scout |
-| 2.2 | Private state is "already written in weight form" (Hebbian `Δw = η·x·y·corr`, decay `e^(−λt)`) | `WEIGHT_SYSTEM_SPECS.md`, `PATTERN_INDUCTION_SPECS.md` | sketch | a repo implements the Hebbian weight graph or pattern induction | the specs have no implementation anywhere | compile-lineage scout |
-| 2.3 | The hardware mind needs no global clock (cycle constraint, rate-based state) | OCDS white paper | sketch | origin-relative frames are implemented and used | no implementation exists | lineage scout |
-| 2.4 | The corpus already supplies the cost model (`α·ComputeOps + β·MemoryBytes + γ·ModelInferenceCost`) and the L0–L3 ladder | `TILE_COMPILATION_RESEARCH.md`, `CELL_ONTOLOGY.md` | sketch | synesis has real hardware tiering that supersedes it | synesis-manifests tiering is the real mechanism and the paper's cost model is unused | synesis scout |
-| 2.5 | The tile algebra is bookkeeping a compiler already does; the observe→induce→crystallise→route loop is what compiles | scout judgement over SMP corpus | judgement | confidence-cascade and pattern induction are real code; the loop is implemented | the loop is as stubbed as the distillation pipeline | compile-lineage scout |
-| 2.6 | The corpus has never run its own pipeline — no loss function, stub training bodies | `DISTILLATION_PIPELINE.md` | sketch (negative) | — | any repo in the estate has a real loss function and training loop | compile-lineage scout |
-| 2.7 | The private-state ablation is already pre-registered and unrun | `constraint-native-papers` | **working** | pre-registrations and freeze artefacts still absent | `RB1/` or `E4/` artefacts exist | already verified by engineering scout |
-| 2.8 | Budget / law / floor with a refusal stream is the observable that makes three minds commensurable | `constraint-native-papers` | **working** | executed experiments and refusal counts stand | — | already verified; survives |
-| 2.9 | The band law gives three verdicts, and OPEN is the one designs get wrong | `WP-12`, `WP-03`, `WP-08` | sketch | the comparator module exists with its tests and byte-pinned vendored copy | WP-12 is prose with no runnable module | lineage scout, compile-lineage scout |
-| 2.10 | Exactness buys cross-machine agreement, not drift-freedom; and exact-integer GPU training is a measured NO-GO | `plato-papers/series`, `papers/09-exact-training` | mixed — series is *sketch*, 09 is **working** | the five-device checksum and the GPU NO-GO stand | — | already verified; survives |
-| 2.11 | The triad vocabulary is not in the corpus | org-wide search | negative | — | the triad is pervasive in *code* (synesis-agents, tripartite-agent, Equipment-Consensus-Engine) — then the claim narrows to "absent from the papers, pervasive in the code" | lineage scout, synesis scout |
-| 2.12 | Four different conservation laws share γ, and `C = log₂(3)` is entailed by choosing a 3-state alphabet | `papers-core` scout | sketch + scout inference | only one law is implemented anywhere | a repo implements one of them and it is load-bearing | lineage scout |
-| 2.13 | Frozen weights are δ = 0, so a compiled model needs a live non-crystallised channel | `papers/57-anomalous-conservation` | sketch | no code contradicts it | a repo shows frozen weights adapting | compile-lineage scout |
+**Evidence.** `research/compile-lineage.md`, `research/sunset-ecosystem.md`, and — for §2.0 — direct
+verification against a local copy of `synesis`. Line numbers below are the scouts'; every one is
+traceable to a committed report or to the source file named.
 
 ---
 
-## Expected outcomes, stated in advance
+## Outcomes
 
-Recorded before the scouts report so the revision cannot be rationalised after the fact.
-
-1. **§2.11 will narrow, not die.** The papers do not contain the triad vocabulary, but the code
-   plainly does — `synesis-agents` is literally titled "Agent persona specifications: Pathos, Logos,
-   Ethos". The honest revision is that the triad is absent from the papers and pervasive in the code,
-   which makes the role-canon question answerable rather than open.
-
-2. **§2.6 is the most fragile claim and the most important.** If any repository in the estate contains
-   a genuine loss function and training loop, then the estate's *code* is ahead of its *papers*, and
-   §5's central claim — that the loss is the unclaimed contribution — must be rewritten. This is the
-   single question with the highest chance of overturning a load-bearing part of the design.
-
-3. **§2.4 will likely be superseded.** `synesis-manifests` exists specifically for hardware capability
-   manifests and tier calculation. If it is real, the hardware mind's cost model should be derived
-   from synesis rather than from a tile-compiler research document.
-
-4. **§2.7, §2.8 and the `papers/09-exact-training` half of §2.10 should survive intact**, because they
-   come from repositories with executed experiments, committed results and checksums. These are the
-   parts of the paper sweep that were not sketches, and they should not be discounted along with the
-   rest.
-
-5. **§2.1, §2.2, §2.3 and §2.13 are paper-only arguments with no code behind them.** Whatever the
-   scouts find, these should be relabelled in §2 as *design proposals* rather than as descriptions of
-   what the estate already does. That relabelling is the largest single correction the rebalance
-   requires, and it does not depend on the scouts' results.
+| # | Claim in §2 | Verdict | What the code actually says | Evidence |
+|---|---|---|---|---|
+| 2.0 | *(new)* The harness has behaviour worth compiling | **DIES** | `synesis`'s three agents never call a model; `ConsensusEngine::run` has no call site; `Council` is `#[allow(dead_code)]`; the CLI returns constants; the workspace does not build | `pathos.rs:28-33, 84-92`; `logos.rs:22-27, 374-394`; `ethos.rs:182-184, 374-378`; `council.rs:158`; `ask.rs:157-172`; `Cargo.toml:98` |
+| 2.1 | The three minds are forecasters scored under a strictly proper rule | **UNCLAIMED** | Nothing in the estate scores a forecast against an outcome. Confidence is a literal or a hand-written formula | `ask.rs:166-171`; `logos.rs:397-430` |
+| 2.2 | Private state is already in weight form (Hebbian, decay `e^(−λt)`) | **NARROWS** | Hebbian weight graphs exist in code; every implementation decays **linearly**, not exponentially | `flux-tensor-midi/hebbian_layer.py:708-709, 767-774, 880-884`; `papers/simulations/meta/plasticity.py:115-127`; `sunset-ecosystem/swarm/hebbian_mesh.py:44-48` |
+| 2.3 | The hardware mind needs no global clock | **UNCLAIMED** | No implementation of origin-relative frames or the cycle constraint anywhere | — |
+| 2.4 | The corpus already supplies the cost model and the L0–L3 ladder | **NARROWS** | A frozen cost model exists (`sunset-ecosystem`'s ethos scorer) and a real ladder exists (`open-mind`); neither fits anything. `synesis` does **not** supersede it — its hardware limits are TODO stubs | `ethos/trinity_connection.py:143-147, 68-76, 111-124`; `openmind/muscle.py:201-273, 151-197`; `synesis ethos.rs:337, 356, 458` |
+| 2.5 | The observe→induce→crystallise→route loop is what compiles | **NARROWS** | The loop is real in `zeroclaw-arena`, but induction is Monte-Carlo statistics and `open-mind`'s routing half never consults its own compiled artefact | `zeroclaw-arena/experiments/tile_compiler.py:208-217, 525-560`; `compiled-policy-c/compiled_policy.h:27-40` |
+| 2.6 | The corpus has never run its own pipeline | **NARROWS — and it was the most fragile claim** | True of the distillation pipeline, false of the estate: `agent-world` trains a behaviour-cloning student with a real cross-entropy loss and 0.951 held-out agreement | `agent-world/gym/agent_world_gym/student.py:149-159, 204, 225`; `NOTES.md:615-618` |
+| 2.7 | The private-state ablation is pre-registered and unrun | **HOLDS** | Unchanged. Nothing runs the pre-registrations; no `RB1/`, no freeze log, no `score.py` | `constraint-native-papers` |
+| 2.8 | Budget / law / floor with a refusal stream makes three minds commensurable | **NARROWS** | Vocabulary is real, the law is absent, and no refusal stream exists. The nearest artefact is a destructive-action confirmation gate | `sunset-ecosystem/logos/intent_protocol.py:19-25` |
+| 2.9 | The band law's OPEN verdict is the one designs get wrong | **UNCLAIMED, and the most portable** | Every threshold in the estate is a constant with no null branch; nothing distinguishes *no priors* from *low confidence* | `open-mind`, `sunset-ecosystem`, `synesis` thresholds |
+| 2.10 | Exactness buys cross-machine agreement, not drift-freedom | **HOLDS** | The measurements stand. The estate's one deployed exact artefact agrees with the rule: exactness in addresses and boundaries, not weights | `papers/09-exact-training`; `compiled-policy-c/compiled_policy.h:27-40` |
+| 2.11 | The triad vocabulary is not in the corpus | **NARROWS, as predicted** | Absent from the papers, pervasive in code — but as *scores and documents*, never as three minds with separate decision rights. Three minds with decision rights is new work | `sunset-ecosystem/{ethos,pathos,logos}/trinity_connection.py`; `sunset/trinity_scorer.py:23`; `engine-ensign/tripartite/*.md` |
+| 2.12 | Four conservation laws share γ, and `C = log₂(3)` is entailed by the alphabet | **HOLDS, and worsens** | Three different meanings of γ and three of η live in the code; the 1.283 constant is a regression over ecosystem statistics; `lau-agent-lifecycle`'s "conservation" is a monotonicity predicate with vacuously verified adjunctions | `sunset-ecosystem` `lessons/03`, `lessons/17`, `README.md:1128`; `conservation-languages/README.md`; `lau-agent-lifecycle/src/lib.rs:648-663, 786-789, 990-992` |
+| 2.13 | Frozen weights are δ = 0, so a compiled model needs a live channel | **HOLDS, with three witnesses** | `agent-world` retrains its student; `compiled-policy-c` is exactly frozen; `frozen-model-rl` learns constraint weights instead of model weights; `nerve/room_grid.py` is a 3.4K-parameter forward-only MLP that nothing connects to the three minds | `compiled-policy-c/compiled_policy.h:27-40`; `frozen-model-rl`; `sunset-ecosystem/nerve/room_grid.py:117-129` |
+| 2.14 | *(new)* Our own runtime-wiring assumptions | **DIES** | `open-mind`'s compiled output is never consumed by the interpreter; `engine-ensign`'s firmware cannot link as committed | `compile-lineage.md` §1.7, §4.2 |
 
 ---
 
-## Not yet audited
+## Expected outcomes, scored against what the scouts found
 
-- §3 architecture, §4 ablation criterion, §6 real-world situations, §8 precision, §9 external layer.
-  These are design proposals rather than corpus claims, but §8's precision table cites frontier
-  hardware research and should be re-checked against the measured Thor results in
-  `papers-engineering.md` §4.
+Recorded before the scouts reported, so the revision could not be rationalised after the fact.
+
+1. **"§2.11 will narrow, not die."** — **Confirmed.** The triad is absent from the papers and pervasive
+   in the code, and the narrowing has teeth: what exists is a *product of three scores*, not three
+   minds. That makes the role-canon question answerable rather than open.
+
+2. **"§2.6 is the most fragile claim and the most important."** — **Confirmed, and it broke.** The
+   estate does contain a real loss function and training loop. §5's central claim has been rewritten:
+   the unclaimed contribution is not *a* loss but the loss for compiling a harness.
+
+3. **"§2.4 will likely be superseded by `synesis-manifests` tiering."** — **Refuted.** `synesis` has
+   no working hardware tiering; its hardware checks read limits from a manifest that is never
+   populated. The closest code is `sunset-ecosystem`'s ethos scorer, and it is frozen. The paper's
+   cost model is not superseded by anything.
+
+4. **"§2.7, §2.8 and the `papers/09-exact-training` half of §2.10 should survive intact."** — **Two of
+   three.** §2.7 and §2.10 survive; §2.8 narrows, because the refusal stream has no implementation at
+   all and the "law" half of it is the same symbol collision §2.12 documents.
+
+5. **"§2.1, §2.2, §2.3 and §2.13 are paper-only arguments with no code behind them."** — **Half wrong.**
+   §2.2 has code (with linear rather than exponential decay) and §2.13 has three witnesses. §2.1 and
+   §2.3 are genuinely paper-only — and §2.1 turns out to be the *strongest* claim in the set precisely
+   because nothing implements it, so there is no prior art to collide with.
+
+---
+
+## Still open
+
+- **The role canon is unsettled, and it is the user's call.** The estate's dominant canon is
+  Ethos = hardware, Logos = code, Pathos = human; this design's mnemonic is Pathos = hardware,
+  Logos = application, Ethos = user. Logos is the only axis they agree on. Recorded in §2.11 rather
+  than silently resolved.
+- **Two sweeps were still in flight** when this table was written: `research/synesis-council.md` and
+  `research/tripartite-lineage.md`. They may add a second, different consensus implementation in the
+  `tripartite-rs` standalone crate and settle the canon in code. Rows 2.0 and 2.11 are the ones most
+  likely to move.
 - `TRIPARTITE-LFM-DESIGN.md` (v0.1) still leans on the PLATO conservation law as a law. §2.12 shows
-  it is a scaling relation. The design doc's corrections table needs an entry.
+  it is a scaling relation over ecosystem statistics. The design doc's corrections table needs an
+  entry.
+- §3 architecture, §4 ablation criterion, §6 real-world situations, §8 precision, §9 external layer
+  remain design proposals rather than corpus claims; §8's precision table should still be re-checked
+  against the measured Thor results in `research/papers-engineering.md` §4.
