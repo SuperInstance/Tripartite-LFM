@@ -70,10 +70,13 @@ Recorded before the scouts reported, so the revision could not be rationalised a
 
 ## Still open
 
-- **The role canon is unsettled, and it is the user's call.** The estate's dominant canon is
-  Ethos = hardware, Logos = code, Pathos = human; this design's mnemonic is Pathos = hardware,
-  Logos = application, Ethos = user. Logos is the only axis they agree on. Recorded in §2.11 rather
-  than silently resolved.
+- **The role canon is settled by decision.** The estate's canon is Ethos = hardware,
+  Logos = application, Pathos = user, and the vision document adopts it throughout; §2.11 records the
+  change and the inverted mnemonic the document was first written against. `TRIPARTITE-LFM-DESIGN.md`
+  (v0.1) uses Pathos / Logos / Ethos only as *synesis's* agent names — code-level identifiers — so no
+  rename applies there, and its open question about the canon is answered by this decision. What
+  remains unsettled is the veto's *home*: `sunset-ecosystem` puts it in Logos, `synesis` in Ethos, and
+  §7 has to state this design's own.
 - **Two sweeps were still in flight** when this table was written: `research/synesis-council.md` and
   `research/tripartite-lineage.md`. They may add a second, different consensus implementation in the
   `tripartite-rs` standalone crate and settle the canon in code. Rows 2.0 and 2.11 are the ones most

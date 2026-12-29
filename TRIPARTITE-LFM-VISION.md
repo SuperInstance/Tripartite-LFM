@@ -1,8 +1,10 @@
 # Tripartite-LFM — Reframe: three minds as objectives, not experts
 
 **Status:** design proposal, 2026-12-28. Supersedes the 3+1 content-MoE framing in
-`TRIPARTITE-LFM-DESIGN.md` §2.2. Written after the user explained that Pathos / Logos / Ethos are
-mnemonics for hardware-centric, application-centric, and user-centric minds.
+**Status:** design proposal, 2026-12-28. Supersedes the 3+1 content-MoE framing in
+`TRIPARTITE-LFM-DESIGN.md` §2.2. The triad names follow the estate's own canon — **Ethos** is the
+hardware-centric mind, **Logos** the application-centric mind, **Pathos** the user-centric mind —
+which is what the working repositories implement and describe (§2.11).
 
 **Evidence weighting.** The primary evidence for this design is the working code: `synesis` — the
 harness actually being compiled — the tripartite lineage (`tripartite-rs`, `tripartite-rs-archive`,
@@ -44,9 +46,9 @@ different axes, and they conflict — which is the entire reason a consensus mec
 
 | Mind | What it knows | Private state | Supervision signal | Where the signal comes from |
 |---|---|---|---|---|
-| **Hardware-centric** (τ) | The instance: thermal headroom, bandwidth, queue depth, kernel latency, which precision/shape combination actually pays off *here* | Cost model over execution strategies | Measured cost, latency, energy per token per route | **The machine measures itself.** Free, continuous, no labels |
-| **Application-centric** (H) | The purpose: goal, success criteria, what "done" means for this loop | Objective embedding + success model | Loop outcome | Declared-and-checked predictions; `Outcome.measure ∈ {sealed_prediction, owner_keep, owner_undo, critic}` |
-| **User-centric** (γ) | The audience: agent or human, consumption pattern, register, what they do with the output | Audience model | Consumption behaviour | Used as-is / edited / re-asked / ignored |
+| **Hardware-centric — Ethos** (τ) | The instance: thermal headroom, bandwidth, queue depth, kernel latency, which precision/shape combination actually pays off *here* | Cost model over execution strategies | Measured cost, latency, energy per token per route | **The machine measures itself.** Free, continuous, no labels |
+| **Application-centric — Logos** (H) | The purpose: goal, success criteria, what "done" means for this loop | Objective embedding + success model | Loop outcome | Declared-and-checked predictions; `Outcome.measure ∈ {sealed_prediction, owner_keep, owner_undo, critic}` |
+| **User-centric — Pathos** (γ) | The audience: agent or human, consumption pattern, register, what they do with the output | Audience model | Consumption behaviour | Used as-is / edited / re-asked / ignored |
 
 **This is the finding that unlocks the project.** All three supervision signals exist at runtime
 without human labelling. The static corpus is tiny — ~70,000 interaction records and 61,168 tiles —
@@ -120,9 +122,9 @@ on it afterwards:
 
 | Mind | Forecasts | Scored against |
 |---|---|---|
-| Hardware-centric | cost, latency, energy for this route on this instance | measured cost |
-| Application-centric | whether the loop's outcome will meet the success criterion | the outcome |
-| User-centric | how the output will be consumed | consumption behaviour |
+| Hardware-centric (Ethos) | cost, latency, energy for this route on this instance | measured cost |
+| Application-centric (Logos) | whether the loop's outcome will meet the success criterion | the outcome |
+| User-centric (Pathos) | how the output will be consumed | consumption behaviour |
 
 **This is the training signal, and it is principled.** A strictly proper scoring rule cannot be
 gamed by misreporting confidence, which is exactly the failure mode the estate documented in
@@ -518,10 +520,15 @@ Two consequences this design must own. First, in `sunset-ecosystem` the hardware
 rights — it only scores — and the human-confirmation veto over destructive actions lives in **Logos**
 (`logos/intent_protocol.py:19-25`), while in `synesis` the veto lives in **Ethos**
 (`agents/ethos.rs:241-256`). §2.11's "hardware leg ≠ certifier" holds in one repository and is
-contradicted by the other: the canon is not settled, and this design has to state its own. Second, the
-estate's dominant canon assigns **Ethos = hardware, Logos = code, Pathos = human**, which is *inverted*
-relative to this document's mnemonic (Pathos = hardware, Logos = application, Ethos = user). Logos is
-the only axis the two agree on. The mapping is recorded here rather than silently resolved.
+contradicted by the other, so the veto's home has to be stated by this design rather than inherited
+(§7).
+
+Second, **this document adopts the estate's canon: Ethos = hardware, Logos = application,
+Pathos = user.** That is what `sunset-ecosystem` implements in all three modules and what
+`tripartite-agent` and `synesis-agents` describe. It inverts the mnemonic this document was first
+written against (Pathos = hardware, Ethos = user), and Logos is the one axis both readings agree on.
+The rename is applied throughout, and the earlier mapping is recorded here so the change is auditable
+rather than silent.
 
 ### 2.12 Four conservation laws share one symbol, and none of them is a law
 
@@ -627,6 +634,8 @@ The code scouts also contradicted things this document assumed about the estate'
                    |
    ======== EXTERNAL: veto | exact closure | witness chain | tile store | fuel ledger ========
 ```
+
+In the estate's canon, τ is **Ethos**, H is **Logos** and γ is **Pathos** (§2.11).
 
 The three minds no longer compete to produce an answer. They compete to decide **how much to spend,
 what counts as correct, and what form the answer takes** — and the trunk is shared.
