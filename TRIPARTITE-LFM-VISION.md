@@ -97,6 +97,19 @@ paper corpus has with its hard-coded `accuracy: 0.95` (§2.6). Both halves of th
 overstate themselves in the same way, which is worth knowing before trusting any headline figure from
 either.
 
+The Rust lineage says the same thing independently, and corrects one thing we had wrong.
+`research/tripartite-lineage.md` scanned every agent implementation in `tripartite-rs`, `synesis`,
+`Tripartite1`, `tripartite-rs-archive`, `Equipment-Consensus-Engine` (TS, PHP and Ruby),
+`baton-system` and `tripartite-room`: **zero model calls, zero loss functions, zero training loops,
+and not one learned parameter** — every weight in the lineage is a hand-written constant. It also
+settles two structural questions. `synesis` is a rename-and-rehome of the `tripartite-rs` monorepo
+(five identical blob SHAs), so `tripartite-rs` is history rather than a rival implementation. And
+there is exactly **one** consensus algorithm in the Rust lineage, not two: the standalone crate's
+`src/consensus.rs` and the monorepo's `consensus/mod.rs` are byte-identical in `src/`, differing
+only in genericity (`P: Agent, L: Agent, E: Agent` versus three concrete agents) and in `privox`
+redaction plumbing. The earlier reading of "a second, different implementation" was a genericisation,
+not a divergence.
+
 ### 2.1 The three minds are three forecasters
 
 The paper corpus supplies something the code corpus never did: a **decision-theoretic definition of
@@ -134,6 +147,15 @@ band. Calibration is the thing to train, not confidence.
 System Three also supplies a *timing* requirement that most designs miss: the forecast must be
 burned down **continuously**, with the delta surfaced *while correction is still cheap* — *"the only
 resource that cannot be re-purchased is schedule time, and so delay is interest paid in time."*
+
+**In code: nothing implements it — which strengthens the claim.** No repository in the estate
+scores a forecast against an outcome, and no strictly proper scoring rule appears anywhere. What exists
+instead is confidence reported as a constant (`commands/ask.rs:166-171`) or computed by a hand-written
+formula (`agents/logos.rs:397-430`: base 0.5 plus RAG-relevance and source-quality bonuses). The
+lineage sharpens why: the consensus is a **weighted sum of self-reported confidences**, not a
+calibration measurement — no mind issues a forecast before acting, and no outcome is ever scored
+against one. §2.1 is therefore not a description of anything the estate does; it is a proposal with no
+prior art to collide with.
 
 **In code: nothing implements it — which strengthens the claim.** No repository in the estate
 scores a forecast against an outcome, and no strictly proper scoring rule appears anywhere. What exists
@@ -199,6 +221,13 @@ an unstated "well-connected network" hypothesis; and the 10,000-node benchmark i
 stated 100-node AWS cluster. The algebraic core survives all three; the distributed-systems claims
 do not.
 
+**In code: no implementation, but the estate has prose prior art that fits.** Nothing carries
+origin-relative frames or the cycle constraint `T_{i→j}∘T_{j→k}∘T_{k→i}=I`. The closest thing is
+`tripartite-room/TRIPARTITE-ROOM-ARCHITECTURE.md:301-305`, a TSC-cycle formulation that sidesteps
+wall-clock entirely, paired with a rate-based EMA at `:369-374` (`α = 0.001`) — a state estimator
+with no global clock. It is prose, not code, and it is the only implementation-shaped prior art §2.3
+has in the whole estate. The nearest *executable* hardware-side artefact is the frozen scorer of §2.4.
+
 **In code: no implementation.** Nothing in the estate carries origin-relative frames or the cycle
 constraint `T_{i→j}∘T_{j→k}∘T_{k→i}=I`. The nearest hardware-side artefact is a frozen scorer rather
 than a clock-free state model — see §2.4. §2.3 stays a paper argument.
@@ -225,6 +254,30 @@ needs: a four-axis score (`reusability`, `generalizability`, `independence`, `va
 reasoning step has earned the right to become a reusable cell rather than one-off context. That is the
 real deconstruction mechanism — not the paper's rhetorical "tokenize / embed / attend / reason /
 generate".
+
+**In code: the cost model exists but is frozen — and `synesis` does have a real hardware tier
+layer, in a different crate from the one that needed it.** The closest thing to `Cost(Tile)` is
+`sunset-ecosystem/ethos/trinity_connection.py:143-147` — a fixed blend of hardware efficiency (0.30),
+latency fit (0.25), thermal fit (0.25) and memory fit (0.20) over hand-tuned threshold rules (`:68-76`,
+`:111-124`: >30 W → 1.0, >15 W → 0.6, >5 W → 0.3, else 0.1). The ladder is real in `open-mind`, which
+profiles each parsed function (`openmind/muscle.py:201-273`: 10 ms hot / 200 ms cold, accuracy 0.95
+with tests / 0.7 without, safety-critical at ≥5 callers) and routes to HARDCODE / CACHED / MODEL /
+HYBRID (`:151-197`). Neither fits anything: coefficients and thresholds are constants.
+
+The correction is that **`crates/synesis-models/src/hardware.rs` is real, and it is the right
+substrate.** `detect()` (`:147`) reads the machine for itself — `sysinfo` for CPU and RAM,
+`nvidia-smi` (`:276-330`), `rocm-smi` (`:332-375`), Apple unified memory and Intel SYCL for GPU —
+and maps it onto an explicit tier ladder: `TIER_RAM_HIGH = 64`, `TIER_RAM_MID = 32`,
+`TIER_RAM_LOW = 16`, `TIER_VRAM_HIGH = 24`, `TIER_VRAM_MID = 12`, `TIER_VRAM_LOW = 8`,
+`TIER_VRAM_MIN = 4` (`:38-46`). The agent that should have used it does not: `agents/ethos.rs:337`,
+`:356` and `:458` still say "TODO: Get actual … from hardware manifest". So the estate has a real
+detector and a real ladder, wired to nothing that decides. `synesis-knowledge/src/embeddings.rs` has
+the same shape — "Currently uses SHA256 placeholder embeddings (384 dimensions)" under a BGE-Micro
+heading.
+
+§2.4's instruction therefore narrows: the instrumentation layer exists and is worth inheriting, and
+what is unclaimed is *fitting* it — turning measured detection into a per-instance cost model with
+learned coefficients, which no repository does.
 
 **In code: the cost model exists but is frozen, and the ladder exists but is disconnected.** The
 closest thing to `Cost(Tile)` is `sunset-ecosystem/ethos/trinity_connection.py:143-147` — a fixed blend
@@ -524,11 +577,21 @@ contradicted by the other, so the veto's home has to be stated by this design ra
 (§7).
 
 Second, **this document adopts the estate's canon: Ethos = hardware, Logos = application,
-Pathos = user.** That is what `sunset-ecosystem` implements in all three modules and what
-`tripartite-agent` and `synesis-agents` describe. It inverts the mnemonic this document was first
-written against (Pathos = hardware, Ethos = user), and Logos is the one axis both readings agree on.
-The rename is applied throughout, and the earlier mapping is recorded here so the change is auditable
-rather than silent.
+Pathos = user** — and the code confirms the prose rather than resolving it. `agents/mod.rs:8-46` puts
+Pathos on *"what the user truly wants"*, Logos on *"synthesize solutions using reasoning and
+knowledge"*, and Ethos on *"validating hardware constraints"* and *"checking thermal limits"*. Every
+working repo in the Rust lineage uses that ordering, with Ethos holding a **downstream veto** after
+Pathos → Logos. It inverts the mnemonic this document was first written against (Pathos = hardware,
+Ethos = user), and Logos is the one axis both readings agree on; the rename is applied throughout and
+the earlier mapping is recorded here so the change is auditable rather than silent.
+
+Three repos diverge, and each diverges differently. `tripartite-room` is the only repo whose axis
+assignment matched the *original* mnemonic (hardware / application / user) — but it uses no triad
+mnemonics at all and is 1,837 lines of prose. `engine-ensign` reassigns Ethos to *business judgment*
+(`tripartite/ethos.md:3`: "the faculty that decides what matters") and moves hardware into Logos as
+firmware. `Equipment-Consensus-Engine` reads Ethos as *ethics/credibility* rather than hardware, runs
+its three perspectives **in parallel with no veto**, and weights them by domain. None of the three is
+executable.
 
 ### 2.12 Four conservation laws share one symbol, and none of them is a law
 
@@ -612,6 +675,40 @@ The code scouts also contradicted things this document assumed about the estate'
   to the prior on unseen points, so a transfer-gap measurement means nothing unless the *generalising*
   model class is pre-registered first. For Tripartite-LFM that means pre-registering the student model
   class and its loss in the same commit as the harness compiler.
+
+### 2.15 What the Rust lineage is actually worth
+
+The lineage is not a model, but it is the best-specified three-agent *contract* in the estate, and
+four things in it are worth inheriting rather than reinventing.
+
+- **The agent contract.** The trait (`agents/mod.rs:159-200`), the manifest (`manifest.rs:42-87`), the
+  A2A hand-off and the vote/confidence types are complete and portable.
+- **The prompt contract.** Pathos's JSON-schema system prompt (`pathos.rs:98-137`) and Logos's
+  synthesis prompt builder (`logos.rs:340-370`) are the estate's only worked-out mind prompts.
+- **The hardware tier layer** of §2.4 — real detection, real thresholds, and it compiles:
+  `cargo check -p synesis-models` succeeds, because that crate has no `privox` dependency. The
+  `privox` breakage is confined to `synesis-core`, `synesis-cli` and `synesis-cloud`.
+- **`tripartite-room`'s folding order** (`TRIPARTITE-ROOM-ARCHITECTURE.md:297-326`, with a rate-based
+  EMA at `α = 0.001`, `:369-374`). Prose only — but it is the one place in the estate where a
+  hardware mind has an explicit, parameterisable, weight-shaped update rule, and it is the best
+  candidate available for compiling into weights.
+
+`baton-system` is the other half: a clean hand-off protocol whose `REFLECT` / `PROMOTE`
+reflex-encoding messages are declared and unimplemented, and which carries artifacts, reasoning,
+blockers and a SHA-256 integrity hash — everything except a parameter payload.
+
+Two repos must not be allowed to contaminate the triad analysis. `Equipment-Consensus-Engine` is
+complete, tested TypeScript with ten domain-conditional weight profiles, keyword-matched adjustments
+and a strategy-table conflict resolver — but it has no LLM client, no `bin`, and zero import sites in
+the org, and its PHP port is not faithful (it gates weighted voting at 0.7 where the TS maps by
+conflict type first). Treat it as a design reference. And `trinity-marine-station` is the only repo
+here with real inference, but its three layers are a world-model / ring-buffer / narrator stack, not
+three minds, and its "world model" is an untrained identity matrix with a no-op `update()`.
+
+What is missing across the whole lineage is the thing this project exists to build: **anything that
+learns.** No loss, no target, no supervision signal, no gradient, no persistent parameter. The triad
+here is three orchestrated processes with three hard-coded weight triples — which is exactly what
+Tripartite-LFM proposes to compile away from.
 
 ## 3. The architecture that follows
 
