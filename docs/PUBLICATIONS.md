@@ -83,6 +83,28 @@ All 37 crates in this table were verified live via `https://crates.io/api/v1/cra
 
 **CI coverage [measured 2026-12-30, updated by pub-CI2].** GitHub Actions CI (`cargo test --all-targets`, `cargo clippy --all-targets -- -D warnings`, `cargo fmt --check`) runs on every push and pull request in `SuperInstance/claim-surface` (first run 52785623305, success) and `SuperInstance/no-exec-assert` (first run 52789737898, success). **41 of the 42 surveyed repos now carry a CI workflow** (23 added by the CI rollout + 18 pre-existing bespoke workflows); first-run green counts: 19 of the 23 newly added workflows were green on their first run, and the other 4 (`lean-export-index`, `camel-codec`, `weight-journal`, `bare-lattice`) failed only in the clippy step on clippy 1.101's `needless_range_loop` lint - fixed in pub-CI2 by iterator rewrites with **no toolchain pinning**, so CI drift-detection stays live. Of the 18 pre-existing workflows, 17 were green; `spreadsheet-engine` failed only at `cargo fmt -- --check` (pre-existing rustfmt drift) and is green after a fmt-only commit. Repos still without a workflow are pending dependency/buildability work, not lint debt: `csfl-sync` (fmt/clippy debt in another agent's in-flight 4-member workspace - ahead-work, flagged only), `plato-chess-room` and `tiny-chess-agent` (path dependencies on the unpublished `chess-core` / `ternary-engine` / `plato-room-core`), and `spasim-matrix` (path dependencies on the unpublished `matrix-sim` / `spasim-rust`). The corpus remains a smoke/regression suite over ten golden snippets, not a cross-lexer conformance gate.
 
+## Python publications (PyPI) [measured 2026-12-30]
+
+Two Python packages from this line are published on **PyPI** — the Python
+index, not crates.io. They are runtime siblings of the crates ledger above,
+kept in their own section so the crate table stays a crates.io ledger:
+
+| package | version | project page | what it is |
+|---|---|---|---|
+| `adoption-gate` | **0.1.0** | https://pypi.org/project/adoption-gate/ | adoption gate for model-proposed changes: PARAMS surface authority (VARIANT/PLACEMENT/SMITH), hashed INVARIANT blocks, clamp-recording resolve, deterministic mint checks; 21 tests; stdlib-only; no leaked file handles |
+| `determinism-cert` | **0.1.0** | https://pypi.org/project/determinism-cert/ | claim-classed cross-device consistency certificates (`bit-identical` / `bounded-agreement`) as an in-toto predicate plus a re-deriving verifier; 16 tests; stdlib-only; packaged fixtures |
+
+**Verified live [measured 2026-12-30].** `https://pypi.org/pypi/<name>/json`
+resolves for both at version 0.1.0 (wheel + sdist on each), and a fresh venv
+(`pip install adoption-gate determinism-cert` from the **default index**)
+installed both and ran the published test suites against the *installed*
+wheels: **21/21** and **16/16**, clean under
+`python -W error::ResourceWarning -m pytest`. Both console scripts
+(`adoption-gate`, `determinism-cert`) work from the installed copy, and the
+published trees are mirrored blob-for-blob in `SuperInstance/adoption-gate`
+and `SuperInstance/determinism-cert`. Full record:
+`.research-cache/staging/PACKAGING-STATUS.md` (internal, gitignored).
+
 ## Sources of record
 
 - Release narrative: `research/nightshift/csfl-sync-release.md`, `research/nightshift/outside-fix-loop.md`, `research/nightshift/gln-crates-release.md`.
