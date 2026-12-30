@@ -11,11 +11,11 @@ crates.io on the date above.
 |---|---:|---:|---|---|
 | `csfl-sync` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | CRDT-style lattice sync + LT fountain coding for radio links (zero-dep, no_std core, `PROTOCOL_VERSION` 2) |
 | `deadband-link` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
-| `claim-surface` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | Lean 4 claim-surface extractor (declarations, clauses, resolution; 106 tests) |
-| `lean-trust-scan` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | Lean hazard scanner (sorry / axiom / option / env-mutation) |
-| `verdict-log` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | verdict + coverage log tools (schema `verdict-log/run/v1`) |
-| `lean-export-index` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | index/shard planner over Lean export prefixes |
-| `lean-export-shard` | **0.1.1** | 0.1.0, 0.1.1 | yes | shard partitioner for lean-export-index |
+| `claim-surface` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | | yes | Lean 4 claim-surface extractor (declarations, clauses, resolution; 106 tests) |
+| `lean-trust-scan` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | | yes | Lean hazard scanner (sorry / axiom / option / env-mutation) |
+| `verdict-log` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | | yes | verdict + coverage log tools (schema `verdict-log/run/v1`) |
+| `lean-export-index` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | | yes | index/shard planner over Lean export prefixes |
+| `lean-export-shard` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | | yes | shard partitioner for lean-export-index |
 | `rational-rotations` | **0.1.1** | 0.1.0, 0.1.1 | yes | exact rational rotations from Pythagorean triples; checked overflow (fix-now R1) |
 | `manski-bounds` | **0.1.2** | 0.1.1, 0.1.2 | yes | Manski partial-identification bounds; additive `ate_sensitivity_bounded` / `ate_mtr_mts_checked` (fix-now M1) |
 | `pythagorean-hodograph` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | Pythagorean-hodograph curves with certified exactness; preimage predicate docs (fix-now P1) |
@@ -26,13 +26,17 @@ crates.io on the date above.
 | `partial-identification-lp` | **0.1.1** | 0.1.0, 0.1.1 | yes | partial identification LP; docs + rust-version (MET) |
 | `eisenstein` | **0.4.2** | 0.4.2 (latest) | yes | Eisenstein integers / A2 lattice; docs/metadata fixes (MET) |
 | `aabb-collision` | **0.2.0** | 0.1.0, 0.2.0 | yes | 2D/3D AABB collision with real sweep-and-prune, validation API, docs + proof-of-work examples |
-| `account-model` | **0.2.0** | 0.1.0, 0.2.0 | yes | illustrative account-based world state: checked arithmetic, gas, logs, contract creation, snapshots |
-| `ackermann_function` | **0.2.0** | 0.1.0, 0.2.0 | yes | Ackermann function: fixed the 0.1.0 binary hang, library API with closed forms and overflow-aware values |
+| `account-model` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | | yes | illustrative account-based world state: checked arithmetic, gas, logs, contract creation, snapshots |
+| `ackermann_function` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | | yes | Ackermann function: fixed the 0.1.0 binary hang, library API with closed forms and overflow-aware values |
 | `spreadsheet-engine` | **0.2.0** | 0.1.0, 0.2.0 | yes | living AI spreadsheet engine; deps cleaned, warnings fixed, docs + proof-of-work examples |
-| `bare-lattice` | **0.2.0** | 0.1.0, 0.2.0 | yes | no_std zero-heap CRDT join cells, wire v2: delta/join_changed, const-generic `Table<N>` router, Min/PN/Quota/G/HLC/Snapshot cells, streaming decoder + rich `DecodeError`, golden conformance vectors (independently CRC-verified), 896 bit-flips 0 corrupt accepts; 57 tests + 2 doctests, MSRV 1.79 verified, thumbv8m `ldaex/stlex` asm evidence |
+| `bare-lattice` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | | yes | no_std zero-heap CRDT join cells, wire v2: delta/join_changed, const-generic `Table<N>` router, Min/PN/Quota/G/HLC/Snapshot cells, streaming decoder + rich `DecodeError`, golden conformance vectors (independently CRC-verified), 896 bit-flips 0 corrupt accepts; 57 tests + 2 doctests, MSRV 1.79 verified, thumbv8m `ldaex/stlex` asm evidence |
 | `constraint-schedule` | **0.2.1** | 0.2.0, 0.2.1 | yes (0.2.1) | ob-07 fix-now R2: additive `check_complete_schedule`, `check_assignment_at`, deterministic `optimize_seeded`, `find_overlaps`; deps 4->2 runtime (thiserror removed, serde_json dev-only) |
-| `deterministic-transcendental` | **0.1.0** | 0.1.0 | yes | interval-bounded pinned-rounding Q64.64 sin/cos/exp/ln/pow + exact Pythagorean rotation; 0 deps, no_std, forbid(unsafe); 24 tests; 12,000 oracle checks 0 violations; NOT exact transcendentals |
+| `deterministic-transcendental` | **0.1.1** | 0.1.0, 0.1.1 | | yes | interval-bounded pinned-rounding Q64.64 sin/cos/exp/ln/pow + exact Pythagorean rotation; 0 deps, no_std, forbid(unsafe); 24 tests; 12,000 oracle checks 0 violations; NOT exact transcendentals |
 | `constraint-theory-core` | **0.3.2** | 0.3.1, 0.3.2 | yes (0.3.2) | ob-07 fix-now R1+P1+D1: F1 real `queen_diag` diagonal check, F2 pairwise Binary diagonal table (n=12 7,810,798 -> 404 nodes, 9,070 -> 0.95 ms), F3 flags honoured, additive `_n`/`try_*` APIs, F9 backtracks, F10 partial-map fix, docs/metadata |
+| `camel-exact` | **0.1.0** | 0.1.0 | yes | checked exact i128 rational arithmetic + 2D geometric predicates (orient, segment intersect, point-in-polygon, simple-polygon); no float, no_std, zero deps, forbid(unsafe); MSRV 1.70 verified; Camel D1 kernel |
+| `camel-cam-core` | **0.1.0** | 0.1.0 | yes | camel/cam-pair@0 schema: strict parser, canonical encoding, pure-Rust SHA-256, exact 2.5D CAM pair verifier (Accepted/Certificate or 15 violation codes), camel-verify CLI; 43.5 us median verify, 223 fixtures 0 false accepts; MSRV 1.70 |
+| `camel` | **0.1.0** | 0.1.0 | yes | umbrella grab: exact CAM pair verification whole-crate — i128 rational kernel + 2D predicates + camel/cam-pair@0 schema/verifier + SHA-256 certificates + camel-verify CLI; 223 fixtures 0 false accepts, MSRV 1.70, zero deps, forbid(unsafe) |
+| `exact-units` | **0.1.0** | 0.1.0 | yes | exact rational unit conversion + dimensional checks: 147-unit catalog (146 exact-by-definition, psi flagged conventional), 1752-pair roundtrip 0 violations, typed overflow, thumbv7em build; no_std, zero deps, MSRV 1.79 |
 
 All 24 crates were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30
 [measured].
@@ -54,7 +58,7 @@ All 24 crates were verified live via `https://crates.io/api/v1/crates/<name>` on
 - `eisenstein` 0.4.2: README images point at published raw URLs; the pre-existing 8 unresolved
   rustdoc intra-doc links are unchanged and noted in the crate CHANGELOG.
 
-| `packaging-hygiene-lint` | **0.1.0** | 0.1.0 | yes | static packaging-hygiene lint for crates.io-bound crates (README staleness, metadata fields, shipped `target/`, repository ownership); zero-dep, std-only, `forbid(unsafe_code)`; 14 unit + 9 integration tests; MSRV 1.70 verified |
+| `packaging-hygiene-lint` | **0.1.1** | 0.1.0, 0.1.1 | | yes | static packaging-hygiene lint for crates.io-bound crates (README staleness, metadata fields, shipped `target/`, repository ownership); zero-dep, std-only, `forbid(unsafe_code)`; 14 unit + 9 integration tests; MSRV 1.70 verified |
 
 ## Sources of record
 
