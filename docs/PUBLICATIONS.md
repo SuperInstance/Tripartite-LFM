@@ -12,7 +12,8 @@ crates.io on the date above.
 | `csfl-sync` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | CRDT-style lattice sync + LT fountain coding for radio links (zero-dep, no_std core, `PROTOCOL_VERSION` 2) |
 | `deadband-link` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
 | `claim-surface` | **0.1.5** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5 | | yes | Lean 4 claim-surface extractor (declarations, clauses, resolution; 106 tests) |
-| `lean-trust-scan` | **0.1.5** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5 | | yes | Lean hazard scanner (sorry / axiom / option / env-mutation) |
+| `lexer-conformance-corpus` | **0.1.0** | 0.1.0 | yes | zero-dependency Lean 4 golden token corpus (10 snippets) + token-diff conformance harness |
+| `lean-trust-scan` | **0.1.6** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6 | yes | Lean hazard scanner (sorry / axiom / option / env-mutation); 0.1.6 adds corpus conformance tests (dev-dep only, runtime deps still zero) |
 | `verdict-log` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | | yes | verdict + coverage log tools (schema `verdict-log/run/v1`) |
 | `lean-export-index` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | | yes | index/shard planner over Lean export prefixes |
 | `lean-export-shard` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | | yes | shard partitioner for lean-export-index |
@@ -70,6 +71,8 @@ All 37 crates in this table were verified live via `https://crates.io/api/v1/cra
   rustdoc intra-doc links are unchanged and noted in the crate CHANGELOG.
 
 | `packaging-hygiene-lint` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | | | yes | static packaging-hygiene lint for crates.io-bound crates (README staleness, metadata fields, shipped `target/`, repository ownership); zero-dep, std-only, `forbid(unsafe_code)`; 14 unit + 9 integration tests; MSRV 1.70 verified |
+
+**Corpus integration [measured 2026-12-30].** `lexer-conformance-corpus` 0.1.0 was published to crates.io (repo: SuperInstance/lexer-conformance-corpus) — the first crate here that exists to serve other published crates, making the golden Lean 4 token corpus and its token-diff harness a registry dependency. `lean-trust-scan` 0.1.6 — the first to take a (dev-only) registry dependency — adds `tests/corpus_tests.rs` running the shipped lexer over the corpus's ten snippets: 9/10 match, and the one deviation (`3.5` lexed as `3`, `.`, `5` — no fractional-number support in the scanner) is pinned by the test rather than normalized away. Runtime dependencies remain zero. GitHub Actions CI (test + clippy + fmt) added; first run passed.
 
 ## Sources of record
 
