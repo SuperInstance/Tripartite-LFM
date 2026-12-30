@@ -45,3 +45,5 @@ reality; (b) contracts-first wave plan (trait engine) collides with our zero-dep
 migration-safe variant only; (c) repos are created when the first artifact builds, never as placeholders.
 
 ## Certified-Design vision seeded (12:40): reverse-engineering Claude 3D Builds (Dec-21-2026 beta; Partdown text format, opaque B-rep kernel, disclaimer physics) into an OPEN, agent-agnostic, CERTIFIED-BY-CONSTRUCTION analog built on the existing fleet (camel-exact/PH curves/rational-rotations geometry, pose-band tolerance machinery as part-bands, camel CAM verifiers, synoptics lenses for design/CAM/inspection differentials, MAV2 provenance, VERIFY.md contract). Seed: .research-cache/vision/certified-design/VISION-SEED.md; deep ideation lanes queued.
+
+User evidence addendum (HN thread + teardown, 2026-12-30): iteration-cost pain, tolerance-regression vs the cadquery flow, safety-critical ME wanting design history, adoption-as-diffusion (two independent voices), and a neighbor already moving (CompileCAD typed-geometry direction) - all appended to VISION-SEED.md as the M4 vision-round evidence base.
