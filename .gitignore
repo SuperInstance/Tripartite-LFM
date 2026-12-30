@@ -2,3 +2,8 @@
 .research-cache/
 research/_*
 .scratch/
+breakthroughs/rnd/*/target/
+breakthroughs/rnd/*/corpus/clones/
+**/Cargo.lock
+__pycache__/
+*.pyc

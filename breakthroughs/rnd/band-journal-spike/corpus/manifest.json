@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-30",
+  "purpose": "band-journal spike corpus provenance",
+  "repos": [
+    {
+      "name": "cq_warehouse",
+      "url": "https://github.com/gumyr/cq_warehouse",
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "clone": "git clone --bare https://github.com/gumyr/cq_warehouse.git corpus/clones/cq_warehouse.git",
+      "commits_total": 348,
+      "first_parent_revisions": 65,
+      "branches_observed": ["main", "dev", "subclass"],
+      "created": "2021-07-11T13:46:15Z",
+      "pushed": "2026-10-16T13:23:27Z",
+      "history_span_measured": "2021-07-11 -> 2026-10-16"
+    },
+    {
+      "name": "bd_warehouse",
+      "url": "https://github.com/build123d/bd_warehouse",
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "clone": "git clone --bare https://github.com/build123d/bd_warehouse.git corpus/clones/bd_warehouse.git",
+      "commits_total": 304,
+      "first_parent_revisions": 210,
+      "created": "2023-06-13T18:20:04Z",
+      "pushed": "2026-12-16T00:39:05Z",
+      "history_span_measured": "2023-06-11 -> 2026-12-15"
+    },
+    {
+      "name": "gridfinity_build123d",
+      "url": "https://github.com/Ruudjhuu/gridfinity_build123d",
+      "license": "MIT",
+      "default_branch": "main",
+      "clone": "git clone --bare https://github.com/Ruudjhuu/gridfinity_build123d.git corpus/clones/gridfinity_build123d.git",
+      "commits_total": 297,
+      "first_parent_revisions": 145,
+      "created": "2023-10-04T17:46:42Z",
+      "pushed": "2026-02-27T12:54:08Z",
+      "history_span_measured": "2023-10-01 -> 2026-02-27"
+    }
+  ],
+  "selection_note": "Chosen from gh repo search (cadquery/build123d) by design-parameter character (part collections, not libraries) and real commit volume. Library repos (CadQuery/cadquery 2258 commits, build123d/build123d 3761) rejected as primary corpus: their numeric changes are library constants/tests, not design parameters. No dataset named CAD-repos was located; judgment applied per task allowance."
+}

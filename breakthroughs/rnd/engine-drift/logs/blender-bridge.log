@@ -1,0 +1,22 @@
+[bridge] import kwargs: {'axis_forward': '-Z', 'axis_up': 'Y'}
+	parsing bvh '/home/proart/projects/tripartite-lfm/breakthroughs/rnd/bvh-canon/fixtures/accad_swagger.bvh'...	zero length node found: head
+	zero length node found: lhand
+	zero length node found: rhand
+	zero length node found: rtoes
+	zero length node found: ltoes
+0.0765
+	importing to blender...Done in 0.7835
+
+[bridge] fcurves: 69 (slotted), key range [1.0, 7200.0]
+[bridge] scene after: {'frame_start': 1, 'frame_end': 7200, 'fps': 120, 'fps_base': 1.000040054321289}
+[bridge] frame mapping: 'scene_frame = bvh_frame + 1 ; file_frame = bvh_frame + 0'
+[bridge]   mean norm err 6.865e-04, unique=False
+ERROR Draco mesh compression is not available because library could not be found at /usr/lib/blender/scripts/addons_core/io_scene_gltf2/libextern_draco.so
+12:57:01 | INFO: Starting glTF 2.0 export
+12:57:07 | INFO: Finished glTF 2.0 export in 5.989469289779663 s
+
+[bridge] exported reports/bridge/clip.glb (6386720 bytes)
+[bridge] wrote bridge-characterization.json
+Blender 5.0.1
+
+Blender quit
