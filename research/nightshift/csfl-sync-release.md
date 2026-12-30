@@ -1,0 +1,76 @@
+# csfl-sync / deadband-link release arc + outside-fix batch
+
+Date: 2026-12-29/30 (AKST/UTC). Working records live under `.research-cache/` (gitignored
+working area on this machine). This note records what is live on crates.io and what was
+measured, so the published state can be audited from the tracked repo alone.
+
+## Published to crates.io (verified live via crates.io API)
+
+| crate | version | status | notes |
+|---|---|---|---|
+| `csfl-sync` | **0.1.2** | live (max_version 0.1.2) | `DegreePolicy` (Heuristic default / Uniform opt-in, d>=1 clamp), O1-O3 closed, adversarial degree-1 test made policy-aware; `PROTOCOL_VERSION` stays 2, wire layout unchanged; Cargo.lock v3, rust-version 1.73 |
+| `csfl-sync` | 0.1.1 | live | wire-breaking 0.1.0 -> 0.1.1 (`PROTOCOL_VERSION` 1 -> 2): compact 37 B frame header, `object_hash`, `droplet_mask`, `complete_verified`, metadata |
+| `csfl-sync` | 0.1.0 | live | first publish |
+| `deadband-link` | 0.1.1 | live | integrity trailer (CRC-16/CCITT-FALSE), reconnect preserving deadband, transmit-order seq in packer, `set_channel`/`reset_channel`; frame 15 -> 21 B; rust-version 1.70 |
+| `rational-rotations` | **0.1.1** | live | fix-now R1 from the ob-05 outside-builder triage: checked `about_{x,y,z}_triple` (no debug panic / release wrap on i128 overflow), 2x-angle convention documented (README + rustdoc); no rename, no squaring helper |
+
+## csfl-sync 0.1.2 — what changed (all additive)
+
+- **`fountain::DegreePolicy`** (public enum, `Default = Heuristic`): `Heuristic` is the 0.1.1
+  inline algorithm extracted verbatim (same SplitMix64 seed, same three-branch draw);
+  `Uniform` = `d ~ Binomial(k, 1/2)` by k fair bits from the same RNG, clamped to `d >= 1`
+  (`uniform_degree`), then the shared partial Fisher-Yates `subset_mask`.
+  Invariants `degree == popcount(mask)`, `mask != 0`, `1 <= degree <= k` tested over
+  k in {1..8,16,32,63,64} x many seeds.
+  In-crate reproduction of the P2 pilot (K=64, 200 seeds): heuristic mean **90.885** /
+  succ@K **0.000**; uniform mean **65.620** / succ@K **0.295** (-27.8 %) [measured].
+- **New additive API:** `droplet_mask_with_policy(...) -> Option<(u8,u64)>`,
+  `FountainEncoder::with_policy`, `FountainEncoder::policy`,
+  `FountainDecoder::complete_verified_hash32`, `math::object_hash32`. Existing
+  `droplet_mask` signature kept (degrades to `(0,0)` for `num_blocks > 64` instead of panicking).
+- **Adversarial test policy-aware:** `Heuristic` still asserts degree-1 and degree>=3 occur;
+  `Uniform` asserts only the `d>=1` clamp invariant.
+- **O1** (identity width): `object_hash32(d) == object_hash(d) as u32` matches the wire's
+  `object_hash: u32`; truncation hazard documented; `complete_verified_hash32` accepts the
+  wire-width identity and rejects polluted decodes.
+- **O2** (header validation): `total_blocks > 64` rejected in `from_bytes` and
+  `from_compact_bytes`; `AirFrameHeader::new` asserts the bound; no panic on malformed frames.
+- **O3** (docs): `AirFrameHeader::from_bytes` rustdoc + doctest states compact-flagged headers
+  return `None`; use `from_compact_bytes` / `AirFrame::from_bytes`.
+- **Gates (run by root after the subagent returned):** `cargo test` 79 tests (34 unit +
+  18 adversarial + 5 ob03 + 22 doctests), `--release` same, `clippy --all-targets -D warnings`
+  clean, `fmt --check` clean, `cargo check --lib --no-default-features` clean,
+  `cargo package` 20 files / 273.4 KiB.
+
+## Outside-builder loop state (closed-loop beta-testing)
+
+Protocol: an outside builder project (public surfaces only: crates.io / docs.rs / GitHub)
+-> triage -> fix -> republish -> the same builder project retests the published version.
+
+- ob-03 field-mesh-sync -> csfl-sync 0.1.0 findings F2/F3/F4/F5/F7/F10 -> ncs-02 fixes ->
+  0.1.1 -> retest (ncs-03): 5 resolved + F10 pending publish, 0 regressions; observations
+  O1-O3 -> 0.1.2 (this release).
+- ob-04 sensor-telemetry-gate -> deadband-link 0.1.0 findings -> ndb-02 fixes -> 0.1.1 ->
+  retest (ndb-03): 7/11 resolved.
+- ob-05 exact-geometry-cad + ob-06 causal-uq-lab -> 27 findings triaged
+  (`TRIAGE-OUTSIDE-2.md`): 10 fix-now, 11 fix-later, 5 by-design, 1 kill. Fix-now packages:
+  R1 rational-rotations 0.1.1 (published), M1 manski-bounds 0.1.2, P1 pythagorean-hodograph
+  0.2.1, S1 sensitivity-uq 0.1.1, T1 synthetic-tabular 0.1.1, L1 root-lattices 0.1.1,
+  MET metadata bundle.
+
+## Research lanes alongside (not published)
+
+- Gaussian peeling vs GE (experiment): GE beats peeling at K=64 (mean 90.885 vs 101.93
+  droplets; fixed budget 80: 21 % vs 1 %); degree distribution is the lever -> P2 pilot
+  ADOPT (uniform rows), which is what `DegreePolicy::Uniform` now exposes.
+- Synergy scout P3 pilot (base-3 trit packing): roundtrip 10^6 vectors 0 mismatches,
+  243 exhaustive codes distinct, 13/255 byte values invalid and rejected, 19.92-19.99 %
+  size saving vs 2-bit, 0.925x the 2-bit matvec time (bit-identical); verdict ADOPT-LATER
+  (on-target decode cost unverified; no consumer yet).
+- Aperiodic kernel: claim-status consolidated (9 of 18 refuted); E4b (core^4 enumeration)
+  reproduced the companion counts exactly (1,659 distinct / 391 re-encodable / 1,268 not /
+  762 quarter-odd; decomposition 762 + 506 + 391 = 1,659) with two wording clarifications
+  recorded in `CORRECTIONS.md`.
+- Lattice-phase: upstream spec mapping (14 confirmed / 6 divergent / 5 invented; bond lifetime
+  is invented, upstream bonds are one-shot) and ideation (5 ranked boundaries; scoped ADOPT:
+  csfl-sync `VerifiedObject<N>`; 10 decorative ideas rejected).
