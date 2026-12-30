@@ -10,12 +10,12 @@ crates.io on the date above.
 | crate | max version | versions | docs link | what it is |
 |---|---:|---:|---|---|
 | `csfl-sync` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | CRDT-style lattice sync + LT fountain coding for radio links (zero-dep, no_std core, `PROTOCOL_VERSION` 2) |
-| `deadband-link` | **0.1.1** | 0.1.0, 0.1.1 | **no** | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
-| `claim-surface` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | **no** | Lean 4 claim-surface extractor (declarations, clauses, resolution; 106 tests) |
-| `lean-trust-scan` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | **no** | Lean hazard scanner (sorry / axiom / option / env-mutation) |
-| `verdict-log` | **0.1.1** | 0.1.0, 0.1.1 | **no** | verdict + coverage log tools (schema `verdict-log/run/v1`) |
-| `lean-export-index` | **0.1.1** | 0.1.0, 0.1.1 | **no** | index/shard planner over Lean export prefixes |
-| `lean-export-shard` | **0.1.0** | 0.1.0 | **no** | shard partitioner for lean-export-index |
+| `deadband-link` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
+| `claim-surface` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | Lean 4 claim-surface extractor (declarations, clauses, resolution; 106 tests) |
+| `lean-trust-scan` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | Lean hazard scanner (sorry / axiom / option / env-mutation) |
+| `verdict-log` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | verdict + coverage log tools (schema `verdict-log/run/v1`) |
+| `lean-export-index` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | index/shard planner over Lean export prefixes |
+| `lean-export-shard` | **0.1.1** | 0.1.0, 0.1.1 | yes | shard partitioner for lean-export-index |
 | `rational-rotations` | **0.1.1** | 0.1.0, 0.1.1 | yes | exact rational rotations from Pythagorean triples; checked overflow (fix-now R1) |
 | `manski-bounds` | **0.1.2** | 0.1.1, 0.1.2 | yes | Manski partial-identification bounds; additive `ate_sensitivity_bounded` / `ate_mtr_mts_checked` (fix-now M1) |
 | `pythagorean-hodograph` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | Pythagorean-hodograph curves with certified exactness; preimage predicate docs (fix-now P1) |
@@ -36,9 +36,10 @@ All 21 crates were verified live via `https://crates.io/api/v1/crates/<name>` on
 
 ## Honest notes [measured]
 
-- **Six crates still have `documentation: null`** on crates.io: `deadband-link`, `claim-surface`,
-  `lean-trust-scan`, `verdict-log`, `lean-export-index`, `lean-export-shard`. They were published
-  before the documentation-metadata convention was applied; fixing them needs a metadata bump.
+- **Documentation metadata is now on every published crate [measured 2026-12-30].** A
+  metadata-only patch bump (no code change) added `documentation = "https://docs.rs/<crate>"` to the
+  six crates that had `documentation: null` (deadband-link 0.1.2, claim-surface 0.1.3,
+  lean-trust-scan 0.1.3, verdict-log 0.1.2, lean-export-index 0.1.2, lean-export-shard 0.1.1).
 - **Version-breaking changes are documented in each crate's CHANGELOG** (e.g. `csfl-sync` 0.1.1
   is wire-breaking: `PROTOCOL_VERSION` 1 -> 2; `account-model` 0.2.0 changed the error type and
   charges gas; `ackermann_function` 0.2.0 fixed a hanging binary).
