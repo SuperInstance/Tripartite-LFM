@@ -17,6 +17,7 @@ crates.io on the date above.
 | `cyclotomic-exact` | **0.1.0** | 0.1.0 | yes | exact Q(zeta_n) arithmetic (Hadwiger-Nelson substrate): ring/quotient ops, conjugation, norm-to-Q, Mobius-built Phi_n (30 sympy goldens), no-transcendence unit-distance decision; 115,500 property cases |
 | `phi-lattice` | **0.6.3** | 0.1.0-0.6.3 | - | A4 quasicrystal Z[phi] cut-and-project tensor algebra (PRE-EXISTING, backfilled 2026-12-30 after blind-lens cross-check found it live but unlisted) |
 | `splat-lattice` | **0.2.1** | 0.1.0-0.2.1 | - | splat-weave paper mechanisms crate (conservation pruning, snap-triggering, t-minus scoring; PRE-EXISTING, backfilled same sweep) |
+| `udg-verifier` | **0.1.1** | 0.1.0, 0.1.1 | yes | drift-free unit-distance graph verifier (Hadwiger-Nelson family artifact 2): byte-exact G418 record-graph reproduction via cyclotomic-exact, 100,000/100,000 mutation rejection with exact difference certificates, MAV2-pinned reports |
 | `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
 | `matrix-sim` | **0.1.0** | 0.1.0 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
 | `motion-replay-cert` | **0.1.0** | 0.1.0 | yes | animation replay-agreement contracts (motion program L3): declared Q motion-program type + digest, outward-rounding float-to-Q adapter, admissible clock-offset-set reports built on tick-tape/honest-core/actor-clocks; no_std+alloc |
