@@ -9,6 +9,8 @@ crates.io on the date above.
 
 | crate | max version | versions | docs link | what it is |
 |---|---:|---:|---|---|
+| `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
+| `matrix-sim` | **0.1.0** | 0.1.0 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
 | `csfl-sync` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | CRDT-style lattice sync + LT fountain coding for radio links (zero-dep, no_std core, `PROTOCOL_VERSION` 2) |
 | `deadband-link` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
 | `claim-surface` | **0.1.6** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6 | | yes | Lean 4 claim-surface extractor (declarations, clauses, resolution; 122 tests; 0.1.6 adds corpus conformance tests — dev-dep only, runtime deps still zero) |
