@@ -54,6 +54,8 @@ All 24 crates were verified live via `https://crates.io/api/v1/crates/<name>` on
 - `eisenstein` 0.4.2: README images point at published raw URLs; the pre-existing 8 unresolved
   rustdoc intra-doc links are unchanged and noted in the crate CHANGELOG.
 
+| `packaging-hygiene-lint` | **0.1.0** | 0.1.0 | yes | static packaging-hygiene lint for crates.io-bound crates (README staleness, metadata fields, shipped `target/`, repository ownership); zero-dep, std-only, `forbid(unsafe_code)`; 14 unit + 9 integration tests; MSRV 1.70 verified |
+
 ## Sources of record
 
 - Release narrative: `research/nightshift/csfl-sync-release.md`, `research/nightshift/outside-fix-loop.md`, `research/nightshift/gln-crates-release.md`.
