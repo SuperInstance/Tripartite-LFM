@@ -21,6 +21,7 @@ measured, so the published state can be audited from the tracked repo alone.
 | `factor-graph-core` | **0.1.1** | live (docs link set) | MET bundle: README no longer says "Not yet on crates.io", `documentation` metadata, CHANGELOG |
 | `partial-identification-lp` | **0.1.1** | live (docs link set) | MET bundle: `documentation` metadata + `rust-version = 1.70` (verified floor), CHANGELOG; proves `proving_ground` checksum unchanged |
 | `eisenstein` | **0.4.2** | live (docs link set) | MET bundle: `documentation` metadata, README images point at published raw URLs, dangling `[workspace]` removed, `snap_from_angle` doc corrected; behaviour unchanged (ob-05 F10/F12 by-design, F11 fix-later) |
+| `aabb-collision` | **0.2.0** | live (docs link set) | crate-improve: real sweep-and-prune (was O(n^2) loop mislabeled), `Error` + `try_new`/`try_from_center`, `normalized`/`is_valid`, full `AABB3` parity, `find_collisions_naive`/`find_collisions_distinct_ids`, README + 36 doctests + CHANGELOG + RESULTS.md + `examples/{demo,sweep_bench}.rs`, 11 integration tests; sweep == naive on 7 seeded scenes; 4.01x/8.79x/13.35x speedup at N=500/2000/8000 |
 
 ## csfl-sync 0.1.2 — what changed (all additive)
 
