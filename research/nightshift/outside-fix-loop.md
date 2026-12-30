@@ -44,8 +44,7 @@ Two rules make the loop honest:
 | ob-05 | `exact-geometry-cad` | robotics/CAD/metrology engineer | `partcheck`: exact tolerance checker for CAD/CAM part outlines over ℚ | `eisenstein`, `pythagorean-hodograph`, `rational-rotations`, `exact-int-linalg`, `hnf-lattice`, `root-lattices` | 43 -> 53 | 17 (F1–F17) |
 | ob-06 | `causal-uq-lab` | policy/epidemiology analyst | causal bounds / sensitivity / synthetic-control UQ lab | `manski-bounds`, `sensitivity-uq`, `synthetic-tabular`, `partial-identification-lp`, `factor-graph-core` (evaluated and rejected) | 26 -> 30 | 10 (F1–F10) |
 
-`ob-07 constraint-solver-bench` exists in the working cache as the next builder; it has no
-findings recorded yet and is not part of the results below.
+| ob-07 | `constraint-solver-bench` | constraint/solver engineer | N-Queens + graph-colouring + roster-scheduling benchmark across the constraint crates | `constraint-theory-core`, `constraint-schedule` (+ `constraint-search`, `gridclaw` evaluated) | 46 -> 46 | 19 (F1–F10, G1–G8, H1) |
 
 ## Finding counts and triage
 
@@ -154,6 +153,26 @@ pins both the legacy behaviour and the new API.
   live in `docs/PUBLICATIONS.md` now); O8 no minimum-`n` guidance landed; O9 the crate
   changelogs say plainly that the fixes are additive and the published numbers do not change.
 
+### ob-07 constraint-solver-bench (ctc 0.3.1 -> 0.3.2, sched 0.2.0 -> 0.2.1) [measured 2026-12-30]
+
+- 19 findings triaged: fix-now 15 / fix-later 2 (G4, G7 doc caveats) / by-design 1 (G6) /
+  kill 1 (H1 gridclaw metadata, out of scope).
+- Fix packages published as **constraint-theory-core 0.3.2** (R1+P1+D1) and
+  **constraint-schedule 0.2.1** (R2); retest pins were bumped against the real registry and the
+  published tarball sha256 matches the gate package (`proved`).
+- Pre-migration on the new pins: 36 pass / 10 fail — the 10 reds are the mechanical proof the
+  findings bite. Post-migration: **46/46 debug and release**; builder lock shed 6 packages
+  (serde_json/thiserror chain removed — the G5 fix landing downstream).
+- Statuses: 7 resolved, 8 partial (additive discipline: legacy behavior kept and documented),
+  1 by-design, 2 fix-later, 1 out-of-scope.
+- Headline benchmark: N-Queens first-solution nodes n=8 4,887->133, n=10 101,360->77,
+  n=12 **7,810,798->404** (wall 10,175 ms -> 1.06 ms, ~19,333x fewer nodes). Roster node counts
+  identical (patch was search-untouched).
+- One honest regression (O1): the F3 fix flipped default `use_lcv` ignored->false, making the
+  default colouring path up to +8.2% nodes on rand-36v; a probe showed `use_lcv=true` reproduces
+  0.3.1 counts exactly. Migration note recorded in RETEST.md.
+- Full record: `outside-builders/constraint-solver-bench/RETEST.md` (working cache).
+
 ## Honest notes
 
 - **Additive-only fixes leave the legacy path open.** In ob-06 all five fix-now findings are
@@ -181,6 +200,7 @@ pins both the legacy behaviour and the new API.
     Sobol violation counts / CI widths, ob-06 F8 attenuation numbers) remain `[unverified]`
     by the triage, though the retests reproduce the mechanisms.
 - **Residual open work:** the fix-later findings (11 of the 27 in ob-05/ob-06, plus open items
-  from earlier loops), the O1–O8/O1–O9 observations, and ob-02's missing closed-loop retest.
+  from earlier loops, plus ob-07's G4/G7), the O1–O8/O1–O9 observations, ob-07's O1 upstream
+  changelog suggestion, and ob-02's missing closed-loop retest.
   No crate was published as part of this tracked record; publication state is in
   `docs/PUBLICATIONS.md`.
