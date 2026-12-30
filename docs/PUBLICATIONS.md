@@ -41,14 +41,17 @@ All 20 crates were verified live via `https://crates.io/api/v1/crates/<name>` on
 - **Version-breaking changes are documented in each crate's CHANGELOG** (e.g. `csfl-sync` 0.1.1
   is wire-breaking: `PROTOCOL_VERSION` 1 -> 2; `account-model` 0.2.0 changed the error type and
   charges gas; `ackermann_function` 0.2.0 fixed a hanging binary).
-- The crates named in the *outside-fix* batch were published by this line as patch releases after
-  a closed-loop outside-builder re-test (see `research/nightshift/csfl-sync-release.md`).
+- The crates named in the *outside-fix* batch were published by this line as patch releases
+  inside a closed-loop outside-builder loop (fix -> publish -> the same builder project re-tests
+  the published version; see [research/nightshift/outside-fix-loop.md](../research/nightshift/outside-fix-loop.md)).
+  Additive fixes leave the legacy APIs unchanged, so retest verdicts there are often *partial*,
+  not fully resolved.
 - `eisenstein` 0.4.2: README images point at published raw URLs; the pre-existing 8 unresolved
   rustdoc intra-doc links are unchanged and noted in the crate CHANGELOG.
 
 ## Sources of record
 
-- Release narrative: `research/nightshift/csfl-sync-release.md`, `research/nightshift/gln-crates-release.md`.
+- Release narrative: `research/nightshift/csfl-sync-release.md`, `research/nightshift/outside-fix-loop.md`, `research/nightshift/gln-crates-release.md`.
 - Working records (gitignored): `.research-cache/csfl-sync/`, `.research-cache/gln-crates/`,
   `.research-cache/outside-fixes/OFIX-STATUS.md`, `.research-cache/outside-builders/`.
 - Publication queue/status tasks: `.research-cache/plans/tasks.json`.

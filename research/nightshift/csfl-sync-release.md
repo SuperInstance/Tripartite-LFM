@@ -66,9 +66,10 @@ Protocol: an outside builder project (public surfaces only: crates.io / docs.rs 
   retest (ndb-03): 7/11 resolved.
 - ob-05 exact-geometry-cad + ob-06 causal-uq-lab -> 27 findings triaged
   (`TRIAGE-OUTSIDE-2.md`): 10 fix-now, 11 fix-later, 5 by-design, 1 kill. Fix-now packages:
-  R1 rational-rotations 0.1.1 (published), M1 manski-bounds 0.1.2, P1 pythagorean-hodograph
-  0.2.1, S1 sensitivity-uq 0.1.1, T1 synthetic-tabular 0.1.1, L1 root-lattices 0.1.1,
-  MET metadata bundle.
+  R1 rational-rotations 0.1.1, M1 manski-bounds 0.1.2, P1 pythagorean-hodograph 0.2.1, S1
+  sensitivity-uq 0.1.1, T1 synthetic-tabular 0.1.1, L1 root-lattices 0.1.1, MET metadata bundle
+  (factor-graph-core 0.1.1, partial-identification-lp 0.1.1, eisenstein 0.4.2) — all live per
+  `docs/PUBLICATIONS.md`. Closed-loop retest results: [outside-fix-loop.md](outside-fix-loop.md).
 
 ## Research lanes alongside (not published)
 
@@ -79,10 +80,16 @@ Protocol: an outside builder project (public surfaces only: crates.io / docs.rs 
   243 exhaustive codes distinct, 13/255 byte values invalid and rejected, 19.92-19.99 %
   size saving vs 2-bit, 0.925x the 2-bit matvec time (bit-identical); verdict ADOPT-LATER
   (on-target decode cost unverified; no consumer yet).
-- Aperiodic kernel: claim-status consolidated (9 of 18 refuted); E4b (core^4 enumeration)
+- Aperiodic kernel: claim-status consolidated — 19 claims (C1–C19): 1 proved, 3
+  partly-proved, 1 conditionally-true, 9 refuted, 5 unverified (see `CLAIM-STATUS.md`);
+  E4b (core^4 enumeration)
   reproduced the companion counts exactly (1,659 distinct / 391 re-encodable / 1,268 not /
   762 quarter-odd; decomposition 762 + 506 + 391 = 1,659) with two wording clarifications
   recorded in `CORRECTIONS.md`.
 - Lattice-phase: upstream spec mapping (14 confirmed / 6 divergent / 5 invented; bond lifetime
   is invented, upstream bonds are one-shot) and ideation (5 ranked boundaries; scoped ADOPT:
-  csfl-sync `VerifiedObject<N>`; 10 decorative ideas rejected).
+  csfl-sync `VerifiedObject<N>`; 10 decorative ideas rejected). The subsequent MVP (`phase-core`
+  + `phase-gate`, 27 tests pass) is an honest negative: the phase/gate machinery does not beat
+  plain newtypes on what it demonstrates (59-line plain-newtype baseline vs 385 code-ish lines), so
+  the recommendation stays plain sealed newtypes at boundaries rather than a `phase-*` family
+  (`ll-02`, `.research-cache/lattice-phase/mvp/RESULTS.md`).
