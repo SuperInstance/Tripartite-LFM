@@ -22,3 +22,5 @@ chains) + L6 umpdelta registered; phase-split self-killed as decorative. Build o
 L1->L2->L5->L6->L4.
 
 Chain-pub follow-up: plato-room-core 0.1.0 + ternary-engine-q32 0.1.0 published by root (codename scrub: de-03/de-16 -> descriptive refs, gridclaw-wire kept as public-repo reference; lib name pinned ternary_engine). tiny-chess-agent PR#1 (registry deps + fleet CI) opened for blind-review merge after green CI; last dep-blocked repo of chain-pub-01 now closable. UNO Q: user moved the board to another machine; portable-kit lane registered (unoq-external) - on-board results must arrive as RESULTS-EXPECTED.md-style manifests, never verbal.
+
+Phase-2 plan landed (camel/motion/PHASE2.md): engine-drift stage 1 (Bevy headless + Blender BVH->glTF, motion-replay-cert vs real engine output, Godot-3 fallback pre-registered) dispatched first per ranking; honest-core 0.2 = enabler; anti-cycle rule recorded (Q-policy lifts into pose-band-cert v0.2 - clipspan depends on it).
