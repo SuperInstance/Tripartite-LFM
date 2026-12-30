@@ -18,8 +18,8 @@ MiniMax quota RETURNED ~12:30 (had been dead 10:26). Routing per user: M4 = high
 7. POLYFORMALISM: polyform/{languages,thinking}; pf-l/ (qwen-resume DELIVERED: PLAN/SIM-DISCUSSION/STRAND-2/TRADITION-INFERENCE/CRATES/RESULTS - CRATES.md unread: formalism-isomorph/reframe-cert/tradition-infer/debate-journal/polyglot-harness w/ grammar-premise self-corrections), pf-t/ (grok 7 artifacts). Fold decisions -> synthesis.
 8. META-COMPOUNDING: registered lanes evidence-graph, kill-library, transfer-engine, night-reverify, public-surface + honest-core 0.1.2 publish (RFC done: additive loci proven, ship 0.1.2 NOW pending my gates; 0.2.0 held for motion refusal bundle; lockfile-stickiness note).
 
-## RUNNING / NEXT-SLOT ORDER
-Running: band-journal-spike, claim-binder design (bg_2d28dbe9 qwen-max), grok1, grok2, grok4-vacuity. On slot free: relprec-synthesis (root), ramsey-cert (qwen4-35b), te-workspace-review, night-reverify-build, rule-core, camel-3d, honest-core 0.1.2 gate+publish, clay-synthesis when grok1/2 land.
+## RUNNING / NEXT-SLOT ORDER (updated ~14:4x)
+Running 4/4: band-journal-spike (bg_14118908), claim-binder (bg_2d28dbe9), ramsey-cert witness build (bg_062ea6a0 qwen4-35b), te-workspace-review (bg_9c143143 qwen4-max). DONE since last write: VACUITY-ANNEX read + relprec SYNTHESIS-RELPREC.md written (root; two-number law adopted; 3 vacuity-remediation patches queued post honest-core 0.2); COMMUNITY-VERDICT read (grok3 timeline solid); grok2 FRONTIER.md landed (partial read). Next slot-free: night-reverify-build, rule-core, camel-3d, honest-core 0.1.2 gate+publish, clay-synthesis (needs grok1 OPENAI-DECONSTRUCTED + full FRONTIER/COMMUNITY read), clipspan/pose-band vacuity patches.
 
 ## PRACTICE LAW (unchanged; full text in publish-flow-lessons.md + VERIFY.md)
 Blind pairs for high stakes; kills never re-tuned; negatives shipped same font; double-surface via tarball snapshots; README voice gate; MSRV cargo +1.70.0 (lock mv-aside); topics PUT-JSON; gh commit-as-nightshift; alibaba 400 on live-weights content -> MiniMax/grok; rm blocked -> mv /home/proart/tmp-archive; /tmp tmpfs small; tokens never printed; PyPI bash -i -c + /home/proart/pypi-venv; ai-writings API-only NEVER clone (night-log piece published via contents PUT).
@@ -28,4 +28,4 @@ Blind pairs for high stakes; kills never re-tuned; negatives shipped same font; 
 UNO Q on OTHER machine (thor-agent; RESULTS-EXPECTED manifests). E5 contact-sheet human verdict open. Standing: full-throttle, publish-ready & push often, grok desks heavily + subagents, M4/qwen4-max for hard-to-conceive, creative works in ai-writings (API only).
 
 ## GIT HEADS
-tripartite-lfm main: this file's commit (after 674f370). ai-writings main: + night-log-the-day-of-honest-instruments.md. Runner: 258+ tasks; plans/MODEL-POLICY.md current.
+tripartite-lfm main: this file's commit (after 674f370). ai-writings: night-log published via BRANCH+PR #123 (prose/night-log-the-day-of-honest-instruments.md, branch fleet/night-log-honest-instruments, commit 790e9c76); direct-main PUT blocked by corpus-guard; PR checks in_progress — recheck/merge next turn. NOTE: convention = prose/ dir, PR titles 'prose: ...'. Runner: 258+ tasks; plans/MODEL-POLICY.md current.
