@@ -13,3 +13,6 @@ rewind-by-tape, log-compare identity proof) — motion-replay-cert builds on it,
 (tminus-client, band-agent-rs "spectral identity and t-minus timing") supplies the scheduling
 lane. Full program + pre-registered kills: .research-cache/camel/motion/SYNTHESIS.md.
 Claim discipline: "certified agreement within a declared band" — never "deterministic animation".
+
+Scout-a landed (.research-cache/scout-a/REPORT.md): MIDI in estate was vocabulary not carrier; tminus-dispatcher
+cannot express frame cues (500 ms float beats) -> motion timing = tick-tape, L4 design-only; replay lane 60
