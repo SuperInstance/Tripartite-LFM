@@ -9,7 +9,7 @@ published after explicit user go.
 
 | crate | version | crates.io status |
 |---|---|---|
-| `claim-surface` | 0.1.0 | live (HTTP 200) |
+| `claim-surface` | **0.1.1** | live (HTTP 200); 0.1.0 superseded (CS-14 raw-string lexer bug) |
 | `lean-trust-scan` | **0.1.1** | live (HTTP 200); 0.1.0 superseded |
 | `verdict-log` | 0.1.0 | live (HTTP 200) |
 | `lean-export-index` | **0.1.1** | live (HTTP 200); 0.1.0 superseded |
@@ -55,6 +55,13 @@ An independent final readiness audit returned **conditional-go** and found:
    without the declared 1.73 floor and quoted stale test counts.
 4. **lean-trust-scan NF-5 / NF-6 partially fixed** (Low residuals recorded), NF-1 (Medium) verified fixed.
    Four new Low findings recorded in the reverify report.
+5. **claim-surface CS-14 (found after publication by an independent lexer-conformance check).**
+   Zero-hash raw strings (e.g. `r"abc"`) were mis-lexed: `raw_string_hashes()` returned the `#`
+   count without advancing `self.pos`, so `scan_raw_string` (which expects `pos` at the opening
+   quote) matched the opening quote as the terminator and swallowed the following code. The
+   existing tests only covered `r#"..."#` / `r##"..."##`. Fixed in 0.1.1 with `self.pos = j`
+   in `raw_string_hashes`; 8 new tests; Challenge.lean baselines unchanged; all three lexers now
+   agree on the independent adversarial snippet (digest 0x73b7e98322bb6065).
 
 Also found earlier: the packager works even though `.research-cache/` is gitignored (cargo
 falls back to a directory walk); all five crates.io names were free (HTTP 404).
