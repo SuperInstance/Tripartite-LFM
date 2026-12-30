@@ -11,6 +11,8 @@ crates.io on the date above.
 |---|---:|---:|---|---|
 | `pose-band-cert` | **0.1.0** | 0.1.0 | yes | tolerance-band certificates for pose edits (motion L2): exact-rational bands + outward-rounding deviation hulls, adversarial kill gate 0 accepted of 46,261 violators, real-corpus MIDI wire-annex measurements; no_std+alloc |
 | `bvh-canon` | **0.1.0** | 0.1.0 | yes | strict Biovision Hierarchy parser with byte-canonical form + SHA-256 digest (motion L1): exact i128-decimal channels, published conformance corpus w/ license evidence + independent Python oracle |
+| `ternary-engine-q32` | **0.1.0** | 0.1.0 | yes | zero-dep no_std Q32.32 fixed-point inference core mirroring Cortex-M33 semantics (UNO Q lane; published under the free crates.io name to avoid the existing ternary-engine GitHub crate collision; lib name stays ternary_engine) |
+| `plato-room-core` | **0.1.0** | 0.1.0 | yes | PLATO room event-log core: hash-chained entries, tile views, chess integration via chess-core 0.1 |
 | `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
 | `matrix-sim` | **0.1.0** | 0.1.0 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
 | `motion-replay-cert` | **0.1.0** | 0.1.0 | yes | animation replay-agreement contracts (motion program L3): declared Q motion-program type + digest, outward-rounding float-to-Q adapter, admissible clock-offset-set reports built on tick-tape/honest-core/actor-clocks; no_std+alloc |
