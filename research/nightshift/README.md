@@ -33,3 +33,13 @@ slot/role gate + t23 teacher-student probe (no RESULTS.md landed). The syntheses
 snapshots — when in doubt, `STATE.md` / `STATUS.md` win.
 
 ## CLAY-NS program opened (2026-12-30): OpenAI Sept-2026 forced-NS blowup paper banked (openai-ns.pdf) + root notes (NOTES-ROOT.md); team lanes: grok1 deconstruction, grok2 estate+frontier assets, qwen4-max multi-paradigm program. NavierStokes flagship name verified free; Navier-Stokes taken 2026-12-27 by unrelated wgpu sim.
+
+## Millennium-family program extension (11:20): four pasted strategy files banked at clay-ns/food/
+(open-problems map, estate landscape + DEC gap, five foundational tools, wave execution plan).
+Crates.io names verified FREE today: HadwigerNelson, Hadwiger-Nelson, Sheaf-Theoretic,
+Collatz-solver, Dynamical, Ramsey-Numbers (crates.io normalizes case; hyphen variants are distinct).
+Team: qwen1 NS program, grok1 OpenAI deconstruction, grok2 estate+frontier assets, qwen2 families critique.
+ROOT stance for synthesis: (a) the food map cites repos that may not exist (sheaf-cohomology, cudaclaw,
+cfd-rs, triple-snap, penrose-ks, smartCRDT, superinstance-hdc-core) - lanes must correct against gh-api
+reality; (b) contracts-first wave plan (trait engine) collides with our zero-dep-leaf law - minimal
+migration-safe variant only; (c) repos are created when the first artifact builds, never as placeholders.
