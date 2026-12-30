@@ -55,3 +55,4 @@ state. What is missing from the current tooling is the rest of the spreadsheet:
 - **Honest status.** We have not reproduced their live-editing mechanism (no root process
   attached to our own models yet); their performance and self-edit claims are vendor claims
   [unverified]. Nine days old, experimental badge in their own README.
+ADDENDUM_PLACEHOLDER
