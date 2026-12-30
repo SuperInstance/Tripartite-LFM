@@ -18,6 +18,9 @@ measured, so the published state can be audited from the tracked repo alone.
 | `synthetic-tabular` | **0.1.1** | live | fix-now T1: additive `Copula::fit_diagnostics` / `fit_strict` + `FitDiagnostics` flags binary-like columns (exactly two distinct values) and documents the attenuation caveat (latent rho=0.8 -> binary 0.588 -> synthetic 0.402 measured in-crate); 3+ level discrete gap documented; F9 README + documentation metadata. 11 tests |
 | `pythagorean-hodograph` | **0.2.1** | live | fix-now P1: additive preimage predicate fixing the `rational_speed()` vs `NoPreimage` gap (h0 must be an exact square in Q(i); the half-scaled cubic has rational speed but no rational preimage; its offset is proven rational in test); README updated to 0.2 (offset/from_control_points_exact/feedrate present; deg 3/5 exact-verifier limit documented); CHANGELOG created |
 | `root-lattices` | **0.1.1** | live | fix-now L1: description/rustdoc stop claiming "exact" root lattices (f64 coordinates, 1e-9 tolerance stated); additive `contains_exact`/`contains_exact_half` integer-half arithmetic (no tolerance); ob05 repro tests; demo output matches README table |
+| `factor-graph-core` | **0.1.1** | live (docs link set) | MET bundle: README no longer says "Not yet on crates.io", `documentation` metadata, CHANGELOG |
+| `partial-identification-lp` | **0.1.1** | live (docs link set) | MET bundle: `documentation` metadata + `rust-version = 1.70` (verified floor), CHANGELOG; proves `proving_ground` checksum unchanged |
+| `eisenstein` | **0.4.2** | live (docs link set) | MET bundle: `documentation` metadata, README images point at published raw URLs, dangling `[workspace]` removed, `snap_from_angle` doc corrected; behaviour unchanged (ob-05 F10/F12 by-design, F11 fix-later) |
 
 ## csfl-sync 0.1.2 — what changed (all additive)
 
