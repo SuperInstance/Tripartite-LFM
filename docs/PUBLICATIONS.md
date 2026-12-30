@@ -9,6 +9,7 @@ crates.io on the date above.
 
 | crate | max version | versions | docs link | what it is |
 |---|---:|---:|---|---|
+| `pose-band-cert` | **0.1.0** | 0.1.0 | yes | tolerance-band certificates for pose edits (motion L2): exact-rational bands + outward-rounding deviation hulls, adversarial kill gate 0 accepted of 46,261 violators, real-corpus MIDI wire-annex measurements; no_std+alloc |
 | `bvh-canon` | **0.1.0** | 0.1.0 | yes | strict Biovision Hierarchy parser with byte-canonical form + SHA-256 digest (motion L1): exact i128-decimal channels, published conformance corpus w/ license evidence + independent Python oracle |
 | `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
 | `matrix-sim` | **0.1.0** | 0.1.0 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
