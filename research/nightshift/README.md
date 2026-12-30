@@ -31,3 +31,5 @@ capacity gap, offline/teacher only), t21 v0.3 6-unit capstone demo (36/36 checks
 not in this snapshot:** z3-sm89 synth-attn-bench (attention extension) and tutor-scout t22
 slot/role gate + t23 teacher-student probe (no RESULTS.md landed). The syntheses here are
 snapshots — when in doubt, `STATE.md` / `STATUS.md` win.
+
+## CLAY-NS program opened (2026-12-30): OpenAI Sept-2026 forced-NS blowup paper banked (openai-ns.pdf) + root notes (NOTES-ROOT.md); team lanes: grok1 deconstruction, grok2 estate+frontier assets, qwen4-max multi-paradigm program. NavierStokes flagship name verified free; Navier-Stokes taken 2026-12-27 by unrelated wgpu sim.
