@@ -85,6 +85,21 @@ coordinator. This is a pilot: it can show that a lens arrangement does or does n
 pay for itself on this kind of work, and it can show which consensus rule would have
 decided best. It cannot settle the design.
 
+## Attempt 3 — re-dispatched with high effort
+
+Attempt 2's three lens arms (logos, ethos, pathos) all failed on `Token Plan usage limit
+reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)` after
+investigating but before writing findings. Only the single arm completed; it found a
+real replay panic that the coordinator confirmed via probe test, plus a real
+`Store::import` side-effect bug (scopes/agents registered before gate consults them,
+so a rejected bundle still leaves mutations), plus a ranking documentation drift.
+
+Re-dispatched with:
+- Model: `minimax/MiniMax-M3.1-Flash`
+- Effort: **high** (was medium)
+- Same checkout, same early-write protocol, same gates
+- Stale header files preserved for attribution
+
 ## Attempt 2 — three arms stopped by token limits
 
 Attempt 2 used the same checkout and write-early protocol, and added explicit gates

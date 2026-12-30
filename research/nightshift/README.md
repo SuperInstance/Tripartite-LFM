@@ -1,0 +1,23 @@
+# Night-shift research notes (2026-12-29)
+
+Two adjacent overnight research programs, run on one RTX 4050 Laptop (sm_89, WSL2) plus CPU:
+ternary/Z3 GPU kernels (**z3-sm89**) and a vector TUTOR judge + perspective-based shared vector
+board (**tutor-scout** / V-TUTOR). Canonical working records live under `.research-cache/`
+(gitignored working area on this machine): `z3-sm89/STATE.md`, `tutor-scout/STATUS.md`,
+`notes/z3-sm89.md` (chronology), and `notes/HANDOFF-2026-12-29.md` (cold-start guide).
+
+| file | what it is |
+|---|---|
+| [ternary-sm89.md](ternary-sm89.md) | Compact external synthesis of z3-sm89 (snapshot + 2026-12-29 evening additions): proved Boolean-rank-3 algebra, ternary b1 kernel numbers with clock states (opt2 0.7102 ms cold event / 0.703 ms span / 1,433,832 cycles / 87.8 % issue efficiency; warm-boost 0.5371 ms span), clock model (cold 2.055 / warm 2.715 / streaming 2.04 / sustained 2.31 GHz; **24 MiB L2** per cudaDeviceProp, correcting earlier 12 MB), delivery surface (C ABI + Rust FFI + small-M, PCIe ~13.3 GB/s, consensus, persistent mailbox), synthetic layer budget (prefill/decode splits, CUDA-graph decode, pack/transfer dominance), shared-GPU tenancy (co-tenancy ×2, clock drop, host CPU dispatch), persistent dispatcher microVM (9.18–10.40 µs command→ack), killed ideas, open questions, evidence index. |
+| [vtutor.md](vtutor.md) | Compact external synthesis of V-TUTOR (snapshot + 2026-12-29 evening additions): the hybrid judge (NLI entailment + cosine + conformal thresholds, pinned 5-pair protocol), headline numbers on template/natural held-out sets and cross-family Seed-2.0-pro (FRR 15.13 % / FAR 7.92 % frozen; 15.41 % / 6.67 % pinned-recal), the kill-switch verdict (hybrid, not standalone embedding regions), negative results (E− augmentation, veto traps, fusion, matched negatives, natural reteach t17, Hamming look), LLM-judge headroom (FRR 0.28–0.56 %, offline/teacher only, t20), surviving machinery (6-unit bundle v0.1 hash 9e115514…6c4e + verifier 12/12 / tamper 14/14 / conformance 20/20, N=10,000 board + embed-on-write, v0.2 demo 32/32, v0.3 demo 36/36), open blockers and evidence index. |
+| [methods-and-process.md](methods-and-process.md) | Lab notes: crew/ownership rules, claim labels, GPU lock and clock-state protocol, statistical rules (split-conformal bound, clamp-void rule, beta-Bernoulli monitor, pinned batch protocol), traps catalogued, and environment quick reference. |
+
+**Status:** evening results are now reflected in the syntheses: z3-sm89 — synth-layer-bench
+(bounded synthetic layer budget, 24 MiB L2 finding), tenancy-bench (cross-GPU co-tenancy ×2,
+clock drop, host-load dispatch effects), persistent-dispatch microVM (small-M command→ack
+9.18–10.40 µs warm). V-TUTOR — t17 natural reteach, t18 cross-family Seed-2.0-pro held-out (no
+family gap; natural FAR ~7.9 % reproduces), t19 6-unit bundle, t20 LLM-judge headroom (NLI
+capacity gap, offline/teacher only), t21 v0.3 6-unit capstone demo (36/36 checks). **In flight /
+not in this snapshot:** z3-sm89 synth-attn-bench (attention extension) and tutor-scout t22
+slot/role gate + t23 teacher-student probe (no RESULTS.md landed). The syntheses here are
+snapshots — when in doubt, `STATE.md` / `STATUS.md` win.
