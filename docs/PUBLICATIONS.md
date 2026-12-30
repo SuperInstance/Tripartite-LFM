@@ -130,3 +130,9 @@ the authoritative number.
 Finding [measured 2026-12-30]: crates.io accepted a 230-char description (motion-replay-cert 0.1.0) - the <=200 constraint that bit keyword work applies to KEYWORDS (<=5 items, <=20 chars each), not descriptions.
 
 Agent substrate update [measured 2026-12-30]: grok Build CLI now runs as a PERSISTENT tmux session (tmux -s grok, workspace /home/proart/grok-desk) in addition to one-shot --prompt-file runs; first steering round-trip verified (PROBE-OK).
+
+## Count correction (2026-12-30, later sweep)
+
+After chess-core/matrix-sim/motion-replay-cert/bvh-canon/pose-band-cert/clipspan/ternary-engine-q32/plato-room-core
+the ledger stands at **51 crates.io + 2 PyPI = 53 verified artifacts** [measured, full API sweep, 0
+mismatches]. Mid-session verbal counts of 46/49 were stale.
