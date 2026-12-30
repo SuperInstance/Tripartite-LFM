@@ -14,6 +14,8 @@ measured, so the published state can be audited from the tracked repo alone.
 | `deadband-link` | 0.1.1 | live | integrity trailer (CRC-16/CCITT-FALSE), reconnect preserving deadband, transmit-order seq in packer, `set_channel`/`reset_channel`; frame 15 -> 21 B; rust-version 1.70 |
 | `rational-rotations` | **0.1.1** | live | fix-now R1 from the ob-05 outside-builder triage: checked `about_{x,y,z}_triple` (no debug panic / release wrap on i128 overflow), 2x-angle convention documented (README + rustdoc); no rename, no squaring helper |
 | `manski-bounds` | **0.1.2** | live | fix-now M1 from the ob-06 outside-builder triage: additive `ate_sensitivity_bounded` (raw band intersected with `ate_worst_case`; binary fixture raw [-0.4924, +1.0076] -> bounded [-0.3349, +0.6650]) and additive `ate_mtr_mts_checked` (`AssumptionCheck` with `is_refuted`); legacy `ate_sensitivity` unchanged numerically and documented unclamped; `Estimate` not extended (non-exhaustive hazard); F2 threshold untouched + 2x-support-width doc |
+| `sensitivity-uq` | **0.1.1** | live | fix-now S1: additive Sobol `diagnostics()` (negative S1, ST < S1, sum S1 > 1), CI extended to total_order, boots=100 documented; numbers bit-identical to 0.1.0 (proving_checksum 18446742923209465855); F9 README + documentation metadata. 15 tests |
+| `synthetic-tabular` | **0.1.1** | live | fix-now T1: additive `Copula::fit_diagnostics` / `fit_strict` + `FitDiagnostics` flags binary-like columns (exactly two distinct values) and documents the attenuation caveat (latent rho=0.8 -> binary 0.588 -> synthetic 0.402 measured in-crate); 3+ level discrete gap documented; F9 README + documentation metadata. 11 tests |
 
 ## csfl-sync 0.1.2 — what changed (all additive)
 
