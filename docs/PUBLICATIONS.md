@@ -9,6 +9,7 @@ crates.io on the date above.
 
 | crate | max version | versions | docs link | what it is |
 |---|---:|---:|---|---|
+| `bvh-canon` | **0.1.0** | 0.1.0 | yes | strict Biovision Hierarchy parser with byte-canonical form + SHA-256 digest (motion L1): exact i128-decimal channels, published conformance corpus w/ license evidence + independent Python oracle |
 | `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
 | `matrix-sim` | **0.1.0** | 0.1.0 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
 | `motion-replay-cert` | **0.1.0** | 0.1.0 | yes | animation replay-agreement contracts (motion program L3): declared Q motion-program type + digest, outward-rounding float-to-Q adapter, admissible clock-offset-set reports built on tick-tape/honest-core/actor-clocks; no_std+alloc |
@@ -123,3 +124,5 @@ mismatches. Earlier verbal counts of "52 crates" in session notes were wrong; 45
 the authoritative number.
 
 Finding [measured 2026-12-30]: crates.io accepted a 230-char description (motion-replay-cert 0.1.0) - the <=200 constraint that bit keyword work applies to KEYWORDS (<=5 items, <=20 chars each), not descriptions.
+
+Agent substrate update [measured 2026-12-30]: grok Build CLI now runs as a PERSISTENT tmux session (tmux -s grok, workspace /home/proart/grok-desk) in addition to one-shot --prompt-file runs; first steering round-trip verified (PROBE-OK).
