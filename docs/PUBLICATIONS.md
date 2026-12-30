@@ -33,10 +33,11 @@ crates.io on the date above.
 | `constraint-schedule` | **0.2.1** | 0.2.0, 0.2.1 | yes (0.2.1) | ob-07 fix-now R2: additive `check_complete_schedule`, `check_assignment_at`, deterministic `optimize_seeded`, `find_overlaps`; deps 4->2 runtime (thiserror removed, serde_json dev-only) |
 | `deterministic-transcendental` | **0.1.1** | 0.1.0, 0.1.1 | | yes | interval-bounded pinned-rounding Q64.64 sin/cos/exp/ln/pow + exact Pythagorean rotation; 0 deps, no_std, forbid(unsafe); 24 tests; 12,000 oracle checks 0 violations; NOT exact transcendentals |
 | `constraint-theory-core` | **0.3.2** | 0.3.1, 0.3.2 | yes (0.3.2) | ob-07 fix-now R1+P1+D1: F1 real `queen_diag` diagonal check, F2 pairwise Binary diagonal table (n=12 7,810,798 -> 404 nodes, 9,070 -> 0.95 ms), F3 flags honoured, additive `_n`/`try_*` APIs, F9 backtracks, F10 partial-map fix, docs/metadata |
-| `camel-exact` | **0.1.0** | 0.1.0 | yes | checked exact i128 rational arithmetic + 2D geometric predicates (orient, segment intersect, point-in-polygon, simple-polygon); no float, no_std, zero deps, forbid(unsafe); MSRV 1.70 verified; Camel D1 kernel |
-| `camel-cam-core` | **0.1.0** | 0.1.0 | yes | camel/cam-pair@0 schema: strict parser, canonical encoding, pure-Rust SHA-256, exact 2.5D CAM pair verifier (Accepted/Certificate or 15 violation codes), camel-verify CLI; 43.5 us median verify, 223 fixtures 0 false accepts; MSRV 1.70 |
-| `camel` | **0.1.0** | 0.1.0 | yes | umbrella grab: exact CAM pair verification whole-crate — i128 rational kernel + 2D predicates + camel/cam-pair@0 schema/verifier + SHA-256 certificates + camel-verify CLI; 223 fixtures 0 false accepts, MSRV 1.70, zero deps, forbid(unsafe) |
-| `exact-units` | **0.1.0** | 0.1.0 | yes | exact rational unit conversion + dimensional checks: 147-unit catalog (146 exact-by-definition, psi flagged conventional), 1752-pair roundtrip 0 violations, typed overflow, thumbv7em build; no_std, zero deps, MSRV 1.79 |
+| `camel-exact` | **0.1.1** | 0.1.0, 0.1.1 | | yes | checked exact i128 rational arithmetic + 2D geometric predicates (orient, segment intersect, point-in-polygon, simple-polygon); no float, no_std, zero deps, forbid(unsafe); MSRV 1.70 verified; Camel D1 kernel |
+| `camel-cam-core` | **0.1.1** | 0.1.0, 0.1.1 | | yes | camel/cam-pair@0 schema: strict parser, canonical encoding, pure-Rust SHA-256, exact 2.5D CAM pair verifier (Accepted/Certificate or 15 violation codes), camel-verify CLI; 43.5 us median verify, 223 fixtures 0 false accepts; MSRV 1.70 |
+| `camel` | **0.1.1** | 0.1.0, 0.1.1 | | yes | umbrella grab: exact CAM pair verification whole-crate — i128 rational kernel + 2D predicates + camel/cam-pair@0 schema/verifier + SHA-256 certificates + camel-verify CLI; 223 fixtures 0 false accepts, MSRV 1.70, zero deps, forbid(unsafe) |
+| `interval-core` | **0.1.1** | 0.1.1 | yes | no_std zero-dep interval arithmetic with checked i128 wide-int endpoints and directed rounding: 2,634 conformance ops vs exact-rational reference 0 containment violations, 5,000 property rounds, MSRV 1.70 verified, thumbv7em build; integer quantization limits documented |
+| `exact-units` | **0.1.1** | 0.1.0, 0.1.1 | | yes | exact rational unit conversion + dimensional checks: 147-unit catalog (146 exact-by-definition, psi flagged conventional), 1752-pair roundtrip 0 violations, typed overflow, thumbv7em build; no_std, zero deps, MSRV 1.79 |
 
 All 24 crates were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30
 [measured].
@@ -58,7 +59,7 @@ All 24 crates were verified live via `https://crates.io/api/v1/crates/<name>` on
 - `eisenstein` 0.4.2: README images point at published raw URLs; the pre-existing 8 unresolved
   rustdoc intra-doc links are unchanged and noted in the crate CHANGELOG.
 
-| `packaging-hygiene-lint` | **0.1.1** | 0.1.0, 0.1.1 | | yes | static packaging-hygiene lint for crates.io-bound crates (README staleness, metadata fields, shipped `target/`, repository ownership); zero-dep, std-only, `forbid(unsafe_code)`; 14 unit + 9 integration tests; MSRV 1.70 verified |
+| `packaging-hygiene-lint` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | | | yes | static packaging-hygiene lint for crates.io-bound crates (README staleness, metadata fields, shipped `target/`, repository ownership); zero-dep, std-only, `forbid(unsafe_code)`; 14 unit + 9 integration tests; MSRV 1.70 verified |
 
 ## Sources of record
 
