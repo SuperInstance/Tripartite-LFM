@@ -29,8 +29,9 @@ crates.io on the date above.
 | `account-model` | **0.2.0** | 0.1.0, 0.2.0 | yes | illustrative account-based world state: checked arithmetic, gas, logs, contract creation, snapshots |
 | `ackermann_function` | **0.2.0** | 0.1.0, 0.2.0 | yes | Ackermann function: fixed the 0.1.0 binary hang, library API with closed forms and overflow-aware values |
 | `spreadsheet-engine` | **0.2.0** | 0.1.0, 0.2.0 | yes | living AI spreadsheet engine; deps cleaned, warnings fixed, docs + proof-of-work examples |
+| `bare-lattice` | **0.1.0** | 0.1.0 | yes | no_std zero-heap CRDT join cells (Or/Max/Lww/GCounter), 64 B CAN-FD frame codec, tear-free atomic `SeqSnapshot`; 19 tests + 2 doctests, 0 law violations |
 
-All 20 crates were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30
+All 21 crates were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30
 [measured].
 
 ## Honest notes [measured]
