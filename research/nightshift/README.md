@@ -19,6 +19,7 @@ board (**tutor-scout** / V-TUTOR). Canonical working records live under `.resear
 | [gln-crates-ideation.md](gln-crates-ideation.md) | gln-crates second-wave ideation merge: crates.io gap-check of Seed-2.0-pro + Hy4 long-think transcripts, 65 free candidate names, top picks `no-exec-assert`/`cold-artifact-query`/`coverage-unit`, overclaims caught. |
 | [gln-crates-seeds.md](gln-crates-seeds.md) | gln-crates seed bank (SuperInstance x Langlands / AI-proof simulation): unverified hypotheses for research beyond the current lanes. |
 | [gln-crates-stage2.md](gln-crates-stage2.md) | gln-crates Stage-2 merge: ranked first crates to build from the independent Pro and M4 syntheses. |
+| [../weightloom/LIVE-WEIGHTS.md](../weightloom/LIVE-WEIGHTS.md) | weightloom lane brief: the Aero-by-AI live-weights tooling class (AGPL, 2026-12), what the spreadsheet moment is missing (merge semantics, provenance-as-data, constraint pre-commit, exactness certificates), our clean-room position and honest unverified list. |
 
 **Status:** evening results are now reflected in the syntheses: z3-sm89 — synth-layer-bench
 (bounded synthetic layer budget, 24 MiB L2 finding), tenancy-bench (cross-GPU co-tenancy ×2,
