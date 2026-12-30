@@ -13,6 +13,7 @@ measured, so the published state can be audited from the tracked repo alone.
 | `csfl-sync` | 0.1.0 | live | first publish |
 | `deadband-link` | 0.1.1 | live | integrity trailer (CRC-16/CCITT-FALSE), reconnect preserving deadband, transmit-order seq in packer, `set_channel`/`reset_channel`; frame 15 -> 21 B; rust-version 1.70 |
 | `rational-rotations` | **0.1.1** | live | fix-now R1 from the ob-05 outside-builder triage: checked `about_{x,y,z}_triple` (no debug panic / release wrap on i128 overflow), 2x-angle convention documented (README + rustdoc); no rename, no squaring helper |
+| `manski-bounds` | **0.1.2** | live | fix-now M1 from the ob-06 outside-builder triage: additive `ate_sensitivity_bounded` (raw band intersected with `ate_worst_case`; binary fixture raw [-0.4924, +1.0076] -> bounded [-0.3349, +0.6650]) and additive `ate_mtr_mts_checked` (`AssumptionCheck` with `is_refuted`); legacy `ate_sensitivity` unchanged numerically and documented unclamped; `Estimate` not extended (non-exhaustive hazard); F2 threshold untouched + 2x-support-width doc |
 
 ## csfl-sync 0.1.2 — what changed (all additive)
 
