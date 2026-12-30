@@ -11,6 +11,7 @@ crates.io on the date above.
 |---|---:|---:|---|---|
 | `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
 | `matrix-sim` | **0.1.0** | 0.1.0 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
+| `motion-replay-cert` | **0.1.0** | 0.1.0 | yes | animation replay-agreement contracts (motion program L3): declared Q motion-program type + digest, outward-rounding float-to-Q adapter, admissible clock-offset-set reports built on tick-tape/honest-core/actor-clocks; no_std+alloc |
 | `csfl-sync` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | CRDT-style lattice sync + LT fountain coding for radio links (zero-dep, no_std core, `PROTOCOL_VERSION` 2) |
 | `deadband-link` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
 | `claim-surface` | **0.1.6** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6 | | yes | Lean 4 claim-surface extractor (declarations, clauses, resolution; 122 tests; 0.1.6 adds corpus conformance tests — dev-dep only, runtime deps still zero) |
@@ -120,3 +121,5 @@ and `SuperInstance/determinism-cert`. Full record:
 2026-12-30 UTC — 43 Rust crates live, 2 Python packages live, 0 ledger-vs-registry version
 mismatches. Earlier verbal counts of "52 crates" in session notes were wrong; 45 artifacts total is
 the authoritative number.
+
+Finding [measured 2026-12-30]: crates.io accepted a 230-char description (motion-replay-cert 0.1.0) - the <=200 constraint that bit keyword work applies to KEYWORDS (<=5 items, <=20 chars each), not descriptions.
