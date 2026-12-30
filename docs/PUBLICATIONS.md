@@ -30,8 +30,10 @@ crates.io on the date above.
 | `ackermann_function` | **0.2.0** | 0.1.0, 0.2.0 | yes | Ackermann function: fixed the 0.1.0 binary hang, library API with closed forms and overflow-aware values |
 | `spreadsheet-engine` | **0.2.0** | 0.1.0, 0.2.0 | yes | living AI spreadsheet engine; deps cleaned, warnings fixed, docs + proof-of-work examples |
 | `bare-lattice` | **0.1.0** | 0.1.0 | yes | no_std zero-heap CRDT join cells (Or/Max/Lww/GCounter), 64 B CAN-FD frame codec, tear-free atomic `SeqSnapshot`; 19 tests + 2 doctests, 0 law violations |
+| `constraint-schedule` | **0.2.1** | 0.2.0, 0.2.1 | yes (0.2.1) | ob-07 fix-now R2: additive `check_complete_schedule`, `check_assignment_at`, deterministic `optimize_seeded`, `find_overlaps`; deps 4->2 runtime (thiserror removed, serde_json dev-only) |
+| `deterministic-transcendental` | **0.1.0** | 0.1.0 | yes | interval-bounded pinned-rounding Q64.64 sin/cos/exp/ln/pow + exact Pythagorean rotation; 0 deps, no_std, forbid(unsafe); 24 tests; 12,000 oracle checks 0 violations; NOT exact transcendentals |
 
-All 21 crates were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30
+All 23 crates were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30
 [measured].
 
 ## Honest notes [measured]
