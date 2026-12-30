@@ -22,3 +22,5 @@ For the Thor agent - state as of this commit [measured]:
   the other machine's UNO Q lanes once they produce results (report as manifests, not verbal).
 
 This session keeps committing research/ + docs/ ledgers to the same repo; pull often, rebase small.
+
+P0.3 HANDOFF ITEM (thor-agent): the ONLY untested link of the cross-hardware claim is now the Cortex-M33 leg - ternary-engine-q32 has never executed on real STM32U585 silicon (ARMv8-M ADDS/ADC carry is modelled by our two-limb x86 arithmetic, which now provably matches sm_89 GPU output byte-for-byte). Requested protocol when the board is up: run the crate goldens ON the M33 (or host-emulated QEMU as fallback), emit the 48-byte DeltaSlots over UART, we re-verify chain-identity x86<->M33 against our x86<->GPU baseline. Report as RESULTS-EXPECTED-style manifest per docs/VERIFY.md conventions.
