@@ -16,3 +16,7 @@ Claim discipline: "certified agreement within a declared band" — never "determ
 
 Scout-a landed (.research-cache/scout-a/REPORT.md): MIDI in estate was vocabulary not carrier; tminus-dispatcher
 cannot express frame cues (500 ms float beats) -> motion timing = tick-tape, L4 design-only; replay lane 60
+Grok third lens landed blind (IDEATION-GROK.md): 3/3 cross-lens agreement on replay-cert + pose bands +
+MIDI fold (55-bone stream = 15x DIN budget, independent recompute); new lanes L5 clipspan (FK interval
+chains) + L6 umpdelta registered; phase-split self-killed as decorative. Build order L3(in flight)->
+L1->L2->L5->L6->L4.
