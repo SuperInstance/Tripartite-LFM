@@ -111,3 +111,10 @@ and `SuperInstance/determinism-cert`. Full record:
 - Working records (gitignored): `.research-cache/csfl-sync/`, `.research-cache/gln-crates/`,
   `.research-cache/outside-fixes/OFIX-STATUS.md`, `.research-cache/outside-builders/`.
 - Publication queue/status tasks: `.research-cache/plans/tasks.json`.
+
+## Reconciliation note (2026-12-30)
+
+[measured] Full API sweep: every row above verified against crates.io API and pypi.org JSON API on
+2026-12-30 UTC — 43 Rust crates live, 2 Python packages live, 0 ledger-vs-registry version
+mismatches. Earlier verbal counts of "52 crates" in session notes were wrong; 45 artifacts total is
+the authoritative number.
