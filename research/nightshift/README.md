@@ -13,6 +13,11 @@ board (**tutor-scout** / V-TUTOR). Canonical working records live under `.resear
 | [methods-and-process.md](methods-and-process.md) | Lab notes: crew/ownership rules, claim labels, GPU lock and clock-state protocol, statistical rules (split-conformal bound, clamp-void rule, beta-Bernoulli monitor, pinned batch protocol), traps catalogued, and environment quick reference. |
 | [gln-crates-release.md](gln-crates-release.md) | Stage-3 release record: five gln-crates published to crates.io (claim-surface 0.1.0, lean-trust-scan 0.1.1, verdict-log 0.1.0, lean-export-index 0.1.1, lean-export-shard 0.1.0), baselines, and the readiness-audit fixes (lockfile v3 vs MSRV, packaged-extract test defect, doc corrections). |
 | [csfl-sync-release.md](csfl-sync-release.md) | csfl-sync 0.1.0 -> 0.1.2 and deadband-link 0.1.1 release arc + outside-fix batch: DegreePolicy (Heuristic default / Uniform opt-in, d>=1 clamp), O1-O3 closed, PROTOCOL_VERSION 2 unchanged, 79 tests; rational-rotations 0.1.1 published; outside-builder loop state; research lanes alongside. |
+| [breakthroughs.md](breakthroughs.md) | Merged expert-panel synthesis (wide copy of `breakthroughs/BREAKTHROUGHS-MERGED.md`): breakthrough compression, GPU spasim/gridclaw/PLATO probes, UNO Q limited-hardware track, claim audit; labels and provenance pointers. |
+| [gridclaw.md](gridclaw.md) | gridclaw (0.2.0) research digest: pure-Rust zero-dep cell-grid command engine, 48-byte `Command`, bounded SPSC ring, LWW CRDT state, `SpreadsheetBridge`, catalog/lab evidence. |
+| [gln-crates-ideation.md](gln-crates-ideation.md) | gln-crates second-wave ideation merge: crates.io gap-check of Seed-2.0-pro + Hy4 long-think transcripts, 65 free candidate names, top picks `no-exec-assert`/`cold-artifact-query`/`coverage-unit`, overclaims caught. |
+| [gln-crates-seeds.md](gln-crates-seeds.md) | gln-crates seed bank (SuperInstance x Langlands / AI-proof simulation): unverified hypotheses for research beyond the current lanes. |
+| [gln-crates-stage2.md](gln-crates-stage2.md) | gln-crates Stage-2 merge: ranked first crates to build from the independent Pro and M4 syntheses. |
 
 **Status:** evening results are now reflected in the syntheses: z3-sm89 — synth-layer-bench
 (bounded synthetic layer budget, 24 MiB L2 finding), tenancy-bench (cross-GPU co-tenancy ×2,

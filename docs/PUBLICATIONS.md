@@ -1,0 +1,54 @@
+# Publications — crates.io ledger
+
+Crates published to crates.io from this research line, verified against the crates.io API on
+2026-12-30 UTC. This file is a record of what is live; the tracked design documents remain a
+plan, not an implementation (see root README). Evidence labels: [measured] = checked on
+crates.io on the date above.
+
+## Summary
+
+| crate | max version | versions | docs link | what it is |
+|---|---:|---:|---|---|
+| `csfl-sync` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | CRDT-style lattice sync + LT fountain coding for radio links (zero-dep, no_std core, `PROTOCOL_VERSION` 2) |
+| `deadband-link` | **0.1.1** | 0.1.0, 0.1.1 | **no** | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
+| `claim-surface` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | **no** | Lean 4 claim-surface extractor (declarations, clauses, resolution; 106 tests) |
+| `lean-trust-scan` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | **no** | Lean hazard scanner (sorry / axiom / option / env-mutation) |
+| `verdict-log` | **0.1.1** | 0.1.0, 0.1.1 | **no** | verdict + coverage log tools (schema `verdict-log/run/v1`) |
+| `lean-export-index` | **0.1.1** | 0.1.0, 0.1.1 | **no** | index/shard planner over Lean export prefixes |
+| `lean-export-shard` | **0.1.0** | 0.1.0 | **no** | shard partitioner for lean-export-index |
+| `rational-rotations` | **0.1.1** | 0.1.0, 0.1.1 | yes | exact rational rotations from Pythagorean triples; checked overflow (fix-now R1) |
+| `manski-bounds` | **0.1.2** | 0.1.1, 0.1.2 | yes | Manski partial-identification bounds; additive `ate_sensitivity_bounded` / `ate_mtr_mts_checked` (fix-now M1) |
+| `pythagorean-hodograph` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | Pythagorean-hodograph curves with certified exactness; preimage predicate docs (fix-now P1) |
+| `sensitivity-uq` | **0.1.1** | 0.1.0, 0.1.1 | yes | Sobol/Morris sensitivity + uncertainty; `diagnostics()` + CI (fix-now S1) |
+| `synthetic-tabular` | **0.1.1** | 0.1.0, 0.1.1 | yes | Gaussian-copula synthetic tabular data; binary-column diagnostics (fix-now T1) |
+| `root-lattices` | **0.1.1** | 0.1.0, 0.1.1 | yes | root lattice A_n/D_n/E8 quantization; honest f64 tolerance, additive exact membership (fix-now L1) |
+| `factor-graph-core` | **0.1.1** | 0.1.0, 0.1.1 | yes | 2-D pose-graph optimisation; README/metadata fixed (MET) |
+| `partial-identification-lp` | **0.1.1** | 0.1.0, 0.1.1 | yes | partial identification LP; docs + rust-version (MET) |
+| `eisenstein` | **0.4.2** | 0.4.2 (latest) | yes | Eisenstein integers / A2 lattice; docs/metadata fixes (MET) |
+| `aabb-collision` | **0.2.0** | 0.1.0, 0.2.0 | yes | 2D/3D AABB collision with real sweep-and-prune, validation API, docs + proof-of-work examples |
+| `account-model` | **0.2.0** | 0.1.0, 0.2.0 | yes | illustrative account-based world state: checked arithmetic, gas, logs, contract creation, snapshots |
+| `ackermann_function` | **0.2.0** | 0.1.0, 0.2.0 | yes | Ackermann function: fixed the 0.1.0 binary hang, library API with closed forms and overflow-aware values |
+| `spreadsheet-engine` | **0.2.0** | 0.1.0, 0.2.0 | yes | living AI spreadsheet engine; deps cleaned, warnings fixed, docs + proof-of-work examples |
+
+All 20 crates were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30
+[measured].
+
+## Honest notes [measured]
+
+- **Six crates still have `documentation: null`** on crates.io: `deadband-link`, `claim-surface`,
+  `lean-trust-scan`, `verdict-log`, `lean-export-index`, `lean-export-shard`. They were published
+  before the documentation-metadata convention was applied; fixing them needs a metadata bump.
+- **Version-breaking changes are documented in each crate's CHANGELOG** (e.g. `csfl-sync` 0.1.1
+  is wire-breaking: `PROTOCOL_VERSION` 1 -> 2; `account-model` 0.2.0 changed the error type and
+  charges gas; `ackermann_function` 0.2.0 fixed a hanging binary).
+- The crates named in the *outside-fix* batch were published by this line as patch releases after
+  a closed-loop outside-builder re-test (see `research/nightshift/csfl-sync-release.md`).
+- `eisenstein` 0.4.2: README images point at published raw URLs; the pre-existing 8 unresolved
+  rustdoc intra-doc links are unchanged and noted in the crate CHANGELOG.
+
+## Sources of record
+
+- Release narrative: `research/nightshift/csfl-sync-release.md`, `research/nightshift/gln-crates-release.md`.
+- Working records (gitignored): `.research-cache/csfl-sync/`, `.research-cache/gln-crates/`,
+  `.research-cache/outside-fixes/OFIX-STATUS.md`, `.research-cache/outside-builders/`.
+- Publication queue/status tasks: `.research-cache/plans/tasks.json`.

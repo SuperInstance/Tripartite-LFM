@@ -22,6 +22,7 @@ met yet.
 | The v0.1 architecture the reframe superseded | [TRIPARTITE-LFM-DESIGN.md](TRIPARTITE-LFM-DESIGN.md) |
 | The evidence base, file by file | [research/README.md](research/README.md) |
 | What agents found doing real work | [research/playtest/PROTOCOL.md](research/playtest/PROTOCOL.md) — in flight |
+| What has been published to crates.io | [docs/PUBLICATIONS.md](docs/PUBLICATIONS.md) |
 | The vocabulary | [docs/GLOSSARY.md](docs/GLOSSARY.md) |
 | What is undecided, and what would settle it | [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) |
 
