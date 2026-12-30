@@ -43,3 +43,5 @@ ROOT stance for synthesis: (a) the food map cites repos that may not exist (shea
 cfd-rs, triple-snap, penrose-ks, smartCRDT, superinstance-hdc-core) - lanes must correct against gh-api
 reality; (b) contracts-first wave plan (trait engine) collides with our zero-dep-leaf law - minimal
 migration-safe variant only; (c) repos are created when the first artifact builds, never as placeholders.
+
+## Certified-Design vision seeded (12:40): reverse-engineering Claude 3D Builds (Dec-21-2026 beta; Partdown text format, opaque B-rep kernel, disclaimer physics) into an OPEN, agent-agnostic, CERTIFIED-BY-CONSTRUCTION analog built on the existing fleet (camel-exact/PH curves/rational-rotations geometry, pose-band tolerance machinery as part-bands, camel CAM verifiers, synoptics lenses for design/CAM/inspection differentials, MAV2 provenance, VERIFY.md contract). Seed: .research-cache/vision/certified-design/VISION-SEED.md; deep ideation lanes queued.
