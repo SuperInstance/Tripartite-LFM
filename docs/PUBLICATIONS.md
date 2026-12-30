@@ -14,6 +14,9 @@ crates.io on the date above.
 | `ternary-engine-q32` | **0.1.0** | 0.1.0 | yes | zero-dep no_std Q32.32 fixed-point inference core mirroring Cortex-M33 semantics (UNO Q lane; published under the free crates.io name to avoid the existing ternary-engine GitHub crate collision; lib name stays ternary_engine) |
 | `plato-room-core` | **0.1.0** | 0.1.0 | yes | PLATO room event-log core: hash-chained entries, tile views, chess integration via chess-core 0.1 |
 | `clipspan` | **0.1.0** | 0.1.0 | yes | FK-chain interval propagation for BVH clips (motion L5): exact rational rotation composition + interval trig with outward rounding; containment certified against 50-digit mpmath ground truth over 7,200 frames; caught a real diagonal-sign bug in development |
+| `cyclotomic-exact` | **0.1.0** | 0.1.0 | yes | exact Q(zeta_n) arithmetic (Hadwiger-Nelson substrate): ring/quotient ops, conjugation, norm-to-Q, Mobius-built Phi_n (30 sympy goldens), no-transcendence unit-distance decision; 115,500 property cases |
+| `phi-lattice` | **0.6.3** | 0.1.0-0.6.3 | - | A4 quasicrystal Z[phi] cut-and-project tensor algebra (PRE-EXISTING, backfilled 2026-12-30 after blind-lens cross-check found it live but unlisted) |
+| `splat-lattice` | **0.2.1** | 0.1.0-0.2.1 | - | splat-weave paper mechanisms crate (conservation pruning, snap-triggering, t-minus scoring; PRE-EXISTING, backfilled same sweep) |
 | `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
 | `matrix-sim` | **0.1.0** | 0.1.0 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
 | `motion-replay-cert` | **0.1.0** | 0.1.0 | yes | animation replay-agreement contracts (motion program L3): declared Q motion-program type + digest, outward-rounding float-to-Q adapter, admissible clock-offset-set reports built on tick-tape/honest-core/actor-clocks; no_std+alloc |
@@ -136,3 +139,5 @@ Agent substrate update [measured 2026-12-30]: grok Build CLI now runs as a PERSI
 After chess-core/matrix-sim/motion-replay-cert/bvh-canon/pose-band-cert/clipspan/ternary-engine-q32/plato-room-core
 the ledger stands at **51 crates.io + 2 PyPI = 53 verified artifacts** [measured, full API sweep, 0
 mismatches]. Mid-session verbal counts of 46/49 were stale.
+
+Backfill note [measured 2026-12-30]: phi-lattice (0.6.3, created 2026-12-24) and splat-lattice (0.2.1, created 2026-12-27) are published-by-SuperInstance but escaped earlier ledger sweeps - surfaced by the relprec lens B crates.io cross-check. Fleet now 53 crates.io + 2 PyPI = 55 artifacts.
