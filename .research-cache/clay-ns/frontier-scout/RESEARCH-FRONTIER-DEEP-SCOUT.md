@@ -1,12 +1,13 @@
 # RESEARCH FRONTIER DEEP SCOUT — arcs, intersections, ranked projects (2026-12-31)
 
-Lane: frontier-scout. Status: scout. No crate was built. No model was trained.
-No life was replayed on this desk. A refutation is part of the deliverable.
+Lane: frontier-scout. Status: scout, with a late fold after the first push.
+No crate was built. No model was trained. No life was replayed on this desk.
+A refutation is part of the deliverable. The late fold is §13.
 
 Labels: `[verified-by-fetch]` a page, README, RESULTS, study, or `atlas.json`
-read this session; `[measured]` a count already on a recorded run, cited with
-its source; `[inferred]` reasoned from fetched or measured facts; `[design]` a
-proposed experiment, unrun. Two-number law: every rate prints its denominator,
+read this session; `[measured]` a count or hash computed on this desk or
+already on a recorded run, cited with its source; `[inferred]` reasoned from
+fetched or measured facts; `[design]` a proposed experiment, unrun. Two-number law: every rate prints its denominator,
 and every exclusion prints beside the scheduled count. No sentence here is a
 consciousness claim. "Life", "voice", "garden", and "civilization" are
 operational.
@@ -41,9 +42,14 @@ The kill is in §7. A negative is a deliverable.
 What is already decided, and is itself a deliverable:
 
 - The quilt-atlas family map is not the civilization map. `[verified-by-fetch]`
-- JEV is at least three objects: a hosted TypeSafe judge, a quilt-native
-  garden, and a name the classifier also hangs on JEPA-described repos.
-  `[verified-by-fetch]`
+- JEV is several objects under one family name: a hosted TypeSafe judge, a
+  quilt-native garden, a cellular quilt kernel, a receipt iterator, a
+  call-graph whose neurons are judge calls, and a name the classifier also
+  hangs on JEPA-described repos. `[verified-by-fetch]`
+- The fleet café canary is printed in three forms. FNV-1a-64 of
+  `café Δ 日本語` measures `0x24a555471370b18d` on this desk. The
+  jev-receipts README prints `0x024a555471370b18n`, a different value
+  from that hash. `[measured]` `[verified-by-fetch]`
 - qthe 2.0.0 is a vote substrate. The "8-bit ternary hyper-embedding" arm
   still lives in jev-garden and in the first-version tree. The GitHub
   description of `qthe` still prints the first-version wormhole sentence.
@@ -165,7 +171,7 @@ qthe members include `qthe`, `qthe-codec`, `canon-hash`, and also
 
 ## 3. What each arc actually is
 
-### 3.1 jev — three objects under one family name
+### 3.1 jev — several objects under one family name
 
 **Hosted TypeSafe System One.** `noul` / `choice` / `score`. Calibration
 wave-74: jev-latest vs 3-auditor majority `6/10 = 0.60` batched, against a
@@ -218,10 +224,36 @@ self-prediction and quantum-ether images. Those images are doctrine, not
 a measured JEPA. `[verified-by-fetch]`
 
 **Name collisions.** `kev-substrate` README is Jared Palmer's Kev fork,
-not estate JEV. `intuition` README 404. `moth-jev-adapters` README 404,
-size 1. `grand-pattern-core` README is a fleet stub. `project-JEPA` is a
-self-modifying compiler prototype whose README points at
-`caseywatts/project-jepa`. `[verified-by-fetch]`
+not estate JEV. `intuition` README 404; GitHub size 318984 KB; description
+names v-JEPA2. `moth-jev-adapters` README 404, size 1. `jev-ideation`
+README 404; description names Jev × JEPA. `grand-pattern-core` README is
+a fleet stub. `project-JEPA` is a self-modifying compiler prototype whose
+README points at `caseywatts/project-jepa`. `[verified-by-fetch]`
+
+**Living, twice.** jev-garden calls itself “The living JEV training
+system” and prints “The living loop is real.” substrate-trainer separately
+calls its JEPA-like predictor “the *living* model,” with no held-out
+error on the README. Those are two separate living claims.
+`[verified-by-fetch]`
+
+**Niche, absent from this walk.** Of 30 named jev-arc repos, 27 READMEs
+returned HTTP 200 and 3 returned HTTP 404. The word `niche` appears in
+0 of those 27 README bodies. `[verified-by-fetch]` `[measured]`
+
+**Café canary, three printed forms.** Measured FNV-1a-64 of the UTF-8
+bytes of `café Δ 日本語` is `0x24a555471370b18d`, agreeing in Node and
+Python on this desk. `[measured]`
+
+| printed form | where | equals measured hash |
+|---|---|---|
+| `0x24a555471370b18d` | jeviter README | yes |
+| `0x024a555471370b18d` | jev-receipts description; jev-quilt caption; quilt-quantum-canary README | yes, same 64-bit value |
+| `0x024a555471370b18n` | jev-receipts README body | no |
+
+jeviter says the hash function is shared with jev-quilt’s Bookkeeper and
+“the ledger formats are not interchangeable.” A civilization that treats
+the café string as one receipt dialect already has a README constant that
+fails the hash it claims to pin. `[verified-by-fetch]` `[measured]`
 
 ### 3.2 latent — one receipted grid, many names
 
@@ -404,8 +436,9 @@ second-slot `20/20` own and `20/20` corpus. Recognition premise fails.
 
 Recognition instrument battery: NOT-ACCEPTED for N6. FOREIGN
 referentiality `96/96`. Track D K-SELF `128/192`. N6 unrun.
-`[measured]` RECOGNITION-INSTRUMENT-BATTERY, landed on grok2 and staged
-on the main checkout; not in this worktree's HEAD.
+`[measured]` RECOGNITION-INSTRUMENT-BATTERY. The note is on main at
+`469b858` and remains absent from this worktree's HEAD, which branched
+from `2ea9d37`.
 
 dianoia RESULTS open item: "A `Prior`-style world model behind the
 concepts." No float in `dianoia-core`. 117 tests. `[verified-by-fetch]`
@@ -457,7 +490,8 @@ random torsions. `[verified-by-fetch]`
 A JEPA residual is a prediction error in latent space. quilt-jepa
 measured that residual on an easy world and did not learn: P1 `0.948`.
 Mean surprise diluted a 2×2 anomaly to `1.098×`. The mesh conserved
-energy to `1.24e-8` relative — a float residual, not an integer
+energy to `1.24e-8` relative on the verdict table, and to `1.2e-8` on
+the README and the verdict bullet — a float residual, not an integer
 invariant. `[verified-by-fetch]`
 
 liquid-world-model already names the underdetermined set: uncharted
@@ -612,6 +646,18 @@ These are deliverables. None of them was repaired on this desk.
     `[verified-by-fetch]`
 23. **integer-island-cert does not attest device identity** and is
     unsigned. One card. `[verified-by-fetch]`
+24. **The jev-receipts README canary constant fails the fleet hash.**
+    Measured FNV-1a-64 is `0x24a555471370b18d`. The README prints
+    `0x024a555471370b18n`. `[measured]` `[verified-by-fetch]`
+25. **No fetched jev-arc README uses the word niche.** 0 of 27 README
+    bodies. `[measured]`
+26. **The jev arc does not show one byte-exact developing mind.** Living
+    claims, replay claims, judges, and predictors sit in different repos
+    under incompatible definitions of JEV. `[inferred]` from the README
+    set.
+27. **dungeon-micromoth prints a determinism hole**, and ternary-quantum
+    prints `measure()` with a hardcoded `roll = 0.5`. Quantum-named moth
+    repos are not an integer island. `[verified-by-fetch]`
 
 ## 7. The next big discovery
 
@@ -833,6 +879,10 @@ scored beside accepted / scored. Do not import the `78.2%` self-report.
 | promise census synesis | 0 linked | 15940 units | wave-72 snapshot |
 | M5 noise lane | 0.3884 | off-path dev @500 | unchanged vs baseline; 3 seeds |
 | yang tools | 0 succeeded | 4 called | tool errors |
+| jev-arc README walk | 27 README HTTP 200 | 30 named repos | 3 README HTTP 404: jev-ideation, moth-jev-adapters, intuition |
+| niche in jev-arc READMEs | 0 hits | 27 fetched README bodies | 3 README 404 excluded |
+| café canary forms | 2 printed forms equal the hash | 3 printed forms | jev-receipts README constant fails |
+| café hash | `0x24a555471370b18d` | 1 input string | Node and Python agree on this desk |
 
 ## 10. Honest limits
 
@@ -855,10 +905,20 @@ scored beside accepted / scored. Do not import the `78.2%` self-report.
   404 on this re-fetch. niche-lineage exists as a grok-branch
   prototype, unpublished.
 - Main checkout advanced during this scout to `2ea9d37`, publishing
-  integer-island-cert and dna-snap. Milestone index text that still
-  says "building" is stale relative to that publication.
+  integer-island-cert and dna-snap, and later to `469b858`, banking the
+  phase-2 lane notes. This note stayed on the grok branch. Milestone
+  index text that still says "building" is stale relative to the
+  `2ea9d37` publication.
 - yang tools failed. No external ideation oracle was used.
 - "Discovery" in §7 is a hypothesis with a kill, not a finding.
+- The first push of this note landed before the jev README walk finished.
+  §13 records what that walk added. The quilt-fleet worker fetch at
+  11:53Z still recorded integer-island-cert and dna-snap as GitHub 404.
+  This desk’s later fetches, including 12:02Z, found both HTTP 200.
+- quilt-jepa prints mesh drift as `1.24e-8` in the verdict table and
+  `1.2e-8` on the README and the verdict bullet. Both prints stay.
+- No separate qthe worker report landed. The qthe 2.0.0 README and
+  VERDICT were read on this desk.
 
 ## 11. Fetch ledger, selected
 
@@ -878,7 +938,11 @@ scored beside accepted / scored. Do not import the `78.2%` self-report.
 | moth-research | 404 | earlier and atlas-absent |
 | si-fleet | 404 | earlier and atlas-absent |
 | moth-jev-adapters README | 404 | earlier |
-| intuition README | 404 | earlier |
+| intuition README | 404 | earlier; re-fetch 12:02Z still 404; size 318984 |
+| jev-ideation README | 404 | late walk; re-fetch 12:02Z still 404 |
+| integer-island-cert README | HTTP 200 | re-fetch 12:02Z; sha `6393fe2e…` |
+| dna-snap README | HTTP 200 | re-fetch 12:02Z; sha `f91ac2b4…` |
+| café FNV-1a-64 | measured | `0x24a555471370b18d`; Node and Python |
 
 ## 12. The sentence
 
@@ -889,3 +953,47 @@ cannot yet abstain. The latent grid did not yet learn. The vote already
 knows how to keep a missing voice missing. The next discovery is
 whether a replayable integer life can carry that missing voice as
 balance and doubt — and a stranger can check it without trusting us.
+
+## 13. Late fold, after the first push
+
+Four arc walks finished after `58bbf24`. Their README facts were checked
+against the saved bodies before this fold. `[verified-by-fetch]`
+
+**jev walk, 30 named repos.** JEV expands, in the estate’s own READMEs,
+to a Joint Embedding Validator, a hosted System One judge, a surface-form
+matcher, a canon gate, a garden, a quilt cell, a GAN oracle, and a
+call-graph neuron. Those jobs share a `noul` / `choice` / `score`
+vocabulary more often than they share an implementation. The word
+`niche` is absent from the 27 fetched README bodies. Voices appear as
+essayists, TTS presets, and a canon `distinct_voice` score. No fetched
+README binds a voice to a byte-exact growing state.
+
+The café fold is the receipt finding. The booking README that calls
+itself the fleet crack-detector prints a constant that fails the hash.
+jeviter prints the measured hash and also says the ledger formats are
+not interchangeable. Byte-exact civilization cannot start from a canary
+string that the booking layer itself misprints.
+
+**latent walk.** 20 requested repos returned README HTTP 200. The walk
+agrees with §3.2: elephant’s `jepa.py` is a stub; quilt-jepa is the one
+receipted grid; no single README combines latent grid, receipts, integer
+substrate, and latent prediction. The latent worker did not fetch
+`verdict.md`; this desk did, and the 3/6 score stands.
+
+**moth walk.** Agrees with §3.3. Adds two README limits already folded
+as refutation 27: dungeon-micromoth’s unseeded `random` hole, and
+ternary-quantum’s hardcoded `roll = 0.5`. quilt-quantum-canary’s README
+prints the classical fleet canary and “All 7 ports”; the `0/5` and
+`0/15` fractions remain description-only.
+
+**quilt-fleet walk.** Agrees that si-fleet, niche-lineage, and
+recognition-cert were 404 at 11:53Z, and that the quilt cell is a
+candidate niche substrate the published first life does not run on. Its
+integer-island-cert and dna-snap 404 rows are the 11:53Z fetch. Later
+fetches on this desk, including 12:02Z, found both repos HTTP 200. The
+later fetch is the one this note uses.
+
+The ranked projects and the residual-as-Abstain hypothesis stand. The
+café constant is now a prior kill for any project that treats the jev
+receipt dialect as already one byte-exact object: print the measured
+hash beside the README constant before trusting a chain. `[design]`
