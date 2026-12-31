@@ -1,0 +1,38 @@
+{
+  "crate": "udg-verifier",
+  "atlas": {
+    "present": true,
+    "family": "other",
+    "stage": "none",
+    "keywords": "",
+    "language": "Rust"
+  },
+  "sources": [
+    {
+      "path": "fixtures/claims/udg-verifier/README.md",
+      "sha256": "a497ff6931527d64a58a1a5767469fa999656842d33308fb6a3c4c15bb797cad"
+    },
+    {
+      "path": "fixtures/claims/udg-verifier/RESULTS.md",
+      "sha256": "42a77739d7c8eba84ddeb7c7f5552f6d033f47992f7c3175393f615fd7e8189e"
+    }
+  ],
+  "lint": {
+    "verdict": "ACCEPT (0 finding(s), 0 note(s))",
+    "findings": [],
+    "exit": 0
+  },
+  "two_number": [
+    {
+      "rule": "T4",
+      "detail": "mutation paragraph prints 100,000/100,000 rejected and 0 false accepts with no valid-case denominator on that paragraph"
+    }
+  ],
+  "verdict": "Flagged",
+  "evidence_label": "[measured]",
+  "two_number_pair": {
+    "lint_findings": "0",
+    "two_number_flags": "1"
+  },
+  "cvl_sha256": "cf49ee1a3de4e2223826dc3c7e0fd22f880fb5478e0387e6519c446433a0c1de"
+}
