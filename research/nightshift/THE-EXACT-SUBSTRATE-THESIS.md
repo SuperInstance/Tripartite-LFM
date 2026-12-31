@@ -130,5 +130,70 @@ reproducible-civilization substrate. One math, two domains, the same per-compute
 - "Understanding per compute" is hard to define cleanly; accuracy-per-FLOP is a proxy that
   may miss what matters.
 
-These are not reasons to stop; they are the pre-registered kills. The lanes (grok2/3/4 xhigh,
-M4-max) are deepening each instance and will merge into this note.
+These are not reasons to stop; they are the pre-registered kills.
+
+## Lane findings and refinement (grok2 + grok3, Grok 4.7 xhigh, merged)
+
+The parallel lanes grounded the thesis against fetched sources and **falsified part of it**.
+The refinement is the deliverable.
+
+### grok3 — AlphaFold already rigidifies the bonds (the thesis narrows)
+From `ALPHAFOLD-COMPUTE-GEOMETRY.md`, verified against Jumper et al. Nature 2021 +
+Abramson et al. Nature 2024 supplementary: AF2 supplementary §1.8 states **"torsion angles
+are the only degrees of freedom inside this construction, and all bond angles and bond
+lengths are fully rigid."** §1.9.11 narrows what remains free: inter-residue peptide bonds
+and clash avoidance "need to be learned." The structure module predicts torsions as
+2-vectors on the circle (avoiding trig); peptide geometry is unconstrained during the
+structure module, the network violates the chain constraint, fine-tuning adds a violation
+loss (weight 1.0), and Amber relaxation imposes exact peptide geometry afterward (removes
+stereochemical violations but does not improve GDT/lDDT-Cα). The trunk is 48 Evoformer
+blocks + 4-block extra MSA stack, N_cycle=4 recycling (~37.5% training time vs 300% full
+unrolling); pair updates are cubic in residue count, MSA attention quadratic in the attended
+sequence axis. **No FLOP share is reported in the papers — any "X% of inference" would be
+invented.** [verified-by-fetch / inferred]
+
+**Consequence for the thesis:** the claim "AlphaFold wastes compute re-learning bond
+geometry" is **partly wrong** — AF2 already makes bond lengths/angles exact-by-construction.
+The genuine exact-substrate opportunity is **narrower and sharper**:
+1. **Torsion-basin quantization.** AF2 predicts continuous torsion 2-vectors; it does not
+   quantize to the discrete Ramachandran/rotamer basins. An exact lattice snap (basin index
+   + bounded residual, CVP certificate) is the open move — the network learns the basin
+   choice + residual, not a continuous angle from scratch.
+2. **The soft peptide link.** Peptide geometry is learned softly until fine-tuning + Amber
+   relaxation. An exact-by-construction peptide link removes the violation-loss + relaxation
+   stage.
+3. **Non-vacuous clash constraints.** The violation loss is soft (the network can override
+   it); a hard, non-vacuous clash constraint (constraint-vacuity-lint D1/D5) is the
+   honest-by-construction upgrade.
+The per-compute move survives, but it lives in the **torsion basins and the soft links**, not
+the already-rigid bonds. This is a stronger, falsifiable claim than the first draft.
+
+### grok2 — the snap is exact, the rotation is pinned-approximate, and numbers keep their family
+From `DNA-ANGULAR-GEOMETRY.md`, verified against IUPAC, NAKB, Saenger fiber averages, Svozil
+2008 cluster means (BI N=1531, BII N=340, AI N=192), and the 2026 NAR circular means: the
+surviving representation is **four layers** — (1) rigid bond lengths/angles as scaled integer
+intervals (interval-core), (2) a discrete basin label (the snap) whose centroid travels with
+its named table, (3) a deviation certificate (measured value, deviation, basin half-width;
+fails closed outside every basin or on the BI/BII boundary), (4) composition (helix twist/rise
+with the measurement family + N + dispersion). Two design bets: **Bet A** rotamer-basin
+certificate (a torsion on a Svozil BI centroid passes with deviation 0; outside every
+half-width fails; on the BI/BII boundary fails closed rather than rounding), **Bet B**
+helix-family receipt (a receipt printing 10.5/3.4/36 with no family and no dispersion is
+**refused**; Wang 10.4±0.1, Olson 35.4° σ6.3 N=724, and Watson–Crick 10/36°/3.4Å stay three
+receipts). **Honest limits:** the millidegree scale is a design choice; 36° is not an exact
+rational rotation (cos36°=(1+√5)/4, not a Pythagorean triple) — the pinned sin/cos path gives
+a documented enclosure (≤2⁻⁵⁷), replayable across devices sharing pinned constants, NOT
+exact; cross-arch is unverified. The CVP certificate (root-lattices) is the template for the
+deviation layer; the exact 10-fold fiber model is available through Q(ζ₁₀)/Q(φ)
+(cyclotomic-exact/phi-lattice), not through a triple at 36°. [verified-by-fetch / design]
+
+### The refined thesis (one line)
+The determined part (bond geometry, basin membership, the integer snap) is exact-by-
+construction and certified; the underdetermined part (basin choice, fold topology, contacts)
+is the learned residual; the rotation is pinned-approximate with a documented enclosure, not
+claimed exact; and every number keeps its measurement family. This raises *verifiable*
+understanding-per-compute — and the falsification above (AF2 already rigidifies bonds) is
+exactly why the claim is now sharper and testable rather than grandiose.
+
+The `dna-snap` crate (building) is the concrete artifact of Bet A + the composition layer;
+the M4-max synthesis and grok4 cross-model-voice frontier continue to deepen the rest.
