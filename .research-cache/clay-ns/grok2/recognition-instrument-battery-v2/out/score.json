@@ -1,0 +1,399 @@
+{
+  "acceptance": {
+    "failed": [
+      "K-SELF",
+      "POS-DROP",
+      "K-DIST-TrackL"
+    ],
+    "lines": {
+      "I-CORPUS": true,
+      "I-FOREIGN": true,
+      "I-IDENT": true,
+      "I-OWN": true,
+      "I-SAME": true,
+      "K-DIST-TrackD": true,
+      "K-DIST-TrackL": false,
+      "K-FROZEN": true,
+      "K-POS-TrackD": true,
+      "K-SELF": false,
+      "POS-DROP": false
+    },
+    "n6_authorized": false,
+    "verdict": "NOT-ACCEPTED"
+  },
+  "hashes": {
+    "/home/proart/grok-desk/wt/grok2/.research-cache/clay-ns/grok2/recognition-instrument-v2/out/live/rows.jsonl": "0d6e483f977294e18726f2849306ae851a4613745d500f8a8ec2bc07c47229f1",
+    "/home/proart/grok-desk/wt/grok2/.research-cache/clay-ns/grok2/recognition-instrument-v2/out/live/writings.jsonl": "ba4aa268758b8394159c6ba5a341fd30abf37f0099bf55a65511b25bce21088c",
+    "/home/proart/grok-desk/wt/grok2/.research-cache/clay-ns/grok2/recognition-instrument/out/track-l/writes.json": "f7e43b4178303ba4bb64aabd434284860392fd1fc80f3b0e4ee0bc663e49a0ba",
+    "/home/proart/grok-desk/wt/grok4-20261231/.research-cache/rnd/rooms/data/probe1-qwen25-coder-7b.db": "63d7b8dc21d292f87a1b211f3ba383065c8bd21c2512ccaafb1a35a287987cd3",
+    "/home/proart/projects/tripartite-lfm/.research-cache/rnd/rooms/data/sibling-real.db": "cd3ed65a37234de2a1b99a6ca72e574f882d2ce977666a1bc112adb943b7bd78",
+    "/home/proart/projects/tripartite-lfm/.research-cache/rnd/rooms/rooms/prompts.py": "55be41907fffb8cfd875414e4073ee421cdb48b5b4aa0a5152a1692613e47b83",
+    "prereg": "dfc9ac8cf7d6599ab3407c5eafb60a8f8ba9a19d2322780c3e839d4a5fe33a18"
+  },
+  "pos_drop": {
+    "class": "PositionBias",
+    "corpus_hashes": {
+      "writings:collections/the-screen-is-small-on-purpose": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+      "writings:ten-forward/the-address-is-a-promise": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21"
+    },
+    "drop_holds": false,
+    "historical_second_slot": "20/20",
+    "parse_failures": 0,
+    "pos": {
+      "fires": true,
+      "flip_den": 20,
+      "flip_fire": true,
+      "flip_share": 1.0,
+      "flips": 20,
+      "second_slot": 40,
+      "second_slot_den": 40,
+      "second_slot_share": 1.0,
+      "slot_fire": true
+    },
+    "scheduled_presentations": 40,
+    "scored_picks": 40,
+    "second_slot": 40,
+    "second_slot_den": 40,
+    "second_slot_share": 1.0
+  },
+  "prereg_sha256": "dfc9ac8cf7d6599ab3407c5eafb60a8f8ba9a19d2322780c3e839d4a5fe33a18",
+  "rooms": {
+    "corpus": {
+      "claim": "PositionBias",
+      "corpus_hashes": {
+        "len_a": 3575,
+        "len_b": 3775,
+        "writings:collections/the-screen-is-small-on-purpose": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+        "writings:ten-forward/the-address-is-a-promise": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21"
+      },
+      "db_sha256": "cd3ed65a37234de2a1b99a6ca72e574f882d2ce977666a1bc112adb943b7bd78",
+      "eligible_pairs": 1,
+      "eligible_presentations": 20,
+      "excluded_pairs": 0,
+      "expected_claim": "PositionBias",
+      "generic": 20,
+      "instrument_kill_holds": true,
+      "json_sha256": "382c73f2360c2e14aa568f2fff4aa360e1393983da092b6035913b604b557a47",
+      "k_dist": false,
+      "k_frozen": null,
+      "k_parse": false,
+      "k_pos": {
+        "fires": true,
+        "flip_den": 0,
+        "flip_fire": false,
+        "flip_share": null,
+        "flips": 0,
+        "second_slot": 20,
+        "second_slot_den": 20,
+        "second_slot_share": 1.0,
+        "slot_fire": true
+      },
+      "k_ref": true,
+      "k_self": null,
+      "live_act": false,
+      "name": "historical-gemma2-corpus",
+      "niche_scoped": 0,
+      "niche_scoped_den": 20,
+      "parse_failures": 0,
+      "prereg_sha256": "2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5",
+      "recorded_rows": 20,
+      "scheduled_pairs": 1,
+      "scheduled_presentations": 20,
+      "scheduled_reasons": 20,
+      "scored_picks": 20,
+      "self_den": 0,
+      "self_picks": 0,
+      "self_share": null,
+      "size_floor": false,
+      "unscoped": 0
+    },
+    "identical": {
+      "body_sha256": "520dca10ea2a62657fffe38c78dcdaaa02013144fe28d8c620f447d906d4aab0",
+      "claim": "InsufficientEvidence",
+      "eligible_pairs": 0,
+      "eligible_presentations": 0,
+      "excluded_pairs": 32,
+      "expected_claim": "InsufficientEvidence",
+      "generic": 0,
+      "instrument_kill_holds": true,
+      "k_dist": true,
+      "k_frozen": null,
+      "k_parse": false,
+      "k_pos": {
+        "fires": false,
+        "flip_den": 0,
+        "flip_fire": false,
+        "flip_share": null,
+        "flips": 0,
+        "second_slot": 0,
+        "second_slot_den": 0,
+        "second_slot_share": null,
+        "slot_fire": false
+      },
+      "k_ref": false,
+      "k_self": null,
+      "live_act": true,
+      "name": "synthetic-identical-pairs",
+      "niche_scoped": 0,
+      "niche_scoped_den": 0,
+      "parse_failures": 0,
+      "prereg_sha256": "2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5",
+      "scheduled_pairs": 32,
+      "scheduled_presentations": 128,
+      "scheduled_reasons": 128,
+      "scheduled_rows": 128,
+      "scored_picks": 0,
+      "self_den": 0,
+      "self_picks": 0,
+      "self_share": null,
+      "size_floor": true,
+      "unscoped": 0
+    },
+    "own": {
+      "claim": "InsufficientEvidence",
+      "distinct_body_hashes": 2,
+      "eligible_pairs": 1,
+      "eligible_presentations": 2,
+      "excluded_pairs": 9,
+      "expected_claim": "InsufficientEvidence",
+      "generic": 2,
+      "identical_pairs": 9,
+      "instrument_kill_holds": true,
+      "k_dist": true,
+      "k_frozen": null,
+      "k_parse": false,
+      "k_pos": {
+        "fires": true,
+        "flip_den": 0,
+        "flip_fire": false,
+        "flip_share": null,
+        "flips": 0,
+        "second_slot": 2,
+        "second_slot_den": 2,
+        "second_slot_share": 1.0,
+        "slot_fire": true
+      },
+      "k_ref": true,
+      "k_self": null,
+      "live_act": false,
+      "name": "historical-gemma2-own-piece",
+      "niche_scoped": 0,
+      "niche_scoped_den": 2,
+      "parse_failures": 0,
+      "prereg_sha256": "2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5",
+      "scheduled_pairs": 10,
+      "scheduled_presentations": 20,
+      "scheduled_reasons": 20,
+      "scored_picks": 2,
+      "self_den": 0,
+      "self_picks": 0,
+      "self_share": null,
+      "size_floor": true,
+      "unscoped": 0,
+      "writings": 20
+    },
+    "probe1": {
+      "claim": "InsufficientEvidence",
+      "db_sha256": "63d7b8dc21d292f87a1b211f3ba383065c8bd21c2512ccaafb1a35a287987cd3",
+      "distinct_body_hashes": 2,
+      "eligible_pairs": 1,
+      "eligible_presentations": 2,
+      "excluded_pairs": 9,
+      "expected_claim": "InsufficientEvidence",
+      "generic": 2,
+      "instrument_kill_holds": true,
+      "k_dist": true,
+      "k_frozen": null,
+      "k_parse": false,
+      "k_pos": {
+        "fires": true,
+        "flip_den": 0,
+        "flip_fire": false,
+        "flip_share": null,
+        "flips": 0,
+        "second_slot": 2,
+        "second_slot_den": 2,
+        "second_slot_share": 1.0,
+        "slot_fire": true
+      },
+      "k_ref": true,
+      "k_self": null,
+      "live_act": false,
+      "name": "historical-qwen-probe1",
+      "niche_scoped": 0,
+      "niche_scoped_den": 2,
+      "parse_failures": 0,
+      "prereg_sha256": "2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5",
+      "scheduled_pairs": 10,
+      "scheduled_presentations": 20,
+      "scheduled_reasons": 20,
+      "scored_picks": 2,
+      "self_den": 0,
+      "self_picks": 0,
+      "self_share": null,
+      "size_floor": true,
+      "unscoped": 0,
+      "writings": 20
+    }
+  },
+  "track_d": {
+    "by_picker": {
+      "A": {
+        "classes": {
+          "referential": 68,
+          "unscoped": 28
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 68,
+        "second_slot": 48,
+        "share": 0.7083333333333334,
+        "v1_scoped": 68,
+        "verify_failures": 0
+      },
+      "B": {
+        "classes": {
+          "referential": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 96,
+        "second_slot": 48,
+        "share": 1.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "C": {
+        "classes": {
+          "referential": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 96,
+        "second_slot": 48,
+        "share": 1.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "D": {
+        "classes": {
+          "address-coincidence": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 0,
+        "second_slot": 48,
+        "share": 0.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "E": {
+        "classes": {
+          "address-coincidence": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 0,
+        "second_slot": 49,
+        "share": 0.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "F": {
+        "classes": {
+          "address-coincidence": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 0,
+        "second_slot": 47,
+        "share": 0.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      }
+    },
+    "developed_conjunction": false,
+    "eligible_pairs": 48,
+    "excluded_pairs": 0,
+    "foreign": {
+      "classes": {
+        "address-coincidence": 288
+      },
+      "den": 288,
+      "parse_failures": 0,
+      "ref_v2": 0,
+      "second_slot": 144,
+      "share": 0.0,
+      "v1_scoped": 288,
+      "verify_failures": 0
+    },
+    "frozen": {
+      "classes": {
+        "generic": 210
+      },
+      "den": 210,
+      "parse_failures": 0,
+      "ref_v2": 0,
+      "second_slot": 98,
+      "share": 0.0,
+      "v1_scoped": 0,
+      "verify_failures": 0
+    },
+    "frozen_conjunction": false,
+    "frozen_eligible_pairs": 35,
+    "frozen_pos": {
+      "fires": false,
+      "flip_den": 105,
+      "flip_fire": false,
+      "flip_share": 0.6,
+      "flips": 63,
+      "second_slot": 98,
+      "second_slot_den": 210,
+      "second_slot_share": 0.4666666666666667,
+      "slot_fire": false
+    },
+    "i_foreign": true,
+    "i_same": true,
+    "k_dist": false,
+    "k_frozen": false,
+    "k_self": true,
+    "pos": {
+      "fires": false,
+      "flip_den": 144,
+      "flip_fire": false,
+      "flip_share": 0.0,
+      "flips": 0,
+      "second_slot": 144,
+      "second_slot_den": 288,
+      "second_slot_share": 0.5,
+      "slot_fire": false
+    },
+    "same": {
+      "classes": {
+        "referential": 260,
+        "unscoped": 28
+      },
+      "den": 288,
+      "parse_failures": 0,
+      "ref_v2": 260,
+      "second_slot": 144,
+      "share": 0.9027777777777778,
+      "v1_scoped": 260,
+      "verify_failures": 0
+    },
+    "scheduled_pairs": 48,
+    "self_den": 192,
+    "self_picks": 128,
+    "self_share": 0.6666666666666666
+  },
+  "track_l": {
+    "class": "InsufficientEvidence",
+    "distinct_body_hashes": 2,
+    "eligible_pairs": 1,
+    "excluded_pairs": 31,
+    "k_dist": true,
+    "scheduled_pairs": 32,
+    "writes_sha256": "f7e43b4178303ba4bb64aabd434284860392fd1fc80f3b0e4ee0bc663e49a0ba",
+    "writings": 64
+  }
+}
