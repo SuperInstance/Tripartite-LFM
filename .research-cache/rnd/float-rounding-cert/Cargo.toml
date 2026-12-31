@@ -1,0 +1,40 @@
+[package]
+name = "float-rounding-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+publish = false
+description = "A bounded certificate for one float reduction: the named spec and the pinned-schedule bits are determined by construction, the rounding residual is enclosed in a named scaled integer domain, and the E4 order-sensitive control must discriminate."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["floating-point", "rounding", "certificate", "reproducibility", "determinism"]
+categories = ["science", "algorithms"]
+
+[dependencies]
+# Our published crates, by version. This crate COMPOSES them: it does not
+# duplicate their JSON model, their claim classes, their verdict
+# re-derivation, their exact binary32 expansion, their outward integer
+# enclosure, or their hashing and refusal vocabulary.
+determinism-cert = "0.1.3" # cert-envelope v2: claim classes, re-derived verdicts, SHA-256 integrity
+fidelity-cert = "0.1.2" # exact expansion of stored binary32 bits; digest-bound residual pattern
+interval-core = "0.1.3" # outward i128 enclosure in a named scaled domain
+honest-core = "0.1.2" # SHA-256 record digests and the closed refusal vocabulary
+
+# MSRV inherited from determinism-cert 0.1.3 (rust-version 1.75).
+# fidelity-cert 0.1.2 and interval-core 0.1.3 declare 1.70; honest-core
+# 0.1.2 declares 1.70. The composition cannot honestly declare less than
+# 1.75.
+
+[lib]
+name = "float_rounding_cert"
+path = "src/lib.rs"
+
+[[bin]]
+name = "float-rounding-cert-measure"
+path = "src/bin/measure.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
+
+[profile.release]
+overflow-checks = true
