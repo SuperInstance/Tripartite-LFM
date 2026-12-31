@@ -1,0 +1,86 @@
+{
+  "listing_path": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/lattice-estate-remain/repo-list/all-names.json",
+  "listing_count": 5600,
+  "names": [
+    {
+      "name": "DeepGEMM",
+      "full_name": "SuperInstance/DeepGEMM",
+      "pushed_at": "2026-05-18T21:15:21Z",
+      "language": "Cuda",
+      "description": "Fleet research: DeepSeek FP8 GEMM CUDA kernels \u2014 PTX tile marketplace candidate, FM\u2192JC1 LoRA inference pipeline optimization",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "fleet-constraint-kernel",
+      "full_name": "SuperInstance/fleet-constraint-kernel",
+      "pushed_at": "2026-07-12T04:04:08Z",
+      "language": "Cuda",
+      "description": "GPU fleet constraint evaluator \u2014 sonar beamformer architecture for N\u00d7M parallel constraint checking",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ghost-tiles-cuda",
+      "full_name": "SuperInstance/ghost-tiles-cuda",
+      "pushed_at": "2026-04-13T17:55:42Z",
+      "language": "Cuda",
+      "description": "Ghost tiles \u2014 learned sparse attention patterns with CUDA GPU kernels",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gpu-ga-kernel",
+      "full_name": "SuperInstance/gpu-ga-kernel",
+      "pushed_at": "2026-07-12T04:21:10Z",
+      "language": "Cuda",
+      "description": "GPU-accelerated Cl(3,1) Conformal Geometric Algebra library",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gpu-native-room-inference",
+      "full_name": "SuperInstance/gpu-native-room-inference",
+      "pushed_at": "2026-07-12T04:21:18Z",
+      "language": "Cuda",
+      "description": "GPU-native room inference with Warp-as-Room architecture (0.031ms, 47% faster than TensorRT)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "holodeck-cuda-1",
+      "full_name": "SuperInstance/holodeck-cuda-1",
+      "pushed_at": "2026-04-13T17:55:55Z",
+      "language": "Cuda",
+      "description": "GPU-resident holodeck MUD \u2014 CUDA combat ticks on Jetson",
+      "default_branch": "jc1-benchmark",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ptx-bench",
+      "full_name": "SuperInstance/ptx-bench",
+      "pushed_at": "2026-06-13T20:25:33Z",
+      "language": "Cuda",
+      "description": null,
+      "default_branch": "master",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SageAttention",
+      "full_name": "SuperInstance/SageAttention",
+      "pushed_at": "2026-04-18T19:30:25Z",
+      "language": "Cuda",
+      "description": "Fleet research: 2-5x faster quantized attention vs FlashAttention \u2014 local inference benchmarking for FM RTX 4050 and JC1 Jetson",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    }
+  ]
+}
