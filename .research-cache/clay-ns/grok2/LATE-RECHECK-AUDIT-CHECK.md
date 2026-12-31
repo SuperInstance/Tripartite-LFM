@@ -17,9 +17,12 @@ Access: 2026-12-31T05:09Z. Parent re-read of pushed `LATE-RECHECK-AUDIT.md` agai
 - `hodge-belief` `src/lib.rs:430-435` writes `exact = non_harmonic` and `coexact = vec![0.0; n]`.
 - `coboundary-core`: `CONTRACT.md:3` says `v0.1.3`. Cargo version is `0.1.4`. crates.io max_version is `0.1.4`.
 
-## Disagreements
+## Disagreements, unsmoothed
 
-None in the cited lines re-read from the saved late bodies. The note’s verdict stands: these trees are version splits, host-side stand-ins, and README/source mismatches. None is a 3D Navier–Stokes solver or an NS residual certificate.
+- `quilt-fluidics` `charter.py:74` is `out.append(val * (1 - self.nu * 0.1) * self.permeability)`. The audit quotes the `(1 - self.nu * 0.1)` factor and omits `self.permeability`.
+- `gpu-sheaf-laplacian` `laplacian.cu:24-42` copies CSR, weights, and distance to the host. Lines 44-72 fill the dense host matrix. The audit says lines 44-72 copy CSR to host and fill the matrix. The fill cites at lines 70 and 72 match. The copy starts at line 24, not line 44.
+
+The note’s verdict stands: these trees are version splits, host-side stand-ins, and README/source mismatches. None is a 3D Navier–Stokes solver or an NS residual certificate.
 
 ## Verdict
 
