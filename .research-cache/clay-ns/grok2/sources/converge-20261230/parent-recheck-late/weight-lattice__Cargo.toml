@@ -1,0 +1,21 @@
+
+
+[package]
+name = "weight-lattice"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+description = "Convergent state lattice for live-edited weight artifacts: per-tensor digests, presence flags, edit counters and actor presence join without a coordinator."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["crdt", "model-weights", "lattice", "convergence", "join-semilattice"]
+categories = ["algorithms", "data-structures", "no-std"]
+documentation = "https://docs.rs/weight-lattice"
+repository = "https://github.com/SuperInstance/weight-lattice"
+homepage = "https://crates.io/crates/weight-lattice"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
