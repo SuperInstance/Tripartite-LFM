@@ -1,0 +1,10 @@
+start=2026-12-31T06:08:19Z
+end=2026-12-31T06:12:03Z
+fetches=40
+tree_http_200_after_retry=20
+tree_http_403=0
+tree_http_404=0
+tree_status_000_unrecovered=0
+tree_other=0
+repo_status_000_original=0
+host_stopped_403=false
