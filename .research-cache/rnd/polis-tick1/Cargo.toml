@@ -1,0 +1,20 @@
+[package]
+name = "polis-tick1"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Deterministic tick-1 simulation of an accountable-emergence polis: recurring conflict under law, a stack of co-signed quota rules, and a pre-registered sedimentation test."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+honest-core = "0.1.2"
+receipt-ledger = "0.1.0"
+
+# Test-only path to the unmodified published tick-0 crate, for controls C0 and C4.
+# Not a runtime dependency.
+[dev-dependencies]
+polis-tick0 = { path = "../polis-tick0" }
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
