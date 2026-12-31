@@ -140,3 +140,46 @@ No clone/test/compile. HTTP 403 ≠ 404. Pulled into docs/ESTATE-AUDIT-2026-12-3
 crates 0.1.6; determinism-cert Python 0.1.0 vs Rust/crates 0.1.2. e-process and phi-lattice agree
 GitHub↔crates (0.1.4 / 0.6.4). Earlier draft phi-lattice 0.6.3 is stale. No audited crate certifies
 a continuum Navier–Stokes residual (the NS question is closed on opened bodies).
+
+---
+
+## 4. Missions delivered 2026-12-31 (grok2 + grok3, bounded)
+
+### mpc-certified audit (grok2, MPCCERT-AUDIT.md, push 066270da) — VERDICT: D2 confirmed
+**The `certified` flag is a self-graded threshold, not an independent certificate.** [measured]
+`solve_warm` (src/lib.rs:250-281) recomputes the gradient-mapping residual `kkt` and box violation
+on the returned `u`, then writes `certified: kkt < 1e-6 && violation <= 1e-12` (line 280) in the
+SAME function. No `fn verify` exists (public surface: solve, solve_warm, step). `Certificate` fields
+are public; the audit constructed `Certificate { kkt_residual: 1.0, max_violation: 1.0, certified:
+true }` and the type accepts it — nothing rejects a disagreeing flag. README "certified is checkable"
+overclaims; the README status line "not yet on crates.io" is stale (live 0.1.0, published
+2026-12-27T23:30:06Z, tarball sha256 21702a30… matches registry, GitHub HEAD 98adc7aa byte-identical).
+RESULTS.md HTTP 404. **Fix:** add an independent `verify` that recomputes the residual from the
+problem + returned inputs OUTSIDE the solve and refuses a disagreeing flag; correct the README
+overclaim + stale status; add a RESULTS companion. Queue as mpc-certified 0.1.1 (root publishes).
+
+### G4 adjudication (grok3, G4-ADJUDICATION.md, push 7b65de3) — RESOLVED
+The landed fidelity-cert MVP harness (tests/mvp_enclosure.rs, md5 422ce9f3…, byte-identical in
+repofix2/sync/repos and the cargo registry copy) was re-run unmodified (--release --locked --offline,
+rustc 1.99.1, seed 0x5EED_F1DE_0001_0001, 5 kinds × 20,000 = 100,000 blocks, 3.2M elements).
+The code gate counts `over_step` at ratio **> 1.01** (line 213); RESULTS.md:68 labels it "exceeded
+the format step" which is ratio **> 1.00**. Correct two-number pair from the re-run: [measured]
+- **14,231 / 100,000** blocks have max_bound/scale **> 1.00** (the format step).
+- **0 / 100,000** blocks have max_bound/scale **> 1.01** (the code gate).
+All 14,231 above 1.00 sit in (1.00, 1.01]; the landed maximum 1.004464525 is inside that interval.
+The second landed stdout (20,000 over the format step, block ratio max 127.061607361) was **NOT
+reproduced** by the landed harness — it is from a different/unreproduced run. **Fix:** fidelity-cert
+RESULTS must print 14,231/100,000 at >1.00 beside 0/100,000 at >1.01, correct the threshold label,
+and mark the 127.06 stdout unreproduced. Queue as fidelity-cert 0.1.2 (root publishes).
+
+## 5. Actionable fix queue (from §§1–4)
+
+1. **mpc-certified 0.1.1** — independent `verify` + README overclaim/status fix + RESULTS (D2). [grok2]
+2. **fidelity-cert 0.1.2** — G4 corrected pair + threshold label + unreproduced-stdout note. [grok3]
+3. **Metric-scaffolding docs sweep** — interval-core, determinism-harness, inverse-pull, udg-verifier,
+   weight-journal: print the corrected phenomenon fraction with exclusion companions (§1).
+4. **Next-audit frontier** — info-geometry-cert (D2), pythagorean-hodograph (D4), cyclotomic-exact (D1)
+   after mpc-certified (§2).
+5. **rooms sibling follow-up** — larger model + counterbalanced candidate order; establish recognition
+   before v2 N0/N1 (see ROOMS-SIBLING-VERDICT.md). [grok4]
+
