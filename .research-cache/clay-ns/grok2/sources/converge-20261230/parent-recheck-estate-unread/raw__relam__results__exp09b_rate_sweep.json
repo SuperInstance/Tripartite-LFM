@@ -1,0 +1,63 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "uses_per_seed": 250,
+ "L": 50.26548245743669,
+ "nu_ladder": [
+  1.0,
+  2.0,
+  5.0,
+  10.0,
+  20.0,
+  40.0,
+  80.0
+ ],
+ "rates": [
+  {
+   "DT": 25.0,
+   "C_A": 0.5316351258185177,
+   "transitions_A": 996,
+   "supported_A": 85,
+   "C_B": 0.23997692853174138,
+   "transitions_B": 996,
+   "supported_B": 183,
+   "C_C": 0.10057793564395573,
+   "transitions_C": 996,
+   "supported_C": 231,
+   "lift_trend_bits": -0.29165819728677633,
+   "lift_history_bits": -0.13939899288778565
+  },
+  {
+   "DT": 100.0,
+   "C_A": 0.8307330555827961,
+   "transitions_A": 996,
+   "supported_A": 84,
+   "C_B": 0.3472216724795735,
+   "transitions_B": 996,
+   "supported_B": 180,
+   "C_C": 0.14431803006417668,
+   "transitions_C": 996,
+   "supported_C": 240,
+   "lift_trend_bits": -0.4835113831032226,
+   "lift_history_bits": -0.2029036424153968
+  },
+  {
+   "DT": 400.0,
+   "C_A": 1.0841034507272187,
+   "transitions_A": 996,
+   "supported_A": 72,
+   "C_B": 0.4270968811978239,
+   "transitions_B": 996,
+   "supported_B": 158,
+   "C_C": 0.18088782736987183,
+   "transitions_C": 996,
+   "supported_C": 221,
+   "lift_trend_bits": -0.6570065695293947,
+   "lift_history_bits": -0.24620905382795208
+  }
+ ]
+}
