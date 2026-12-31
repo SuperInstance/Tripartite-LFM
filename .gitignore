@@ -17,3 +17,13 @@ breakthroughs/rnd/night-reverify/probe/target/
 var/
 .pytest_cache/
 breakthroughs/rnd/camel-3d-spike/target/
+breakthroughs/rnd/clipspan/
+breakthroughs/rnd/cyclotomic-exact/
+breakthroughs/rnd/engine-drift/bevy-min-control/
+breakthroughs/rnd/engine-drift/bevy-sampler/
+breakthroughs/rnd/engine-drift/drift-harness/target/
+breakthroughs/rnd/pose-band-cert/
+breakthroughs/rnd/motion-replay-cert/
+breakthroughs/rnd/bvh-canon/
+breakthroughs/rnd/udg-verifier/
+breakthroughs/rnd/honest-core-rfc/consumer-check/
