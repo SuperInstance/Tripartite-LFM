@@ -1,0 +1,2 @@
+K BOUND EXCEEDED: mode wmma max_k=20000000 > certified bound 16777215
+exit code: 3

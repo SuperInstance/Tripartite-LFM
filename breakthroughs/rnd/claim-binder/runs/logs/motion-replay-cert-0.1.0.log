@@ -1,0 +1,42 @@
+tarball sha256: 2df4add14b9dea99cbe1265a3aa24e8a0173c150de49e46c92a0ccdf518f90dd
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 11 tests
+half_width=1 verdict=ACCEPT offsets=[(0, 0, 0), (1, -7, -7)]
+half_width=2 verdict=ACCEPT offsets=[(0, 0, 0), (1, -9, -5)]
+half_width=3 verdict=ACCEPT offsets=[(0, 0, 0), (1, -11, -3)]
+half_width=4 verdict=ACCEPT offsets=[(0, 0, 0), (1, -13, -1)]
+...........
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 9 tests
+.........
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+.....
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+....samples=100000 in_band=39522 refused=49392 oracle_out_of_range=11072 violations=0
+.
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 6 tests
+......
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 4 tests
+....
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+SUITE_EXIT:0

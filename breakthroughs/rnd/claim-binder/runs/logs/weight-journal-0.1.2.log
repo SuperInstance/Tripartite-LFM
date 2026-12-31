@@ -1,0 +1,45 @@
+=== weight-journal 0.1.2 ===
+tarball sha256: 82378ca82a79682d0fa581d47cc870f46002a019a553a781a312dc8d5fdef284
+--- cargo test (published suite, debug) ---
+
+running 27 tests
+...........................
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+.....
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 10 tests
+..........
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 3 tests
+FIXTURE-DIGEST 8bc9e6b8e64e4e30ecb74a55dc860e66788850524c72796d48c061ea6e04c8ef
+...
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 4 tests
+.idempotent: 200 trials, 0 violations
+.associative: 200 trials, 0 violations
+.commutative: 200 trials, 0 violations
+.
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+
+running 5 tests
+...randomized: 1000 trials on 287045 bytes, 1000 caught
+.exhaustive: 18413 bytes, 18413 caught, 0 missed
+.
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.96s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+SUITE_EXIT:0

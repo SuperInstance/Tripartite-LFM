@@ -7,3 +7,9 @@ breakthroughs/rnd/*/corpus/clones/
 **/Cargo.lock
 __pycache__/
 *.pyc
+.worktrees/
+breakthroughs/rnd/*/refs/
+breakthroughs/rnd/*/audit-output/
+breakthroughs/rnd/*/.scratch/
+breakthroughs/rnd/*/corpus/clones/
+breakthroughs/rnd/honest-core-rfc/consumer-check/*/target/

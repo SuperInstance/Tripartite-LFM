@@ -1,0 +1,20 @@
+[package]
+name = "delta-slot-cross-hw"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Spike P0.3: CPU<->GPU bit-identity of the 48-byte DELTA_SLOT receipt (integer-only CUDA kernels)"
+license = "MIT OR Apache-2.0"
+
+# Zero runtime dependencies: the core math is self-contained.
+[dependencies]
+
+# The published crate is a DEV dependency only (consumed by version from
+# crates.io, never by path). It is the parity authority for the CPU path.
+[dev-dependencies]
+ternary-engine-q32 = "0.1.0"
+
+[[bin]]
+name = "gpu_harness"
+path = "src/bin/gpu_harness.rs"

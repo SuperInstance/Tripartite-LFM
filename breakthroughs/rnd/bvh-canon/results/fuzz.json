@@ -1,0 +1,80 @@
+{
+  "by_family": {
+    "case": {
+      "AGREE": 223,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 13527
+    },
+    "delete": {
+      "AGREE": 2304,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 11446
+    },
+    "digit": {
+      "AGREE": 11995,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 1755
+    },
+    "flip": {
+      "AGREE": 0,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 13750
+    },
+    "junk": {
+      "AGREE": 244,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 13506
+    },
+    "replace": {
+      "AGREE": 68,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 13682
+    },
+    "space": {
+      "AGREE": 6561,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 7189
+    },
+    "truncate": {
+      "AGREE": 74,
+      "CRASH": 0,
+      "KILL": 0,
+      "REJECT": 13676
+    }
+  },
+  "counts": {
+    "AGREE": 21469,
+    "CRASH": 0,
+    "KILL": 0,
+    "REJECT": 88531
+  },
+  "crash_count": 0,
+  "crashes": [],
+  "kill_count": 0,
+  "kills": [],
+  "mutations": 110000,
+  "reject_code_pairs": {
+    "E_CHANNEL_COUNT|E_CHANNEL_COUNT": 32,
+    "E_CHANNEL_TYPE|E_CHANNEL_TYPE": 11470,
+    "E_CONTROL|E_CONTROL": 5392,
+    "E_DATA_COUNT|E_DATA_COUNT": 6175,
+    "E_ENCODING|E_ENCODING": 25190,
+    "E_EOF|E_EOF": 5559,
+    "E_FRAMES|E_FRAMES": 390,
+    "E_KEYWORD|E_KEYWORD": 17557,
+    "E_NAME|E_NAME": 53,
+    "E_NUMBER_RANGE|E_NUMBER_RANGE": 1,
+    "E_NUMBER|E_NUMBER": 6939,
+    "E_STRUCTURE|E_STRUCTURE": 9756,
+    "E_TRAILING|E_TRAILING": 17
+  },
+  "requested": 110000,
+  "seed": 20261230
+}

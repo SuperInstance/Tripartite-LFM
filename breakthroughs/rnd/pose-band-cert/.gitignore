@@ -1,0 +1,12 @@
+# Build artefacts.
+target/
+__pycache__/
+*.pyc
+
+# A scratch copy of Cargo.lock taken while the MSRV check ran.
+.cargo-lock-1.99
+
+# The corpus is fetched, not vendored: the fetched files and the fetch
+# manifest are local artefacts. The licence record is part of the repository.
+/fixtures/*
+!/fixtures/LICENSES.md

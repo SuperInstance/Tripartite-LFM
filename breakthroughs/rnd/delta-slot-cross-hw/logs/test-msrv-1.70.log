@@ -1,0 +1,46 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.07s
+     Running unittests src/lib.rs (target/debug/deps/delta_slot_cross_hw-54a3ff8689d55670)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/gpu_harness.rs (target/debug/deps/gpu_harness-265b41c4da73768c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/parity.rs (target/debug/deps/parity-bd787cd68048e37a)
+
+running 11 tests
+test chirp_constants_match_published ... ok
+test delta_slot_layout_and_receipt_match_published ... ok
+test k_limit_is_enforced ... ok
+test slot_field_offsets_are_canonical ... ok
+test shipped_golden_file_matches_recompute ... ok
+test wrapping_path_matches_exact_oracle ... ok
+test trit_code_matches_published ... ok
+test splitmix32_matches_published ... ok
+test tile_word_matches_published ... ok
+test project_k_matches_published_for_whole_words ... ok
+test fnv1a128_matches_published_on_random_payloads ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/props.rs (target/debug/deps/props-175b6562286bc974)
+
+running 4 tests
+test exact_oracle_agrees_with_wrapping_path ... ok
+test mod_2_64_lemma_matches_u64_oracle ... ok
+test order_lemma_holds_across_the_2_64_boundary ... ok
+test order_lemma_any_permutation_is_identical ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+   Doc-tests delta-slot-cross-hw
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

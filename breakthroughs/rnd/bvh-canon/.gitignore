@@ -1,0 +1,13 @@
+# Build artefacts.
+target/
+__pycache__/
+*.pyc
+
+# The corpus is fetched, not vendored: the fetched files and the fetch
+# manifest are local artefacts.  The licence record and the hand-written
+# synthetic files are part of the repository.
+.fuzz-work/
+/fixtures/*
+!/fixtures/LICENSES.md
+!/fixtures/synthetic/
+!/fixtures/synthetic/*.bvh

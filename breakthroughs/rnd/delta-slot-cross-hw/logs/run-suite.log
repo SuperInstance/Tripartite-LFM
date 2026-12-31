@@ -1,0 +1,49 @@
+=== GPU identity ===
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 4050 Laptop GPU, 621.47, 6141 MiB
+Cuda compilation tools, release 13.1, V13.1.115
+Build cuda_13.1.r13.1/compiler.37061995_0
+=== clocks BEFORE ===
+name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 621.47, P3, 2055 MHz, 7001 MHz, 54.90, 10.43 W, 0 %
+=== build ===
+built cuda/gpu_receipts for sm_89 with /usr/local/cuda/bin/nvcc
+    Finished `release` profile [optimized] target(s) in 0.01s
+=== suite (flock held) ===
+GOLDEN slot vs published golden file: IDENTICAL
+GOLDEN receipt: da03cefe48c8a8ec22b27d60cccdee1a
+SUITE vectors: 100085
+MODE limb  (two-limb Q32.32, add.cc/addc): PASS 100085 FAIL 0
+  by group: golden 1/0, random 100000/0, kbound 20/0, tstep 64/0
+MODE wmma  (byte-sliced INT8 mma.m16n8k16): PASS 100085 FAIL 0
+PROBE k=133136 tiles=8321 measured=0x7ffdf810 expected=0x7ffdf810 MATCH
+PROBE k=133136 tiles=8321 measured=0x7ffdf810 expected=0x7ffdf810 MATCH
+PROBE k=133143 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+PROBE k=133143 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+PROBE k=133144 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+PROBE k=133144 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+PROBE k=133145 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+PROBE k=133145 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+PROBE k=133152 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+PROBE k=133152 tiles=8322 measured=0x8001e820 expected=0x8001e820 MATCH
+RUNTIME determinism: 100 repeats x 32 vectors, identical = true
+
+RECEIPTS TABLE (16-byte FNV-1a128 receipt over the 48-byte DELTA_SLOT)
+seed              k    t | cpu receipt                      gpu limb receipt                 gpu wmma receipt                 verdict
+0x0000de03     1024    0 | da03cefe48c8a8ec22b27d60cccdee1a da03cefe48c8a8ec22b27d60cccdee1a da03cefe48c8a8ec22b27d60cccdee1a IDENTICAL
+0x65c577c4       32    0 | 976a8a44925818c07ba580933b71f651 976a8a44925818c07ba580933b71f651 976a8a44925818c07ba580933b71f651 IDENTICAL
+0x2354bfbd       64    0 | a907835f32ed18c1ce37f91479f6b1d0 a907835f32ed18c1ce37f91479f6b1d0 a907835f32ed18c1ce37f91479f6b1d0 IDENTICAL
+0x5e7352d2      256    0 | 18381a1d7dbe262deaf6391f9b2efe27 18381a1d7dbe262deaf6391f9b2efe27 18381a1d7dbe262deaf6391f9b2efe27 IDENTICAL
+0xdd97f502     1024    0 | 5fa758aa05fcfe1def25057179cca743 5fa758aa05fcfe1def25057179cca743 5fa758aa05fcfe1def25057179cca743 IDENTICAL
+0x0000de03   133136    0 | ad2603eab1d4609b90144fa7353fc614 ad2603eab1d4609b90144fa7353fc614 ad2603eab1d4609b90144fa7353fc614 IDENTICAL
+0x0000de03   133143    0 | af34b14f9f7d569066e85a6fcef7b794 af34b14f9f7d569066e85a6fcef7b794 af34b14f9f7d569066e85a6fcef7b794 IDENTICAL
+0x0000de03   133144    0 | af34b14f9f7d569066e85a6fcef7b794 af34b14f9f7d569066e85a6fcef7b794 af34b14f9f7d569066e85a6fcef7b794 IDENTICAL
+0x0000de03   133145    0 | af34b14f9f7d569066e85a6fcef7b794 af34b14f9f7d569066e85a6fcef7b794 af34b14f9f7d569066e85a6fcef7b794 IDENTICAL
+0x0000de03   133152    0 | a86293b213e660159059a19b1d67cea5 a86293b213e660159059a19b1d67cea5 a86293b213e660159059a19b1d67cea5 IDENTICAL
+=== clocks AFTER ===
+name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], utilization.gpu [%]
+NVIDIA GeForce RTX 4050 Laptop GPU, 621.47, P3, 2055 MHz, 7001 MHz, 59.80, 10.87 W, 5 %
+=== K-bound assert (must refuse above the certified bound) ===
+exit code: 3
+K BOUND EXCEEDED: mode wmma max_k=20000000 > certified bound 16777215
+exit code: 3

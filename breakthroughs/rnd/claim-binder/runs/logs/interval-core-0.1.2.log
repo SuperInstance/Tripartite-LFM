@@ -1,0 +1,26 @@
+=== interval-core 0.1.2 ===
+tarball sha256: a79aca16aecd590678f5f89743b423c415e499921a7f69973480413842a32375
+--- cargo test (published suite, debug) ---
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+conformance: ops=2634 violations=0 skipped_ref_overflow=21 errors_matched=370 exp_band_fallbacks=0
+.
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+property: seed=0x123456789abcdef rounds=5000 ops=99277 containment_checked=14277 skipped_reference=5352 violations=0
+.
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 1 test
+.
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+SUITE_EXIT:0

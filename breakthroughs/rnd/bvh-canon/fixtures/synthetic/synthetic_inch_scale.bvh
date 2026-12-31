@@ -1,0 +1,20 @@
+HIERARCHY
+ROOT Root
+{
+  OFFSET 0.0 0.0 0.0
+  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+  JOINT Pelvis
+  {
+    OFFSET 0.0 3.9370 0.0
+    CHANNELS 3 Zrotation Xrotation Yrotation
+    JOINT Spine
+    {
+      OFFSET 0.0 4.7244 0.0
+      CHANNELS 3 Zrotation Xrotation Yrotation
+    }
+  }
+}
+MOTION
+Frames: 1
+Frame Time: 0.033333
+0 0 0 0 0 0 0 0 0 0 0 0

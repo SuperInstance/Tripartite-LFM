@@ -1,0 +1,19 @@
+[package]
+name = "inverse-pull"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Inverse-pull query engine for cut-and-project quasilattices: exact inverse-companion deflation in Z[lambda]^N, checked limb arithmetic with typed depth-overflow, ternary-delta neighbor enumeration, and a typed boundary-refusal band. no_std, zero deps, forbid(unsafe_code)."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["quasicrystal", "cut-and-project", "fixed-point", "no-std", "exact-arithmetic"]
+categories = ["mathematics", "no-std"]
+
+[dependencies]
+
+[profile.test]
+opt-level = 2
+
+[profile.release]
+opt-level = 3

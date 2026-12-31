@@ -1,0 +1,16 @@
+Supported    wj-tamper-18413                    ok
+Supported    ic-conformance-2634                ok
+Supported    udg-g418-100k                      ok
+Supported    camel-p2-tree                      ok
+Supported    pose-band-46261                    ok
+Supported    drift-bounded-agreement            ok
+Bounded      drift-bit-identical-overclaim      ok
+Refused      drift-unbounded-overclaim          REFUSE-UNCERTIFIED-CLAIM
+Supported    mrc-refuse-inconsistent            ok
+Supported    bvh-canon-fixed-point              ok
+Unsupported  clipspan-census-vacuity            could-not-look
+Unsupported  verify-md-46-published             drift
+Unsupported  pubs-53-crates                     drift
+Unsupported  farouki-st-inversion               no-handle
+SUMMARY: {'Supported': 8, 'Bounded': 1, 'Refused': 1, 'Unsupported': 4}
+wrote /home/proart/projects/tripartite-lfm/.research-cache/vision/claim-binder/prototype/../runs/verdicts.jsonl and run-log.jsonl (verdict-log/run/v1 rows)
