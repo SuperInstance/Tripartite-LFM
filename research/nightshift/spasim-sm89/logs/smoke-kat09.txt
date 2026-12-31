@@ -1,0 +1,4 @@
+ASR_SELFTEST checked=102 ok=1
+kat09_min u0 final=3dec7c064ee0c6fda767ac3c70ebb4d2e07ed1e4c445b5a2fac1ee41d045aa5e tape=9dcaff00f38ac220b82eece1b6d9c05448c87363aec87666e471b2235368bf50 ok=1
+kat09_min PASS golden=1 rerun=1 batch_vs_singles=1
+RESULT ok=1 failed=0 scored=1
