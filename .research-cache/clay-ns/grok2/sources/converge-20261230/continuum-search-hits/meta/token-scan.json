@@ -1,0 +1,107 @@
+{
+  "opened_raw_bodies": 37,
+  "token_counts": {
+    "navier": {
+      "line_hits": 0,
+      "files": 0,
+      "file_list": []
+    },
+    "stokes": {
+      "line_hits": 0,
+      "files": 0,
+      "file_list": []
+    },
+    "leray": {
+      "line_hits": 0,
+      "files": 0,
+      "file_list": []
+    },
+    "incompressible": {
+      "line_hits": 0,
+      "files": 0,
+      "file_list": []
+    },
+    "continuum": {
+      "line_hits": 7,
+      "files": 6,
+      "file_list": [
+        "lau-solid-mechanics/Cargo.toml.body",
+        "lau-solid-mechanics/README.md.body",
+        "lau-solid-mechanics/src__lib.rs.body",
+        "lau-solid-mechanics/src__tensor.rs.body",
+        "lau-tensor-analysis/Cargo.toml.body",
+        "lau-tensor-analysis/src__lib.rs.body"
+      ]
+    },
+    "residual": {
+      "line_hits": 0,
+      "files": 0,
+      "file_list": []
+    }
+  },
+  "hits": [
+    {
+      "file": "lau-solid-mechanics/Cargo.toml.body",
+      "line": 6,
+      "token": "continuum",
+      "text": "description = \"Continuum mechanics library \u2014 stress, strain, deformation, beam mechanics, FEM basics, and yield criteria for solids\""
+    },
+    {
+      "file": "lau-solid-mechanics/README.md.body",
+      "line": 3,
+      "token": "continuum",
+      "text": "**Continuum mechanics in Rust** \u2014 stress and strain tensors, constitutive relations, Mohr's circle, beam mechanics, 1D finite elements, yield criteria, plane stress/strain, energy methods, and agent structural analysis."
+    },
+    {
+      "file": "lau-solid-mechanics/README.md.body",
+      "line": 21,
+      "token": "continuum",
+      "text": "Continuum mechanics provides a mathematical framework for describing how materials deform and fail under load. This library encodes the standard toolkit: you build a stress state, apply a constitutive law to get strain (or vice versa), chec"
+    },
+    {
+      "file": "lau-solid-mechanics/src__lib.rs.body",
+      "line": 3,
+      "token": "continuum",
+      "text": "//! Continuum mechanics library implementing stress, strain, and deformation of solids."
+    },
+    {
+      "file": "lau-solid-mechanics/src__tensor.rs.body",
+      "line": 1,
+      "token": "continuum",
+      "text": "//! Stress and strain tensors for continuum mechanics."
+    },
+    {
+      "file": "lau-tensor-analysis/Cargo.toml.body",
+      "line": 7,
+      "token": "continuum",
+      "text": "description = \"Tensor analysis on manifolds \u2014 tensors, metric tensors, Christoffel symbols, covariant derivatives, Riemann curvature, Ricci tensor, scalar curvature, and Lie derivatives for general relativity and continuum mechanics.\""
+    },
+    {
+      "file": "lau-tensor-analysis/src__lib.rs.body",
+      "line": 3,
+      "token": "continuum",
+      "text": "//! Tensor analysis on manifolds \u2014 the language of general relativity and continuum mechanics."
+    }
+  ],
+  "missing_sidecars": [],
+  "http_by_surface": {
+    "crates": {
+      "200": 2,
+      "404": 1
+    },
+    "repos": {
+      "200": 3
+    },
+    "trees": {
+      "200": 3
+    },
+    "raw": {
+      "200": 37
+    }
+  },
+  "http_total": {
+    "200": 45,
+    "files": 46,
+    "404": 1
+  }
+}

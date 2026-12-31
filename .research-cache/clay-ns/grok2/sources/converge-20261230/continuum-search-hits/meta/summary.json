@@ -1,0 +1,547 @@
+{
+  "started": "2026-12-31T06:51:38Z",
+  "repos": {
+    "lau-solid-mechanics": {
+      "name": "lau-solid-mechanics",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "Continuum mechanics library \u2014 stress, strain, deformation, beam mechanics, FEM basics, and yield criteria for solids",
+      "pushed_at": "2026-07-12T04:43:49Z",
+      "fork": false,
+      "archived": false,
+      "size": 29,
+      "stargazers_count": 0,
+      "full_name": "SuperInstance/lau-solid-mechanics",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/lau-solid-mechanics/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "aed9dc56c0a1e8c4c6b45798defe9ad692b46de6",
+        "entry_count": 22,
+        "blob_count": 18,
+        "impl_candidates": 11,
+        "impl_opened_cap": 11,
+        "tree_large": false,
+        "opened_impl": [
+          "src/agent_analysis.rs",
+          "src/beam.rs",
+          "src/constitutive.rs",
+          "src/energy.rs",
+          "src/fem.rs",
+          "src/lib.rs",
+          "src/mohr.rs",
+          "src/plane.rs",
+          "src/tensor.rs",
+          "src/yield_criteria.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "crates_status": "404"
+    },
+    "lau-tensor-analysis": {
+      "name": "lau-tensor-analysis",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "Tensor analysis on manifolds \u2014 tensors, metric tensors, Christoffel symbols, covariant derivatives, Riemann curvature, Ricci tensor, scalar curvature, and Lie derivatives for general relativity and continuum mechanics.",
+      "pushed_at": "2026-12-28T09:18:47Z",
+      "fork": false,
+      "archived": false,
+      "size": 31,
+      "stargazers_count": 0,
+      "full_name": "SuperInstance/lau-tensor-analysis",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/lau-tensor-analysis/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "67f44b5383f4041efc609faacb1557228a1bf066",
+        "entry_count": 23,
+        "blob_count": 18,
+        "impl_candidates": 11,
+        "impl_opened_cap": 11,
+        "tree_large": false,
+        "opened_impl": [
+          "src/agent_field.rs",
+          "src/christoffel.rs",
+          "src/covariant.rs",
+          "src/lib.rs",
+          "src/lie.rs",
+          "src/metric.rs",
+          "src/ricci.rs",
+          "src/riemann.rs",
+          "src/tensor.rs",
+          "Cargo.toml",
+          "tests/integration.rs"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "crates_status": "200",
+      "crates_max_version": "0.1.0",
+      "crates_name": "lau-tensor-analysis",
+      "crates_repository": "https://github.com/SuperInstance/lau-tensor-analysis",
+      "crates_description": "Tensor analysis on manifolds \u2014 tensors, metric tensors, Christoffel symbols, covariant derivatives, Riemann curvature, Ricci tensor, scalar curvature, and Lie derivatives for general relativity and continuum mechanics."
+    },
+    "continued-fractions": {
+      "name": "continued-fractions",
+      "repo_status": "200",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Exact continued fractions over i128: convergents, semiconvergents, best approximation with proven error bounds, Stern-Brocot walks, dyadic float forensics. no_std, zero deps, forbid(unsafe), MSRV 1.70.",
+      "pushed_at": "2026-12-31T05:00:47Z",
+      "fork": false,
+      "archived": false,
+      "size": 41,
+      "stargazers_count": 0,
+      "full_name": "SuperInstance/continued-fractions",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/continued-fractions/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "0abdd4736f4956694386bcf08d7bb97113916d93",
+        "entry_count": 25,
+        "blob_count": 20,
+        "impl_candidates": 12,
+        "impl_opened_cap": 12,
+        "tree_large": false,
+        "opened_impl": [
+          "src/approx.rs",
+          "src/cf.rs",
+          "src/dyadic.rs",
+          "src/lib.rs",
+          "src/rational.rs",
+          "src/stern_brocot.rs",
+          "Cargo.toml",
+          "tests/caveat.rs",
+          "tests/common/mod.rs",
+          "tests/crosscheck.rs",
+          "tests/golden.rs",
+          "tests/property.rs"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "CHANGELOG.md",
+          "Cargo.lock",
+          "LICENSE-APACHE",
+          "LICENSE-MIT",
+          "RESULTS.md"
+        ]
+      },
+      "crates_status": "200",
+      "crates_max_version": "0.1.1",
+      "crates_name": "continued-fractions",
+      "crates_repository": "https://github.com/SuperInstance/continued-fractions",
+      "crates_description": "Exact continued fractions for rationals: canonical expansion, convergents, semiconvergents, provably best rational approximation with exact error bounds, and Stern-Brocot paths. Zero dependencies, no_std, forbid(unsafe_code)."
+    }
+  },
+  "host_stopped": {
+    "api.github.com": false,
+    "raw.githubusercontent.com": false,
+    "crates.io": false
+  },
+  "opened": {
+    "lau-solid-mechanics": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/lau-solid-mechanics/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "aed9dc56c0a1e8c4c6b45798defe9ad692b46de6",
+        "entry_count": 22,
+        "blob_count": 18,
+        "impl_candidates": 11,
+        "impl_opened_cap": 11,
+        "tree_large": false,
+        "opened_impl": [
+          "src/agent_analysis.rs",
+          "src/beam.rs",
+          "src/constitutive.rs",
+          "src/energy.rs",
+          "src/fem.rs",
+          "src/lib.rs",
+          "src/mohr.rs",
+          "src/plane.rs",
+          "src/tensor.rs",
+          "src/yield_criteria.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/agent_analysis.rs",
+          "status": "200",
+          "safe": "src__agent_analysis.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/beam.rs",
+          "status": "200",
+          "safe": "src__beam.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/constitutive.rs",
+          "status": "200",
+          "safe": "src__constitutive.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/energy.rs",
+          "status": "200",
+          "safe": "src__energy.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/fem.rs",
+          "status": "200",
+          "safe": "src__fem.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/mohr.rs",
+          "status": "200",
+          "safe": "src__mohr.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/plane.rs",
+          "status": "200",
+          "safe": "src__plane.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/tensor.rs",
+          "status": "200",
+          "safe": "src__tensor.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/yield_criteria.rs",
+          "status": "200",
+          "safe": "src__yield_criteria.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    },
+    "lau-tensor-analysis": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/lau-tensor-analysis/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "67f44b5383f4041efc609faacb1557228a1bf066",
+        "entry_count": 23,
+        "blob_count": 18,
+        "impl_candidates": 11,
+        "impl_opened_cap": 11,
+        "tree_large": false,
+        "opened_impl": [
+          "src/agent_field.rs",
+          "src/christoffel.rs",
+          "src/covariant.rs",
+          "src/lib.rs",
+          "src/lie.rs",
+          "src/metric.rs",
+          "src/ricci.rs",
+          "src/riemann.rs",
+          "src/tensor.rs",
+          "Cargo.toml",
+          "tests/integration.rs"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/agent_field.rs",
+          "status": "200",
+          "safe": "src__agent_field.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/christoffel.rs",
+          "status": "200",
+          "safe": "src__christoffel.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/covariant.rs",
+          "status": "200",
+          "safe": "src__covariant.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lie.rs",
+          "status": "200",
+          "safe": "src__lie.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/metric.rs",
+          "status": "200",
+          "safe": "src__metric.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/ricci.rs",
+          "status": "200",
+          "safe": "src__ricci.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/riemann.rs",
+          "status": "200",
+          "safe": "src__riemann.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/tensor.rs",
+          "status": "200",
+          "safe": "src__tensor.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/integration.rs",
+          "status": "200",
+          "safe": "tests__integration.rs"
+        }
+      ]
+    },
+    "continued-fractions": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/continued-fractions/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "0abdd4736f4956694386bcf08d7bb97113916d93",
+        "entry_count": 25,
+        "blob_count": 20,
+        "impl_candidates": 12,
+        "impl_opened_cap": 12,
+        "tree_large": false,
+        "opened_impl": [
+          "src/approx.rs",
+          "src/cf.rs",
+          "src/dyadic.rs",
+          "src/lib.rs",
+          "src/rational.rs",
+          "src/stern_brocot.rs",
+          "Cargo.toml",
+          "tests/caveat.rs",
+          "tests/common/mod.rs",
+          "tests/crosscheck.rs",
+          "tests/golden.rs",
+          "tests/property.rs"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "CHANGELOG.md",
+          "Cargo.lock",
+          "LICENSE-APACHE",
+          "LICENSE-MIT",
+          "RESULTS.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/approx.rs",
+          "status": "200",
+          "safe": "src__approx.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/cf.rs",
+          "status": "200",
+          "safe": "src__cf.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/dyadic.rs",
+          "status": "200",
+          "safe": "src__dyadic.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/rational.rs",
+          "status": "200",
+          "safe": "src__rational.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/stern_brocot.rs",
+          "status": "200",
+          "safe": "src__stern_brocot.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/caveat.rs",
+          "status": "200",
+          "safe": "tests__caveat.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/common/mod.rs",
+          "status": "200",
+          "safe": "tests__common__mod.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/crosscheck.rs",
+          "status": "200",
+          "safe": "tests__crosscheck.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/golden.rs",
+          "status": "200",
+          "safe": "tests__golden.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/property.rs",
+          "status": "200",
+          "safe": "tests__property.rs"
+        }
+      ]
+    }
+  },
+  "unread": {
+    "lau-solid-mechanics": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "AGENT.md",
+        "Cargo.lock",
+        "LICENSE",
+        "memory/JOURNAL.md"
+      ],
+      "readme_missing": false
+    },
+    "lau-tensor-analysis": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "AGENT.md",
+        "Cargo.lock",
+        "LICENSE",
+        "memory/JOURNAL.md"
+      ],
+      "readme_missing": false
+    },
+    "continued-fractions": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "CHANGELOG.md",
+        "Cargo.lock",
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "RESULTS.md"
+      ],
+      "readme_missing": false
+    }
+  },
+  "finished": "2026-12-31T06:52:35Z"
+}
