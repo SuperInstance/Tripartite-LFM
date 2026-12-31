@@ -1,0 +1,16 @@
+name	utc	http	bytes	tool_exit	url
+openai-repo-api	2026-12-31T07:11:31Z	200	6696	0	https://api.github.com/repos/openai/NavierStokesAndEuler
+buckmaster-repo-api	2026-12-31T07:11:33Z	200	5777	0	https://api.github.com/repos/tristanbuckmaster/navier-stokes
+buckmaster-readme	2026-12-31T07:11:35Z	200	2394	0	https://api.github.com/repos/tristanbuckmaster/navier-stokes/readme
+papexlabs-checks-api	2026-12-31T07:11:37Z	200	6093	0	https://api.github.com/repos/papexlabs/checks
+rayman813-rebuild-api	2026-12-31T07:11:39Z	200	6665	0	https://api.github.com/repos/rayman813/navierstokes-lean-independent-rebuild
+sunnyspot-audit-api	2026-12-31T07:11:40Z	200	6324	0	https://api.github.com/repos/sunnyspot114514/NavierStokesAndEuler-audit
+shoal-navier-stokes-api	2026-12-31T07:11:42Z	404	118	1	https://api.github.com/repos/shoal/navier-stokes
+bigospeedrun-verifier-api	2026-12-31T07:11:44Z	200	6592	0	https://api.github.com/repos/bigospeedrun/verifier
+bigospeedrun-readme	2026-12-31T07:11:46Z	200	11244	0	https://api.github.com/repos/bigospeedrun/verifier/readme
+bigospeedrun-targets-md	2026-12-31T07:11:47Z	200	29429	0	https://api.github.com/repos/bigospeedrun/verifier/contents/docs/targets.md
+clay-ns-problem	2026-12-31T07:11:48Z	200	204107	0	https://www.claymath.org/millennium/navier-stokes-equation/
+arena-archived-test	2026-12-31T07:11:50Z	200	36185	0	https://arena.lean-lang.org/round/2026-12/test/navier-stokes-euler/
+arena-current-test	2026-12-31T07:11:50Z	200	25932	0	https://arena.lean-lang.org/test/navier-stokes-euler/
+arena-archived-official	2026-12-31T07:11:51Z	200	4163	0	https://arena.lean-lang.org/round/2026-12/run/official/navier-stokes-euler/
+arena-current-official	2026-12-31T07:11:51Z	200	4165	0	https://arena.lean-lang.org/run/official/navier-stokes-euler/

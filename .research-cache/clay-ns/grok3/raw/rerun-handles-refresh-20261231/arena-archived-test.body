@@ -1,0 +1,2193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navier-stokes-euler - Lean Kernel Arena</title>
+    
+    <link rel="stylesheet" href="../../static/chota.min.css">
+    <link rel="stylesheet" href="../../static/style.css">
+    
+    <style>
+        
+
+.description {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+}
+.description p {
+    margin: 0 0 0.5rem 0;
+}
+.description p:last-child {
+    margin-bottom: 0;
+}
+
+
+    </style>
+    <script async src="https://plausible.io/js/pa-RTua_4FfKHhfAvAc3liZd.js"></script>
+    <script>
+        window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+        plausible.init()
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header class="is-center">
+            <h1><a href="../../">Lean Kernel Arena</a> / navier-stokes-euler
+</h1>
+        </header>
+
+        <main>
+            
+<section>
+    <header>
+        <h2>Test "navier-stokes-euler"</h2>
+    </header>
+    <p>
+        <strong>Expected:</strong>
+        👍 accept
+        · <strong>Size:</strong> 1.5 GB
+        · <strong>Lines:</strong> 28.6 M
+        
+        · <strong>lean4export:</strong> 3.1.0
+        
+        
+        · <strong>Lean:</strong> 4.34.0-rc2
+        
+        
+        · <strong>Timeout:</strong> 30.7 min
+        
+         · 
+        
+        <a href="https://github.com/leanprover/lean-kernel-arena/blob/1f5c82b5622d84acd6248c59d40edd1db881ae32/tests/navier-stokes-euler.yaml" target="_blank">📄 Declaration</a>
+        
+         · 
+        
+        <a href="https://github.com/openai/NavierStokesAndEuler//tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd" target="_blank">🔗 Source</a>
+        
+        
+    </p>
+
+    
+    <div class="description">
+        <p>OpenAI's Lean formalization of finite-time blowup for the three-dimensional
+incompressible Navier–Stokes equations with smooth forcing (on Euclidean space
+and on the periodic torus), and of unforced Euler blowup.
+See <a href="https://github.com/openai/NavierStokesAndEuler/">https://github.com/openai/NavierStokesAndEuler/</a>.</p>
+<p>This test exports the main results listed in the project's <code>formalization.yaml</code>,
+together with their dependencies.</p>
+    </div>
+    
+</section>
+
+
+<section>
+    <div style="overflow-x:auto">
+    <table class="striped">
+        <thead>
+            <tr>
+                <th>Checker</th>
+                <th class="spacer-col"></th>
+                <th class="text-center">Result</th>
+                
+<th class="text-right">⏱️</th>
+<th class="text-right"></th>
+<th class="text-right">🧠</th>
+<th class="text-right"></th>
+
+            </tr>
+        </thead>
+        <tbody>
+            
+            <tr>
+                <td><a href="../../run/hyperlean/navier-stokes-euler/">hyperlean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 54.1 G
+wall time: 13.8 s">9.01 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 9.01 s
+instructions: 54.1 G
+wall time: 13.8 s">(÷75)</span>
+    
+</td>
+<td class="text-right">
+    
+        926.9 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷2.7)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/lean-jl/navier-stokes-euler/">lean-jl</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 78.5 G
+wall time: 25.8 s">13.1 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 13.1 s
+instructions: 78.5 G
+wall time: 25.8 s">(÷51)</span>
+    
+</td>
+<td class="text-right">
+    
+        7.0 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (×2.8)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/sieve/navier-stokes-euler/">sieve</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 66.6 G
+wall time: 5.63 s">11.1 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 11.1 s
+instructions: 66.6 G
+wall time: 5.63 s">(÷60)</span>
+    
+</td>
+<td class="text-right">
+    
+        756.5 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷3.4)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/leck-kernel/navier-stokes-euler/">leck-kernel</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 65.0 G
+wall time: 3.33 s">10.8 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 10.8 s
+instructions: 65.0 G
+wall time: 3.33 s">(÷62)</span>
+    
+</td>
+<td class="text-right">
+    
+        766.8 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷3.3)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/alien/navier-stokes-euler/">alien</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 68.5 G
+wall time: 24.2 s">11.4 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 11.4 s
+instructions: 68.5 G
+wall time: 24.2 s">(÷59)</span>
+    
+</td>
+<td class="text-right">
+    
+        5.3 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (×2.1)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/nano-lean/navier-stokes-euler/">nano-lean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 83.7 G
+wall time: 8.49 s">13.9 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 13.9 s
+instructions: 83.7 G
+wall time: 8.49 s">(÷48)</span>
+    
+</td>
+<td class="text-right">
+    
+        2.6 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+6%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/rpylean/navier-stokes-euler/">rpylean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 94.5 G
+wall time: 2.73 s">15.7 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 15.7 s
+instructions: 94.5 G
+wall time: 2.73 s">(÷43)</span>
+    
+</td>
+<td class="text-right">
+    
+        472.5 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷5.4)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/gruszka/navier-stokes-euler/">gruszka</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 122.7 G
+wall time: 5.08 s">20.5 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 20.5 s
+instructions: 122.7 G
+wall time: 5.08 s">(÷33)</span>
+    
+</td>
+<td class="text-right">
+    
+        654.9 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷3.9)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/sokonanoda/navier-stokes-euler/">sokonanoda</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 105.3 G
+wall time: 9.94 s">17.6 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 17.6 s
+instructions: 105.3 G
+wall time: 9.94 s">(÷38)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.5 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-40%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/leap-kernel/navier-stokes-euler/">leap-kernel</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 132.6 G
+wall time: 7.43 s">22.1 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 22.1 s
+instructions: 132.6 G
+wall time: 7.43 s">(÷30)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.0 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷2.4)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/mathgraph/navier-stokes-euler/">mathgraph</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 240.9 G
+wall time: 21.6 s">40.1 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 40.1 s
+instructions: 240.9 G
+wall time: 21.6 s">(÷17)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.3 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-49%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/mathpaperlean/navier-stokes-euler/">mathpaperlean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 128.0 G
+wall time: 37.1 s">21.3 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 21.3 s
+instructions: 128.0 G
+wall time: 37.1 s">(÷31)</span>
+    
+</td>
+<td class="text-right">
+    
+        859.4 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷3.0)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/kefir/navier-stokes-euler/">kefir</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 231.3 G
+wall time: 10.6 s">38.6 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 38.6 s
+instructions: 231.3 G
+wall time: 10.6 s">(÷17)</span>
+    
+</td>
+<td class="text-right">
+    
+        572.2 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷4.4)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/diesis/navier-stokes-euler/">diesis</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 407.7 G
+wall time: 13.8 s">68.0 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 68.0 s
+instructions: 407.7 G
+wall time: 13.8 s">(÷9.9)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.7 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-33%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/pestka/navier-stokes-euler/">pestka</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 333.3 G
+wall time: 16.8 s">55.5 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 55.5 s
+instructions: 333.3 G
+wall time: 16.8 s">(÷12)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.4 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-42%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/kefir-wasm/navier-stokes-euler/">kefir-wasm</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 393.2 G
+wall time: 60.6 s">65.5 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 65.5 s
+instructions: 393.2 G
+wall time: 60.6 s">(÷10)</span>
+    
+</td>
+<td class="text-right">
+    
+        634.5 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷4.0)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/con-ron/navier-stokes-euler/">con-ron</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.1 T
+wall time: 42.8 s">3.18 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 3.18 min
+instructions: 1.1 T
+wall time: 42.8 s">(÷3.5)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.1 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷2.3)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/con-ron-stream/navier-stokes-euler/">con-ron-stream</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.2 T
+wall time: 46.6 s">3.22 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 3.22 min
+instructions: 1.2 T
+wall time: 46.6 s">(÷3.5)</span>
+    
+</td>
+<td class="text-right">
+    
+        1000.4 MB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (÷2.5)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/con-agua/navier-stokes-euler/">con-agua</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.4 T
+wall time: 34.6 s">3.90 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 3.90 min
+instructions: 1.4 T
+wall time: 34.6 s">(÷2.9)</span>
+    
+</td>
+<td class="text-right">
+    
+        3.0 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+22%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/nanobruijn/navier-stokes-euler/">nanobruijn</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 2.2 T
+wall time: 85.0 s">6.12 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 6.12 min
+instructions: 2.2 T
+wall time: 85.0 s">(-45%)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.7 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-30%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/nanoda/navier-stokes-euler/">nanoda</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 3.0 T
+wall time: 2.23 min">8.40 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 8.40 min
+instructions: 3.0 T
+wall time: 2.23 min">(-25%)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.6 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-36%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/con-leche/navier-stokes-euler/">con-leche</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 2.0 T
+wall time: 44.5 s">5.68 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 5.68 min
+instructions: 2.0 T
+wall time: 44.5 s">(-49%)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.4 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-45%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/pestka-wasm/navier-stokes-euler/">pestka-wasm</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.6 T
+wall time: 2.25 min">4.47 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 4.47 min
+instructions: 1.6 T
+wall time: 2.25 min">(÷2.5)</span>
+    
+</td>
+<td class="text-right">
+    
+        5.9 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (×2.4)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/tenet-jvm/navier-stokes-euler/">tenet-jvm</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 3.0 T
+wall time: 5.22 min">8.28 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 8.28 min
+instructions: 3.0 T
+wall time: 5.22 min">(-26%)</span>
+    
+</td>
+<td class="text-right">
+    
+        3.3 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+34%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/official-nightly/navier-stokes-euler/">official-nightly</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 3.2 T
+wall time: 13.1 min">8.97 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 8.97 min
+instructions: 3.2 T
+wall time: 13.1 min">(-20%)</span>
+    
+</td>
+<td class="text-right">
+    
+        2.5 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+1%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/eink0rn/navier-stokes-euler/">eink0rn</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 4.0 T
+wall time: 99.2 s">11.2 min</span>
+    
+</td>
+<td class="text-left">
+    
+        <span title="virtual time: 11.2 min
+instructions: 4.0 T
+wall time: 99.2 s">(0%)</span>
+    
+</td>
+<td class="text-right">
+    
+        4.3 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+74%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/official/navier-stokes-euler/">official</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 4.0 T
+wall time: 10.1 min">11.2 min</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        2.5 GB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/ind-models/navier-stokes-euler/">ind-models</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 4.8 T
+wall time: 7.12 min">13.3 min</span>
+    
+</td>
+<td class="text-left">
+    
+        <span title="virtual time: 13.3 min
+instructions: 4.8 T
+wall time: 7.12 min">(+19%)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.6 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-36%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/kiota/navier-stokes-euler/">kiota</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    🚫
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 2.6 T
+wall time: 6.55 min">7.35 min</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        2.9 GB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/tenet/navier-stokes-euler/">tenet</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 6.7 T
+wall time: 2.48 min">18.5 min</span>
+    
+</td>
+<td class="text-left">
+    
+        <span title="virtual time: 18.5 min
+instructions: 6.7 T
+wall time: 2.48 min">(+65%)</span>
+    
+</td>
+<td class="text-right">
+    
+        6.3 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (×2.5)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/tenet-hs/navier-stokes-euler/">tenet-hs</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 6.3 T
+wall time: 12.5 min">17.7 min</span>
+    
+</td>
+<td class="text-left">
+    
+        <span title="virtual time: 17.7 min
+instructions: 6.3 T
+wall time: 12.5 min">(+58%)</span>
+    
+</td>
+<td class="text-right">
+    
+        3.0 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+21%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/lean-ember/navier-stokes-euler/">lean-ember</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.8 T
+wall time: 10.2 min">4.98 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 4.98 min
+instructions: 1.8 T
+wall time: 10.2 min">(÷2.2)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.4 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-46%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/con-panqueque/navier-stokes-euler/">con-panqueque</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 7.5 T
+wall time: 4.80 min">20.8 min</span>
+    
+</td>
+<td class="text-left">
+    
+        <span title="virtual time: 20.8 min
+instructions: 7.5 T
+wall time: 4.80 min">(+85%)</span>
+    
+</td>
+<td class="text-right">
+    
+        4.2 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+67%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/metalean-fast/navier-stokes-euler/">metalean-fast</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 7.2 T
+wall time: 6.57 min">20.0 min</span>
+    
+</td>
+<td class="text-left">
+    
+        <span title="virtual time: 20.0 min
+instructions: 7.2 T
+wall time: 6.57 min">(+79%)</span>
+    
+</td>
+<td class="text-right">
+    
+        6.0 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (×2.4)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/logos-kernel/navier-stokes-euler/">logos-kernel</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 157.9 G
+wall time: 50.9 s">26.3 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 26.3 s
+instructions: 157.9 G
+wall time: 50.9 s">(÷26)</span>
+    
+</td>
+<td class="text-right">
+    
+        4.2 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+67%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/sedno/navier-stokes-euler/">sedno</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    🚫
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="">0 ms</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        0 B
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/evmlean/navier-stokes-euler/">evmlean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    🚫
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.8 G
+wall time: 215 ms">303 ms</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        108.6 MB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/mini/navier-stokes-euler/">mini</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    🚫
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 234.3 M
+wall time: 64.9 ms">39.1 ms</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        74.5 MB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/overfull/navier-stokes-euler/">overfull</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    ⌛
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        —
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        —
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/bean/navier-stokes-euler/">bean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    💥
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.8 M
+wall time: 7.77 ms">0.304 ms</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        3.0 MB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/mean/navier-stokes-euler/">mean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    💥
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.8 M
+wall time: 16.0 ms">0.305 ms</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        3.0 MB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/slean/navier-stokes-euler/">slean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 100.0 G
+wall time: 6.83 s">16.7 s</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 16.7 s
+instructions: 100.0 G
+wall time: 6.83 s">(÷40)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.4 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-44%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/metalean-slow/navier-stokes-euler/">metalean-slow</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    🚫
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 459.6 G
+wall time: 23.5 s">76.6 s</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        543.7 MB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/lean4lean/navier-stokes-euler/">lean4lean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-error">
+    ✋
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 457.8 G
+wall time: 30.6 s">76.3 s</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        2.5 GB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/lean4cobol/navier-stokes-euler/">lean4cobol</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    🚫
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 7.3 T
+wall time: 7.93 min">20.3 min</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        1.7 GB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/nanoclo/navier-stokes-euler/">nanoclo</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 1.1 T
+wall time: 62.2 s">3.13 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 3.13 min
+instructions: 1.1 T
+wall time: 62.2 s">(÷3.6)</span>
+    
+</td>
+<td class="text-right">
+    
+        2.6 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (+6%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/vow-lean-kernel/navier-stokes-euler/">vow-lean-kernel</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    ⌛
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        —
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        —
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/canonical-min/navier-stokes-euler/">canonical-min</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-warning">
+    🚫
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 516.6 G
+wall time: 35.5 s">86.1 s</span>
+    
+</td>
+<td class="text-left">
+    
+</td>
+<td class="text-right">
+    
+        3.8 GB
+    
+</td>
+<td class="text-left">
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/lazylean/navier-stokes-euler/">lazylean</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 2.4 T
+wall time: 1.77 min">6.60 min</span>
+    
+</td>
+<td class="text-left bg-perf-good">
+    
+        <span title="virtual time: 6.60 min
+instructions: 2.4 T
+wall time: 1.77 min">(-41%)</span>
+    
+</td>
+<td class="text-right">
+    
+        1.8 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (-29%)
+        
+    
+</td>
+
+            </tr>
+            
+            <tr>
+                <td><a href="../../run/nanoclo-fortran/navier-stokes-euler/">nanoclo-fortran</a></td>
+                <td class="spacer-col"></td>
+                
+<td class="text-center bg-success">
+    👍
+</td>
+
+                
+
+
+
+
+
+<td class="text-right">
+    
+        <span title="instructions: 4.4 T
+wall time: 2.82 min">12.3 min</span>
+    
+</td>
+<td class="text-left">
+    
+        <span title="virtual time: 12.3 min
+instructions: 4.4 T
+wall time: 2.82 min">(+10%)</span>
+    
+</td>
+<td class="text-right">
+    
+        5.3 GB
+    
+</td>
+<td class="text-left">
+    
+        
+        
+        
+            (×2.1)
+        
+    
+</td>
+
+            </tr>
+            
+        </tbody>
+    </table>
+    </div>
+</section>
+
+
+        </main>
+
+        <footer class="is-center text-grey">
+            <p style="font-size: 0.8em; margin-top: 0.5rem;">
+                Generated on 2026-12-19 08:16:49 UTC
+                
+                · <a href="https://github.com/leanprover/lean-kernel-arena/commit/1f5c82b5622d84acd6248c59d40edd1db881ae32" style="color: #6c757d;">revision 1f5c82b5</a>
+                
+                
+                · <a href="https://github.com/leanprover/lean-kernel-arena/actions/runs/50462745411" style="color: #6c757d;">workflow run 50462745411</a>
+                
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
