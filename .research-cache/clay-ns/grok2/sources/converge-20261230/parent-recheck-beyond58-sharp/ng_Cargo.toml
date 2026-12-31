@@ -1,0 +1,19 @@
+[package]
+name = "noether-guard"
+version = "0.2.1"
+edition = "2021"
+description = "Physics linter: watch the conserved quantities of a simulation for drift"
+license = "MIT"
+repository = "https://github.com/SuperInstance/noether-guard"
+documentation = "https://docs.rs/noether-guard"
+readme = "README.md"
+homepage = "https://github.com/SuperInstance/noether-guard"
+rust-version = "1.70"
+keywords = ["physics", "conservation", "noether", "simulation", "verification"]
+categories = ["science", "simulation"]
+
+exclude = ["AGENT.md", "memory/", "target/"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
