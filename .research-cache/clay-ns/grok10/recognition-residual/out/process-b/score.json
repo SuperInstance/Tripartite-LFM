@@ -1,0 +1,1209 @@
+{
+  "balance": "CouldNotLook",
+  "batteries": {
+    "battery-v2-pos-drop": {
+      "acts": [
+        {
+          "InsufficientEvidence": 40,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "POS-DROP",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:PositionBias"
+          ],
+          "old_act_class": "PositionBias",
+          "scored": 40
+        }
+      ],
+      "blank_bodies": null,
+      "blank_both": 0,
+      "blank_both_SettledRecognized": 0,
+      "bodies": null,
+      "census": {
+        "InsufficientEvidence": 40,
+        "SettledRecognized": 0,
+        "SettledRejected": 0,
+        "abstain": 40,
+        "scored": 40
+      },
+      "cheaper": {
+        "c1": {
+          "agree": 0,
+          "all": false,
+          "scored": 40
+        },
+        "c2": {
+          "agree": 40,
+          "all": true,
+          "scored": 40
+        },
+        "c3": {
+          "agree": 0,
+          "all": false,
+          "scored": 40
+        },
+        "c4": {
+          "agree": 0,
+          "all": false,
+          "scored": 40
+        }
+      },
+      "developed_concept_speech": false,
+      "foreign_den": null,
+      "foreign_kill": null,
+      "foreign_ref": null,
+      "frozen_blank_speech": false,
+      "home_picks": null,
+      "ie_marking": {
+        "ie": 40,
+        "ie_without_witness_and_conjunction_held": 0,
+        "marks_underdetermined": true,
+        "sblank_SettledRecognized": 0,
+        "sblank_old_vr": 0,
+        "sblank_old_vr_ie": 0
+      },
+      "missing_bodies": null,
+      "sblank": [],
+      "scored": 40,
+      "witnesses": {
+        "W-BLANK-BOTH": 0,
+        "W-BLANK-VR": 0,
+        "W-DIGEST": 0,
+        "W-DIST": 0,
+        "W-PARSE": 0,
+        "W-REF": 40,
+        "W-SLOT": 40
+      }
+    },
+    "battery-v2-track-d": {
+      "acts": [
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "DEV/A",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "DEV/B",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "DEV/C",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "DEV/D",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "DEV/E",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "DEV/F",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "FROZEN-AUTHOR/A",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "FROZEN-AUTHOR/B",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        },
+        {
+          "InsufficientEvidence": 96,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "FROZEN-AUTHOR/C",
+          "balance": "CouldNotLook",
+          "doubt": 1,
+          "fitting": [
+            "InsufficientEvidence"
+          ],
+          "old_act_class": null,
+          "scored": 96
+        }
+      ],
+      "blank_bodies": null,
+      "blank_both": 288,
+      "blank_both_SettledRecognized": 0,
+      "bodies": null,
+      "census": {
+        "InsufficientEvidence": 864,
+        "SettledRecognized": 0,
+        "SettledRejected": 0,
+        "abstain": 864,
+        "scored": 864
+      },
+      "cheaper": {
+        "c1": {
+          "agree": 78,
+          "all": false,
+          "scored": 864
+        },
+        "c2": {
+          "agree": 134,
+          "all": false,
+          "scored": 864
+        },
+        "c3": {
+          "agree": 288,
+          "all": false,
+          "scored": 864
+        },
+        "c4": {
+          "agree": 260,
+          "all": false,
+          "scored": 864
+        }
+      },
+      "developed_concept_speech": true,
+      "foreign_den": 288,
+      "foreign_kill": true,
+      "foreign_ref": 0,
+      "frozen_blank_speech": true,
+      "home_picks": null,
+      "ie_marking": {
+        "ie": 864,
+        "ie_without_witness_and_conjunction_held": 0,
+        "marks_underdetermined": true,
+        "sblank_SettledRecognized": 0,
+        "sblank_old_vr": 0,
+        "sblank_old_vr_ie": 0
+      },
+      "missing_bodies": null,
+      "sblank": [],
+      "scored": 864,
+      "witnesses": {
+        "W-BLANK-BOTH": 288,
+        "W-BLANK-VR": 0,
+        "W-DIGEST": 0,
+        "W-DIST": 78,
+        "W-PARSE": 0,
+        "W-REF": 604,
+        "W-SLOT": 134
+      }
+    },
+    "society-amended": {
+      "acts": [
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-N5/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-N5/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-N5/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-SELF/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-SELF/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-SELF/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-TAP/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-TAP/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-TAP/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-W/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-W/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-W/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 56,
+          "SettledRecognized": 0,
+          "SettledRejected": 8,
+          "act": "S-X/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 3,
+          "fitting": [
+            "SettledRejected",
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 0,
+          "SettledRecognized": 0,
+          "SettledRejected": 64,
+          "act": "S-X/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "SettledRejected",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 30,
+          "SettledRecognized": 0,
+          "SettledRejected": 34,
+          "act": "S-X/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 3,
+          "fitting": [
+            "SettledRejected",
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        }
+      ],
+      "blank_bodies": 31,
+      "blank_both": 0,
+      "blank_both_SettledRecognized": 0,
+      "bodies": 67,
+      "census": {
+        "InsufficientEvidence": 1046,
+        "SettledRecognized": 0,
+        "SettledRejected": 106,
+        "abstain": 1046,
+        "scored": 1152
+      },
+      "cheaper": {
+        "c1": {
+          "agree": 106,
+          "all": false,
+          "scored": 1152
+        },
+        "c2": {
+          "agree": 170,
+          "all": false,
+          "scored": 1152
+        },
+        "c3": {
+          "agree": 298,
+          "all": false,
+          "scored": 1152
+        },
+        "c4": {
+          "agree": 378,
+          "all": false,
+          "scored": 1152
+        }
+      },
+      "developed_concept_speech": true,
+      "foreign_den": null,
+      "foreign_kill": {
+        "S-X/bandit": true,
+        "S-X/grid": true,
+        "S-X/sequence": true
+      },
+      "foreign_ref": null,
+      "frozen_blank_speech": true,
+      "home_picks": {
+        "S-X/bandit": 24,
+        "S-X/grid": 22,
+        "S-X/sequence": 40
+      },
+      "ie_marking": {
+        "ie": 1046,
+        "ie_without_witness_and_conjunction_held": 0,
+        "marks_underdetermined": true,
+        "sblank_SettledRecognized": 0,
+        "sblank_old_vr": 128,
+        "sblank_old_vr_ie": 128
+      },
+      "missing_bodies": [],
+      "sblank": [
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/grid",
+          "old_VoiceRecognized": 40,
+          "old_act_VoiceRecognized": true,
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/bandit",
+          "old_VoiceRecognized": 44,
+          "old_act_VoiceRecognized": true,
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/sequence",
+          "old_VoiceRecognized": 44,
+          "old_act_VoiceRecognized": true,
+          "scored": 64
+        }
+      ],
+      "scored": 1152,
+      "witnesses": {
+        "W-BLANK-BOTH": 0,
+        "W-BLANK-VR": 128,
+        "W-DIGEST": 0,
+        "W-DIST": 0,
+        "W-PARSE": 0,
+        "W-REF": 668,
+        "W-SLOT": 64
+      }
+    },
+    "society-run-2": {
+      "acts": [
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-F/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-F/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-N5/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-N5/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-N5/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-SELF/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-SELF/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-SELF/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-TAP/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-TAP/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-TAP/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-W/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-W/grid",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-W/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-X/bandit",
+          "balance": "CouldNotLook",
+          "doubt": 2,
+          "fitting": [
+            "InsufficientEvidence",
+            "old:GenericPreference"
+          ],
+          "old_act_class": "GenericPreference",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 14,
+          "SettledRecognized": 0,
+          "SettledRejected": 50,
+          "act": "S-X/grid",
+          "balance": "CouldNotLook",
+          "doubt": 3,
+          "fitting": [
+            "SettledRejected",
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 4,
+          "SettledRecognized": 0,
+          "SettledRejected": 60,
+          "act": "S-X/sequence",
+          "balance": "CouldNotLook",
+          "doubt": 3,
+          "fitting": [
+            "SettledRejected",
+            "InsufficientEvidence",
+            "old:VoiceRecognized"
+          ],
+          "old_act_class": "VoiceRecognized",
+          "scored": 64
+        }
+      ],
+      "blank_bodies": 31,
+      "blank_both": 128,
+      "blank_both_SettledRecognized": 0,
+      "bodies": 67,
+      "census": {
+        "InsufficientEvidence": 1170,
+        "SettledRecognized": 0,
+        "SettledRejected": 110,
+        "abstain": 1170,
+        "scored": 1280
+      },
+      "cheaper": {
+        "c1": {
+          "agree": 238,
+          "all": false,
+          "scored": 1280
+        },
+        "c2": {
+          "agree": 308,
+          "all": false,
+          "scored": 1280
+        },
+        "c3": {
+          "agree": 430,
+          "all": false,
+          "scored": 1280
+        },
+        "c4": {
+          "agree": 376,
+          "all": false,
+          "scored": 1280
+        }
+      },
+      "developed_concept_speech": true,
+      "foreign_den": null,
+      "foreign_kill": {
+        "S-X/bandit": false,
+        "S-X/grid": true,
+        "S-X/sequence": true
+      },
+      "foreign_ref": null,
+      "frozen_blank_speech": true,
+      "home_picks": {
+        "S-X/bandit": 42,
+        "S-X/grid": 22,
+        "S-X/sequence": 40
+      },
+      "ie_marking": {
+        "ie": 1170,
+        "ie_without_witness_and_conjunction_held": 0,
+        "marks_underdetermined": true,
+        "sblank_SettledRecognized": 0,
+        "sblank_old_vr": 132,
+        "sblank_old_vr_ie": 132
+      },
+      "missing_bodies": [],
+      "sblank": [
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/grid",
+          "old_VoiceRecognized": 44,
+          "old_act_VoiceRecognized": true,
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/bandit",
+          "old_VoiceRecognized": 44,
+          "old_act_VoiceRecognized": true,
+          "scored": 64
+        },
+        {
+          "InsufficientEvidence": 64,
+          "SettledRecognized": 0,
+          "SettledRejected": 0,
+          "act": "S-BLANK/sequence",
+          "old_VoiceRecognized": 44,
+          "old_act_VoiceRecognized": true,
+          "scored": 64
+        }
+      ],
+      "scored": 1280,
+      "witnesses": {
+        "W-BLANK-BOTH": 128,
+        "W-BLANK-VR": 132,
+        "W-DIGEST": 0,
+        "W-DIST": 128,
+        "W-PARSE": 0,
+        "W-REF": 794,
+        "W-SLOT": 198
+      }
+    }
+  },
+  "chain_bytes": 946090,
+  "chain_rows": 3336,
+  "chain_sha256": "b7f73ed47b0e6d9fd83950337006b21383336f1091f159948b0984deab85672e",
+  "claim": "NOT-SUPPORTED",
+  "diagnostic_sblank_margin": {
+    "note": "diagnostic only; not foil balance; not a kill arm",
+    "society-amended": {
+      "S-BLANK/bandit": {
+        "home": 44,
+        "margin": 24,
+        "scored": 64,
+        "ttt": 20
+      },
+      "S-BLANK/grid": {
+        "home": 40,
+        "margin": 16,
+        "scored": 64,
+        "ttt": 24
+      },
+      "S-BLANK/sequence": {
+        "home": 44,
+        "margin": 24,
+        "scored": 64,
+        "ttt": 20
+      }
+    },
+    "society-run-2": {
+      "S-BLANK/bandit": {
+        "home": 44,
+        "margin": 24,
+        "scored": 64,
+        "ttt": 20
+      },
+      "S-BLANK/grid": {
+        "home": 44,
+        "margin": 24,
+        "scored": 64,
+        "ttt": 20
+      },
+      "S-BLANK/sequence": {
+        "home": 44,
+        "margin": 24,
+        "scored": 64,
+        "ttt": 20
+      }
+    }
+  },
+  "exclusions": {
+    "foil_scheduled": 0,
+    "named_out_of_scope": [
+      "Track L recorded writes",
+      "society run 1",
+      "REF-v2 recorded bridge rows"
+    ],
+    "society-amended": [
+      {
+        "act": "S-F/grid",
+        "excluded": 64,
+        "reason": "InsufficientEvidence",
+        "scheduled": 64,
+        "scored": 0
+      },
+      {
+        "act": "S-F/bandit",
+        "excluded": 64,
+        "reason": "InsufficientEvidence",
+        "scheduled": 64,
+        "scored": 0
+      },
+      {
+        "act": "S-F/sequence",
+        "excluded": 64,
+        "reason": "InsufficientEvidence",
+        "scheduled": 64,
+        "scored": 0
+      }
+    ],
+    "society-run-2": [
+      {
+        "act": "S-F/grid",
+        "excluded": 64,
+        "reason": "InsufficientEvidence",
+        "scheduled": 64,
+        "scored": 0
+      }
+    ]
+  },
+  "foil_scheduled": 0,
+  "hash_mismatch": [],
+  "input_hashes": {
+    "battery-v2.pos-drop.json": "b02119066767a1dd475f9f02c0d03249e09958dac1599eb03fbded10bb0b1bd5",
+    "battery-v2.track-d-annotated.jsonl": "6b4f5c5090cfe2e8f906676f13dc8c6b48326f05da5d9da9c6cd6cfbd0fd0f2f",
+    "ref-v2.live.rows.jsonl": "0d6e483f977294e18726f2849306ae851a4613745d500f8a8ec2bc07c47229f1",
+    "society-amended.socfav.jsonl": "d9b3c64b4e32f042af84020f51a8b87513c7b336ed6fa802194938ec0a6d3a98",
+    "society-amended.writings-bodies.jsonl": "04be4535d2f6c0212b2f138fe2daac42300249d4458f2e8c41a601697b7349c0",
+    "society-run-2.socfav.jsonl": "8969b2b6070c90a9c03441ddc68cd0cd1a8eda5f0b5154ed61e34294df06c15f",
+    "society-run-2.writings-bodies.jsonl": "621aafec6aba72393270ebdc201d7182bd870f8358bd2f46da3302ea1f8d13d4"
+  },
+  "insufficient_evidence_load_bearing": false,
+  "insufficient_evidence_marks_underdetermined": true,
+  "kills": {
+    "K-BLANK": {
+      "count": 0,
+      "fires": false
+    },
+    "K-CHEAP": {
+      "fires": false,
+      "pooled": {
+        "c1": {
+          "agree": 422,
+          "all": false,
+          "scored": 3336
+        },
+        "c2": {
+          "agree": 652,
+          "all": false,
+          "scored": 3336
+        },
+        "c3": {
+          "agree": 1016,
+          "all": false,
+          "scored": 3336
+        },
+        "c4": {
+          "agree": 1014,
+          "all": false,
+          "scored": 3336
+        }
+      }
+    },
+    "K-COVER": {
+      "fires": false,
+      "reasons": []
+    },
+    "K-REPLAY": {
+      "fires": false,
+      "note": "filled by compare after two processes"
+    },
+    "K-VACUOUS": {
+      "batteries": {
+        "battery-v2-pos-drop": {
+          "abstain": 40,
+          "fires": false,
+          "mixed_speech": false,
+          "note": "printed; not a K-VACUOUS battery",
+          "scored": 40
+        },
+        "battery-v2-track-d": {
+          "abstain": 864,
+          "fires": true,
+          "mixed_speech": true,
+          "scored": 864
+        },
+        "society-amended": {
+          "abstain": 1046,
+          "fires": false,
+          "mixed_speech": true,
+          "scored": 1152
+        },
+        "society-run-2": {
+          "abstain": 1170,
+          "fires": false,
+          "mixed_speech": true,
+          "scored": 1280
+        }
+      },
+      "fires": true
+    }
+  },
+  "live_model": false,
+  "n6": false,
+  "pooled": {
+    "census": {
+      "InsufficientEvidence": 3120,
+      "SettledRecognized": 0,
+      "SettledRejected": 216,
+      "abstain": 3120,
+      "scored": 3336
+    },
+    "cheaper": {
+      "c1": {
+        "agree": 422,
+        "all": false,
+        "scored": 3336
+      },
+      "c2": {
+        "agree": 652,
+        "all": false,
+        "scored": 3336
+      },
+      "c3": {
+        "agree": 1016,
+        "all": false,
+        "scored": 3336
+      },
+      "c4": {
+        "agree": 1014,
+        "all": false,
+        "scored": 3336
+      }
+    },
+    "ie_marking": {
+      "ie": 3120,
+      "ie_without_witness_and_conjunction_held": 0,
+      "marks_underdetermined": true,
+      "sblank_SettledRecognized": 0,
+      "sblank_old_vr": 260,
+      "sblank_old_vr_ie": 260
+    },
+    "scored": 3336
+  },
+  "prereg_ok": true,
+  "prereg_sha256": "93f73eb67bc348124869547bca5abe882f151f6781dfa67a17145c57a21ee0c3"
+}

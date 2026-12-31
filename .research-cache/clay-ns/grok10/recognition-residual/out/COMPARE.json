@@ -1,0 +1,12 @@
+{
+  "prereg_sha256": "93f73eb67bc348124869547bca5abe882f151f6781dfa67a17145c57a21ee0c3",
+  "process_a_chain_sha256": "b7f73ed47b0e6d9fd83950337006b21383336f1091f159948b0984deab85672e",
+  "process_b_chain_sha256": "b7f73ed47b0e6d9fd83950337006b21383336f1091f159948b0984deab85672e",
+  "process_a_score_sha256": "b9a049692d4f898fa242979436bc7e9e2be33f2360cdb363aabf45ee926e2e0e",
+  "process_b_score_sha256": "b9a049692d4f898fa242979436bc7e9e2be33f2360cdb363aabf45ee926e2e0e",
+  "chain_bytes": 946090,
+  "chain_rows": 3336,
+  "chain_mismatch": 0,
+  "score_mismatch": 0,
+  "K-REPLAY_fires": false
+}

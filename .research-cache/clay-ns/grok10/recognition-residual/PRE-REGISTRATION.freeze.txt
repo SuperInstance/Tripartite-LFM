@@ -1,0 +1,6 @@
+frozen_utc 2026-12-31T18:39:13Z
+prereg_sha256 93f73eb67bc348124869547bca5abe882f151f6781dfa67a17145c57a21ee0c3
+out_files 0
+scored false
+live_model false
+n6 false
