@@ -1,4 +1,19 @@
-# ORCHESTRATION STATE — nightshift root (2026-12-30 ~14:25 AKST)
+# ORCHESTRATION STATE — nightshift root (2026-12-30 ~15:10 AKST)
+
+CURRENT STATE (post wave-3): origin-receipt / witness-receipt / relay-receipt 0.1.0
+PUBLISHED (answerability/recognition/provenance triad; repos + CI + topics; ledger
+updated). RUNNING children (limit 4): ns-rerun stage1 (Lean toolchain), polis-tick0
+(the tick-0 emergence sim — the final critique's "real remaining item"), v1-spec-merge
++ semantic-vacuity lint (qwen4-max), policy-chain (sequence governance). QUEUED organs:
+budget-meter, receipt-explorer, polyglot-conformance, constraint-vacuity-lint,
+experiment-ideation-gpu. Grok2/3/4 on FULL THROTTLE (user approved) ahead of WSL
+restart; standing orders: branch-only pushes, no-delete, report PUSHES.md, root
+publishes. GPU bridge STILL DOWN (cuInit 100, 0 devices, dxgk create_process -75);
+recovery = host-side `wsl --shutdown`; roofline E1/E2 + determinism E3/E4 staged at
+breakthroughs/rnd/gpu-mma-roofline/, fire on recovery. Final critique banked as
+.research-cache/vision/seeds-accountable-emergence/07-final-critique.md (convergence
+signal: stop amending run tick 0; WEAK emergence; two v1 completions: forgetting
+scope sentence + seeded/emergent/constitutional taxonomy).
 
 PURPOSE: survives context compaction. This file + git log + runner (258 tasks) + docs/PUBLICATIONS.md + research/nightshift/*.md = complete restore point. READ ME FIRST after compaction, then research/nightshift/ROADMAP-ROUNDS.md (forward rounds + model routing) and .research-cache/plans/MODEL-POLICY.md.
 
