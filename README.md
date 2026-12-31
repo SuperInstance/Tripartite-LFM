@@ -6,7 +6,7 @@ Three adaptation loops — **Ethos** (hardware), **Logos** (application), **Path
 (user) — share one trunk, and each keeps private state the other two cannot read.
 The target is NVIDIA Jetson AGX Thor.
 
-Alongside the plan, this line has shipped 53 published Rust crates + 2 PyPI packages (API-verified 2026-12-30), and a
+Alongside the plan, this line has shipped 66 published Rust crates + 2 PyPI packages (ledger API-verified 2026-12-31), and a
 conformance-corpus discipline: the full ledger is [docs/PUBLICATIONS.md](docs/PUBLICATIONS.md), and
 [docs/VERIFY.md](docs/VERIFY.md) lists the exact commands to reproduce every headline number on
 your own machine, without our hardware or API keys.
@@ -30,6 +30,7 @@ this Thor is in [docs/RUN.md](docs/RUN.md). What the first run measured is in
 | The evidence base, file by file | [research/README.md](research/README.md) |
 | What agents found doing real work | [research/playtest/PROTOCOL.md](research/playtest/PROTOCOL.md) — in flight |
 | What has been published to crates.io | [docs/PUBLICATIONS.md](docs/PUBLICATIONS.md) |
+| Estate README-vs-code honesty audit (31 repos, A/B/C grades) | [docs/ESTATE-AUDIT-2026-12-30.md](docs/ESTATE-AUDIT-2026-12-30.md) |
 | The vocabulary | [docs/GLOSSARY.md](docs/GLOSSARY.md) |
 | What is undecided, and what would settle it | [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) |
 | How to run the harness on Thor | [docs/RUN.md](docs/RUN.md) |
