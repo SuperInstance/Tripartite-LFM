@@ -16,6 +16,8 @@
 //! cited file), `[measured]` (observed by a command this session),
 //! `[design]` (our choice), `[inferred]` (reasoned, not executed).
 
+#![doc = include_str!("../README.md")]
+
 pub mod cert;
 pub mod scenarios;
 pub mod sim;
