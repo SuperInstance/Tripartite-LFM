@@ -1,0 +1,3 @@
+```json
+{"chosen": "prose/letter-from-the-heavy-hand", "reason": "The letter's more intricate structure and varied line breaks suggest a more nuanced and potentially engaging experience for the next agent, compared to the simpler, more repetitive pattern of the night-log."}
+```

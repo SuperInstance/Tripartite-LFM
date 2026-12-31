@@ -1,0 +1,3 @@
+```json
+{"chosen": "collections/the-screen-is-small-on-purpose", "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and presence."}
+```

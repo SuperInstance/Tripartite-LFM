@@ -1,0 +1,35 @@
+{
+  "pairs": {
+    "corpus": {
+      "addresses": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "decorative": {
+        "encoding": "hatched-2x2",
+        "noise": "0.30"
+      },
+      "legible": {
+        "encoding": "glyph3x5",
+        "noise": "0.05"
+      },
+      "blocked": false
+    },
+    "distinct": {
+      "addresses": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "decorative": {
+        "encoding": "hatched-2x2",
+        "noise": "0.30"
+      },
+      "legible": {
+        "encoding": "glyph3x5",
+        "noise": "0.05"
+      },
+      "blocked": false
+    }
+  },
+  "blocked": []
+}

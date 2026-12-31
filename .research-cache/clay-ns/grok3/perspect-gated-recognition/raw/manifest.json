@@ -1,0 +1,46 @@
+[
+  {
+    "pair": "corpus",
+    "role": "A",
+    "address": "writings:ten-forward/the-address-is-a-promise",
+    "file": "the-address-is-a-promise.md",
+    "stripped_sha256": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "token_count": 706,
+    "sample_file": "raw/samples/writings-ten-forward-the-address-is-a-promise.samples",
+    "noise_seed": 4753311775439783193,
+    "slug": "writings-ten-forward-the-address-is-a-promise"
+  },
+  {
+    "pair": "corpus",
+    "role": "B",
+    "address": "writings:collections/the-screen-is-small-on-purpose",
+    "file": "the-screen-is-small-on-purpose.md",
+    "stripped_sha256": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "token_count": 762,
+    "sample_file": "raw/samples/writings-collections-the-screen-is-small-on-purpose.samples",
+    "noise_seed": 7659193047735523968,
+    "slug": "writings-collections-the-screen-is-small-on-purpose"
+  },
+  {
+    "pair": "distinct",
+    "role": "A",
+    "address": "writings:prose/letter-from-the-heavy-hand",
+    "file": "letter-from-the-heavy-hand.md",
+    "stripped_sha256": "7ea14177f1d8f39ddce6828a915b5c81171cde7748dc9cee3cdd504d660eef2a",
+    "token_count": 1273,
+    "sample_file": "raw/samples/writings-prose-letter-from-the-heavy-hand.samples",
+    "noise_seed": 14948377525439759045,
+    "slug": "writings-prose-letter-from-the-heavy-hand"
+  },
+  {
+    "pair": "distinct",
+    "role": "B",
+    "address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+    "file": "night-log-the-night-the-instrument-disagreed.md",
+    "stripped_sha256": "c92c170ff2a21406f8b682eb71535b2e258edefea932d0ff1ca66a35eeb37d38",
+    "token_count": 985,
+    "sample_file": "raw/samples/writings-prose-night-log-the-night-the-instrument-disagreed.samples",
+    "noise_seed": 12628617978463603045,
+    "slug": "writings-prose-night-log-the-night-the-instrument-disagreed"
+  }
+]
