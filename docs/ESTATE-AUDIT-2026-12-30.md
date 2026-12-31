@@ -131,3 +131,29 @@ not “0% vacuous.” inverse-pull RESULTS-P02.md is a pull/refuse regime table,
 
 Method note: every README fix must be checked against the repo's own source (two-number law),
 keep the outsider voice, and state honest limits rather than delete them. Negatives stay.
+
+---
+
+## Update 2026-12-31 — grok findings banked
+
+Full bank: [research/nightshift/GROK-METRIC-SCAFFOLDING-AND-FRONTIER.md](../research/nightshift/GROK-METRIC-SCAFFOLDING-AND-FRONTIER.md)
+(metric-scaffolding corrections, next-audit frontier, 36-row live-version table fetched ~06:38Z).
+
+**Metric-scaffolding (phenomenon vs enforcement-loop rate):** five live crates publish a headline
+whose denominator includes the checker's own loop — interval-core (0/99,277 → containment 0/14,277),
+determinism-harness (localization 2,779/6,000 → undetected 0/6,000 + reached-replay 2,779/2,779),
+inverse-pull (0/139,361 decided → exact 139,361/403,893 all), udg-verifier (100,000/100,000 rejection
+needs a valid-case denominator for false-accepts), weight-journal (18,413/18,413 catch ≠ exact-index
+localization, which is 64/64 + 17/17). Action: docs sweep to print the corrected phenomenon fraction
+with its exclusion companions (two-number law).
+
+**Next-audit frontier (vacuity/overclaim, ranked):** mpc-certified (D2 self-graded `certified` flag,
+kkt<1e-6 inside the solver, no `fn verify`, RESULTS 404) → info-geometry-cert (D2 residual from the
+same projection, headline outruns the honest numeric-residual limit) → pythagorean-hodograph (D4
+default install is the float path, exact opt-in) → cyclotomic-exact (D1 GitHub overflow sentence omits
+5,343/16,500). mpc-certified audit dispatched to grok2.
+
+**Live-version splits remaining:** deadband-link GH 0.1.3 vs crates 0.1.4; lean-export-index GH 0.1.5
+vs crates 0.1.6; determinism-cert Python 0.1.0 vs Rust/crates 0.1.2. e-process 0.1.4 and phi-lattice
+0.6.4 agree GitHub↔crates. No audited crate certifies a continuum Navier–Stokes residual.
+
