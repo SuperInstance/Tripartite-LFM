@@ -1,0 +1,32 @@
+{
+  "start": "2026-12-31T05:26:49Z",
+  "end": "2026-12-31T05:34:03Z",
+  "sample": [
+    "KETI-Andy/NS-exp",
+    "Millennialinformaticist/NavierStokesAndEuler-tracktrend",
+    "andyrandriamiarisoa-web/OpenAi_NavierStokesAndEuler",
+    "cos4comp/nse2",
+    "joshjvmes/NavierStokesAndEuler-openai",
+    "swxrob/fork_navierstokesandeuler",
+    "v5ph/navier-study",
+    "5ky9uy/NavierStokesAndEuler",
+    "AMChristian/navierstokesandeuler",
+    "AdvancedAI-NL/NavierStokesAndEuler",
+    "Allan70/NavierStokesAndEuler",
+    "Appeon-a-Lew/NavierStokesAndEuler",
+    "Bibars-Amangeldy/NavierStokesAndEuler",
+    "BochaoKong/NavierStokesAndEuler",
+    "Bohr-niels/NavierStokesAndEuler"
+  ],
+  "fetches": 90,
+  "trees_fetched_http_200": 8,
+  "http_403": 0,
+  "http_404": 0,
+  "http_200": 83,
+  "other": 7,
+  "skipped_host_stop": 0,
+  "host_stopped": {
+    "api.github.com": false,
+    "raw.githubusercontent.com": false
+  }
+}
