@@ -1,0 +1,18 @@
+[package]
+name = "society-foil-discrimination"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Society checkpoint with foil discrimination and S-BLANK promoted to a kill."
+
+[[bin]]
+name = "society"
+path = "src/main.rs"
+
+[dependencies]
+dianoia-core = "=0.2.0"
+dianoia-worlds = { version = "=0.2.0", default-features = false }
+niche-lineage = { path = "vendor/niche-lineage" }
+plato-room-core = "=0.1.0"
+
+[workspace]
