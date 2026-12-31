@@ -194,7 +194,20 @@ Access window on that note: 2026-12-31T04:14Z–04:25Z. Thirteen named lookups a
 
 `lau-conservation-laws` `src/lib.rs:1-5` says the crate “Proves” CUDAclaw conservation, while `src/cudaclaw.rs:65-85` is a CPU periodic upwind loop. `conservation-regime` has no `.rs` or `.py` in the live tree. `conservation-reproducibility` is the only search-extra hit in that note with `RESULTS.md`; those scripts were not re-run.
 
-Not fetched in that note, so still open: `conservation-spectral-topology-rs`, `conservation-spectral-v2`, `lau-conservation-spectral`, `conservation-sheaf-flow-rs`. The note’s verdict sentence: none of the audited sources implement a 3-D incompressible Navier–Stokes discretisation, a Leray projector, or a continuum regularity certificate.
+The note’s verdict sentence: none of the audited sources implement a 3-D incompressible Navier–Stokes discretisation, a Leray projector, or a continuum regularity certificate. The four names that note did not fetch were read later in `audit-conservation-missing.md`.
+
+### Conservation names missing from the prior note `[verified-by-fetch]` from `audit-conservation-missing.md`
+
+Access window: 2026-12-31T04:27:50Z–04:30:35Z. All four lookups returned HTTP 200. `RESULTS.md` and `pyproject.toml` returned 404 on each. Parent re-fetch of the four `Cargo.toml` versions at 04:31Z matched the table.
+
+| repo | version | what the fetched src does |
+|---|---|---|
+| conservation-spectral-topology-rs | package `conservation-spectral-topology` 0.1.0 | nalgebra spectrum; sweep-cut Cheeger; `residual = L f` on a graph Laplacian (`src/ecosystem.rs:64-65`) |
+| conservation-spectral-v2 | 0.2.0 | unnormalized Laplacian; power iteration; `CR(a)=aᵀLa/‖a‖²` |
+| lau-conservation-spectral | 0.1.0 | `L=D−A`; T1–T5 graph checks; forward-Euler heat step |
+| conservation-sheaf-flow-rs | package `conservation-sheaf-flow` 0.2.3 | sheaf Laplacian; Euler `dq/dt=−Lq`; gap is the smallest non-zero eigenvalue |
+
+None of the four fetched bodies uses `i128`, rationals, intervals, or `no_std`. A source grep for `Navier`, `Stokes`, `incompressible`, and `Leray` returned no hits. The note’s verdict: none of the four certifies a continuum conservation law or a Navier–Stokes residual. `CONSERVATION-AUDIT.md` had left `conservation-spectral-v2`, `lau-conservation-spectral`, and `conservation-sheaf-flow-rs` unread; this later note read those three.
 
 ### Hodge fold `[verified-by-fetch]` from `audit-hodge.md`
 
