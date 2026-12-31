@@ -7,7 +7,7 @@ edition = "2021"
 rust-version = "1.70"
 description = "Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical to ternary-engine-q32 0.1.0. no_std + alloc, forbid(unsafe_code), zero runtime deps."
 license = "MIT OR Apache-2.0"
-publish = false
+publish = true
 keywords = ["ternary", "bitplane", "swar", "no-std", "fixed-point"]
 categories = ["algorithms", "no-std"]
 
