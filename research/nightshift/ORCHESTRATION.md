@@ -1,6 +1,6 @@
 # ORCHESTRATION STATE — nightshift root (2026-12-30 ~14:25 AKST)
 
-PURPOSE: survives context compaction. This file + git log + runner (258 tasks) + docs/PUBLICATIONS.md + research/nightshift/*.md = complete restore point. READ ME FIRST after compaction.
+PURPOSE: survives context compaction. This file + git log + runner (258 tasks) + docs/PUBLICATIONS.md + research/nightshift/*.md = complete restore point. READ ME FIRST after compaction, then research/nightshift/ROADMAP-ROUNDS.md (forward rounds + model routing) and .research-cache/plans/MODEL-POLICY.md.
 
 ## FLEET TRUTH (API-swept today)
 54 crates.io + 2 PyPI. Newest: cyclotomic-exact 0.1.0, udg-verifier 0.1.1 (0.1.0 BROKEN via staging bug - rsync nested-exclude ate tests/fixtures; publish_helper.sh + research/nightshift/publish-flow-lessons.md now the law; staged test COUNT must equal working-tree COUNT; repo snapshots always from published tarball). Motion four: bvh-canon, motion-replay-cert, pose-band-cert, clipspan. Also today: chess-core, matrix-sim, ternary-engine-q32, plato-room-core (name collision handled: crates free, GitHub ternary-engine squatted - q32 suffix; lib name stays ternary_engine). tiny-chess-agent PR#1 MERGED green. 0-downloads on motion crates noted; public-surface lane queued to fix distribution.
