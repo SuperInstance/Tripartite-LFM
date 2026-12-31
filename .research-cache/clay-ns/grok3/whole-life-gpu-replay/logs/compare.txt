@@ -1,0 +1,31 @@
+cpu-bytes 2445 sha 6fe4c339a01d6495c1845796acb85f8f2f607b7741c966b7791fafeaeb33ef48
+gpu-bytes 2445 sha 6fe4c339a01d6495c1845796acb85f8f2f607b7741c966b7791fafeaeb33ef48
+to_bytes EQUAL 2445/2445 bytes
+cpu-root a07e1d713b5222cc84b85d41efb6932de3ae84a18f8abe96debe446dce6d071e
+gpu-root a07e1d713b5222cc84b85d41efb6932de3ae84a18f8abe96debe446dce6d071e
+root EQUAL 32/32 bytes
+recorded-root EQUAL
+recorded-sha EQUAL
+receipt-count cpu 20 gpu 20
+receipt 0 GPU-CERTIFIED row 80/80 head 32/32
+receipt 1 GPU-CERTIFIED row 80/80 head 32/32
+receipt 2 GPU-CERTIFIED row 80/80 head 32/32
+receipt 3 GPU-CERTIFIED row 80/80 head 32/32
+receipt 4 GPU-CERTIFIED row 80/80 head 32/32
+receipt 5 GPU-CERTIFIED row 80/80 head 32/32
+receipt 6 GPU-CERTIFIED row 80/80 head 32/32
+receipt 7 GPU-CERTIFIED row 80/80 head 32/32
+receipt 8 GPU-CERTIFIED row 80/80 head 32/32
+receipt 9 GPU-CERTIFIED row 80/80 head 32/32
+receipt 10 GPU-CERTIFIED row 80/80 head 32/32
+receipt 11 GPU-CERTIFIED row 80/80 head 32/32
+receipt 12 GPU-CERTIFIED row 80/80 head 32/32
+receipt 13 GPU-CERTIFIED row 80/80 head 32/32
+receipt 14 GPU-CERTIFIED row 80/80 head 32/32
+receipt 15 GPU-CERTIFIED row 80/80 head 32/32
+receipt 16 GPU-CERTIFIED row 80/80 head 32/32
+receipt 17 GPU-CERTIFIED row 80/80 head 32/32
+receipt 18 GPU-CERTIFIED row 80/80 head 32/32
+receipt 19 GPU-CERTIFIED row 80/80 head 32/32
+receipts matched 20/20
+K-BITIDENT chain image does not fire
