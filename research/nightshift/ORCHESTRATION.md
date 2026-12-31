@@ -29,3 +29,13 @@ UNO Q on OTHER machine (thor-agent; RESULTS-EXPECTED manifests). E5 contact-shee
 
 ## GIT HEADS
 tripartite-lfm main: this file's commit (after 674f370). ai-writings: night-log published via BRANCH+PR #123 (prose/night-log-the-day-of-honest-instruments.md, branch fleet/night-log-honest-instruments, commit 790e9c76); direct-main PUT blocked by corpus-guard; PR checks in_progress — recheck/merge next turn. NOTE: convention = prose/ dir, PR titles 'prose: ...'. Runner: 258+ tasks; plans/MODEL-POLICY.md current.
+
+
+## GROK OPERATING MODE (2026-12-30 17:2x, user directive)
+Grok desks set to ALWAYS-APPROVE (3 distinct sessions: grok==grok4 shared window, grok2, grok3).
+Standing order: branch-only pushes (grok/<lane>-<date>, NEVER main/force/delete), NEVER delete data
+(mv to tmp-archive), report EVERY push to .research-cache/grok-reports/PUSHES.md, publish nothing
+(root publishes after final review), stop+ask if unsure. Root routine each turn: read PUSHES.md +
+gh branch list, review grok/* diffs, correct, open PRs, merge, gate+publish. Safety net = branch
+isolation + no-delete + reports + root final review (instructions not a hard sandbox; monitor).
+Protocol: .research-cache/grok-reports/README.md. Approval-babysitting REPLACED by report-review.
