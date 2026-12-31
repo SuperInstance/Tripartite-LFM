@@ -1,0 +1,29 @@
+
+
+
+[package]
+name = "continued-fractions"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+description = "Exact continued fractions for rationals: canonical expansion, convergents, semiconvergents, provably best rational approximation with exact error bounds, and Stern-Brocot paths. Zero dependencies, no_std, forbid(unsafe_code)."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/continued-fractions"
+repository = "https://github.com/SuperInstance/continued-fractions"
+homepage = "https://crates.io/crates/continued-fractions"
+keywords = ["continued-fractions", "stern-brocot", "rational", "approximation", "numerics"]
+categories = ["algorithms", "no-std", "mathematics", "no-std::no-alloc"]
+
+[lib]
+name = "continued_fractions"
+path = "src/lib.rs"
+
+[dependencies]
+# zero external dependencies
+
+[dev-dependencies]
+# zero external dependencies
+
+[profile.release]
+overflow-checks = true

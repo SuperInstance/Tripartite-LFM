@@ -1,0 +1,15 @@
+[package]
+name = "spectral-gap"
+version = "0.1.2"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Spectral gap (lambda2 / algebraic connectivity) estimation with residual certificates: Lanczos with deflation, normalized gap, Cheeger bounds, Fiedler sweep conductance"
+repository = "https://github.com/SuperInstance/spectral-gap"
+homepage = "https://github.com/SuperInstance/spectral-gap"
+documentation = "https://docs.rs/spectral-gap"
+readme = "README.md"
+keywords = ["spectral-gap", "graph", "laplacian", "cheeger", "lanczos"]
+categories = ["science", "mathematics", "algorithms"]
+
+[dependencies]

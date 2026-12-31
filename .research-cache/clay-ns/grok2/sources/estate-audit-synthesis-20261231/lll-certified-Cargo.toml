@@ -1,0 +1,14 @@
+[package]
+name = "lll-certified"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "LLL lattice reduction with checkable certificates: unimodular transform, size-reduction and Lovasz receipts, Hermite factor"
+repository = "https://github.com/SuperInstance/lll-certified"
+homepage = "https://github.com/SuperInstance/lll-certified"
+documentation = "https://docs.rs/lll-certified"
+readme = "README.md"
+keywords = ["lll","lattice-reduction","cryptography","certificate"]
+categories = ["mathematics", "science"]
+
+[dependencies]

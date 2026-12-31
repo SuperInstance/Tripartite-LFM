@@ -1,0 +1,29 @@
+
+
+[package]
+name = "fidelity-cert"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+description = "Certified bounds for quantized-weight error: rigorous per-element enclosures of the error a GGUF quantized block introduces, with digest-bound, verifiable certificates."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["quantization", "quantization-error", "gguf", "interval-arithmetic", "llm"]
+categories = ["science", "no-std", "no-std::no-alloc"]
+documentation = "https://docs.rs/fidelity-cert"
+repository = "https://github.com/SuperInstance/fidelity-cert"
+homepage = "https://crates.io/crates/fidelity-cert"
+
+[lib]
+name = "fidelity_cert"
+path = "src/lib.rs"
+
+[dependencies]
+# The only dependency is our own published interval crate; the path is for
+# local development, the version requirement is what a publish would use.
+interval-core = { version = "0.1", path = "../../../breakthroughs/rnd/interval-core" }
+
+[dev-dependencies]
+
+[profile.release]
+overflow-checks = true

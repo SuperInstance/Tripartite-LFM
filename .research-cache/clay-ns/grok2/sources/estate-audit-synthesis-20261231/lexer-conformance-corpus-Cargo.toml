@@ -1,0 +1,22 @@
+[package]
+name = "lexer-conformance-corpus"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Zero-dependency golden corpus (Lean 4 snippets + expected token streams) and a token-diff conformance harness for hand-rolled Lean lexers."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/lexer-conformance-corpus"
+repository = "https://github.com/SuperInstance/lexer-conformance-corpus"
+homepage = "https://crates.io/crates/lexer-conformance-corpus"
+keywords = ["lean", "lean4", "lexer", "conformance", "test-vectors"]
+categories = ["development-tools", "development-tools::testing"]
+
+# Deliberately zero runtime dependencies (std only). The conformance corpus is
+# meant to be auditable and portable: no tree-sitter, no regex, no serde.
+
+[lib]
+name = "lexer_conformance_corpus"
+path = "src/lib.rs"
+
+[dependencies]

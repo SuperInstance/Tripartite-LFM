@@ -1,0 +1,30 @@
+[package]
+name = "no-exec-assert"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.99"
+description = "Read-only Lean source and export scanner that never executes artifact code, with tri-state policy assertions."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/SuperInstance/no-exec-assert"
+homepage = "https://github.com/SuperInstance/no-exec-assert"
+keywords = ["lean", "lean4", "audit", "static-analysis", "no-exec"]
+categories = ["command-line-utilities", "development-tools"]
+
+[lib]
+name = "no_exec_assert"
+path = "src/lib.rs"
+
+[[bin]]
+name = "no-exec-assert"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+# Golden-token conformance corpus: the shipped lexer is run against its
+# hand-audited Lean 4 token streams (tests/corpus_tests.rs). Test-only.
+lexer-conformance-corpus = "0.1.0"
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,24 @@
+[package]
+name = "verdict-weight"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+description = "Turn a live weight-edit window into a reviewable verdict-log/run/v1 record: field-contract emitter, deterministic JSONL writer and a weight-journal adapter."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = [
+    "model-weights",
+    "audit-log",
+    "schema",
+    "verdict",
+    "run-record",
+]
+categories = [
+    "data-structures",
+    "no-std",
+]
+documentation = "https://docs.rs/verdict-weight"
+repository = "https://github.com/SuperInstance/verdict-weight"
+homepage = "https://crates.io/crates/verdict-weight"
+
+[dependencies]

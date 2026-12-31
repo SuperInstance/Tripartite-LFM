@@ -1,0 +1,28 @@
+[package]
+name = "lean-export-index"
+version = "0.1.5"
+edition = "2021"
+rust-version = "1.73"
+description = "Constant-memory on-disk index, positional stats and checker-capacity model for lean4export NDJSON streams"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/lean-export-index"
+repository = "https://github.com/SuperInstance/lean-export-index"
+homepage = "https://crates.io/crates/lean-export-index"
+keywords = ["lean4export", "ndjson", "jsonl", "index", "lean4"]
+categories = ["development-tools", "command-line-utilities"]
+exclude = ["logs/", ".github/"]
+
+[lib]
+name = "lean_export_index"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lean-export-index"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+debug = false

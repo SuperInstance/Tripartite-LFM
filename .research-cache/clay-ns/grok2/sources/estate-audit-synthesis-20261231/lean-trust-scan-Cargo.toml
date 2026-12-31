@@ -1,0 +1,34 @@
+[package]
+name = "lean-trust-scan"
+version = "0.1.6"
+edition = "2021"
+rust-version = "1.70"
+description = "Lean-aware lexer-level static scanner for trust and build hazards in Lean source (heuristic triage; not a trust proof)."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/lean-trust-scan"
+repository = "https://github.com/SuperInstance/lean-trust-scan"
+homepage = "https://crates.io/crates/lean-trust-scan"
+keywords = ["lean", "lean4", "linter", "static-analysis", "axiom"]
+categories = ["command-line-utilities", "development-tools"]
+exclude = ["tests/fixtures/tree/"]
+
+[lib]
+name = "lean_trust_scan"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lean-trust-scan"
+path = "src/main.rs"
+required-features = ["std"]
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+
+[dev-dependencies]
+# Golden-token conformance corpus: the shipped lexer is run against its
+# hand-audited Lean 4 token streams (tests/corpus_tests.rs).
+lexer-conformance-corpus = "0.1.0"

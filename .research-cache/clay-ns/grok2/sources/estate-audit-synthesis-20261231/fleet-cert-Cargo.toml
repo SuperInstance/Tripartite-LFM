@@ -1,0 +1,34 @@
+[package]
+name = "fleet-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Quantization-fidelity certificates for GGUF files: certified per-element error enclosures for Q4_0/Q4_1/Q5_0/Q5_1/Q8_0 blocks (interval core from fidelity-cert), the fleet-cert/v1 JSON certificate schema, and an issue/verify CLI built on gguf-mmap."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/SuperInstance/fleet-cert"
+homepage = "https://github.com/SuperInstance/fleet-cert"
+keywords = ["quantization", "gguf", "interval-arithmetic", "certificate", "llm"]
+categories = ["science", "command-line-utilities", "filesystem"]
+
+[features]
+default = ["gguf"]
+# The GGUF file layer and CLI. Pulls in gguf-mmap (and thereby std);
+# with --no-default-features the crate is the original no_std interval core.
+gguf = ["dep:gguf-mmap"]
+
+[dependencies]
+interval-core = "0.1"
+gguf-mmap = { version = "0.2", optional = true }
+
+[lib]
+name = "fleet_cert"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fleet-cert"
+path = "src/main.rs"
+required-features = ["gguf"]
+
+[profile.release]
+overflow-checks = true
