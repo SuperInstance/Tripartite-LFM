@@ -11,7 +11,12 @@ use float_rounding_cert::e4::{
     campaign, generate_inputs, input_digest, ORDERINGS_TESTED, RECORDED_CHUNKED_BITS,
     RECORDED_FIXED_BITS, RECORDED_INPUT_DIGEST,
 };
+use float_rounding_cert::residual::{
+    check_enclosure, exact_sums, sequential_rounding_bound_width, SCALE_BITS,
+};
+use float_rounding_cert::verdict::Enclosure;
 use float_rounding_cert::{issue, seal, verify, PREREG_SHA256};
+use interval_core::Interval;
 
 fn get_mut<'a>(document: &'a mut Json, key: &str) -> &'a mut Json {
     match document {
@@ -26,6 +31,70 @@ fn get_mut<'a>(document: &'a mut Json, key: &str) -> &'a mut Json {
 
 fn reseal(document: Json) -> Json {
     seal(&document)
+}
+
+fn push_field(document: &mut Json, key: &str, value: Json) {
+    match document {
+        Json::Obj(fields) => fields.push((key.to_string(), value)),
+        _ => panic!("not an object"),
+    }
+}
+
+fn ordering_mut(document: &mut Json, index: usize) -> &mut Json {
+    match get_mut(document, "orderings") {
+        Json::Arr(items) => items
+            .get_mut(index)
+            .unwrap_or_else(|| panic!("no ordering {index}")),
+        _ => panic!("orderings is not an array"),
+    }
+}
+
+fn abs_f32_arm() -> Json {
+    let bits = RECORDED_FIXED_BITS.to_le_bytes();
+    let body = Json::Obj(vec![
+        (
+            "claim".into(),
+            Json::Obj(vec![
+                ("class".into(), Json::Str("bitwise".into())),
+                ("bound".into(), Json::Null),
+            ]),
+        ),
+        (
+            "artefact".into(),
+            Json::Obj(vec![
+                ("name".into(), Json::Str("smuggled-abs".into())),
+                ("dtype".into(), Json::Str("f32".into())),
+                ("count".into(), Json::Int(1)),
+                ("by_construction".into(), Json::Bool(false)),
+            ]),
+        ),
+        ("fixture_kind".into(), Json::Str("measured".into())),
+        (
+            "devices".into(),
+            Json::Arr(vec![
+                Json::Obj(vec![
+                    ("id".into(), Json::Str("cpu-abs-a".into())),
+                    ("platform".into(), Json::Str("cpu-rust".into())),
+                    ("output_sha256".into(), Json::Str(sha256_hex(&bits))),
+                    ("values_b64".into(), Json::Str(base64::encode(&bits))),
+                ]),
+                Json::Obj(vec![
+                    ("id".into(), Json::Str("cpu-abs-b".into())),
+                    ("platform".into(), Json::Str("cpu-rust".into())),
+                    ("output_sha256".into(), Json::Str(sha256_hex(&bits))),
+                    ("values_b64".into(), Json::Str(base64::encode(&bits))),
+                ]),
+            ]),
+        ),
+    ]);
+    let (issued, _) = cert::issue(&body).expect("bitwise f32 arm issues");
+    let (mut statement, _) = envelope::open_envelope(&issued).expect("the arm envelope opens");
+    let predicate = get_mut(&mut statement, "predicate");
+    let claim = get_mut(predicate, "claim");
+    *get_mut(claim, "class") = Json::Str("abs".into());
+    *get_mut(claim, "bound") = Json::Str("0".into());
+    let (resealed, _) = envelope::seal(&statement);
+    resealed
 }
 
 #[test]
@@ -219,4 +288,172 @@ fn pinned_arm_envelope_opens() {
     let report = cert::verify(&arm);
     assert!(report.ok, "{:?}", report.errors);
     assert_eq!(report.decision.as_deref(), Some("PASS"));
+}
+
+#[test]
+fn k_ctrl_the_e4_control_must_discriminate() {
+    let c = campaign();
+    assert_ne!(
+        c.reference_bits(),
+        c.chunked_bits(),
+        "K-CTRL: O0 bits and O1 bits must differ on this input"
+    );
+    assert!(c.control_discriminates);
+    let mut certificate = issue().expect("issue");
+    let verdict = get_mut(&mut certificate, "verdict");
+    *get_mut(verdict, "control_discriminates") = Json::Bool(false);
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-CTRL: a stored verdict that says the control did not discriminate must be refused"
+    );
+}
+
+#[test]
+fn k_o2_order_sensitivity_without_the_frozen_denominator_is_refused() {
+    let mut certificate = issue().expect("issue");
+    let residual = get_mut(&mut certificate, "residual");
+    *get_mut(residual, "orderings_differing_from_reference_over_tested") = Json::Str("8".into());
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-O2: order-sensitivity printed without / 21 must be refused"
+    );
+
+    let mut certificate = issue().expect("issue");
+    let residual = get_mut(&mut certificate, "residual");
+    *get_mut(residual, "orderings_tested") = Json::Str("2".into());
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-O2: a changed ordering denominator must be refused"
+    );
+}
+
+#[test]
+fn k_o3_float64_ulps_are_refused_as_float32_ulps() {
+    let mut certificate = issue().expect("issue");
+    let residual = get_mut(&mut certificate, "residual");
+    *get_mut(residual, "ulp_unit") = Json::Str("float64".into());
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-O3: a float64 ulp unit must be refused"
+    );
+
+    let mut certificate = issue().expect("issue");
+    let ordering = ordering_mut(&mut certificate, 1);
+    *get_mut(ordering, "float32_ulp_from_O0") = Json::Str("2.14748e9".into());
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-O3: 2.14748e9 printed as a float32 ulp must be refused"
+    );
+}
+
+#[test]
+fn k_o4_a_vacuous_enclosure_is_refused() {
+    let inputs = generate_inputs();
+    let (_exact_sum, sum_abs) = exact_sums(&inputs).expect("exact sums");
+    let bound_width =
+        sequential_rounding_bound_width(inputs.len(), sum_abs).expect("rounding bound");
+
+    let enclosure = Enclosure {
+        low: i128::MIN,
+        high: i128::MAX,
+        scale_bits: SCALE_BITS,
+    };
+    let err = check_enclosure(
+        &enclosure,
+        Interval::entire(),
+        &[RECORDED_FIXED_BITS, RECORDED_CHUNKED_BITS],
+        bound_width,
+    )
+    .expect_err("K-O4: an entire enclosure must be refused");
+    assert!(
+        err.contains("vacuous") || err.contains("entire"),
+        "K-O4: {err}"
+    );
+
+    let wide = Enclosure {
+        low: -1_000_000_000_000_000,
+        high: 1_000_000_000_000_000,
+        scale_bits: SCALE_BITS,
+    };
+    let interval = Interval::new(wide.low, wide.high).expect("wide interval");
+    let err = check_enclosure(
+        &wide,
+        interval,
+        &[RECORDED_FIXED_BITS, RECORDED_CHUNKED_BITS],
+        bound_width,
+    )
+    .expect_err("K-O4: an enclosure wider than the rounding bound must be refused");
+    assert!(err.contains("vacuous"), "K-O4: {err}");
+}
+
+#[test]
+fn k_r1_hex_width_is_canonical_and_a_real_disagreement_is_kept() {
+    assert!(same_canonical_bits("00000000c412e99c", "c412e99c").unwrap());
+    assert!(!same_canonical_bits("00000000c412e99c", "c412e998").unwrap());
+
+    let mut certificate = issue().expect("issue");
+    let ordering = ordering_mut(&mut certificate, 0);
+    *get_mut(ordering, "bits") = Json::Str("00000000c412e99c".into());
+    let report = verify(&reseal(certificate));
+    assert!(
+        report.accepted(),
+        "K-R1: a 16-digit print of the same bits is not a disagreement: {}",
+        report.detail()
+    );
+
+    let mut certificate = issue().expect("issue");
+    let ordering = ordering_mut(&mut certificate, 1);
+    *get_mut(ordering, "bits") = Json::Str("00000000c412e99c".into());
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-R1: a real bit disagreement must not be ignored after canonicalisation"
+    );
+}
+
+#[test]
+fn k_s2_an_f32_abs_arm_is_refused() {
+    let mut certificate = issue().expect("issue");
+    let arms = get_mut(&mut certificate, "arms");
+    push_field(arms, "smuggled_abs", abs_f32_arm());
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-S2: an f32 abs arm must be refused; E070 is not a PASS"
+    );
+    assert!(
+        report.detail().contains("K-S2") || report.detail().contains("E070"),
+        "{}",
+        report.detail()
+    );
+}
+
+#[test]
+fn k_s4_certify_block_cited_as_a_reduction_certificate_is_refused() {
+    let mut certificate = issue().expect("issue");
+    push_field(
+        &mut certificate,
+        "front_door",
+        Json::Str("fidelity-cert certify_block".into()),
+    );
+    let report = verify(&reseal(certificate));
+    assert!(
+        !report.accepted(),
+        "K-S4: certify_block cited as a reduction certificate must be refused"
+    );
+}
+
+#[test]
+fn the_crate_forbids_unsafe_code_and_declares_its_msrv() {
+    let manifest = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/Cargo.toml"))
+        .expect("the manifest reads");
+    assert!(manifest.contains("rust-version = \"1.75\""), "{manifest}");
+    let lib = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/src/lib.rs"))
+        .expect("the library reads");
+    assert!(lib.contains("#![forbid(unsafe_code)]"), "{lib}");
 }

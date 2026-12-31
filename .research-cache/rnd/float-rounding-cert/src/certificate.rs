@@ -643,6 +643,12 @@ fn verify_inner(document: &Json) -> Result<Derivation, RefusalInfo> {
     if let Some(why) = refuses_overclaim(&claim_wording) {
         return Err(refuse(Refusal::UncertifiedClaim, why));
     }
+    if claim_wording.contains("certify_block") {
+        return Err(refuse(
+            Refusal::UncertifiedClaim,
+            "K-S4: fidelity-cert certify_block is not a reduction certificate",
+        ));
+    }
     if let Some(front) = document.get("front_door").and_then(|v| v.as_str()) {
         if front.contains("certify_block") {
             return Err(refuse(

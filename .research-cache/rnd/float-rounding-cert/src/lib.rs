@@ -28,7 +28,7 @@
 //! ```rust
 //! use float_rounding_cert::{issue, verify};
 //!
-//! let certificate = issue().expect("the E4 record issues");
+//! let certificate = issue().expect("the pinned record issues");
 //! let report = verify(&certificate);
 //! assert!(report.accepted());
 //! assert!(report.control_discriminates());

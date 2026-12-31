@@ -9,6 +9,10 @@ license = "MIT OR Apache-2.0"
 readme = "README.md"
 keywords = ["floating-point", "rounding", "certificate", "reproducibility", "determinism"]
 categories = ["science", "algorithms"]
+documentation = "https://docs.rs/float-rounding-cert"
+repository = "https://github.com/SuperInstance/float-rounding-cert"
+homepage = "https://crates.io/crates/float-rounding-cert"
+exclude = ["target/", "target-msrv/"]
 
 [dependencies]
 # Our published crates, by version. This crate COMPOSES them: it does not

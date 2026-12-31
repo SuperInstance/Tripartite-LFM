@@ -1,6 +1,6 @@
 # float-rounding-cert 0.1.0 — RESULTS
 
-Prototype. `publish = false`. Nothing was published. Main was not touched.
+Unpublished. `publish = false`. Nothing was published. Main was not touched.
 
 ## 0. Pre-registration
 
@@ -14,12 +14,13 @@ Claim B is not the result.
 
 | gate | result |
 |---|---|
-| `cargo test` | 16 / 16 passed (2 unit, 12 integration, 2 doctest) |
-| `cargo clippy --all-targets --all-features -- -D warnings` | clean |
-| `cargo fmt --all -- --check` | clean |
-| MSRV `rustup run 1.75.0 cargo test` | 16 / 16 passed |
+| `cargo test` | 24 / 24 passed (2 unit, 20 integration, 2 doctest) |
+| `cargo clippy --all-targets -- -D warnings` | clean |
+| `cargo fmt --check` | clean |
+| MSRV `rustup run 1.75.0 cargo test` | 24 / 24 passed |
 | `#![forbid(unsafe_code)]` | present |
 | third-party crates | 0; tree is determinism-cert 0.1.3, fidelity-cert 0.1.2, interval-core 0.1.3, honest-core 0.1.2 |
+| `examples/summary.rs` | ACCEPT; prints 8/21 |
 
 ## 2. Measured campaign
 
@@ -80,7 +81,7 @@ units. The observation span is inside that bound.
 - GPU E4 replay: CouldNotLook this session. The house GPU lock was held
   by other lanes. CPU O0/O1 bits match the recorded GPU bits
   `c412e99c` / `c412e998`.
-- TestFloat Arm T: not run. This prototype's discriminating control is
+- TestFloat Arm T: not run. This crate's discriminating control is
   Arm O / Arm C.
 - FLOPs: unmeasured. Claim A work units are orderings re-derived 21 / 21.
 
