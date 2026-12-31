@@ -1,0 +1,22 @@
+INSTRUMENT L1 rust-vs-cpu bytes_a=4197388 bytes_b=4197388 identical=1
+INSTRUMENT L2 rust-vs-cpu bytes_a=424 bytes_b=424 identical=1
+INSTRUMENT L3 rust-vs-cpu bytes_a=2152 bytes_b=2152 identical=1
+INSTRUMENT L4 rust-vs-cpu bytes_a=32 bytes_b=32 identical=1
+INSTRUMENT L5draws rust-vs-cpu bytes_a=32768 bytes_b=32768 identical=1
+INSTRUMENT L5salts rust-vs-cpu bytes_a=40960 bytes_b=40960 identical=1
+INSTRUMENT L6 rust-vs-cpu bytes_a=192 bytes_b=192 identical=1
+sha256sum-equivalent chain 6fe4c339a01d6495c1845796acb85f8f2f607b7741c966b7791fafeaeb33ef48 bytes=2445
+INSTRUMENT L7 abc cpu identical=1
+INSTRUMENT L7 chain cpu identical=1
+GPU L1 cpu-vs-gpu bytes_a=4197388 bytes_b=4197388 identical=1
+GPU L2 cpu-vs-gpu bytes_a=424 bytes_b=424 identical=1
+GPU L3 cpu-vs-gpu bytes_a=2152 bytes_b=2152 identical=1
+GPU L4 cpu-vs-gpu bytes_a=32 bytes_b=32 identical=1
+GPU L5draws cpu-vs-gpu bytes_a=32768 bytes_b=32768 identical=1
+GPU L5salts cpu-vs-gpu bytes_a=40960 bytes_b=40960 identical=1
+GPU L6 cpu-vs-gpu bytes_a=192 bytes_b=192 identical=1
+GPU L7abc cpu-vs-gpu bytes_a=32 bytes_b=32 identical=1
+GPU L7chain cpu-vs-gpu bytes_a=32 bytes_b=32 identical=1
+GPU_ARMS_AGREE=9/9
+CHAIN_SHA_MATCHES_RECORDED=1
+VERDICT integer arms agree with both oracles
