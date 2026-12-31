@@ -1,0 +1,19 @@
+[package]
+name = "niche-lineage"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Rooms v2 N3/N4 spine: niche as receipt-chain context, recognition density as a fold, sedimentation gated on a pre-registered density threshold."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/tripartite-lfm"
+
+[dependencies]
+receipt-ledger = "=0.1.0"
+origin-receipt = "=0.1.0"
+relay-receipt = "=0.1.1"
+policy-chain = "=0.1.0"
+budget-meter = "=0.1.0"
+
+# Standalone prototype: never pulled into a parent workspace.
+[workspace]
