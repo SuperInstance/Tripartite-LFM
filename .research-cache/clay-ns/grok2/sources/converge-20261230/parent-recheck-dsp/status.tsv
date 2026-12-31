@@ -1,0 +1,53 @@
+200	html__lau-signal-processing.html	https://github.com/SuperInstance/lau-signal-processing
+200	html__fft-rs.html	https://github.com/SuperInstance/fft-rs
+404	html__lau-fft.html	https://github.com/SuperInstance/lau-fft
+404	html__signal-processing.html	https://github.com/SuperInstance/signal-processing
+404	html__dsp-rs.html	https://github.com/SuperInstance/dsp-rs
+404	html__spectral-fft.html	https://github.com/SuperInstance/spectral-fft
+404	html__lau-spectral.html	https://github.com/SuperInstance/lau-spectral
+200	html__fft-core.html	https://github.com/SuperInstance/fft-core
+200	html__harmonic-analysis.html	https://github.com/SuperInstance/harmonic-analysis
+200	html__lau-harmonic-analysis.html	https://github.com/SuperInstance/lau-harmonic-analysis
+200	html__spectral-est.html	https://github.com/SuperInstance/spectral-est
+200	html__plato-spectral.html	https://github.com/SuperInstance/plato-spectral
+200	html__lau-signal-processing-agents.html	https://github.com/SuperInstance/lau-signal-processing-agents
+200	crate__fft-rs.json	https://crates.io/api/v1/crates/fft-rs
+200	crate__fft_rs.json	https://crates.io/api/v1/crates/fft_rs
+200	crate__signal-processing.json	https://crates.io/api/v1/crates/signal-processing
+200	crate__dsp-rs.json	https://crates.io/api/v1/crates/dsp-rs
+200	crate__lau-signal-processing.json	https://crates.io/api/v1/crates/lau-signal-processing
+200	crate__harmonic-analysis.json	https://crates.io/api/v1/crates/harmonic-analysis
+200	crate__lau-harmonic-analysis.json	https://crates.io/api/v1/crates/lau-harmonic-analysis
+200	crate__spectral-est.json	https://crates.io/api/v1/crates/spectral-est
+200	crate__plato-spectral.json	https://crates.io/api/v1/crates/plato-spectral
+404	crate__fft-core.json	https://crates.io/api/v1/crates/fft-core
+404	crate__lau-signal-processing-agents.json	https://crates.io/api/v1/crates/lau-signal-processing-agents
+404	crate__lau-fft.json	https://crates.io/api/v1/crates/lau-fft
+404	crate__lau-spectral.json	https://crates.io/api/v1/crates/lau-spectral
+404	crate__spectral-fft.json	https://crates.io/api/v1/crates/spectral-fft
+200	lsp__Cargo.toml	HEAD	Cargo.toml
+200	lsp__README.md	HEAD	README.md
+200	lsp__lib.rs	HEAD	src/lib.rs
+200	lsp__convolution.rs	HEAD	src/convolution.rs
+200	lsp__telemetry.rs	HEAD	src/telemetry.rs
+200	lsp__filters.rs	HEAD	src/filters.rs
+200	fftrs__Cargo.toml	HEAD	Cargo.toml
+200	fftrs__lib.rs	HEAD	src/lib.rs
+200	fftcore__Cargo.toml	HEAD	Cargo.toml
+200	fftcore__cooley_tukey.rs	HEAD	src/cooley_tukey.rs
+200	fftcore__bluestein.rs	HEAD	src/bluestein.rs
+200	fftcore__real_fft.rs	HEAD	src/real_fft.rs
+200	ha__Cargo.toml	HEAD	Cargo.toml
+200	ha__dft.rs	HEAD	src/dft.rs
+200	lha__Cargo.toml	HEAD	Cargo.toml
+200	lha__dft.rs	HEAD	src/dft.rs
+200	se__Cargo.toml	HEAD	Cargo.toml
+200	se__lib.rs	HEAD	src/lib.rs
+200	se__periodogram.rs	HEAD	src/periodogram.rs
+200	ps__Cargo.toml	HEAD	Cargo.toml
+200	ps__alert_dft.rs	HEAD	src/alert_dft.rs
+200	ps__health_spectral.rs	HEAD	src/health_spectral.rs
+200	ps__conservation.rs	HEAD	src/conservation.rs
+200	lspa__Cargo.toml	HEAD	Cargo.toml
+200	lspa__fourier.rs	HEAD	src/fourier.rs
+200	lspa__compressed_sensing.rs	HEAD	src/compressed_sensing.rs
