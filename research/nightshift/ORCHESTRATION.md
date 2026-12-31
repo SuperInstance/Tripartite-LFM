@@ -15,6 +15,19 @@ breakthroughs/rnd/gpu-mma-roofline/, fire on recovery. Final critique banked as
 signal: stop amending run tick 0; WEAK emergence; two v1 completions: forgetting
 scope sentence + seeded/emergent/constitutional taxonomy).
 
+UPDATE ~19:35 AKST: **Alibaba custom_provider billing-DEAD** (400 "account in good
+standing / overdue-payment") — killed polis-tick0 + policy-chain mid-build. ROUTE
+BUILDERS TO MiniMax M3.1-Flash (effort high) until Alibaba recovers; both re-dispatched
+on MiniMax to FINISH from disk (polis-tick0 has 1082 src lines, no tests; policy-chain
+has frozen kill + DISCOVERY, empty src). v1-spec-merge DELIVERED + root-verified:
+lint_v1.py exit 0 on v1-spec.md (1122 lines, 35 amendment rows), exit 1 on vacuous
+fixture (34 findings), self-test 0; both completions + weak-emergence present. See
+research/nightshift/ACCOUNTABLE-EMERGENCE-V1.md. Estate audit banked
+(docs/ESTATE-AUDIT-2026-12-30.md, commit ab3eebc); root README count 53->66. README
+sweep underway: ternary-electromagnetism fixed+pushed (c5deae4, ternary sources /
+f64 fields); grok2 drafting C-grade fixes; MiniMax docs worker on B-grade. Grok
+branches reviewed: their PUBLICATIONS.md edits STALE (revert relay 0.1.1) — excluded.
+
 PURPOSE: survives context compaction. This file + git log + runner (258 tasks) + docs/PUBLICATIONS.md + research/nightshift/*.md = complete restore point. READ ME FIRST after compaction, then research/nightshift/ROADMAP-ROUNDS.md (forward rounds + model routing) and .research-cache/plans/MODEL-POLICY.md.
 
 ## FLEET TRUTH (API-swept today)
