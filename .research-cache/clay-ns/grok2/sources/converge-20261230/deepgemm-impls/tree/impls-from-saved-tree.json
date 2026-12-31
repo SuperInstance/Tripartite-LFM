@@ -1,0 +1,125 @@
+{
+  "source_tree_body": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/cuda-estate-remain/trees/DeepGEMM.body",
+  "tree_sha": "5e2ccbd0dd435931d88d120b2148a81686ecefca",
+  "truncated": false,
+  "entry_count": 174,
+  "impls_cuh_count": 19,
+  "expected_count": 19,
+  "count_matches_19": true,
+  "paths": [
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_bf16_gemm.cuh",
+      "sha": "a60e2de8df85457a36145b77f06482d49eed0ed7",
+      "size": 24433,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_bmk_bnk_mn.cuh",
+      "sha": "13bb087232772ac1e9d65997f733164ed5827c49",
+      "size": 13455,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_fp4_mqa_logits.cuh",
+      "sha": "3d929351d554b1cc794722e18b4fd26aa6f6ef01",
+      "size": 23274,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_fp4_paged_mqa_logits.cuh",
+      "sha": "1bf00253fcddd08ed3e4ea58498694406cab4c3b",
+      "size": 25475,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_fp8_fp4_gemm_1d1d.cuh",
+      "sha": "0bc6a3fe26e61057fbcfcc5f4c63d4faa6e475fe",
+      "size": 29409,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_fp8_fp4_mega_moe.cuh",
+      "sha": "58fb343028fe888f30d154b29b27ca80c0ab4d4b",
+      "size": 74207,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_fp8_gemm_1d1d.cuh",
+      "sha": "7ce008e5ea30ff8ad5ce65f0f3051d5f663c50df",
+      "size": 33297,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_fp8_mqa_logits.cuh",
+      "sha": "e6744f59ac68a5b7a681ef4ff9ad985fdb5f5e51",
+      "size": 19667,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_fp8_paged_mqa_logits.cuh",
+      "sha": "dd38d93e88340fdc80c61631a118064ad0405574",
+      "size": 20013,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm100_tf32_hc_prenorm_gemm.cuh",
+      "sha": "aaf7fd9aea773fc66a696f5c9382b8b0e53e263d",
+      "size": 17826,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm90_bf16_gemm.cuh",
+      "sha": "84a149eb9b6b35a907f03b4c04434ee9f8e558ee",
+      "size": 22426,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm90_bmk_bnk_mn.cuh",
+      "sha": "7c344296519e7dd0852a8940d3e9d714b12a5646",
+      "size": 8178,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm90_fp8_gemm_1d1d.cuh",
+      "sha": "3209625064c214da5384db47ff070c6f23bc2ffa",
+      "size": 18701,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm90_fp8_gemm_1d2d.cuh",
+      "sha": "aa412484debb328df8f4f4d0d7cdfc1c61ec7b69",
+      "size": 25922,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm90_fp8_mqa_logits.cuh",
+      "sha": "225af4416810b2680317d3713c372807e548f464",
+      "size": 16501,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm90_fp8_paged_mqa_logits.cuh",
+      "sha": "0610a2e7e3c9250aac9b6857514f3278c865b4b3",
+      "size": 16733,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/sm90_tf32_hc_prenorm_gemm.cuh",
+      "sha": "93b14100109c282fe4705af37bcf84547e20b3f5",
+      "size": 14215,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/smxx_clean_logits.cuh",
+      "sha": "2f66b980c5f2c6d8c51e85b4feb47d9efefe1b64",
+      "size": 3673,
+      "type": "blob"
+    },
+    {
+      "path": "deep_gemm/include/deep_gemm/impls/smxx_layout.cuh",
+      "sha": "a977c5547217363e545498f7ca25ee6108056afb",
+      "size": 8171,
+      "type": "blob"
+    }
+  ]
+}

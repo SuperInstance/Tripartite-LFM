@@ -1,0 +1,28 @@
+{
+  "tokens": [
+    "navier",
+    "stokes",
+    "leray",
+    "incompressible",
+    "continuum",
+    "residual"
+  ],
+  "case_insensitive": true,
+  "files_scanned": 19,
+  "hits": {
+    "navier": [],
+    "stokes": [],
+    "leray": [],
+    "incompressible": [],
+    "continuum": [],
+    "residual": []
+  },
+  "hit_counts": {
+    "navier": 0,
+    "stokes": 0,
+    "leray": 0,
+    "incompressible": 0,
+    "continuum": 0,
+    "residual": 0
+  }
+}

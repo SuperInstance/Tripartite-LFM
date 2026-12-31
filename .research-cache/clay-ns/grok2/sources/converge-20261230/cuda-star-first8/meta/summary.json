@@ -1,0 +1,544 @@
+{
+  "recount": {
+    "cuda_star_count": 143,
+    "first8": [
+      "cuda-a2a",
+      "cuda-actor",
+      "cuda-adaptation",
+      "cuda-adaptive-rate",
+      "cuda-artifact",
+      "cuda-assembler",
+      "cuda-atp-market",
+      "cuda-attention"
+    ],
+    "count_agrees": true,
+    "first8_agrees": true
+  },
+  "live": [
+    "cuda-a2a",
+    "cuda-actor",
+    "cuda-adaptation",
+    "cuda-adaptive-rate",
+    "cuda-artifact",
+    "cuda-assembler",
+    "cuda-atp-market",
+    "cuda-attention"
+  ],
+  "dead": [],
+  "other": [],
+  "host_stopped": {
+    "api.github.com": false,
+    "raw.githubusercontent.com": false,
+    "crates.io": false
+  },
+  "head_sha": {
+    "cuda-a2a": {
+      "status": "200",
+      "sha": "f84ad2154d95dd7ae3fe93c093f6441725c12135",
+      "branch": "main"
+    },
+    "cuda-actor": {
+      "status": "200",
+      "sha": "0796388664fb48394c5e3f71c53a92d6ec259012",
+      "branch": "main"
+    },
+    "cuda-adaptation": {
+      "status": "200",
+      "sha": "ddf360ab9dbd67bc712c22f2e05b32ea2a5fb32a",
+      "branch": "main"
+    },
+    "cuda-adaptive-rate": {
+      "status": "200",
+      "sha": "2287dad29acf699f7be45596abb1542254a73dd1",
+      "branch": "main"
+    },
+    "cuda-artifact": {
+      "status": "200",
+      "sha": "0b7df9bf86a688950d4bd4cffacd95dc61b7b4bf",
+      "branch": "main"
+    },
+    "cuda-assembler": {
+      "status": "200",
+      "sha": "654c0e5521672c9b2bcfed5590bea8e66e88052e",
+      "branch": "main"
+    },
+    "cuda-atp-market": {
+      "status": "200",
+      "sha": "713c98a3a2d289085dee71fb73e89182ea09ab28",
+      "branch": "main"
+    },
+    "cuda-attention": {
+      "status": "200",
+      "sha": "3dbd2972b1d06c6628677c47c213eaa0b9c7c736",
+      "branch": "main"
+    }
+  },
+  "opened": {
+    "cuda-a2a": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-a2a/git/trees/f84ad2154d95dd7ae3fe93c093f6441725c12135?recursive=1",
+        "head_sha": "f84ad2154d95dd7ae3fe93c093f6441725c12135",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "f84ad2154d95dd7ae3fe93c093f6441725c12135",
+        "entry_count": 5,
+        "blob_count": 4,
+        "cu_count": 0,
+        "rs_count": 1,
+        "ptx_count": 0,
+        "impl_candidates": 1,
+        "impl_opened_cap": 1
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-a2a/contents/README.md?ref=f84ad2154d95dd7ae3fe93c093f6441725c12135"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-a2a/contents/src/lib.rs?ref=f84ad2154d95dd7ae3fe93c093f6441725c12135"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    },
+    "cuda-actor": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-actor/git/trees/0796388664fb48394c5e3f71c53a92d6ec259012?recursive=1",
+        "head_sha": "0796388664fb48394c5e3f71c53a92d6ec259012",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "0796388664fb48394c5e3f71c53a92d6ec259012",
+        "entry_count": 5,
+        "blob_count": 4,
+        "cu_count": 0,
+        "rs_count": 1,
+        "ptx_count": 0,
+        "impl_candidates": 1,
+        "impl_opened_cap": 1
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-actor/contents/README.md?ref=0796388664fb48394c5e3f71c53a92d6ec259012"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-actor/contents/src/lib.rs?ref=0796388664fb48394c5e3f71c53a92d6ec259012"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    },
+    "cuda-adaptation": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-adaptation/git/trees/ddf360ab9dbd67bc712c22f2e05b32ea2a5fb32a?recursive=1",
+        "head_sha": "ddf360ab9dbd67bc712c22f2e05b32ea2a5fb32a",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "ddf360ab9dbd67bc712c22f2e05b32ea2a5fb32a",
+        "entry_count": 5,
+        "blob_count": 4,
+        "cu_count": 0,
+        "rs_count": 1,
+        "ptx_count": 0,
+        "impl_candidates": 1,
+        "impl_opened_cap": 1
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-adaptation/contents/README.md?ref=ddf360ab9dbd67bc712c22f2e05b32ea2a5fb32a"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-adaptation/contents/src/lib.rs?ref=ddf360ab9dbd67bc712c22f2e05b32ea2a5fb32a"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    },
+    "cuda-adaptive-rate": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-adaptive-rate/git/trees/2287dad29acf699f7be45596abb1542254a73dd1?recursive=1",
+        "head_sha": "2287dad29acf699f7be45596abb1542254a73dd1",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "2287dad29acf699f7be45596abb1542254a73dd1",
+        "entry_count": 5,
+        "blob_count": 4,
+        "cu_count": 0,
+        "rs_count": 1,
+        "ptx_count": 0,
+        "impl_candidates": 1,
+        "impl_opened_cap": 1
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-adaptive-rate/contents/README.md?ref=2287dad29acf699f7be45596abb1542254a73dd1"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-adaptive-rate/contents/src/lib.rs?ref=2287dad29acf699f7be45596abb1542254a73dd1"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    },
+    "cuda-artifact": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-artifact/git/trees/0b7df9bf86a688950d4bd4cffacd95dc61b7b4bf?recursive=1",
+        "head_sha": "0b7df9bf86a688950d4bd4cffacd95dc61b7b4bf",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "0b7df9bf86a688950d4bd4cffacd95dc61b7b4bf",
+        "entry_count": 5,
+        "blob_count": 4,
+        "cu_count": 0,
+        "rs_count": 1,
+        "ptx_count": 0,
+        "impl_candidates": 1,
+        "impl_opened_cap": 1
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-artifact/contents/README.md?ref=0b7df9bf86a688950d4bd4cffacd95dc61b7b4bf"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-artifact/contents/src/lib.rs?ref=0b7df9bf86a688950d4bd4cffacd95dc61b7b4bf"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    },
+    "cuda-assembler": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-assembler/git/trees/654c0e5521672c9b2bcfed5590bea8e66e88052e?recursive=1",
+        "head_sha": "654c0e5521672c9b2bcfed5590bea8e66e88052e",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "654c0e5521672c9b2bcfed5590bea8e66e88052e",
+        "entry_count": 14,
+        "blob_count": 9,
+        "cu_count": 0,
+        "rs_count": 3,
+        "ptx_count": 0,
+        "impl_candidates": 3,
+        "impl_opened_cap": 3
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-assembler/contents/README.md?ref=654c0e5521672c9b2bcfed5590bea8e66e88052e"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-assembler/contents/src/lib.rs?ref=654c0e5521672c9b2bcfed5590bea8e66e88052e"
+        },
+        {
+          "kind": "impl",
+          "path": "examples/contract_example.rs",
+          "status": "200",
+          "safe": "examples__contract_example.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-assembler/contents/examples/contract_example.rs?ref=654c0e5521672c9b2bcfed5590bea8e66e88052e"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/repairs.rs",
+          "status": "200",
+          "safe": "tests__repairs.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-assembler/contents/tests/repairs.rs?ref=654c0e5521672c9b2bcfed5590bea8e66e88052e"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        ".github/workflows/ci.yml",
+        "CHANGELOG.md",
+        "CONTRACT.md",
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    },
+    "cuda-atp-market": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-atp-market/git/trees/713c98a3a2d289085dee71fb73e89182ea09ab28?recursive=1",
+        "head_sha": "713c98a3a2d289085dee71fb73e89182ea09ab28",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "713c98a3a2d289085dee71fb73e89182ea09ab28",
+        "entry_count": 12,
+        "blob_count": 10,
+        "cu_count": 0,
+        "rs_count": 5,
+        "ptx_count": 0,
+        "impl_candidates": 5,
+        "impl_opened_cap": 5
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-atp-market/contents/README.md?ref=713c98a3a2d289085dee71fb73e89182ea09ab28"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-atp-market/contents/src/lib.rs?ref=713c98a3a2d289085dee71fb73e89182ea09ab28"
+        },
+        {
+          "kind": "impl",
+          "path": "src/apoptosis.rs",
+          "status": "200",
+          "safe": "src__apoptosis.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-atp-market/contents/src/apoptosis.rs?ref=713c98a3a2d289085dee71fb73e89182ea09ab28"
+        },
+        {
+          "kind": "impl",
+          "path": "src/circadian.rs",
+          "status": "200",
+          "safe": "src__circadian.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-atp-market/contents/src/circadian.rs?ref=713c98a3a2d289085dee71fb73e89182ea09ab28"
+        },
+        {
+          "kind": "impl",
+          "path": "src/pool.rs",
+          "status": "200",
+          "safe": "src__pool.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-atp-market/contents/src/pool.rs?ref=713c98a3a2d289085dee71fb73e89182ea09ab28"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/test_all.rs",
+          "status": "200",
+          "safe": "tests__test_all.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-atp-market/contents/tests/test_all.rs?ref=713c98a3a2d289085dee71fb73e89182ea09ab28"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        "ARCHITECTURE.md",
+        "CHANGELOG.md",
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    },
+    "cuda-attention": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/cuda-attention/git/trees/3dbd2972b1d06c6628677c47c213eaa0b9c7c736?recursive=1",
+        "head_sha": "3dbd2972b1d06c6628677c47c213eaa0b9c7c736",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "3dbd2972b1d06c6628677c47c213eaa0b9c7c736",
+        "entry_count": 5,
+        "blob_count": 4,
+        "cu_count": 0,
+        "rs_count": 1,
+        "ptx_count": 0,
+        "impl_candidates": 1,
+        "impl_opened_cap": 1
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-attention/contents/README.md?ref=3dbd2972b1d06c6628677c47c213eaa0b9c7c736"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs",
+          "url": "https://api.github.com/repos/SuperInstance/cuda-attention/contents/src/lib.rs?ref=3dbd2972b1d06c6628677c47c213eaa0b9c7c736"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        "Cargo.toml",
+        "LICENSE"
+      ]
+    }
+  },
+  "listing_count": 5600,
+  "repo_meta_keys": {
+    "cuda-a2a": {
+      "full_name": "SuperInstance/cuda-a2a",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Agent-to-Agent protocol \u2014 deliberative messaging with confidence propagation, trust scoring, fleet routing (Rust)",
+      "pushed_at": "2026-04-13T17:19:24Z",
+      "fork": true,
+      "archived": false,
+      "size": 7,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-a2a"
+    },
+    "cuda-actor": {
+      "full_name": "SuperInstance/cuda-actor",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Actor model \u2014 mailbox, spawn, supervision trees, message passing (Rust)",
+      "pushed_at": "2026-04-13T17:19:38Z",
+      "fork": true,
+      "archived": false,
+      "size": 7,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-actor"
+    },
+    "cuda-adaptation": {
+      "full_name": "SuperInstance/cuda-adaptation",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Runtime self-adaptation \u2014 adaptive parameters, strategy switching, behavioral plasticity, hill-climbing (Rust)",
+      "pushed_at": "2026-04-13T17:20:02Z",
+      "fork": true,
+      "archived": false,
+      "size": 6,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-adaptation"
+    },
+    "cuda-adaptive-rate": {
+      "full_name": "SuperInstance/cuda-adaptive-rate",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Adaptive rate limiting for agent workloads \u2014 token-aware, model-specific backpressure",
+      "pushed_at": "2026-04-13T17:19:33Z",
+      "fork": true,
+      "archived": false,
+      "size": 8,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-adaptive-rate"
+    },
+    "cuda-artifact": {
+      "full_name": "SuperInstance/cuda-artifact",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Post-human artifact layer \u2014 deliberation output becomes adaptive executable programs",
+      "pushed_at": "2026-04-13T17:19:47Z",
+      "fork": true,
+      "archived": false,
+      "size": 5,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-artifact"
+    },
+    "cuda-assembler": {
+      "full_name": "SuperInstance/cuda-assembler",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Text-to-bytecode assembler for agent instruction sets \u2014 labels, data, confidence, biological ops (Rust)",
+      "pushed_at": "2026-12-27T16:00:25Z",
+      "fork": true,
+      "archived": false,
+      "size": 25,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-assembler"
+    },
+    "cuda-atp-market": {
+      "full_name": "SuperInstance/cuda-atp-market",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "ATP energy market with circadian rhythms, apoptosis, and fleet pool for FLUX agent fleets",
+      "pushed_at": "2026-04-13T17:20:07Z",
+      "fork": true,
+      "archived": false,
+      "size": 42,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-atp-market"
+    },
+    "cuda-attention": {
+      "full_name": "SuperInstance/cuda-attention",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Resource-limited attention \u2014 saliency scoring, habituation, change detection, focus modes (Rust)",
+      "pushed_at": "2026-04-13T17:20:11Z",
+      "fork": true,
+      "archived": false,
+      "size": 6,
+      "stargazers_count": 1,
+      "license": "MIT",
+      "parent": "Lucineer/cuda-attention"
+    }
+  }
+}

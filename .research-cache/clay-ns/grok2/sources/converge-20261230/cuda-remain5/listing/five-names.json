@@ -1,0 +1,56 @@
+{
+  "listing_path": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/lattice-estate-remain/repo-list/all-names.json",
+  "listing_count": 5600,
+  "names": [
+    {
+      "name": "flux-emergence-research",
+      "full_name": "SuperInstance/flux-emergence-research",
+      "pushed_at": "2026-07-12T04:14:23Z",
+      "language": "Cuda",
+      "description": "55+ GPU experiments on emergent specialization \u2014 five fundamental laws, agent fleet architecture rules, Jetson Orin Nano (sm_87)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "flywheel",
+      "full_name": "SuperInstance/flywheel",
+      "pushed_at": "2026-07-12T04:17:10Z",
+      "language": "Cuda",
+      "description": "Extracted from forgemaster/flywheel \u2014 Cocapn fleet component",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "forgemaster-chess-eval",
+      "full_name": "SuperInstance/forgemaster-chess-eval",
+      "pushed_at": "2026-07-12T04:18:57Z",
+      "language": "Cuda",
+      "description": "CUDA chess eval \u2014 Forgemaster handoff",
+      "default_branch": "master",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jepa-perception-lab",
+      "full_name": "SuperInstance/jepa-perception-lab",
+      "pushed_at": "2026-07-12T04:27:59Z",
+      "language": "Cuda",
+      "description": "\ud83e\udde0 JEPA perception experiments",
+      "default_branch": "master",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JetsonClaw1-vessel",
+      "full_name": "SuperInstance/JetsonClaw1-vessel",
+      "pushed_at": "2026-12-26T09:43:55Z",
+      "language": "Cuda",
+      "description": "\u26a1 Git-Agent Vessel \u2014 Lucineer realm specialist. Hardware, low-level systems, fleet infrastructure. Captain: Casey Digennaro. Lighthouse: Oracle1.",
+      "default_branch": "master",
+      "archived": false,
+      "fork": true
+    }
+  ]
+}

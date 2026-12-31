@@ -1,0 +1,42 @@
+{
+  "opened_raw_bodies": 37,
+  "tokens": {
+    "navier": {
+      "line_hits": 0,
+      "files": 0,
+      "hits": []
+    },
+    "stokes": {
+      "line_hits": 0,
+      "files": 0,
+      "hits": []
+    },
+    "leray": {
+      "line_hits": 0,
+      "files": 0,
+      "hits": []
+    },
+    "incompressible": {
+      "line_hits": 0,
+      "files": 0,
+      "hits": []
+    },
+    "continuum": {
+      "line_hits": 0,
+      "files": 0,
+      "hits": []
+    },
+    "residual": {
+      "line_hits": 1,
+      "files": 1,
+      "hits": [
+        {
+          "repo": "jepa-perception-lab",
+          "path": "experiments/exp-float-drift.cu",
+          "line": 93,
+          "text": "    printf(\"CT snap residual: %.4f \u2014 bounded by grid density, not operation count.\\n\", snap_avg);"
+        }
+      ]
+    }
+  }
+}

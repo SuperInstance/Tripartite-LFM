@@ -1,0 +1,87 @@
+{
+  "listing_path": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/lattice-estate-remain/repo-list/all-names.json",
+  "listing_count": 5600,
+  "cuda_star_count": 143,
+  "names": [
+    {
+      "name": "cuda-a2a",
+      "full_name": "SuperInstance/cuda-a2a",
+      "pushed_at": "2026-04-13T17:19:24Z",
+      "language": "Rust",
+      "description": "Agent-to-Agent protocol \u2014 deliberative messaging with confidence propagation, trust scoring, fleet routing (Rust)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuda-actor",
+      "full_name": "SuperInstance/cuda-actor",
+      "pushed_at": "2026-04-13T17:19:38Z",
+      "language": "Rust",
+      "description": "Actor model \u2014 mailbox, spawn, supervision trees, message passing (Rust)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuda-adaptation",
+      "full_name": "SuperInstance/cuda-adaptation",
+      "pushed_at": "2026-04-13T17:20:02Z",
+      "language": "Rust",
+      "description": "Runtime self-adaptation \u2014 adaptive parameters, strategy switching, behavioral plasticity, hill-climbing (Rust)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuda-adaptive-rate",
+      "full_name": "SuperInstance/cuda-adaptive-rate",
+      "pushed_at": "2026-04-13T17:19:33Z",
+      "language": "Rust",
+      "description": "Adaptive rate limiting for agent workloads \u2014 token-aware, model-specific backpressure",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuda-artifact",
+      "full_name": "SuperInstance/cuda-artifact",
+      "pushed_at": "2026-04-13T17:19:47Z",
+      "language": "Rust",
+      "description": "Post-human artifact layer \u2014 deliberation output becomes adaptive executable programs",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuda-assembler",
+      "full_name": "SuperInstance/cuda-assembler",
+      "pushed_at": "2026-12-27T16:00:25Z",
+      "language": "Rust",
+      "description": "Text-to-bytecode assembler for agent instruction sets \u2014 labels, data, confidence, biological ops (Rust)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuda-atp-market",
+      "full_name": "SuperInstance/cuda-atp-market",
+      "pushed_at": "2026-04-13T17:20:07Z",
+      "language": "Rust",
+      "description": "ATP energy market with circadian rhythms, apoptosis, and fleet pool for FLUX agent fleets",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuda-attention",
+      "full_name": "SuperInstance/cuda-attention",
+      "pushed_at": "2026-04-13T17:20:11Z",
+      "language": "Rust",
+      "description": "Resource-limited attention \u2014 saliency scoring, habituation, change detection, focus modes (Rust)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": true
+    }
+  ]
+}

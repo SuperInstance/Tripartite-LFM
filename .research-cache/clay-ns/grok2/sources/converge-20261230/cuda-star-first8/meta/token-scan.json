@@ -1,0 +1,59 @@
+{
+  "opened_raw_bodies": [
+    "raw/cuda-a2a/README.md.body",
+    "raw/cuda-a2a/src__lib.rs.body",
+    "raw/cuda-actor/README.md.body",
+    "raw/cuda-actor/src__lib.rs.body",
+    "raw/cuda-adaptation/README.md.body",
+    "raw/cuda-adaptation/src__lib.rs.body",
+    "raw/cuda-adaptive-rate/README.md.body",
+    "raw/cuda-adaptive-rate/src__lib.rs.body",
+    "raw/cuda-artifact/README.md.body",
+    "raw/cuda-artifact/src__lib.rs.body",
+    "raw/cuda-assembler/README.md.body",
+    "raw/cuda-assembler/examples__contract_example.rs.body",
+    "raw/cuda-assembler/src__lib.rs.body",
+    "raw/cuda-assembler/tests__repairs.rs.body",
+    "raw/cuda-atp-market/README.md.body",
+    "raw/cuda-atp-market/src__apoptosis.rs.body",
+    "raw/cuda-atp-market/src__circadian.rs.body",
+    "raw/cuda-atp-market/src__lib.rs.body",
+    "raw/cuda-atp-market/src__pool.rs.body",
+    "raw/cuda-atp-market/tests__test_all.rs.body",
+    "raw/cuda-attention/README.md.body",
+    "raw/cuda-attention/src__lib.rs.body"
+  ],
+  "opened_count": 22,
+  "tokens": {
+    "navier": {
+      "line_hits": 0,
+      "files": [],
+      "hits": []
+    },
+    "stokes": {
+      "line_hits": 0,
+      "files": [],
+      "hits": []
+    },
+    "leray": {
+      "line_hits": 0,
+      "files": [],
+      "hits": []
+    },
+    "incompressible": {
+      "line_hits": 0,
+      "files": [],
+      "hits": []
+    },
+    "continuum": {
+      "line_hits": 0,
+      "files": [],
+      "hits": []
+    },
+    "residual": {
+      "line_hits": 0,
+      "files": [],
+      "hits": []
+    }
+  }
+}
