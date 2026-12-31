@@ -1,0 +1,17 @@
+[package]
+name = "exact-int-linalg"
+version = "0.1.1"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/SuperInstance/exact-int-linalg"
+description = "Exact integer linear algebra: Smith and Hermite normal forms, integer kernel, Bareiss determinant and Diophantine solving over i128"
+homepage = "https://crates.io/crates/exact-int-linalg"
+documentation = "https://docs.rs/exact-int-linalg"
+readme = "README.md"
+keywords = ["smith-normal-form", "hermite", "integer", "exact", "homology"]
+categories = ["mathematics", "algorithms", "science"]
+
+[dependencies]
+
+[profile.release]
+overflow-checks = true

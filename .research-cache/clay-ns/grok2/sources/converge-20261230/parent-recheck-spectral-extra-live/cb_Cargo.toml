@@ -1,0 +1,16 @@
+[package]
+name = "coboundary-core"
+version = "0.1.4"
+edition = "2021"
+license = "MIT"
+description = "One operator L = delta^T delta: graph, sheaf, and connection Laplacians as stalk choices of a single coboundary construction, with spectrum, cohomology (ker L), coherence (||delta x||^2), and diffusion readings."
+repository = "https://github.com/SuperInstance/coboundary-core"
+documentation = "https://docs.rs/coboundary-core"
+readme = "README.md"
+keywords = ["laplacian", "sheaf", "spectral", "coboundary", "cohomology"]
+categories = ["mathematics", "science"]
+
+[dependencies]
+
+[profile.test]
+opt-level = 2

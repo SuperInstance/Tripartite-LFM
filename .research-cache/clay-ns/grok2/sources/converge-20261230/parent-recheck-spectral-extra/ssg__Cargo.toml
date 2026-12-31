@@ -1,0 +1,12 @@
+[package]
+name = "si-spectral-gap"
+version = "0.1.0"
+edition = "2021"
+description = "Spectral gap of fleet Laplacian predicts convergence speed and mixing time"
+license = "MIT"
+repository = "https://github.com/SuperInstance/si-spectral-gap"
+homepage = "https://github.com/SuperInstance/si-spectral-gap"
+documentation = "https://docs.rs/si-spectral-gap"
+readme = "README.md"
+keywords = ["spectral", "gap", "mathematics", "rust"]
+categories = ["mathematics", "science"]

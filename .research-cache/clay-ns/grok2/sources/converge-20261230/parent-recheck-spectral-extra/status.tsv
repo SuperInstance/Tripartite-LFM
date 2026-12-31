@@ -1,0 +1,76 @@
+200	html__lll-certified.html	https://github.com/SuperInstance/lll-certified
+200	crate__lll-certified.json	https://crates.io/api/v1/crates/lll-certified
+200	html__mpc-certified.html	https://github.com/SuperInstance/mpc-certified
+200	crate__mpc-certified.json	https://crates.io/api/v1/crates/mpc-certified
+200	html__info-geometry-cert.html	https://github.com/SuperInstance/info-geometry-cert
+200	crate__info-geometry-cert.json	https://crates.io/api/v1/crates/info-geometry-cert
+200	html__heat-spectral.html	https://github.com/SuperInstance/heat-spectral
+200	crate__heat-spectral.json	https://crates.io/api/v1/crates/heat-spectral
+200	html__spectral-transport.html	https://github.com/SuperInstance/spectral-transport
+200	crate__spectral-transport.json	https://crates.io/api/v1/crates/spectral-transport
+200	html__si-spectral-gap.html	https://github.com/SuperInstance/si-spectral-gap
+200	crate__si-spectral-gap.json	https://crates.io/api/v1/crates/si-spectral-gap
+200	html__eigen-system.html	https://github.com/SuperInstance/eigen-system
+404	crate__eigen-system.json	https://crates.io/api/v1/crates/eigen-system
+200	html__lau-harmonic-analysis.html	https://github.com/SuperInstance/lau-harmonic-analysis
+200	crate__lau-harmonic-analysis.json	https://crates.io/api/v1/crates/lau-harmonic-analysis
+200	html__exact-int-linalg.html	https://github.com/SuperInstance/exact-int-linalg
+200	crate__exact-int-linalg.json	https://crates.io/api/v1/crates/exact-int-linalg
+200	html__coboundary-core.html	https://github.com/SuperInstance/coboundary-core
+200	crate__coboundary-core.json	https://crates.io/api/v1/crates/coboundary-core
+200	html__phi-address.html	https://github.com/SuperInstance/phi-address
+200	crate__phi-address.json	https://crates.io/api/v1/crates/phi-address
+200	html__lau-penrose-growth.html	https://github.com/SuperInstance/lau-penrose-growth
+200	crate__lau-penrose-growth.json	https://crates.io/api/v1/crates/lau-penrose-growth
+200	html__penrose-lattice.html	https://github.com/SuperInstance/penrose-lattice
+200	crate__penrose-lattice.json	https://crates.io/api/v1/crates/penrose-lattice
+200	html__lattice-hamiltonian.html	https://github.com/SuperInstance/lattice-hamiltonian
+404	crate__lattice-hamiltonian.json	https://crates.io/api/v1/crates/lattice-hamiltonian
+200	html__weight-lattice.html	https://github.com/SuperInstance/weight-lattice
+200	crate__weight-lattice.json	https://crates.io/api/v1/crates/weight-lattice
+200	html__bare-lattice.html	https://github.com/SuperInstance/bare-lattice
+200	crate__bare-lattice.json	https://crates.io/api/v1/crates/bare-lattice
+200	ssg__README.md	HEAD	si-spectral-gap/README.md
+200	ssg__lib.rs	HEAD	si-spectral-gap/src/lib.rs
+200	ssg__Cargo.toml	HEAD	si-spectral-gap/Cargo.toml
+200	lh__README.md	HEAD	lattice-hamiltonian/README.md
+200	lh__ising.rs	HEAD	lattice-hamiltonian/src/ising.rs
+200	lh__monte_carlo.rs	HEAD	lattice-hamiltonian/src/monte_carlo.rs
+200	lh__potts.rs	HEAD	lattice-hamiltonian/src/potts.rs
+200	lh__Cargo.toml	HEAD	lattice-hamiltonian/Cargo.toml
+200	bl__RESULTS.md	HEAD	bare-lattice/RESULTS.md
+200	bl__Cargo.toml	HEAD	bare-lattice/Cargo.toml
+200	bl__CHANGELOG.md	HEAD	bare-lattice/CHANGELOG.md
+200	bl__lib.rs	HEAD	bare-lattice/src/lib.rs
+200	lpg__README.md	HEAD	lau-penrose-growth/README.md
+200	lpg__lib.rs	HEAD	lau-penrose-growth/src/lib.rs
+200	lpg__diffraction.rs	HEAD	lau-penrose-growth/src/diffraction.rs
+200	lpg__penrose.rs	HEAD	lau-penrose-growth/src/penrose.rs
+200	lpg__Cargo.toml	HEAD	lau-penrose-growth/Cargo.toml
+200	cb__CONTRACT.md	HEAD	coboundary-core/CONTRACT.md
+200	cb__README.md	HEAD	coboundary-core/README.md
+200	cb__lib.rs	HEAD	coboundary-core/src/lib.rs
+200	cb__Cargo.toml	HEAD	coboundary-core/Cargo.toml
+200	eil__CHANGELOG.md	HEAD	exact-int-linalg/CHANGELOG.md
+200	eil__lib.rs	HEAD	exact-int-linalg/src/lib.rs
+200	eil__Cargo.toml	HEAD	exact-int-linalg/Cargo.toml
+200	wl__CHANGELOG.md	HEAD	weight-lattice/CHANGELOG.md
+200	wl__RESULTS.md	HEAD	weight-lattice/RESULTS.md
+200	wl__Cargo.toml	HEAD	weight-lattice/Cargo.toml
+200	wl__lib.rs	HEAD	weight-lattice/src/lib.rs
+200	pl__README.md	HEAD	penrose-lattice/README.md
+200	pl__main.rs	HEAD	penrose-lattice/src/main.rs
+404	pl__lib.rs	none	penrose-lattice/src/lib.rs
+200	pl__Cargo.toml	HEAD	penrose-lattice/Cargo.toml
+200	mpc__README.md	HEAD	mpc-certified/README.md
+200	mpc__lib.rs	HEAD	mpc-certified/src/lib.rs
+200	lll__lib.rs	HEAD	lll-certified/src/lib.rs
+200	ig__README.md	HEAD	info-geometry-cert/README.md
+200	ig__lib.rs	HEAD	info-geometry-cert/src/lib.rs
+200	hs__eigen.rs	HEAD	heat-spectral/src/eigen.rs
+200	hs__Cargo.toml	HEAD	heat-spectral/Cargo.toml
+200	es__README.md	HEAD	eigen-system/README.md
+200	es__lib.rs	HEAD	eigen-system/src/lib.rs
+200	es__qr.rs	HEAD	eigen-system/src/qr.rs
+200	es__Cargo.toml	HEAD	eigen-system/Cargo.toml
+200	lha__fourier_series.rs	HEAD	lau-harmonic-analysis/src/fourier_series.rs

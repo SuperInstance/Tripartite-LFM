@@ -1,0 +1,29 @@
+[package]
+name = "bare-lattice"
+version = "0.2.3"
+edition = "2021"
+rust-version = "1.79"
+description = "no_std, zero-heap CRDT join cells, 64-byte CAN-FD frame codec and tear-free atomic snapshot for MCU/MPU hybrid boards"
+license = "MIT"
+readme = "README.md"
+documentation = "https://docs.rs/bare-lattice"
+repository = "https://github.com/SuperInstance/bare-lattice"
+homepage = "https://crates.io/crates/bare-lattice"
+keywords = ["crdt", "can-fd", "can-bus", "mcu", "conflict-free"]
+categories = ["network-programming", "embedded", "no-std", "no-std::no-alloc"]
+exclude = [".github/"]
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = []
+# Use a 32-byte const nibble table for CRC-16/CCITT-FALSE instead of bitwise.
+crc-nibble = []
+# Add CsOr / CsMax critical-section wrappers (caller-provided closure; no dep).
+critical-section = []
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
