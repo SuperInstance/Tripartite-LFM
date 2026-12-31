@@ -1,0 +1,12 @@
+{
+  "fetch_start_utc": "2026-12-31T06:07:37Z",
+  "fetch_end_utc": "2026-12-31T06:10:27Z",
+  "fetches": 20,
+  "http_200": 17,
+  "http_403": 0,
+  "http_404": 3,
+  "status_000": 0,
+  "http_other": 0,
+  "stopped_hosts": [],
+  "user_agent": "grok-desk-research/1.0"
+}
