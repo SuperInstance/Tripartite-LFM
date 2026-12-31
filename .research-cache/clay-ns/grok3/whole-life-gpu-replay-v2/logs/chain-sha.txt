@@ -1,0 +1,4 @@
+6fe4c339a01d6495c1845796acb85f8f2f607b7741c966b7791fafeaeb33ef48  /home/proart/grok-desk/wt/grok3/.research-cache/clay-ns/grok3/whole-life-gpu-replay-v2/oracle/rust_bandit_chain.bin
+6fe4c339a01d6495c1845796acb85f8f2f607b7741c966b7791fafeaeb33ef48  /home/proart/grok-desk/wt/grok3/.research-cache/clay-ns/grok3/whole-life-gpu-replay-v2/oracle/gpu_bandit_chain.bin
+7e02ddca366ad2e7ba01e4f891ed1d7bb75e991dd610ba34cf06d81b88bb15bb  /home/proart/grok-desk/wt/grok3/.research-cache/clay-ns/grok3/whole-life-gpu-replay-v2/oracle/rust_grid_chain.bin
+7e02ddca366ad2e7ba01e4f891ed1d7bb75e991dd610ba34cf06d81b88bb15bb  /home/proart/grok-desk/wt/grok3/.research-cache/clay-ns/grok3/whole-life-gpu-replay-v2/oracle/gpu_grid_chain.bin

@@ -1,0 +1,112 @@
+bandit-cpu-bytes 2445 sha 6fe4c339a01d6495c1845796acb85f8f2f607b7741c966b7791fafeaeb33ef48
+bandit-gpu-bytes 2445 sha 6fe4c339a01d6495c1845796acb85f8f2f607b7741c966b7791fafeaeb33ef48
+bandit-to_bytes EQUAL 2445/2445 bytes
+bandit-cpu-root a07e1d713b5222cc84b85d41efb6932de3ae84a18f8abe96debe446dce6d071e
+bandit-gpu-root a07e1d713b5222cc84b85d41efb6932de3ae84a18f8abe96debe446dce6d071e
+bandit-root EQUAL 32/32 bytes
+bandit-recorded-root EQUAL
+bandit-recorded-sha EQUAL
+bandit-receipt 0 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 1 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 2 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 3 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 4 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 5 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 6 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 7 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 8 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 9 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 10 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 11 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 12 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 13 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 14 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 15 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 16 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 17 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 18 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipt 19 GPU-CERTIFIED row 80/80 head 32/32
+bandit-receipts matched 20/20
+bandit-eval-blank 0 gpu -16 anchor -16 EQUAL
+bandit-eval-trained 0 gpu 42 anchor 42 EQUAL
+bandit-eval-blank 1 gpu -12 anchor -12 EQUAL
+bandit-eval-trained 1 gpu 30 anchor 30 EQUAL
+bandit-eval-blank 2 gpu -24 anchor -24 EQUAL
+bandit-eval-trained 2 gpu 22 anchor 22 EQUAL
+bandit-eval-blank 3 gpu -18 anchor -18 EQUAL
+bandit-eval-trained 3 gpu 22 anchor 22 EQUAL
+bandit-eval-blank 4 gpu -26 anchor -26 EQUAL
+bandit-eval-trained 4 gpu 22 anchor 22 EQUAL
+bandit-eval-blank 5 gpu -16 anchor -16 EQUAL
+bandit-eval-trained 5 gpu 36 anchor 36 EQUAL
+bandit-eval-blank 6 gpu -20 anchor -20 EQUAL
+bandit-eval-trained 6 gpu 20 anchor 20 EQUAL
+bandit-eval-blank 7 gpu -10 anchor -10 EQUAL
+bandit-eval-trained 7 gpu 36 anchor 36 EQUAL
+bandit-eval-blank-episodes 8/8
+bandit-eval-trained-episodes 8/8
+bandit-baseline gpu -142 anchor -142 EQUAL
+bandit-trained gpu 230 anchor 230 EQUAL
+bandit-concept-referential gpu 1240/1280 anchor 1240/1280
+bandit-apply-terminal gpu 0 expected 0
+bandit-arm HOLD
+grid-cpu-bytes 2445 sha 7e02ddca366ad2e7ba01e4f891ed1d7bb75e991dd610ba34cf06d81b88bb15bb
+grid-gpu-bytes 2445 sha 7e02ddca366ad2e7ba01e4f891ed1d7bb75e991dd610ba34cf06d81b88bb15bb
+grid-to_bytes EQUAL 2445/2445 bytes
+grid-cpu-root e6eb34103b89dc9f4fb7b5360f33462fcc8a4eb58a385c24a76d6bdbff321e9b
+grid-gpu-root e6eb34103b89dc9f4fb7b5360f33462fcc8a4eb58a385c24a76d6bdbff321e9b
+grid-root EQUAL 32/32 bytes
+grid-recorded-root EQUAL
+grid-recorded-sha EQUAL
+grid-receipt 0 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 1 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 2 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 3 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 4 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 5 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 6 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 7 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 8 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 9 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 10 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 11 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 12 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 13 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 14 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 15 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 16 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 17 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 18 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipt 19 GPU-CERTIFIED row 80/80 head 32/32
+grid-receipts matched 20/20
+grid-eval-blank 0 gpu -14 anchor -14 EQUAL
+grid-eval-trained 0 gpu 38 anchor 38 EQUAL
+grid-eval-blank 1 gpu -3 anchor -3 EQUAL
+grid-eval-trained 1 gpu 38 anchor 38 EQUAL
+grid-eval-blank 2 gpu -3 anchor -3 EQUAL
+grid-eval-trained 2 gpu 38 anchor 38 EQUAL
+grid-eval-blank 3 gpu -14 anchor -14 EQUAL
+grid-eval-trained 3 gpu 38 anchor 38 EQUAL
+grid-eval-blank 4 gpu -3 anchor -3 EQUAL
+grid-eval-trained 4 gpu 38 anchor 38 EQUAL
+grid-eval-blank 5 gpu -12 anchor -12 EQUAL
+grid-eval-trained 5 gpu 38 anchor 38 EQUAL
+grid-eval-blank 6 gpu -3 anchor -3 EQUAL
+grid-eval-trained 6 gpu -12 anchor -12 EQUAL
+grid-eval-blank 7 gpu -3 anchor -3 EQUAL
+grid-eval-trained 7 gpu 38 anchor 38 EQUAL
+grid-eval-blank-episodes 8/8
+grid-eval-trained-episodes 8/8
+grid-baseline gpu -55 anchor -55 EQUAL
+grid-trained gpu 254 anchor 254 EQUAL
+grid-concept-referential gpu 74/153 anchor 74/153
+grid-apply-terminal gpu 19 expected 19
+grid-arm HOLD
+divergent 0/100
+agreeing 100/100
+K-BITIDENT does not fire
+K-EVAL holds
+K-TALLY holds
+K-TERMINAL holds
+K-OTHER-WORLD holds
+K-V2 holds

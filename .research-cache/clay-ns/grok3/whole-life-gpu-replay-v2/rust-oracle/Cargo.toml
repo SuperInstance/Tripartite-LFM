@@ -1,0 +1,11 @@
+[package]
+name = "dianoia-life-oracle-v2"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+first-life = { path = "/home/proart/projects/tripartite-lfm/.research-cache/rnd/first-life" }
+dianoia = "0.2.0"
+
+[workspace]
