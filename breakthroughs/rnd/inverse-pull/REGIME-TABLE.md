@@ -801,4 +801,4 @@ reproduces 22/11 within +/-1 (see RESULTS-P02.md).
 - plastic i32: formula g_max = 79, measured unit-lift deflate wrap depth = 155 (typed)
 - plastic i64: formula g_max = 158, measured unit-lift deflate wrap depth = 312 (typed)
 
-Totals: exact = 139361, mismatch = 0, decided = 139361, refused = 780, overflow = 263752
+Totals (two-number): all trials = 403893. exact/all = 139361/403893. mismatch/decided = 0/139361 (decision-loop rate: mismatches among candidates the engine actually decided). refused/all = 780/403893. overflow/all = 263752/403893. Check: 139361 + 780 + 263752 = 403893.

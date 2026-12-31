@@ -19,7 +19,7 @@ are reimplemented minimally in-crate with parity notes.
 | # | Asked | Measured | Status |
 |---|---|---|---|
 | 1 | RingCoord + inverse companion, reference math translated to checked semantics; overflow = typed error carrying generation depth | `ring.rs`: `RingCoord<L>` (L = i32/i64 via `Limb` trait), `deflate_step`/`inflate_step` checked; `Error::DepthOverflow { depth }` / `Verdict::DepthOverflow { depth }`; zero division, |c0|=1 enforced by `AlgebraSpec::new` | done |
-| 1b | Property test deflate(inflate(x)) == x EXACTLY, 10^5 seeded, D∈{2,3,4}, c0=±1 | `tests/props.rs`: 8 algebras × 12,500 = 100,000 seeded cases **per limb width** (fixed seed 0x1F5EED02, splitmix64), both walk directions, 0 failures; wrap-depth goldens typed at 45/91 (deflate-from-unit, φ) | done |
+| 1b | Property test deflate(inflate(x)) == x EXACTLY, 10^5 seeded, D∈{2,3,4}, c0=±1 | `tests/props.rs`: 8 algebras × 12,500 = 100,000 seeded cases **per limb width** (fixed seed 0x1F5EED02, splitmix64), both walk directions, **0 / 100,000** failures per limb; wrap-depth goldens typed at 45/91 (deflate-from-unit, φ) | done |
 | 2 | pull_query_candidate: lift → 3^N enumeration (N≤6, 2-bit trit words) → G-step deflate → Q32 integer-only window → E_parallel position; REFUSE band with exact gap | `pull.rs`: `pull_query_candidate` / `pull_candidate_limb::<L>` / `pull_from_lattice` / `pull_query`; `Verdict::BoundaryUncertain { gap_sq, norm_sq, radius_sq, inside }` when shadow norm ∈ (r−m, r+m); gap is exact Q32 squared-norm difference (no sqrt, no rounding); E3 motivation cited in module docs (100% / 18.0% / 0% detection by decile) | done |
 | 3 | REGIME TABLE: λ∈{φ,φ²,silver,plastic}, limb∈{i32,i64}, g∈2..g_max; max coeff, ops/cand, time/cand, decided/refused/uncertain, oracle agreement; test the [inferred] g≤22 bound | `examples/regime.rs` → **REGIME-TABLE.md, 748 data rows** (g runs to max(formula, measured wrap)+1; plastic extended to measured wrap 155/312). All columns measured. g≤22 bound: **confirmed in law** — raw-flip onsets 24 (φ) / 12 (φ²) at N=2, N-scaled to 22.3 / 11.2 vs audit 22 / 11 (±1) | done |
 | 4 | Bench vs naive inflate-and-filter at matched answers: ops + memory ratios vs g, crossover | `examples/bench.rs` → **BENCH.md**: pull vs naive-box (exhaustive preimage, real i128 deflation walks, R capped 32/16, uncapped counts shown) vs naive-cached (amortized Q=64). Memory ratio 98×→8,450× (φ), 250×→71,874× (plastic). Crossover vs cached: g=2 (φ), g=160 (plastic). Fixed-limb time Θ(g) measured; Θ(g²) multi-limb analytic (audit §3.1 reproduced) | done |
@@ -75,15 +75,22 @@ Decision-degradation onsets (per row-grid, both limbs identical):
 - guarded true-flip = the fixed margin itself is breached by descriptor error
   (margin ≫ N·|a_g|·2⁻³³ is the validity condition; measured breach at g=42 φ).
 
-**Agreement (regime):** 139,361 decided candidates vs the same-descriptor exact
-i128 dyadic oracle: **139,361 exact, 0 mismatch**; 780 typed boundary refusals;
-263,752 typed overflow stops (ring wrap + Q32 range).
+**Agreement (regime), two-number:** harness trials **403,893**. Exact
+agreement with the same-descriptor i128 dyadic oracle: **139,361 / 403,893**.
+Mismatches among decided candidates: **0 / 139,361** (decision-loop rate).
+Typed boundary refusals: **780 / 403,893**. Typed overflow stops (ring wrap +
+Q32 range): **263,752 / 403,893**. Check: 139,361 + 780 + 263,752 = 403,893.
 
-**Agreement (bench, common 3^N candidate set):** φ 5,418 exact / 0 mismatch /
-2,646 typed overflow; plastic 25,498 exact / 0 mismatch / 487 refused / 8,575
-typed overflow. **Total decided agreement: 170,277 exact, 0 mismatch.** Every
-divergence from the naive oracle is a typed refusal or a typed overflow — never
-a silent wrong answer.
+**Agreement (bench, common 3^N candidate set):** harness trials **42,624**.
+φ 5,418 / 8,064 exact, 0 / 5,418 mismatch, 0 refused, 2,646 / 8,064 overflow.
+Plastic 25,498 / 34,560 exact, 0 / 25,498 mismatch, 487 / 34,560 refused,
+8,575 / 34,560 overflow. Bench total: exact **30,916 / 42,624**, mismatch
+**0 / 30,916** decided, refused **487 / 42,624**, overflow **11,221 / 42,624**.
+
+**Agreement (regime + bench):** exact **170,277 / 446,517**, mismatch
+**0 / 170,277** decided, refused **1,267 / 446,517**, overflow
+**274,973 / 446,517**. Every divergence from the naive oracle is a typed
+refusal or a typed overflow — never a silent wrong answer.
 
 ## Crossover sentence (the honest headline)
 
@@ -103,8 +110,8 @@ a silent wrong answer.
 
 1. **The reference's inverse-companion math is correct.** Zero-division
    deflation for |c0|=1 is exact: 100,000 seeded round-trips per limb width
-   (D∈{2,3,4}, c0=±1, both directions), 0 failures. The translation to checked
-   semantics preserves it bit-for-bit in range.
+   (D∈{2,3,4}, c0=±1, both directions), **0 / 100,000** failures per limb
+   width. The translation to checked semantics preserves it bit-for-bit in range.
 2. **Checked arithmetic makes g_max runtime-visible.** Typed
    `DepthOverflow { depth }` stops at 45 (i32) / 91 (i64) for φ deflate-from-unit
    — one step BELOW E1's inflate wrap 46/92, because λ⁻ᵍ coefficients reach
@@ -121,9 +128,10 @@ a silent wrong answer.
    precision-driven, not limb-driven (audit's claim reproduced).
 5. **The refusal band converts would-be silent flips into typed refusals.**
    Guarded true-flip onsets move to g=42 (φ), 21 (φ²), 143 (plastic); silver
-   never flips while guarded. 780 regime refusals carry the exact squared gap;
-   0 silent mismatches over 139,361 decided candidates. E3's 0% detection for
-   s≥0.7 is the measured motivation.
+   never flips while guarded. Regime refusals **780 / 403,893** carry the exact
+   squared gap. Exact agreement **139,361 / 403,893**; mismatches among decided
+   candidates **0 / 139,361**. E3's 0% detection for s≥0.7 is the cited
+   motivation, not a rate remeasured here.
 6. **A fixed margin has a depth validity condition.** margin ≫ N·|a_g|·2⁻³³;
    at g=42 (φ) / 21 (φ²) the 0.05 margin is itself breached and guarded flips
    appear. Depth-adaptive margins are [design]; the breach points are measured.
@@ -147,7 +155,8 @@ a silent wrong answer.
     133,183 at φ g=46 and 1.16M at plastic g=160, capped R): the reference's
     "only 3^N neighbors can cover x_query" holds for the lift rounding residual,
     not for the full window preimage. On the common 3^N set, agreement is exact
-    (0 mismatches) — the engine is correct where it claims coverage.
+    (mismatch **0 / 170,277** decided, beside exact **170,277 / 446,517**
+    all trials) — the engine is correct where it claims coverage.
 
 ## Semantics note (reference-faithful, stated plainly)
 

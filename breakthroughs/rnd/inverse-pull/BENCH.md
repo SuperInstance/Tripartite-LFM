@@ -48,6 +48,20 @@ phi: pull per-query time first exceeds naive-cached at g = Some(2) (Q=64).
 
 plastic: pull per-query time first exceeds naive-cached at g = Some(160) (Q=64).
 
+## Totals (two-number)
+
+Row sums of the tables above. Common-candidate trials are the 3^N set both
+engines see.
+
+| slice | exact | mismatch / decided | refused | overflow | all trials |
+|---|---|---|---|---|---|
+| phi | 5,418 | 0 / 5,418 | 0 / 8,064 | 2,646 / 8,064 | 8,064 |
+| plastic | 25,498 | 0 / 25,498 | 487 / 34,560 | 8,575 / 34,560 | 34,560 |
+| bench total | 30,916 / 42,624 | 0 / 30,916 | 487 / 42,624 | 11,221 / 42,624 | 42,624 |
+
+`0 / 30,916` is the decision-loop rate. The all-trials exact rate is
+`30,916 / 42,624`.
+
 ## Scaling law (measured + analytic)
 
 Fixed-limb pull ops/candidate = g x N x (2D-1): LINEAR in g (measured above).

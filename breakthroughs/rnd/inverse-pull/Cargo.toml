@@ -6,6 +6,7 @@ rust-version = "1.70"
 publish = false
 description = "Inverse-pull query engine for cut-and-project quasilattices: exact inverse-companion deflation in Z[lambda]^N, checked limb arithmetic with typed depth-overflow, ternary-delta neighbor enumeration, and a typed boundary-refusal band. no_std, zero deps, forbid(unsafe_code)."
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/inverse-pull"
 readme = "README.md"
 keywords = ["quasicrystal", "cut-and-project", "fixed-point", "no-std", "exact-arithmetic"]
 categories = ["mathematics", "no-std"]

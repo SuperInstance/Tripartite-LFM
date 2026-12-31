@@ -1,11 +1,45 @@
 #![no_std]
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
+#![doc = include_str!("../README.md")]
 
 //! inverse-pull: the inverse-pull query engine for cut-and-project
 //! quasilattices, rebuilt under house arithmetic law from the reference spec
 //! `.research-cache/algebraic-ai/src-inverse-pull.md` (see README.md for what
-//! the reference got right and wrong, and RESULTS-P02.md for asked-vs-measured).
+//! the reference got right and wrong, and RESULTS.md for asked-vs-measured).
+//!
+//! ```
+//! use inverse_pull::pull::{pull_query, PullSpec, MAX_PHYS};
+//! use inverse_pull::q32::Q32;
+//! use inverse_pull::ring::{AlgebraSpec, MAX_DIM_N};
+//!
+//! fn q(x: f64) -> Q32 {
+//!     Q32::from_bits((x * 4294967296.0).round() as i64 as u64)
+//! }
+//!
+//! let lam = (1.0 + 5f64.sqrt()) / 2.0;
+//! let s = 1.0 + lam * lam;
+//! let alg = AlgebraSpec::new(2, 2, &[1, 1]).unwrap();
+//! let mut spec = PullSpec {
+//!     alg,
+//!     phys_d: 1,
+//!     basis_par_t: [[Q32::ZERO; MAX_DIM_N]; MAX_PHYS],
+//!     basis_perp: [[Q32::ZERO; MAX_DIM_N]; MAX_DIM_N],
+//!     gamma: [Q32::ZERO; MAX_DIM_N],
+//!     radius: q(1.0),
+//!     margin: q(0.05),
+//! };
+//! spec.basis_par_t[0][0] = q(1.0 / s);
+//! spec.basis_par_t[0][1] = q(lam / s);
+//! spec.basis_perp[0][0] = q(1.0);
+//! spec.basis_perp[0][1] = q(-1.0 / lam);
+//!
+//! let x = q(1.0 + lam);
+//! let report = pull_query::<i64>(&[x], 2, &spec).unwrap();
+//! assert_eq!(report.candidates, 9);
+//! assert!(report.accepted >= 1);
+//! assert!(report.first_phys.is_some());
+//! ```
 //!
 //! Instead of inflating a generation tree, a physical query is lifted into
 //! Z^N, its 3^N immediate ternary neighbors are deflated G generations through

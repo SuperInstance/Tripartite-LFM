@@ -1,150 +1,248 @@
 # inverse-pull
 
-The inverse-pull query engine for cut-and-project quasilattices, rebuilt under
-house arithmetic law from the reference spec
-(`.research-cache/algebraic-ai/src-inverse-pull.md`) as spike **P0.2** of the
-algebraic-AI program. A physical query is lifted into Z^N, its 3^N immediate
-ternary neighbors are deflated G generations through the exact inverse
-companion (zero division, |c0| = 1), and the perpendicular shadow is tested
-against the acceptance window in checked Q32.32 — with a **typed refusal band**
-near the window boundary, which the reference lacks.
+`inverse-pull` answers a cut-and-project query: given a physical point, which
+nearby tiles of a quasilattice cover it? A cut-and-project quasilattice is
+built by lifting a higher-dimensional integer lattice, keeping the points
+whose perpendicular shadow lands inside an acceptance window, and reading
+the surviving points in physical space.
+
+This crate does that query without inflating a generation tree. It lifts the
+query into `Z^N`, enumerates the `3^N` immediate ternary neighbors, deflates
+each neighbor `G` generations through the exact inverse companion (no
+division, `|c0| = 1`), and tests the perpendicular shadow against the window
+in checked Q32.32 arithmetic. Near the window boundary it returns a typed
+refusal instead of a silent accept/reject flip.
 
 `no_std` core, `#![forbid(unsafe_code)]`, zero third-party dependencies,
-edition 2021, MSRV 1.70. `publish = false`. The Q32.32 type and the 2-bit trit
-packing are minimal in-crate reimplementations of the published
-`ternary-engine-q32` 0.1.0 conventions (parity notes in `src/q32.rs` and
-`src/ternary.rs`); **no path deps**. The published crate wraps; this crate
-checks.
+edition 2021, MSRV 1.70. `publish = false` until root flips it. The Q32.32
+type and the 2-bit trit packing are in-crate reimplementations of the
+published `ternary-engine-q32` 0.1.0 conventions; there are no path
+dependencies.
 
-## Regime table (the deliverable)
+## What a caller gets
 
-Full measured grid: **[REGIME-TABLE.md](REGIME-TABLE.md)** — 748 rows,
-λ ∈ {φ, φ², silver = 1+√2, plastic (D=3)}, limb ∈ {i32, i64},
-g ∈ 2..max(formula g_max, measured wrap)+1. Reproduce:
-`cargo run --release --example regime`. Headlines:
+One candidate returns one of:
 
-| λ | limb | formula g_max | measured wrap (typed, unit-lift deflate) | raw-flip onset (margin 0) | guarded true-flip onset | first typed overflow |
+- `Accepted` — shadow inside the window and outside the refuse band; the
+  physical position is the exact Q32 `E_parallel` coordinate.
+- `Rejected` — shadow outside the window and outside the refuse band.
+- `BoundaryUncertain` — shadow norm lies strictly inside
+  `(radius - margin, radius + margin)`. The exact squared gap is returned as
+  data. The engine refuses rather than guessing.
+- `DepthOverflow` / `Q32Overflow` / `LiftOverflow` — a checked operation left
+  the limb or Q32 range. Overflow is typed and carries the generation depth.
+  Nothing wraps, saturates, or panics.
+
+A full query enumerates all `3^N` neighbors (`N <= 6`) and reports the
+counts.
+
+## Example
+
+```rust
+use inverse_pull::pull::{pull_query, PullSpec, MAX_PHYS};
+use inverse_pull::q32::Q32;
+use inverse_pull::ring::{AlgebraSpec, MAX_DIM_N};
+
+fn q(x: f64) -> Q32 {
+    Q32::from_bits((x * 4294967296.0).round() as i64 as u64)
+}
+
+// Fibonacci / golden-ratio model set: N = 2, D = 2, lambda^2 = lambda + 1.
+let lam = (1.0 + 5f64.sqrt()) / 2.0;
+let s = 1.0 + lam * lam;
+let alg = AlgebraSpec::new(2, 2, &[1, 1]).unwrap();
+let mut spec = PullSpec {
+    alg,
+    phys_d: 1,
+    basis_par_t: [[Q32::ZERO; MAX_DIM_N]; MAX_PHYS],
+    basis_perp: [[Q32::ZERO; MAX_DIM_N]; MAX_DIM_N],
+    gamma: [Q32::ZERO; MAX_DIM_N],
+    radius: q(1.0),
+    margin: q(0.05),
+};
+spec.basis_par_t[0][0] = q(1.0 / s);
+spec.basis_par_t[0][1] = q(lam / s);
+spec.basis_perp[0][0] = q(1.0);
+spec.basis_perp[0][1] = q(-1.0 / lam);
+
+// Seed lattice point (1, 1) at generation 2. The golden test recovers it.
+let x = q(1.0 + lam);
+let report = pull_query::<i64>(&[x], 2, &spec).unwrap();
+assert_eq!(report.candidates, 9); // 3^2 neighbors
+assert!(report.accepted >= 1);
+assert!(report.first_phys.is_some());
+```
+
+`f64` appears only while building the Q32 descriptor. The library itself has
+no floating-point type.
+
+## Measured agreement (two-number)
+
+The headline is the all-trials fraction, with the decision-loop rate and the
+typed exclusions printed beside it. Both numbers, or neither.
+
+On the regime grid (`REGIME-TABLE.md`, 749 data rows) the harness ran
+**403,893** candidate trials:
+
+| count | fraction | meaning |
+|---|---|---|
+| exact agreement with the same-descriptor oracle | **139,361 / 403,893** | phenomenon rate over every trial the harness ran |
+| mismatches among decided candidates | **0 / 139,361** | decision-loop rate: only the candidates the engine actually decided |
+| typed boundary refusals | **780 / 403,893** | refused, not decided |
+| typed overflow stops | **263,752 / 403,893** | ring wrap or Q32 range, not decided |
+
+`139,361 + 780 + 263,752 = 403,893`. The oracle is an i128 dyadic evaluation
+of the same Q32 descriptor bits. `0 / 139,361` is not an all-trials
+reliability rate: most trials never reached a decision.
+
+The bench common-candidate set (`BENCH.md`) ran **42,624** further trials:
+exact **30,916 / 42,624**, mismatch **0 / 30,916** decided, refused
+**487 / 42,624**, overflow **11,221 / 42,624**.
+
+Across regime + bench: exact **170,277 / 446,517**, mismatch **0 / 170,277**
+decided, refused **1,267 / 446,517**, overflow **274,973 / 446,517**. Every
+divergence from the oracle is a typed refusal or a typed overflow.
+
+Reproduce the grid with `cargo run --release --example regime` and the bench
+with `cargo run --release --example bench`. Full asked-vs-measured notes:
+[RESULTS.md](RESULTS.md) and [RESULTS-P02.md](RESULTS-P02.md).
+
+## Regime table
+
+Full measured grid: [REGIME-TABLE.md](REGIME-TABLE.md). `lambda` in
+`{phi, phi^2, silver = 1+sqrt(2), plastic (D=3)}`, limb in `{i32, i64}`,
+`g` from 2 through `max(formula g_max, measured wrap)+1`.
+
+| lambda | limb | formula g_max | measured wrap (typed, unit-lift deflate) | raw-flip onset (margin 0) | guarded true-flip onset | first typed overflow |
 |---|---|---|---|---|---|---|
-| φ | i32 | 46 | **45** | 24 | 42 | 22 |
-| φ | i64 | 92 | **91** | 24 | 42 | 22 |
-| φ² | i32 | 23 | **22** | 12 | 21 | 10 |
-| φ² | i64 | 46 | **45** | 12 | 21 | 10 |
+| phi | i32 | 46 | **45** | 24 | 42 | 22 |
+| phi | i64 | 92 | **91** | 24 | 42 | 22 |
+| phi^2 | i32 | 23 | **22** | 12 | 21 | 10 |
+| phi^2 | i64 | 46 | **45** | 12 | 21 | 10 |
 | silver | i32 | 25 | **24** | 15 | never (to wrap) | 12 |
 | silver | i64 | 50 | **49** | 15 | never (to wrap) | 12 |
 | plastic | i32 | 79 | **155** | 54 | 143 | 68 |
 | plastic | i64 | 158 | **312** | 54 | 143 | 68 |
 
-- **Agreement with the exact oracle: 139,361 decided candidates, 0 mismatches**
-  (oracle = i128 dyadic evaluation of the same Q32 descriptor bits); 780 typed
-  boundary refusals; 263,752 typed overflow stops. Bench common-candidate
-  agreement adds 30,916 exact / 0 mismatch ([BENCH.md](BENCH.md)).
-- **Wrap depths are one step below the AUDIT-M4 formula for the φ-family**
-  because deflation from a unit lift reaches F_{g+1} (λ⁻ᵍ coefficients), one
-  Fibonacci index ahead of inflation's F_g. E1's 46/92 is the inflate
-  direction; the typed deflate stops are 45/91. Direction matters.
-- **The formula is φ-normalised, not universal.** Plastic's λ⁻ᵍ coefficients
-  grow as (√λ)^g (the reciprocal complex conjugates have modulus √λ), so the
-  measured wrap is ~2× the formula: 155/312 vs 79/158. The regime table runs
-  plastic to the measured wrap.
-- **The [inferred] g≤22 decision bound (AUDIT-M4 §2.2) is confirmed in law.**
-  Raw Q32-vs-true-geometry flips begin where descriptor error ~ N·λ^g·2⁻³³
-  meets the natural gap ~ λ⁻ᵍ, i.e. λ^{2g} ~ 2³³/N. Measured onsets at the
-  N=D companion embedding (perp dim 1): g=24 (φ), g=12 (φ²). Scaling to N=5
-  (subtract ln(5/2)/(2 ln λ)) gives 22.3 / 11.2 — the audit's 22 / 11 within ±1.
-- **The refusal band buys depth.** With the house margin 0.05, would-be flips
-  become typed `BoundaryUncertain` (exact squared gap as data); guarded
-  true-flip onsets move to g=42 (φ), 21 (φ²), 143 (plastic), and silver never
-  flips while guarded. Motivation, measured in AUDIT-M4/E3: detection is 100%
-  for internal s < 0.6, 18.0% for 0.6 ≤ s < 0.7, **0% for s ≥ 0.7** — the
-  window test carries no information near ∂W, so the engine refuses instead
-  of flipping a coin. Caveat measured here: a fixed margin is only valid while
-  margin ≫ N·|a_g|·2⁻³³; at g=42 (φ) the 0.05 margin itself is breached.
+- Wrap depths sit one step below the AUDIT-M4 formula for the phi-family
+  because deflation from a unit lift reaches `F_{g+1}` (`lambda^{-g}`
+  coefficients), one Fibonacci index ahead of inflation's `F_g`. The
+  inflate-direction figures 46/92 are a different walk; the typed deflate
+  stops measured here are 45/91.
+- The formula is phi-normalised, not universal. Plastic's `lambda^{-g}`
+  coefficients grow as `(sqrt(lambda))^g`, so the measured wrap is about
+  twice the formula: 155/312 vs 79/158.
+- The inferred `g <= 22` decision bound is confirmed in law on this grid.
+  Raw Q32-vs-true-geometry flips begin where descriptor error
+  `~ N * lambda^g * 2^{-33}` meets the natural gap `~ lambda^{-g}`. Measured
+  onsets at the `N = D` companion embedding (perp dim 1): `g = 24` (phi),
+  `g = 12` (phi^2). Scaling to `N = 5` gives 22.3 / 11.2, within ±1 of the
+  audit's 22 / 11.
+- The refusal band buys depth. With margin 0.05, would-be flips become typed
+  `BoundaryUncertain`. Guarded true-flip onsets move to `g = 42` (phi),
+  21 (phi^2), 143 (plastic); silver never flips while guarded. A fixed
+  margin is valid only while `margin >> N * |a_g| * 2^{-33}`; at `g = 42`
+  (phi) the 0.05 margin itself is breached. The 100% / 18.0% / 0% detection
+  figures by distance-to-boundary are cited from AUDIT-M4 / E3, not
+  remeasured as a rate of this crate.
 
-## Crossover (bench, [BENCH.md](BENCH.md))
+## Crossover
 
-> **O(1) memory, Θ(g) time on fixed limbs (Θ(g²) to stay exact past g_max),
-> refusal near boundary.** Pull wins memory from g=2 (98× φ, 250× plastic,
-> growing to 8,450× / 71,874× at the box cap) and beats per-query naive
-> inflate-and-filter time at every measured g; against a cached oracle
-> amortized over Q=64 queries, pull's per-query time crosses at **g=2 (φ)**
-> and **g=160 (plastic)** — depth is never free, and caching beats
-> re-deflation. The reference's "g=10,000 costs the same as g=2" is refuted:
-> measured ops/candidate = g·N·(2D−1), linear; the Θ(g²) limb-op law is the
-> multi-limb continuation cost past g_max (analytic, audit-reproduced), which
-> this engine declines by refusing typed at the wrap depth.
+O(1) memory, Theta(g) time on fixed limbs (Theta(g^2) to stay exact past
+`g_max`), refusal near the boundary. Pull wins memory from `g = 2`
+(98x phi, 250x plastic, growing to 8,450x / 71,874x at the box cap) and
+beats per-query naive inflate-and-filter time at every measured `g`. Against
+a cached oracle amortized over `Q = 64` queries, pull's per-query time
+crosses at **g = 2 (phi)** and **g = 160 (plastic)**. Depth is never free.
+The reference claim that `g = 10,000` costs the same as `g = 2` is refuted:
+measured ops/candidate = `g * N * (2D - 1)`, linear. The Theta(g^2) limb-op
+law is the multi-limb continuation cost past `g_max`; this engine declines
+it by refusing typed at the wrap depth. See [BENCH.md](BENCH.md).
 
-## What the reference got right (respectfully, specifically)
+## What the reference got right
 
-1. **The inverse companion is exact and division-free.** For λ^D = Σ c_k λ^k
-   with c0 = ±1: x'_{D−1} = c0·x0, x'_k = x_{k+1} − c0·c_{k+1}·x0. Verified:
-   deflate(inflate(x)) == x exactly, 100,000 seeded cases per limb width,
-   D ∈ {2,3,4}, c0 both signs, both walk directions, 0 failures
-   (`tests/props.rs`, fixed seed 0x1F5EED02).
-2. **O(1) register memory is real.** One N×D stack array, no tree, no heap;
-   the bench measures 32 B (φ) / 72 B (plastic) per live coordinate at every g.
-3. **The 2-bit trit packing plugs in unchanged.** 16 trits/u32, codes
-   00/01/10 = 0/+1/−1, 11 reserved — byte-identical to the published crate;
-   3^6 = 729 deltas exhaustively round-trip (`tests/props.rs`).
-4. **Lift → neighbors → deflate → window is a sound pipeline** on the common
-   candidate set: 170,277 decided candidates across regime + bench, 0 silent
-   mismatches against the exact oracle.
+1. The inverse companion is exact and division-free. For
+   `lambda^D = sum c_k lambda^k` with `c0 = ±1`:
+   `x'_{D-1} = c0 * x0`, `x'_k = x_{k+1} - c0 * c_{k+1} * x0`.
+   Measured: `deflate(inflate(x)) == x` exactly, **0 / 100,000** failures
+   per limb width, `D` in `{2,3,4}`, `c0` both signs, both walk directions
+   (`tests/props.rs`, seed `0x1F5EED02`).
+2. O(1) register memory is real. One `N x D` stack array, no tree, no heap;
+   the bench measures 32 B (phi) / 72 B (plastic) per live coordinate at
+   every `g`.
+3. The 2-bit trit packing plugs in unchanged. 16 trits/u32, codes
+   `00/01/10 = 0/+1/-1`, `11` reserved. `3^6 = 729` deltas exhaustively
+   round-trip (`tests/props.rs`).
+4. Lift, neighbors, deflate, window is a sound pipeline on the candidates
+   the engine decides. The all-trials figures are in the table above.
 
-## What the reference got wrong (the house-law corrections)
+## What the reference got wrong
 
-1. **`wrapping_*` everywhere.** Silent wrap at the limb bound is exactly the
-   E1 failure (step 47/93). Here every operation is checked; overflow is
-   `Error::DepthOverflow { depth }` / `Verdict::DepthOverflow { depth }` —
-   g_max is visible at runtime, not silent.
-2. **"g=10,000 costs the same as g=2."** False: Θ(g) fixed-limb work measured,
-   Θ(g²) multi-limb (AUDIT-M4 §3.1). The engine refuses at g_max instead.
-3. **The silent boundary flip.** `perp_norm_sq > max_sq → false` with no
-   uncertainty class ignores E3's 0% detection for s ≥ 0.7. Here: typed
-   `BoundaryUncertain { gap_sq, norm_sq, radius_sq, inside }` whenever the
-   shadow norm lies strictly inside (r−m, r+m).
-4. **"Only 3^N neighbors can possibly cover x_query."** True for the lift
+1. `wrapping_*` everywhere. Silent wrap at the limb bound is the E1 failure
+   (step 47/93). Here every operation is checked; overflow is
+   `Error::DepthOverflow { depth }` / `Verdict::DepthOverflow { depth }`.
+2. "`g = 10,000` costs the same as `g = 2`." False: Theta(g) fixed-limb work
+   measured, Theta(g^2) multi-limb. The engine refuses at `g_max`.
+3. The silent boundary flip. `perp_norm_sq > max_sq -> false` with no
+   uncertainty class ignores the audit's 0% detection for `s >= 0.7`. Here:
+   typed `BoundaryUncertain` whenever the shadow norm lies strictly inside
+   `(r - m, r + m)`.
+4. "Only `3^N` neighbors can possibly cover `x_query`." True for the lift
    rounding residual, false for the full window preimage: the exhaustive box
    finds accepted points outside ±1 (up to 1.16M box-only accepts at plastic
-   g=160, R capped 16). Coverage is a lift claim, not a window claim.
-5. **The g_max formula as universal.** φ-normalised (ln √5, growth λ^g);
-   plastic grows coefficients as (√λ)^g and wraps at ~2× the formula.
-6. **Q32 range is a regime too.** Before ring wrap, the squared-norm test
-   leaves Q32 (|coord| ≥ 2^15.5) and the integer scale leaves i32
-   (|a_g·n| ≥ 2^31); both are typed stops, both measured (onset column).
+   `g = 160`, R capped 16). Coverage is a lift claim, not a window claim.
+5. The `g_max` formula as universal. Phi-normalised; plastic wraps at about
+   twice the formula.
+6. Q32 range is a regime too. Before ring wrap, the squared-norm test leaves
+   Q32 (`|coord| >= 2^15.5`) and the integer scale leaves i32
+   (`|a_g * n| >= 2^31`); both are typed stops, both measured.
 
-## Known limits (stated plainly)
+## Known limits
 
-- N ≤ 6 for full 3^N enumeration (house cap; 729 candidates, one trit word).
-  The reference's N=12 sparse-shell/Gray-code route is [design], not here.
-- D ≤ 8, MAX_DIM_N = 16 stack arrays (reference bounds kept).
-- Fixed-width limbs only. Multi-limb exact continuation past g_max (the Θ(g²)
-  regime) is [design]; the typed refusal is the honest v0.1 alternative.
-- The margin is a declared constant; depth-adaptive margins
-  (m(g) ∝ N·|a_g|·2⁻³³) are [design]. Measured breach points above.
-- No CUDA/warp port here (reference §3 is [design] for this lane); the core is
-  the integer-only reference oracle a GPU port would be checked against.
-- Window geometry is a norm ball in E_perp with phason γ; polytope windows and
-  γ-refinement (AUDIT-M4 S3) are out of scope.
+- `N <= 6` for full `3^N` enumeration (729 candidates, one trit word). The
+  reference's `N = 12` sparse-shell / Gray-code route is not in this crate.
+- `D <= 8`, `MAX_DIM_N = 16` stack arrays.
+- Fixed-width limbs only. Multi-limb exact continuation past `g_max` is not
+  built; the typed refusal is the v0.1 alternative.
+- The margin is a declared constant. Depth-adaptive margins
+  (`m(g)` proportional to `N * |a_g| * 2^{-33}`) are not built. Measured
+  breach points are above.
+- No CUDA/warp port. The core is the integer-only reference oracle a GPU
+  port would be checked against.
+- Window geometry is a norm ball in `E_perp` with phason `gamma`. Polytope
+  windows and gamma-refinement are out of scope.
 
-## Overflow policy (house style)
+## Overflow policy
 
-Every arithmetic operation is checked. Overflow is a typed error carrying the
-generation depth reached — never wrapping, never saturating, never panicking.
-No floating-point type exists in the library (f64 appears only in test/example
-descriptor construction and the true-geometry oracle). `#![no_std]`,
-`#![forbid(unsafe_code)]`, `#![deny(missing_docs)]`, zero dependencies.
+Every arithmetic operation is checked. Overflow is a typed error carrying
+the generation depth reached — never wrapping, never saturating, never
+panicking. No floating-point type exists in the library (`f64` appears only
+in test/example descriptor construction and the true-geometry oracle).
+`#![no_std]`, `#![forbid(unsafe_code)]`, `#![deny(missing_docs)]`, zero
+dependencies.
 
 ## Testing
 
-- `tests/props.rs` — fixed seed 0x1F5EED02 (splitmix64): 100,000 seeded
-  round-trip cases per width (8 algebras × 12,500, D ∈ {2,3,4}, c0 = ±1),
-  wrap-depth goldens (45/91 deflate, typed), 300,000 Q32 op checks vs an i128
-  oracle, 50,000 lift-rounding checks, exhaustive 3^N trit enumeration.
+- `tests/props.rs` — seed `0x1F5EED02` (splitmix64): **0 / 100,000**
+  round-trip failures per limb width (8 algebras x 12,500, `D` in `{2,3,4}`,
+  `c0 = ±1`), wrap-depth goldens (45/91 deflate, typed), **300,000** Q32 op
+  checks vs an i128 oracle, **50,000** lift-rounding checks, exhaustive
+  `3^N` trit enumeration.
 - `tests/pull.rs` — goldens: exact accepted position, gap-0 refusal on the
   radius, nonzero exact gap inside the band, rejection outside the band,
   typed depth overflow at 45/91, lift overflow, bad-spec typing.
-- `examples/regime.rs` — the regime grid (writes REGIME-TABLE.md).
-- `examples/bench.rs` — the crossover bench (writes BENCH.md).
+- README example above is a doctest.
+- `examples/regime.rs` writes `REGIME-TABLE.md`.
+- `examples/bench.rs` writes `BENCH.md`.
 
-Gates: `cargo test`, `cargo test --release`, `cargo +1.70.0 test`,
-`cargo clippy --all-targets -- -D warnings`, `cargo fmt --check`.
-See [RESULTS-P02.md](RESULTS-P02.md) for asked-vs-measured and gate outputs.
+```bash
+cargo test --locked
+cargo +1.70.0 test --locked
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Licence
+
+MIT OR Apache-2.0. See [LICENSE-MIT](LICENSE-MIT) and
+[LICENSE-APACHE](LICENSE-APACHE).
