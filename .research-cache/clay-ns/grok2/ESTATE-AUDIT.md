@@ -170,7 +170,7 @@ The four search-only hits (`flux-core`, `quilt-fold`, `flux`, `lau-numerical-age
 
 ### Still true after the fold
 
-No audited crate in the landed notes certifies a Navier–Stokes residual, a 3D Leray projection, or a continuum regularity statement. The fluids re-fetch found no 3D incompressible Navier–Stokes implementation in the named fluid/PDE trees. Tests were not re-run. RESULTS numbers remain crate self-reports. The Hodge note was still absent when this fold was written.
+No audited crate in the landed notes certifies a Navier–Stokes residual, a 3D Leray projection, or a continuum regularity statement. The fluids re-fetch found no 3D incompressible Navier–Stokes implementation in the named fluid/PDE trees. Tests were not re-run. RESULTS numbers remain crate self-reports.
 
 ### Conservation / spectral fold `[verified-by-fetch]` from `audit-conservation-spectral.md`
 
@@ -195,3 +195,19 @@ Access window on that note: 2026-12-31T04:14Z–04:25Z. Thirteen named lookups a
 `lau-conservation-laws` `src/lib.rs:1-5` says the crate “Proves” CUDAclaw conservation, while `src/cudaclaw.rs:65-85` is a CPU periodic upwind loop. `conservation-regime` has no `.rs` or `.py` in the live tree. `conservation-reproducibility` is the only search-extra hit in that note with `RESULTS.md`; those scripts were not re-run.
 
 Not fetched in that note, so still open: `conservation-spectral-topology-rs`, `conservation-spectral-v2`, `lau-conservation-spectral`, `conservation-sheaf-flow-rs`. The note’s verdict sentence: none of the audited sources implement a 3-D incompressible Navier–Stokes discretisation, a Leray projector, or a continuum regularity certificate.
+
+### Hodge fold `[verified-by-fetch]` from `audit-hodge.md`
+
+That note fetched 24 live SuperInstance repos from named lookups plus `hodge` and `functional-analysis` searches. No tree listed `RESULTS.md`. `cargo test` was not re-run. None of the 24 trees implements a continuum PDE time-stepper. Functional-analysis types are nalgebra `DVector<f64>` / `DMatrix<f64>`.
+
+| repo | GitHub | crates.io | class named in the note |
+|---|---|---|---|
+| lau-hodge-theory | 0.2.2 | 0.2.2 | finite-dim constant forms on T^n |
+| hodge-exact | 0.1.0 | 0.1.0 | exact rational split on a 2-complex |
+| lau-hodge-decomposition-agents | 0.1.0 | 404 | f64 simplicial Hodge split |
+| hodge-theory | 0.1.0 | `hodge_theory` 0.1.0, repository `casey-digennaro/hodge_theory` | Hodge-diamond tables |
+| hodge-consensus | 0.2.1 | 0.2.1 | f64 graph HodgeRank |
+| lau-functional-analysis | 0.1.0 | 0.1.0 | finite-dim FA stand-in |
+| func-analysis | 0.1.0 | 404 | finite-dim FA stand-in |
+
+`hodge-consensus-rs` Cargo package name collides with published `hodge-consensus`; the note says live `src/lib.rs` has no API. `hodge-exact` is the exact-arithmetic member of this family. The note’s cross-cutting sentence: no fetched source in this family is a continuum PDE solver.
