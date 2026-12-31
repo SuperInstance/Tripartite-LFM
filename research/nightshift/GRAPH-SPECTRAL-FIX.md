@@ -100,7 +100,7 @@ Jacobi spectrum on 2026-12-30 — the numbers agree to the printed digits.
 | clippy | `cargo clippy --all-targets -- -D warnings` | **clean, 0 warnings** (stable 1.99.1) |
 | clippy | `cargo +1.101.0 clippy --all-targets -- -D warnings` | **clean, 0 warnings** (1.101.0) |
 | format | `cargo fmt --check` | **clean** |
-| MSRV | `cargo +1.70.0 test` | **67 passed, 0 failed** (Cargo.lock moved aside for the run, restored byte-identical, md5 `fb84fca4fa65c57febac0cf8ab7be5ed`) |
+| MSRV | `cargo +1.70.0 test` | **67 passed, 0 failed** (Cargo.lock moved aside for the run, restored byte-identical, md5 `f8628b1c7f33103277aa64e1a6cc2b91`) |
 | tarball | `cargo package --allow-dirty` + test the packaged crate | 17 files, 75.3KiB (19.1KiB compressed); **67 passed, 0 failed** |
 | downstream | a scratch crate depending on `graph-spectral = "0.1.1"` from crates.io | P4 `[0, 0.5858, 2, 3.4142]`, K4 `[0, 4, 4, 4]` |
 
