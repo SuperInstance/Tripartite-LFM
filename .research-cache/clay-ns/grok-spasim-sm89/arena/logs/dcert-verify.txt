@@ -1,0 +1,3 @@
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena/cert/cert-gate-controlled.json: OK authenticity=unsigned decision=PASS strength=controlled
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena/cert/cert-s2.json: OK authenticity=unsigned decision=FAIL strength=uncontrolled
+  NO {"code":"DC100","distinct_digests":2}

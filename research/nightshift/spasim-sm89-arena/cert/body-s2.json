@@ -1,0 +1,35 @@
+{
+  "claim": {
+    "class": "bitwise",
+    "bound": null
+  },
+  "artefact": {
+    "name": "spasim-sm89-s2-tick1",
+    "dtype": "bytes",
+    "count": 32,
+    "by_construction": false
+  },
+  "fixture_kind": "measured",
+  "provenance": {
+    "disclosure": "S2 RNG-position hazard. Pinned order and rewind order. Not a KAT.",
+    "gpu_rewind_equals_cpu_rewind": true,
+    "prereg_sha256": "b9ac21e5152fce1a2e87830e216e9a59a939551e0d272e552598a3b955b94ffb"
+  },
+  "devices": [
+    {
+      "id": "pinned-order-tick1",
+      "platform": "spasim-gpu 0.1.0 CPU reference, pinned spasim-gpu-spec/v1 order",
+      "values_file": "cpu-pinned-tick1.digest"
+    },
+    {
+      "id": "s2-rewind-gpu-tick1",
+      "platform": "NVIDIA GeForce RTX 4050 Laptop GPU sm_89 driver 621.47 CUDA 13.1 nvcc -O3 -arch=sm_89",
+      "values_file": "gpu-rewind-tick1.digest"
+    },
+    {
+      "id": "s2-rewind-cpu-tick1",
+      "platform": "spasim-gpu 0.1.0 CPU reference, pinned spasim-gpu-spec/v1 order",
+      "values_file": "cpu-rewind-tick1.digest"
+    }
+  ]
+}
