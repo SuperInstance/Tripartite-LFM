@@ -170,4 +170,28 @@ The four search-only hits (`flux-core`, `quilt-fold`, `flux`, `lau-numerical-age
 
 ### Still true after the fold
 
-No audited crate in the landed notes certifies a Navier–Stokes residual, a 3D Leray projection, or a continuum regularity statement. The fluids re-fetch found no 3D incompressible Navier–Stokes implementation in the named fluid/PDE trees. Tests were not re-run. RESULTS numbers remain crate self-reports. Hodge and conservation-spectral notes were still absent when this fold was written.
+No audited crate in the landed notes certifies a Navier–Stokes residual, a 3D Leray projection, or a continuum regularity statement. The fluids re-fetch found no 3D incompressible Navier–Stokes implementation in the named fluid/PDE trees. Tests were not re-run. RESULTS numbers remain crate self-reports. The Hodge note was still absent when this fold was written.
+
+### Conservation / spectral fold `[verified-by-fetch]` from `audit-conservation-spectral.md`
+
+Access window on that note: 2026-12-31T04:14Z–04:25Z. Thirteen named lookups and the first 20 hits of `user:SuperInstance conservation` (`total_count` 204) returned HTTP 200. The named 13 are all f64 or Complex64. None of those 13 trees contains `RESULTS.md`. None of the fetched `.rs` bodies use `i128`, rationals, intervals, or `no_std`.
+
+| repo | version | what the fetched src does |
+|---|---|---|
+| wave-conservation | 0.1.2 | graph wave Verlet; power-iteration spectrum |
+| lau-conservation-laws | 0.2.0 | Noether charge; 1-D upwind FV; L² tracker |
+| conservation-spectral-core | 0.2.1 | weighted-graph Laplacian; nalgebra eigen; `spectral_gap` stored as `eigenvalues[1]` |
+| spectral-est | 0.2.2 | 1-D DFT / periodogram / Welch / Yule-Walker |
+| heat-spectral | 0.2.1 | graph heat and λ₂ |
+| spectral-transport | 0.1.0 | normalized Laplacian walk metrics |
+| graph-spectral | 0.1.0 | Fiedler and Cheeger helpers |
+| sheaf-laplacian | 0.1.0 | cellular-sheaf Laplacian and Hodge split on f64 stalks |
+| harmonic-analysis | 0.1.0 | 1-D Fourier / PSD |
+| fft-core | 0.1.0 | f64 FFT |
+| fft-rs | 0.1.0 | f64 FFT / DCT |
+| plato-spectral | 0.1.0 | monitoring DFT / Sinkhorn |
+| si-spectral-gap | 0.1.0 | fleet-graph λ₂ / mixing diagnostic |
+
+`lau-conservation-laws` `src/lib.rs:1-5` says the crate “Proves” CUDAclaw conservation, while `src/cudaclaw.rs:65-85` is a CPU periodic upwind loop. `conservation-regime` has no `.rs` or `.py` in the live tree. `conservation-reproducibility` is the only search-extra hit in that note with `RESULTS.md`; those scripts were not re-run.
+
+Not fetched in that note, so still open: `conservation-spectral-topology-rs`, `conservation-spectral-v2`, `lau-conservation-spectral`, `conservation-sheaf-flow-rs`. The note’s verdict sentence: none of the audited sources implement a 3-D incompressible Navier–Stokes discretisation, a Leray projector, or a continuum regularity certificate.
