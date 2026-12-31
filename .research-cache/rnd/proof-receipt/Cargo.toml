@@ -1,0 +1,20 @@
+[package]
+name = "proof-verification-receipt"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Bounded receipt certificate for a Lean verification: axiom-audit, hazard-scan, MAV pins, and a byte-exact export rebuild a stranger re-walks."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/tripartite-lfm"
+readme = "README.md"
+
+[dependencies]
+# Estate organs, pinned exactly. Zero third-party crates.
+receipt-ledger = "=0.1.0"
+honest-core = "=0.1.2"
+manifest-audit-verifier = "=0.1.1"
+lean-trust-scan = "=0.1.6"
+
+# Standalone prototype: never pulled into a parent workspace.
+[workspace]
