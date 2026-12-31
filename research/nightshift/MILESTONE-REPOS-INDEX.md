@@ -25,6 +25,7 @@ verifiable life**. The make-or-break frontier is **cross-model voice recognition
 | **life-replay-cert** (crates.io 0.1.1, [GitHub](https://github.com/SuperInstance/life-replay-cert)) | Whole-life cross-device certificate: re-derives the first-life bandit chain on the CPU, certifies the GPU's 100 launches reproduced it byte-exact (root a07e1d71, 2445 bytes, 20/20 receipts); the frozen eval stays CPU-only. | published | 18/18 tests; bit-identical; 0/100 divergent; eval over-claim refused |
 | **estate honesty oracle** (grok2 prototype) | Continuous vacuity/overclaim conformance over quilt-atlas: D1–D5 lint + two-number companion, append-only ledger, fails closed. | bounded slice | kill holds on fixtures: scaffolding flagged 5/5, e-process Clean 1/1, vacuous-headline D1 |
 | **perspect-gated recognition** (grok3 probe) | Does legibility grading defeat the rooms position bias? Grade encodings with perspect, then run the favorite act. | probe | honest negative: every arm still picked slot 2 (10/10); legibility alone does not defeat position bias |
+| **rooms** (v1, [GitHub](https://github.com/SuperInstance/rooms), commit faae5273) | Single-process addressed-judgment runtime (M0–M5); v2 planning documented (4-iteration dialogue + niche reframe, N0–N6). | GitHub-only publish (PyPI name collision) | 16 pytest green; live 10-seed sibling experiment vs gemma2:2b honest negative: 10/20 self vs 10/20 sibling, 20/20 second-slot position bias, reasons not voice-referential |
 
 ## The organs it composes (published, gated)
 
