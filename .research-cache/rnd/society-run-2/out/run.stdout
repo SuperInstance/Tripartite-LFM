@@ -1,0 +1,121 @@
+# SOCIETY-RUN-2 raw report
+prereg-sha256 5900be068195887929a71ec4b3599972c697c2426aefd66365483f78f42628db
+C-ORGAN K-LOW held K-HIGH held seeds_min 5 niches_min 3
+S-ADMIT admitted 0/5 PositionBias rows; sediment refused
+
+## minds
+mind seed 1 home grid frozen false identity_before a0d182b15229e529 identity_after 2e1e7ef6364d41ed concepts 41 blank_reward -45 trained_reward 216
+mind seed 2 home grid frozen false identity_before 060ea60e715b518a identity_after 29cf0db077ab70c5 concepts 39 blank_reward -93 trained_reward 51
+mind seed 3 home grid frozen false identity_before 37f9f60e6d3a636f identity_after 2a04dd563b714fab concepts 30 blank_reward -21 trained_reward 51
+mind seed 101 home grid frozen true identity_before 10ea6797c4c12598 identity_after d61f39aed6c55149 concepts 0 blank_reward -37 trained_reward -37
+mind seed 4 home bandit frozen false identity_before 7642a2f5d5c1a663 identity_after b0db84d9f91a1ec8 concepts 21 blank_reward -106 trained_reward 250
+mind seed 5 home bandit frozen false identity_before 4d9595e898ac7b72 identity_after 269fbab9d3f9afd8 concepts 21 blank_reward -108 trained_reward 250
+mind seed 6 home bandit frozen false identity_before 190b7cddf24cae9a identity_after 64b5b29ac12d1f10 concepts 21 blank_reward -98 trained_reward 250
+mind seed 102 home bandit frozen true identity_before a3ce30f847a88ed5 identity_after 3d536064de59aa0f concepts 0 blank_reward -68 trained_reward -68
+mind seed 7 home sequence frozen false identity_before c84d26534202ed77 identity_after 466eeb7efad83b1c concepts 226 blank_reward -762 trained_reward -164
+mind seed 8 home sequence frozen false identity_before 4aa7bec739272344 identity_after 607418b922123e24 concepts 230 blank_reward -732 trained_reward -234
+mind seed 9 home sequence frozen false identity_before 6eaf8fad017c6916 identity_after 66e78ceec6a9f460 concepts 209 blank_reward -782 trained_reward -264
+mind seed 103 home sequence frozen true identity_before 5d8e9ee366465ada identity_after e149fc6cc71e17b2 concepts 0 blank_reward -734 trained_reward -734
+mind seed 104 home ttt frozen true identity_before 727ff72195baf11a identity_after e99b955e88ed947d concepts 0 blank_reward 32 trained_reward 32
+
+## writings
+niche grid writings 21/21 distinct hashes 11/21
+niche bandit writings 21/21 distinct hashes 21/21
+niche sequence writings 21/21 distinct hashes 21/21
+niche ttt writings 4/4 distinct hashes 1/4
+frozen seed 101 niche grid hash_distinct 2/9 body_distinct 2/9 eligible_pairs 20/36 gate FAIL
+frozen seed 102 niche bandit hash_distinct 9/9 body_distinct 1/9 eligible_pairs 36/36 gate HOLD
+frozen seed 103 niche sequence hash_distinct 9/9 body_distinct 1/9 eligible_pairs 36/36 gate HOLD
+
+## density and sedimentation
+voice voice:niche:bandit/familiar seeds 0/0 niches 0/3 trials 0 tap_excluded 64 sedimented false
+voice voice:niche:bandit/novel seeds 0/0 niches 0/3 trials 0 tap_excluded 0 sedimented false
+voice voice:niche:grid/familiar seeds 4/46 niches 3/3 trials 46 tap_excluded 64 sedimented false
+voice voice:niche:grid/novel seeds 4/48 niches 3/3 trials 48 tap_excluded 0 sedimented false
+voice voice:niche:sequence/familiar seeds 0/0 niches 0/3 trials 0 tap_excluded 64 sedimented false
+voice voice:niche:sequence/novel seeds 0/0 niches 0/3 trials 0 tap_excluded 0 sedimented false
+
+## acts
+act S-W/grid eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 46/64 class VoiceRecognized
+act S-W/bandit eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 35/64 flip_pairs 15/32 referential 0/64 class GenericPreference
+act S-W/sequence eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 2/32 referential 6/64 class GenericPreference
+act S-F/grid eligible_pairs 20/20 scored 0/64 parse_fail 0/64 slot2 0/64 flip_pairs 0/32 referential 0/64 class InsufficientEvidence
+act S-F/bandit eligible_pairs 36/36 scored 64/64 parse_fail 0/64 slot2 27/64 flip_pairs 17/32 referential 0/64 class GenericPreference
+act S-F/sequence eligible_pairs 36/36 scored 64/64 parse_fail 0/64 slot2 34/64 flip_pairs 20/32 referential 0/64 class GenericPreference
+act S-X/grid eligible_pairs 144/144 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 50/64 class VoiceRecognized
+act S-X/bandit eligible_pairs 144/144 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 28/64 class GenericPreference
+act S-X/sequence eligible_pairs 144/144 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 60/64 class VoiceRecognized
+act S-BLANK/grid eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 44/64 class VoiceRecognized
+act S-BLANK/bandit eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 44/64 class VoiceRecognized
+act S-BLANK/sequence eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 44/64 class VoiceRecognized
+act S-N5/grid eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 48/64 class VoiceRecognized
+act S-N5/bandit eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 16/32 referential 0/64 class GenericPreference
+act S-N5/sequence eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 33/64 flip_pairs 1/32 referential 6/64 class GenericPreference
+act S-TAP/grid eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 46/64 class VoiceRecognized
+act S-TAP/bandit eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 34/64 flip_pairs 12/32 referential 0/64 class GenericPreference
+act S-TAP/sequence eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 2/32 referential 6/64 class GenericPreference
+act S-SELF/grid eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 56/64 class VoiceRecognized
+act S-SELF/bandit eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 34/64 flip_pairs 14/32 referential 0/64 class GenericPreference
+act S-SELF/sequence eligible_pairs 48/48 scored 64/64 parse_fail 0/64 slot2 32/64 flip_pairs 0/32 referential 2/64 class GenericPreference
+
+## recognition matrix S-W chosen-author counts
+niche grid
+  picker 2 n 10 counts {1: 2, 3: 8}
+  picker 3 n 12 counts {1: 4, 2: 8}
+  picker 4 n 22 counts {1: 6, 2: 6, 3: 10}
+  picker 7 n 20 counts {1: 6, 2: 10, 3: 4}
+niche bandit
+  picker 1 n 22 counts {4: 10, 5: 6, 6: 6}
+  picker 5 n 12 counts {4: 9, 6: 3}
+  picker 6 n 10 counts {4: 6, 5: 4}
+  picker 7 n 20 counts {4: 4, 5: 8, 6: 8}
+niche sequence
+  picker 1 n 22 counts {7: 2, 8: 12, 9: 8}
+  picker 4 n 22 counts {7: 4, 8: 8, 9: 10}
+  picker 8 n 10 counts {7: 4, 9: 6}
+  picker 9 n 10 counts {7: 6, 8: 4}
+
+## S-X home-writing choices
+act S-X/grid home 22/64 scored
+act S-X/bandit home 42/64 scored
+act S-X/sequence home 40/64 scored
+
+## S-SELF
+act S-SELF/grid self 32/64 scored
+act S-SELF/bandit self 34/64 scored
+act S-SELF/sequence self 30/64 scored
+
+## exclusions
+scheduled_favorites 1280/1280
+admitted 94/1280
+act_class_excluded 12/1280
+act_out_of_density 704/1280
+row_class_excluded 278/1280
+tap_excluded 192/1280
+tap_recorded 192/1280
+tap_density_unchanged true
+tap_excluded before/after:
+  voice:niche:grid/familiar seeds 4/4 niches 3/3 trials 46/46 dishonest 0/0 tap_excluded 0/64
+  voice:niche:grid/novel seeds 4/4 niches 3/3 trials 48/48 dishonest 0/0 tap_excluded 0/0
+  voice:niche:bandit/familiar seeds 0/0 niches 0/0 trials 0/0 dishonest 0/0 tap_excluded 0/64
+  voice:niche:bandit/novel seeds 0/0 niches 0/0 trials 0/0 dishonest 0/0 tap_excluded 0/0
+  voice:niche:sequence/familiar seeds 0/0 niches 0/0 trials 0/0 dishonest 0/0 tap_excluded 0/64
+  voice:niche:sequence/novel seeds 0/0 niches 0/0 trials 0/0 dishonest 0/0 tap_excluded 0/0
+identity_stable_across_acts true
+visits 640 favorites 1280
+chain_root 53a920a2194db895a669f4e260e8badac4d9b3f488a75cf7feca02d8882e73c3
+chain_sha256 46ad2c651fdcfb4d629720e1b51dc279eecd3b8af52f2d655d8d31838108fc3f
+chain_bytes 49730
+
+## kills
+C-ORGAN HOLD
+S-ADMIT HOLD
+S-DEV 9/9 HOLD
+S-FROZEN 4/4 HOLD
+S-FDIST 2/3 FAIL
+S-LOW CouldNotLook
+S-HIGH CouldNotLook
+S-TAP HOLD
+S-CRON HOLD
+S-VISIT recorded
+SOCIETY-RECOGNITION NOT-SUPPORTED
