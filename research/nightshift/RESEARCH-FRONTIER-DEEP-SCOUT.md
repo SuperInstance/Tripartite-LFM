@@ -1,8 +1,8 @@
 # RESEARCH FRONTIER DEEP SCOUT — arcs, intersections, ranked projects (2026-12-31)
 
-Lane: frontier-scout. Status: scout, with a late fold after the first push.
+Lane: frontier-scout. Status: scout, with late folds after the first push.
 No crate was built. No model was trained. No life was replayed on this desk.
-A refutation is part of the deliverable. The late fold is §13.
+A refutation is part of the deliverable. The late folds are §13 and §14.
 
 Labels: `[verified-by-fetch]` a page, README, RESULTS, study, or `atlas.json`
 read this session; `[measured]` a count or hash computed on this desk or
@@ -357,6 +357,35 @@ stub. `[verified-by-fetch]`
 jev-garden's bake-off used the first-version hyper-embedding, and that
 arm carried signal (`92.66%` vs chance `14.29%`) while losing to a hash
 head (`96.14%`) on saturated soil. `[verified-by-fetch]`
+
+**A third object under the same name.** `first/README.md` rounds
+r23–r30 use "embedding" for a JEV question-map over sealed research
+records. That map is not the 8-bit cell. r23 prints top-1 `0.70`
+against majority `0.25` and permutation null `0.21`. At 60 records,
+binary `0.617` beats ternary `0.567`, and the README calls the ternary
+zero "a 20-record luxury." first README sha256
+`3989a9b33c7eb86cb5cf488fe7653cb47652c2419a6b1c4f3e9a830a585db406`.
+first SPEC sha256
+`922d96525b2bd1679797de4dbe94cc101bea30748f40e5d023648cb57cb8037f`.
+`[verified-by-fetch]`
+
+crates.io `qthe` 2.0.0: rust-version `1.75`, downloads `4`. Versions
+`1.0.0` and `1.0.1` are yanked. `[verified-by-fetch]`
+
+**Canon is two jobs.** Live Canon is a text corpus with an FNV-1a
+state hash. `quilt-live-canon` prints worker hash
+`0x445185a3a99fd2e7` for 71 papers, F98→F141, and prints PyPI and npm
+still at 14 papers / `0x7d8d32cd7f8a9f26`. `live-canon-gh` prints the
+same hash `0x445185a3a99fd2e7`, claims byte-exact agreement with PyPI
+and npm, and names the corpus F98-F169. Those READMEs disagree.
+`bvh-canon` is a canonical file encoding: 14 fixtures, 9 agreed, 5
+refused, 0 disagreements; 110,000 mutations, 0 disagreements. crates.io
+`canonical-form` 0.12.0 is a different project,
+`github.com/avangogo/canonical-form`. `[verified-by-fetch]`
+
+`ternary-engine-q32` is a Cortex-M33 Q32.32 inference core. Its README
+does not mention qthe, GPU, or CUDA. The atlas keyword `ternary` put
+it in the qthe family. The fetched README does not. `[verified-by-fetch]`
 
 ### 3.5 quilt — cellular runtime, two cell lineages
 
@@ -917,8 +946,9 @@ scored beside accepted / scored. Do not import the `78.2%` self-report.
   This desk’s later fetches, including 12:02Z, found both HTTP 200.
 - quilt-jepa prints mesh drift as `1.24e-8` in the verdict table and
   `1.2e-8` on the README and the verdict bullet. Both prints stay.
-- No separate qthe worker report landed. The qthe 2.0.0 README and
-  VERDICT were read on this desk.
+- The qthe worker report landed after the §13 fold. §14 records what
+  that walk added. The qthe 2.0.0 README hash is unchanged:
+  `c5193f785e77ddad3619544e08bc295eb9be7877cbb5249a188b9a1ce8dfad30`.
 
 ## 11. Fetch ledger, selected
 
@@ -929,6 +959,8 @@ scored beside accepted / scored. Do not import the `78.2%` self-report.
 | jev-garden README | HTTP 200 | sha256 `aa75e56f…` |
 | qthe README | HTTP 200 | sha256 `c5193f78…`; crate 2.0.0 |
 | qthe VERDICT | HTTP 200 | sha256 `6359234b…` |
+| qthe first/README.md | HTTP 200 | sha256 `3989a9b3…` |
+| qthe first/SPEC.md | HTTP 200 | sha256 `922d9652…` |
 | quilt-jepa verdict.md | HTTP 200 | sha256 `6129b76a…`; 3/6 PASS |
 | first-life RESULTS | HTTP 200 | sha256 `d8c3d79d…` |
 | integer-island-cert | HTTP 200 | pushed_at 2026-12-31T11:57:11Z; size 0 |
@@ -997,3 +1029,29 @@ The ranked projects and the residual-as-Abstain hypothesis stand. The
 café constant is now a prior kill for any project that treats the jev
 receipt dialect as already one byte-exact object: print the measured
 hash beside the README constant before trusting a chain. `[design]`
+
+## 14. Late qthe walk
+
+The qthe worker finished after `3f3fa72`. Its README and crates.io
+facts were checked against the saved bodies before this fold.
+`[verified-by-fetch]` Worker report sha256
+`1703093aa30ef919979cf05a1b309eb117a1d21ab2032e2452d606dec0e9f186`.
+All 26 listed repos exist. The walk did not re-run an experiment.
+
+The live qthe README hash matches the hash already in §3.4. The 2.0.0
+vote, the first-version byte, and the stale GitHub description stand.
+The walk adds the third object: r23–r30 "embedding" is a JEV
+question-map, and at 60 records binary `0.617` beats ternary `0.567`.
+That is a warning against treating a ternary zero as a scale-robust
+latent. It is not a measurement of voice, niche, or JEPA.
+
+Canon in this walk is two jobs. Live Canon hashes a text corpus with
+FNV-1a. `bvh-canon` hashes a canonical file. The Live Canon READMEs
+disagree on whether PyPI and npm match the worker hash, and they name
+different paper spans, F98→F141 and F98-F169. `ternary-engine-q32`
+shares the atlas keyword and does not share the qthe byte.
+
+The residual-as-Abstain hypothesis stands. qthe 2.0.0 remains the vote
+that keeps a missing voice missing. The residual prototype on
+`grok/residual-balance-20261231` is a separate lane and is not
+rescored here.
