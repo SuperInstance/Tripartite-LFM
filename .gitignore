@@ -11,7 +11,8 @@ __pycache__/
 breakthroughs/rnd/*/refs/
 breakthroughs/rnd/*/audit-output/
 breakthroughs/rnd/*/.scratch/
-breakthroughs/rnd/*/corpus/clones/
 breakthroughs/rnd/honest-core-rfc/consumer-check/*/target/
 breakthroughs/rnd/night-reverify/crates/
 breakthroughs/rnd/night-reverify/probe/target/
+var/
+.pytest_cache/

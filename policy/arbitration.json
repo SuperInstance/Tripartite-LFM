@@ -1,0 +1,26 @@
+{
+  "version": "2026-12-30.1",
+  "title": "Tripartite-LFM arbitration policy",
+  "priority": [
+    "external_veto",
+    "hardware_feasibility",
+    "application_correctness",
+    "user_preference"
+  ],
+  "rules": {
+    "veto_holder": "external",
+    "pathos_may_change": "form",
+    "pathos_may_not_change": "content",
+    "open_means": "no_priors",
+    "open_is_not": "low_confidence",
+    "unverified_ships_as": "OPEN",
+    "unverified_may_be_labeled_pass": false,
+    "mind_may_expand_another_minds_permission": false
+  },
+  "admission": {
+    "min_mem_available_mb": 512,
+    "max_junction_c": 90,
+    "probe_max_tokens": 32,
+    "min_observations_before_forecast": 3
+  }
+}

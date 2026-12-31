@@ -1073,3 +1073,52 @@ What is worth publishing from this work, in order of durability:
 - The veto policy, role canon, and wire-format questions from v0.1 remain open. §7 answers the
   arbitration question; the other three still need a decision.
 
+## 15. What the first Thor run changed
+
+Written 2026-12-30, after the reference harness ran on host `thor`. Measurements are in
+`docs/THOR.md`. This section upgrades the vision where the machine contradicted it. It does not
+claim the trained triad, and it does not claim the ablation.
+
+**The first shippable artifact is the reference harness.** §12 put instrumentation first and the
+ablation second. Between those and a trained model there has to be a deterministic runtime that
+already refuses, witnesses, debits fuel, and scores forecasts. `synesis` could not be compiled
+because it never decided anything (§2.0). The harness in `tripartite/` is the thing a later model
+has to beat. Until the ablation survives, this harness is the product.
+
+**The trunk is a slot. The checkpoint is an Ethos fact.** §3 named one LFM3 trunk as if the
+architecture could not run without it. On this Thor the LFM weights that exist are
+`LFM2-350M-Q4_K_M`, and the machine was already serving other models on the GPU. The invariant is
+the three private states, the external layer, and a trunk the instance actually has. LFM3 remains
+the training target. A runtime that cannot name the trunk it used is not carrying deployment
+context.
+
+**Ethos models the contended instance, and it attributes cost to a rail.** This box was at 97% GPU
+utilization with about 37 GB of memory available. A cost model fit on an exclusive machine would
+be wrong here. Whole-box input power was about 99 W; charging that window to a CPU decode produced
+a false request cost. Ethos debits the rail the trunk used and publishes the system window
+separately. Admission control includes what is already running.
+
+**OPEN is a verdict.** No priors, or no check, is OPEN. Low confidence is a different state. An
+unchecked answer is not a PASS. The harness decision is recorded in `docs/ADR-002-open.md`.
+
+**The veto is external.** No mind holds it. `docs/ADR-001-veto.md`.
+
+**A checker is part of Logos, and a substring is not a check.** The 350M trunk returned `24` for
+`2+2`. A `must_include` of `4` would have passed that answer. Decision boundaries stay exact:
+token match, or an exact string. The same rule as §8, applied to the harness before it is applied
+to emitted codes.
+
+**Build order, amended for a live box.**
+
+1. Instrumentation.
+2. Reference harness: arbitration, external veto, witness, fuel, OPEN.
+3. Ethos forecasts, scored on live requests from the contended machine.
+4. Pre-register the private-state ablation, then run it when private trained state exists.
+5. Thor NVFP4 spike, in a window when the GPU can be borrowed without dropping the live servers.
+6. Logos, then Pathos, then any claim that the three minds are real.
+
+Arbitration stays deterministic and is wired from the first request. The ablation remains the test
+that decides whether three minds are worth training. The harness separation of sensors, goals, and
+audience is an architectural control. It is not that test.
+
+

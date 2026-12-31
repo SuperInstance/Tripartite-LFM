@@ -11,12 +11,14 @@ conformance-corpus discipline: the full ledger is [docs/PUBLICATIONS.md](docs/PU
 [docs/VERIFY.md](docs/VERIFY.md) lists the exact commands to reproduce every headline number on
 your own machine, without our hardware or API keys.
 
-**This repository is a plan and its evidence, not an implementation.** Nothing
-here has been trained. The one test that decides whether the design is worth
-building — the private-state ablation in §4 of the vision document — has never
-been run, although the estate pre-registered it twice. The repository's own
-standard, "the name has to be a promise the contents keep" (vision §13), is not
-met yet.
+**This repository now contains a reference harness, and it still does not contain
+a trained triad.** The harness in `tripartite/` runs on the Jetson AGX Thor: it
+measures the machine, forecasts cost, calls a trunk that is actually present,
+checks a declared goal, and records a witness. Nothing here has been trained.
+The private-state ablation in §4 of the vision document has never been run. The
+harness keeping three kinds of state apart is not that test. How to run it on
+this Thor is in [docs/RUN.md](docs/RUN.md). What the first run measured is in
+[docs/THOR.md](docs/THOR.md). Vision §15 records what that run changed.
 
 ## Start here
 
@@ -30,6 +32,8 @@ met yet.
 | What has been published to crates.io | [docs/PUBLICATIONS.md](docs/PUBLICATIONS.md) |
 | The vocabulary | [docs/GLOSSARY.md](docs/GLOSSARY.md) |
 | What is undecided, and what would settle it | [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) |
+| How to run the harness on Thor | [docs/RUN.md](docs/RUN.md) |
+| What this Thor measured | [docs/THOR.md](docs/THOR.md) |
 
 ## What the evidence changed
 
@@ -87,19 +91,29 @@ unlisted-repository sweeps; four paper-corpus extractions; three
 external-frontier sweeps; a ledger carrying a verdict for every paper-derived
 claim in §2. Sixteen reports, 10,289 lines.
 
-**Does not exist.** Instrumentation — vision §12 puts it first, and without it
-two of the three minds have no supervision. Any training. The Thor spike. A run
-of the pre-registered ablation. A working harness to compile. The strongest
-objection in the document (§10) is that the first real build may be **one genuine
-mind and two placeholders**; plan for that rather than discovering it.
+**Exists, as a harness.** Instrumentation of this Thor. A reference runtime with
+Ethos forecasts, Logos checks, Pathos form, an external veto, a witness chain,
+and a fuel ledger. A sealed ablation pre-registration in
+`prereg/private-state-ablation.md`.
+
+**Does not exist.** Any training. A run of the ablation. The NVFP4 throughput
+spike. A Logos checker for open-ended prompts. A Pathos model beyond form and
+consumption counts. The strongest objection in the document (§10) is that the
+first real build may be **one genuine mind and two placeholders**. The harness
+is built that way on purpose: Ethos is measured, Logos can return OPEN, Pathos
+can change form only.
 
 ## Repository layout
 
 ```
-TRIPARTITE-LFM-VISION.md   the argument: 14 sections, §2.0–§2.15 with evidence verdicts
+TRIPARTITE-LFM-VISION.md   the argument, including §15 from the first Thor run
 TRIPARTITE-LFM-DESIGN.md   v0.1 architecture: the 3+1 block, the losses, the Thor blueprint
-docs/                      glossary, open questions
+tripartite/                the reference harness
+policy/                    the arbitration document the harness loads
+prereg/                    the sealed private-state ablation
+docs/                      glossary, open questions, Thor measurements, run notes
 research/                  scout reports, the claim ledger, inventories, the play-test
+tests/                     harness invariants
 ```
 
 ## Licence

@@ -7,6 +7,8 @@ that is a bug in this file or in us, and we want to hear about it.
 
 ## Rust crates (live list in docs/PUBLICATIONS.md; all MIT OR Apache-2.0)
 
+The loop below is a subset of the published crates, kept because each name in it has a pinned suite.
+
 Each crate's own test suite *is* the claim-check. From any empty directory:
 
 ```bash
@@ -52,6 +54,18 @@ python3 -m venv v && . v/bin/activate && pip install adoption-gate determinism-c
 pytest --pyargs adoption-gate determinism_cert   # suites ship inside the wheels
 adoption-gate demo --negative-control            # must exit nonzero: the gate must FAIL a bad change
 ```
+
+## Reference harness (this repository, stdlib only)
+
+```bash
+python3 -m unittest tests.test_harness -v
+python3 -m tripartite probe
+python3 -m tripartite verify
+```
+
+The unit tests check the witness chain, the fuel debit, the forecast scores, the
+arbitration order, and the rule that Pathos cannot change content. They do not
+call a model. A live request needs the trunk in [RUN.md](RUN.md).
 
 ## Harness scripts (repo-tracked, stdlib only)
 

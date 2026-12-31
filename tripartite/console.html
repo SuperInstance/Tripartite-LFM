@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tripartite-LFM on Thor</title>
+  <style>
+    :root { color-scheme: light; --ink: #1b1b1b; --muted: #5c584f; --line: #d9d3c5; --paper: #f6f3ec; --card: #fffdf8; --accent: #1f4d3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.45 "Iowan Old Style", "Palatino Linotype", Palatino, serif; background: var(--paper); color: var(--ink); }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 20px 60px; }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    p.lead { color: var(--muted); margin-top: 0; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+    .card h2 { font-size: 15px; margin: 0 0 8px; letter-spacing: 0.02em; }
+    dl { display: grid; grid-template-columns: 140px 1fr; gap: 4px 10px; margin: 0; }
+    dt { color: var(--muted); }
+    dd { margin: 0; }
+    label { display: block; margin: 10px 0 4px; }
+    textarea, input, select { width: 100%; font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 6px; background: white; }
+    textarea { min-height: 90px; }
+    button { margin-top: 12px; background: var(--accent); color: white; border: 0; border-radius: 6px; padding: 8px 14px; font: inherit; cursor: pointer; }
+    button.secondary { background: #3d4a44; margin-left: 6px; }
+    pre { white-space: pre-wrap; background: #f3efe6; padding: 10px; border-radius: 6px; min-height: 4em; }
+    .verdict { font-weight: 700; }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } dl { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tripartite-LFM</h1>
+    <p class="lead">Reference harness on this Thor. Ethos measures the machine. Logos checks the declared goal. Pathos may change form only. A verdict of OPEN means no priors, not low confidence.</p>
+    <div class="grid">
+      <section class="card">
+        <h2>Machine</h2>
+        <dl id="machine"></dl>
+      </section>
+      <section class="card">
+        <h2>Ledger</h2>
+        <dl id="ledger"></dl>
+      </section>
+    </div>
+    <section class="card" style="margin-top:12px">
+      <h2>Ask</h2>
+      <label for="prompt">Prompt</label>
+      <textarea id="prompt">Name the machine you are running on, in one sentence.</textarea>
+      <label for="must">Must include (optional Logos check)</label>
+      <input id="must" value="Thor">
+      <label for="audience">Audience</label>
+      <select id="audience">
+        <option value="human">human</option>
+        <option value="agent">agent</option>
+        <option value="">unknown</option>
+      </select>
+      <button id="ask" type="button">Ask LFM2-350M</button>
+      <button id="refresh" class="secondary" type="button">Refresh status</button>
+      <p>Verdict: <span class="verdict" id="verdict">—</span></p>
+      <pre id="answer">No request yet.</pre>
+      <div id="consume" hidden>
+        <button type="button" data-behaviour="used">Used</button>
+        <button type="button" data-behaviour="edited" class="secondary">Edited</button>
+        <button type="button" data-behaviour="reasked" class="secondary">Re-asked</button>
+        <button type="button" data-behaviour="ignored" class="secondary">Ignored</button>
+      </div>
+    </section>
+  </main>
+  <script>
+    let lastId = null;
+    let refreshSeq = 0;
+    const $ = (id) => document.getElementById(id);
+    function row(dl, key, value) {
+      const dt = document.createElement("dt");
+      const dd = document.createElement("dd");
+      dt.textContent = key;
+      dd.textContent = value == null ? "—" : String(value);
+      dl.append(dt, dd);
+    }
+    async function refresh() {
+      const seq = ++refreshSeq;
+      const status = await fetch("/v1/status").then((r) => r.json());
+      if (seq !== refreshSeq) return;
+      const machine = $("machine");
+      machine.replaceChildren();
+      row(machine, "Host", status.machine.hostname);
+      row(machine, "Memory free", status.machine.mem_available_mb + " MiB");
+      row(machine, "Junction", status.machine.junction_c + " C");
+      row(machine, "Power", status.machine.power_mw + " mW");
+      row(machine, "Contended", status.machine.contended);
+      row(machine, "Disk free", status.machine.disk_free_gb + " GB");
+      const lfm = (status.trunks || []).find((t) => t.id === "lfm2-350m");
+      row(machine, "LFM trunk", lfm && lfm.reachable ? "reachable on CPU" : "down");
+      const ledger = $("ledger");
+      ledger.replaceChildren();
+      row(ledger, "Policy", status.policy_version);
+      row(ledger, "Fuel left", status.fuel.remaining_j + " J");
+      row(ledger, "Witness", status.witness.ok ? status.witness.count + " records" : "BROKEN");
+      row(ledger, "Forecasts", status.scores.n || 0);
+      row(ledger, "Mean Brier", status.scores.mean_brier_on_time);
+      row(ledger, "Audience", status.pathos.audience);
+      row(ledger, "Trained triad", status.trained_triad);
+    }
+    $("refresh").onclick = refresh;
+    $("ask").onclick = async () => {
+      $("verdict").textContent = "running";
+      $("answer").textContent = "Ethos is measuring, then the trunk runs.";
+      const must = $("must").value.trim();
+      const body = {
+        prompt: $("prompt").value,
+        audience: $("audience").value || null,
+        max_tokens: 96,
+        checks: must ? { must_include: [must] } : null
+      };
+      const result = await fetch("/v1/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then((r) => r.json());
+      lastId = result.request_id;
+      $("verdict").textContent = result.verdict + (result.decision && result.decision.reason ? " — " + result.decision.reason : "");
+      const rendered = result.presentation ? result.presentation.rendered : (result.content || result.decision.reason);
+      $("answer").textContent = rendered || "(empty)";
+      $("consume").hidden = !lastId;
+      await refresh();
+    };
+    $("consume").onclick = async (event) => {
+      const behaviour = event.target.getAttribute("data-behaviour");
+      if (!behaviour || !lastId) return;
+      await fetch("/v1/consume", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ request_id: lastId, behaviour }) });
+      await refresh();
+    };
+    refresh();
+  </script>
+</body>
+</html>

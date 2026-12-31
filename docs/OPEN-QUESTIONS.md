@@ -15,15 +15,12 @@ and did not settle.
 
 ## Open — design decisions
 
-1. **Where the veto lives.** `synesis` puts it in Ethos, `sunset-ecosystem` in
-   Logos, and vision §7 has to state this design's own. *Settled by:* a decision,
-   or by scoring veto variants against ground truth — which the play-test's second
-   stage is built to allow.
+1. **Where the veto lives.** Settled for the reference harness: no mind holds it.
+   The veto is external. See `docs/ADR-001-veto.md` and vision §15. The older
+   engines still disagree with each other; that disagreement is historical.
 
-2. **The `NotReached` policy.** The estate's engines ship the Logos output when a
-   mind does not reach a verdict; only a veto blocks. Should the compiled model
-   reproduce "disagreement is fine, ship anyway", or internalise something
-   stricter? *Settled by:* a decision, ideally after the veto question.
+2. **The `NotReached` policy.** Settled for the reference harness: an unchecked
+   answer ships as OPEN and is never labeled PASS. See `docs/ADR-002-open.md`.
 
 3. **Wire compatibility.** `pythagorean48` (48, u8) has live consumers; the
    (60, 6-bit) form has exact closure. Transcode at the boundary, or migrate the
@@ -127,8 +124,7 @@ gitignored; tracked release summaries are in `research/nightshift/`.
 
 ## The one that decides the project
 
-**Run the private-state ablation.** Vision §12 puts it second, after
-instrumentation and before any architecture: run the estate's RB1 or E4, or file
-an equivalent pre-registration to the same standard, before anything is built on
-the answer. If three minds do not separate, stop building three minds. Everything
-else on this page is downstream of that result.
+**Run the private-state ablation.** An equivalent pre-registration is filed at
+`prereg/private-state-ablation.md`. It has not been run. The reference harness
+is not a substitute for that run. If three minds do not separate, stop building
+three minds. Everything else on this page is downstream of that result.

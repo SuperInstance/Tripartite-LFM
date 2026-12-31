@@ -1,6 +1,6 @@
 # Tripartite-LFM — Architecture Design
 
-**Status:** v0.1 synthesis, 2026-12-28. Built from eight research passes over 5,539 SuperInstance
+**Status:** v0.1 synthesis, 2026-12-28. Superseded as the architecture by `TRIPARTITE-LFM-VISION.md`, including §15 after the first Thor run. Built from eight research passes over 5,539 SuperInstance
 repositories plus the external literature. Every design decision below cites either a repository
 file/symbol or a paper. Where the evidence contradicts the original brief, the brief loses.
 
