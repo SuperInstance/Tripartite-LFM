@@ -1,0 +1,14 @@
+radius = 1, vertex0 = (1, 0)
+accepts(vertex0)            = false  (docs say boundary INSIDE)
+accepts(edge v0-v1 midpoint) = false  (math: on boundary)
+x_cross(mid.y) = 0.6545084971874737, midpoint.x = 0.6545084971874737, diff = 0 ulp
+accepts(origin)             = true  (must be true)
+  x = v0 - 0 ulp: accepts = false
+  x = v0 - 1 ulp: accepts = true
+  x = v0 - 2 ulp: accepts = true
+  x = v0 - 3 ulp: accepts = true
+  x = v0 - 4 ulp: accepts = true
+  x = v0 - 5 ulp: accepts = true
+  x = v0 - 6 ulp: accepts = true
+  x = v0 - 7 ulp: accepts = true
+effective boundary at y=0 is OPEN: first accept 0 ulp inside (vertex itself rejected = true)

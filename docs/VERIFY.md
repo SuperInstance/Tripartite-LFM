@@ -88,3 +88,19 @@ results — the UNO Q / Cortex-M lane will be reported separately from that mach
 If a check fails on your machine, include: OS, `rustc --version`, `python3 --version`, and the
 exact command. Known environment-dependent items are listed in `docs/OPEN-QUESTIONS.md` (one
 example: rustc 1.99.1 miscompiles a signed saturating_sub clamp we avoided and documented).
+
+## Fleet-wide bug-class sweep (2026-12-30): a loud zero
+
+After fixing a genuine soundness bug in `root-lattices` 0.1.2 (lattice membership decided
+from a float running sum, silent above 2^53), we swept **every published crate** for siblings
+of that bug class: float accumulation/sum feeding an integer-exact decision, float equality
+after arithmetic, f64 in a certified surface, usize in a wire struct, running products.
+
+Result [measured]: **58 packages, 405 Rust files / 125,795 lines + 52 Python files, 1,619 raw
+hits, ~60 decision sites reviewed individually — ZERO unsound siblings.** The class is
+contained to root-lattices 0.1.2, whose 0.1.3 fix is verified in the published tarball. Eight
+crates carry no f64 in src at all. The full reproducible scan (scripts + per-crate table + a
+runnable boundary probe) is in `breakthroughs/rnd/night-reverify/`. Two bounded BORDERLINE
+findings are documented there (phi-lattice window-boundary doc claim, eisenstein snap ulp
+margin); neither corrupts an integer-exact decision. A negative result is a result: re-run the
+scripts against the published tarballs to reproduce the zero.
