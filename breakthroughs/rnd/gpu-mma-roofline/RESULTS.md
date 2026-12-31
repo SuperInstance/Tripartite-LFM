@@ -1,6 +1,6 @@
 # RESULTS -- gpu-mma-roofline (E1..E4)
 
-**NOT FIRED. All device numbers are [pending].**
+**FIRED 2026-12-31 (bridge recovered after host restart: cuInit 0, 1 device, RTX 4050 6GB).** Device numbers measured below; the [pending] tables are filled by the fired-verdicts section at the end. Pre-registered kills unchanged.
 
 Written 2026-12-30 AKST. The bridge gate reported `cuInit 100 devices 0`
 (WSL2 <-> Windows GPU bridge down); recovery is host side (`wsl --shutdown`,
@@ -93,3 +93,22 @@ oracle and the device is itself the finding.
 | D3 relative error vs the double reference (fixed / chunked) | [pending] |
 | D4 MMA order sensitivity (bits differ / ULP) | [pending] |
 | **CONTROL FIRES / DOES NOT FIRE** | [pending] |
+
+---
+
+## [measured] FIRED VERDICTS (2026-12-31, RTX 4050 sm_89, bridge up after host restart)
+
+The [pending] tables above are filled by these fired numbers. Kills frozen in RUNBOOK §4,
+not re-tuned. Full record: research/nightshift/GPU-ROOFLINE-DETERMINISM-VERDICT.md.
+
+| experiment | key numbers | verdict |
+|---|---|---|
+| E1 int roofline | mem roof 156.29 GB/s; compute roof 79.689 TOPS; plateau 13.631 TOPS; plateau/roof 0.171 (bar 0.60); knee 61.84 ops/byte in range | **KILL FIRES** — not compute-roofed (memory-bound at 17% of MMA peak) |
+| E2 float roofline | mem roof 180.87 GB/s; compute roof 26.947 TOPS; plateau 6.857 TOPS; plateau/roof 0.254 (bar 0.80); float/int plateau 0.503 (bar 0.80); knee inf | **KILL FIRES** — not compute-roofed; float does not saturate like int |
+| E3 integer island | reduction 100 launches 0 divergence, GPU==CPU ffdb763b; INT8 MMA 100 launches 0 divergence, GPU==CPU 8d131e91d99d03b7; self-check PASS | **HOLDS** — integer determinism island confirmed |
+| E4 float control | D1 0; D2 order-sensitive ULP 2.147e9; D3 rel err fixed 9.09e-7 / chunked 4.94e-7; float reduction not reproducible vs CPU same order | **CONTROL FIRES** — float order-sensitive/lossy, justifies the island |
+
+Clocks SM 2055→2715 MHz, temp 53.8→57.8 C, power 11.48→19.53 W. One card, one driver state;
+the roofline plateau is a property of this kernel/card, not MMA in general. E2 memory-roof fit
+invalid (too few points). [measured]/[inferred]
+
