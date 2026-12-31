@@ -1,0 +1,12 @@
+name	utc	http	curl_exit	size	final_url	url
+openai-lean-toolchain	2026-12-31T05:48:12Z	200	0	29	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/lean-toolchain	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/lean-toolchain
+openai-lakefile-toml	2026-12-31T05:48:13Z	200	0	662	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/lakefile.toml	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/lakefile.toml
+openai-lake-manifest	2026-12-31T05:48:14Z	200	0	3810	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/lake-manifest.json	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/lake-manifest.json
+openai-formalization-yaml	2026-12-31T05:48:15Z	200	0	4555	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/formalization.yaml	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/formalization.yaml
+openai-repo-api	2026-12-31T05:48:15Z	200	0	6611	https://api.github.com/repos/openai/NavierStokesAndEuler	https://api.github.com/repos/openai/NavierStokesAndEuler
+clay-ns-problem	2026-12-31T05:48:16Z	200	0	204107	https://www.claymath.org/millennium/navier-stokes-equation/	https://www.claymath.org/millennium/navier-stokes-equation/
+clay-millennium-list	2026-12-31T05:48:31Z	200	0	184501	https://www.claymath.org/millennium-problems/	https://www.claymath.org/millennium-problems/
+arena-archived-official	2026-12-31T05:48:37Z	200	0	4163	https://arena.lean-lang.org/round/2026-12/run/official/navier-stokes-euler/	https://arena.lean-lang.org/round/2026-12/run/official/navier-stokes-euler/
+arena-current-official	2026-12-31T05:48:38Z	200	0	4165	https://arena.lean-lang.org/run/official/navier-stokes-euler/	https://arena.lean-lang.org/run/official/navier-stokes-euler/
+shoal-navier-stokes-api	2026-12-31T05:48:40Z	404	0	118	https://api.github.com/repos/shoal/navier-stokes	https://api.github.com/repos/shoal/navier-stokes
+bigospeedrun-verifier-api	2026-12-31T05:48:41Z	200	0	6507	https://api.github.com/repos/bigospeedrun/verifier	https://api.github.com/repos/bigospeedrun/verifier
