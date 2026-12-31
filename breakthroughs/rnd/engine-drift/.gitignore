@@ -1,0 +1,4 @@
+# build artifacts and scope-local scratch (vendor reads + pydeps)
+/target/
+/.scratch/
+__pycache__/

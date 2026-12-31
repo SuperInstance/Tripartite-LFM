@@ -1,0 +1,8 @@
+[package]
+name = "umpdelta"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "L6 umpdelta spike: MIDI 2.0 UMP joint-delta arithmetic proof, zero-dep. Not a crate — numbers fold into pose-band-cert's wire annex per PHASE2 P2-B."
+
+[dependencies]

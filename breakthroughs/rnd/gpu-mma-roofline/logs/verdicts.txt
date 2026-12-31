@@ -1,0 +1,48 @@
+=== analyze.py (E1/E2) ===
+=== E1 INTEGER-ACCUM ROOFLINE ===
+  memory roof (triad)      : 156.29 GB/s
+  compute roof (mma_peak_int): 79.689 TOPS
+  sweep plateau            : 13.631 TOPS
+  plateau / compute roof    : 0.171 (pre-registered bar 0.60)
+  fitted memory-bound slope : 0.220426 TOPS per op/byte
+  KNEE (fit)                : 61.84 ops/byte
+  measured 90%-of-plateau at: 512 ops/byte
+  swept intensity range     : 16 .. 2048 ops/byte
+  VERDICT E1 INTEGER-ACCUM ROOFLINE: compute-roofed=NO (roof hit=False, knee inside swept range=True) -> KILL FIRES (claim falsified)
+=== E2 FLOAT-ACCUM ROOFLINE ===
+  memory roof (triad)      : 180.87 GB/s
+  compute roof (mma_peak_f16): 26.947 TOPS
+  sweep plateau            : 6.857 TOPS
+  plateau / compute roof    : 0.254 (pre-registered bar 0.80)
+  fitted memory-bound slope : 0 TOPS per op/byte
+  KNEE (fit)                : inf ops/byte
+  measured 90%-of-plateau at: 512 ops/byte
+  swept intensity range     : 16 .. 2048 ops/byte
+  VALIDITY: too few memory-bound sweep points to fit the memory roof
+  VERDICT E2 FLOAT-ACCUM ROOFLINE: compute-roofed=NO (roof hit=False, knee inside swept range=False) -> KILL FIRES (claim falsified)
+=== E2 vs E1 ===
+  int plateau 13.631 TOPS, float plateau 6.857 TOPS, ratio 0.503 (pre-registered bar 0.80)
+  knee comparison undefined
+  VERDICT E2: float saturates like integer = NO (plateau bar=False, knee bar=False) -> KILL FIRES (claim falsified)
+
+=== check_determinism.py (E3/E4) ===
+=== E3 INTEGER DETERMINISM ISLAND ===
+  [PASS] input digest matches CPU oracle 3725e3c1c402a365 vs 3725e3c1c402a365
+  [PASS] 100 launches, zero bit divergence (reduction) divergent=0
+  [PASS] GPU reduction == CPU oracle byte for byte ffdb763b vs ffdb763b
+  [PASS] MMA inputs match CPU oracle (A) 
+  [PASS] MMA inputs match CPU oracle (B) 
+  [PASS] INT8 MMA result == CPU integer maths, byte for byte 8d131e91d99d03b7 vs 8d131e91d99d03b7
+  [PASS] 100 launches, zero bit divergence (INT8 MMA) divergent=0
+  [PASS] MMA self-check vs host maths PASS
+=== E4 FLOAT NON-DETERMINISM CONTROL ===
+  [PASS] input digest matches CPU oracle 
+  [FAIL] float reduction reproducible against CPU under the SAME order 00000000c412e99c vs c412e99c
+  [FAIL] chunked-order result reproduces the CPU oracle 00000000c412e998 vs c412e998
+  D1 launch-to-launch divergent launches : 0
+  D2 order sensitivity (bits differ)     : 1 (ULP 2.14748e+09)
+  D3 relative error vs double reference  : fixed 9.0935e-07, chunked 4.93898e-07
+  D4 MMA order sensitivity (bits differ) : 0 (ULP 0, abs err 2.04781e+10)
+  VERDICT E4: control FIRES (island's justification demonstrated on this card) (order sensitive=True, lossy=True)
+=== SUMMARY ===
+  E3 KILL FIRES: float reduction reproducible against CPU under the SAME order, chunked-order result reproduces the CPU oracle

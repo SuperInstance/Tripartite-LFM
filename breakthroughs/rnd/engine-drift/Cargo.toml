@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = ["bevy-sampler", "drift-harness", "bevy-min-control"]
+
+# Published estate, depended on BY VERSION (protocol anti-cycle rule 1):
+# no path dependencies on workspace crates.
+[workspace.dependencies]
+bevy_animation = "=0.20.1"
+bevy_transform = "=0.20.1"
+bevy_math = "=0.20.1"
+bevy_ecs = "=0.20.1"
+bevy = { version = "=0.20.1", default-features = false }
+gltf = "=1.4.1"
+bvh-canon = "=0.1.0"
+motion-replay-cert = "=0.1.0"
+honest-core = "=0.1.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

@@ -1,0 +1,18 @@
+# E2 FLOAT-ACCUM ROOFLINE, device=NVIDIA GeForce RTX 4050 Laptop GPU sm=20 clock_kHz=2055000 l2=25165824 mem=6438780928
+# pre-registered: warmup=3 reps=30; median over blocks then median over reps
+# pre-registered kill: float and integer MMA share a roofline iff their knees agree within 25% and the float plateau is >= 0.80 x the integer plateau (RUNBOOK.md)
+exp,config,synthetic,intensity_ops_per_byte,bytes,flops,median_ms,min_ms,median_cycles,achieved_GBps,achieved_TOPS,note
+E2,triad_f32,0,0.166667,201326592,33554432,1.113088,1.106944,0,180.8721,0.0301,MEMORY ROOF; 64 MiB per array
+E2,float_stream_accum,0,0.25,67108864,16777216,0.372752,0.369664,0,180.0362,0.0450,float non-tensor path
+E2,mma_peak_f16,1,1e+12,0,10485760000,0.389120,0.383808,1024341,0.0000,26.9474,COMPUTE ROOF; SYNTHETIC; register resident; intensity treated as infinite
+E2,mix_R1,1,16,41943040,671088640,0.278528,0.274432,678194,150.5882,2.4094,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+E2,mix_R2,1,32,41943040,1342177280,0.470992,0.468992,1198758,89.0526,2.8497,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+E2,mix_R4,1,64,41943040,2684354560,0.638976,0.636928,1654103,65.6410,4.2010,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+E2,mix_R8,1,128,41943040,5368709120,0.999408,0.994304,2622344,41.9679,5.3719,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+E2,mix_R16,1,256,41943040,10737418240,1.813488,1.806336,4828992,23.1284,5.9209,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+E2,mix_R32,1,512,41943040,21474836480,3.342336,3.337952,8974423,12.5490,6.4251,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+E2,mix_R64,1,1024,41943040,42949672960,6.403952,6.401984,17265290,6.5496,6.7067,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+E2,mix_R128,1,2048,41943040,85899345920,12.527504,12.524544,33846409,3.3481,6.8569,SYNTHETIC f16 mma stream; 8 warps; 2 KiB DRAM chunk per iter
+# GEMM_SELFCHECK=PASS (mismatches=0, tolerance check vs double reference)
+E2,gemm_f16_s8,0,5.27835,406847488,2147483648,0.975872,0.958272,0,416.9066,2.2006,REAL workload; bytes analytic (L2 may absorb re-reads)
+# E2 done
