@@ -1,0 +1,20 @@
+{
+  "name": "regime-detection",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/regime-detection/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "regime-detection",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/regime-detection/HEAD/README.md",
+      "status": 200,
+      "bytes": 2692,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

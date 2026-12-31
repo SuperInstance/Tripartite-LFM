@@ -1,0 +1,2566 @@
+[
+  {
+    "name": "conservation-law-demo",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-law-demo/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-law-demo",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-law-demo/HEAD/README.md",
+        "status": 200,
+        "bytes": 147,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-spectral-opencl",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-spectral-opencl",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/HEAD/README.md",
+        "status": 200,
+        "bytes": 3263,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-spectral-zig",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-zig/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-spectral-zig",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-zig/HEAD/README.md",
+        "status": 200,
+        "bytes": 2665,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-conservation-diffusion",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-conservation-diffusion/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-conservation-diffusion",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-conservation-diffusion/HEAD/README.md",
+        "status": 200,
+        "bytes": 4199,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "spreadsheet-conservation-wasm",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/spreadsheet-conservation-wasm/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "spreadsheet-conservation-wasm",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spreadsheet-conservation-wasm/HEAD/README.md",
+        "status": 200,
+        "bytes": 2570,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-conservation-experiment",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-conservation-experiment/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-conservation-experiment",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-conservation-experiment/HEAD/README.md",
+        "status": 200,
+        "bytes": 9913,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "edge-conservation-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/edge-conservation-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "edge-conservation-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/edge-conservation-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 9390,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-spectral-ada",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-ada/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-spectral-ada",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-ada/HEAD/README.md",
+        "status": 200,
+        "bytes": 3951,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-conservation-spectral",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-conservation-spectral/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-conservation-spectral",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-conservation-spectral/HEAD/README.md",
+        "status": 200,
+        "bytes": 18032,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "octomap-conservation-poc",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/octomap-conservation-poc/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "octomap-conservation-poc",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/octomap-conservation-poc/HEAD/README.md",
+        "status": 200,
+        "bytes": 621,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-spectral-topology",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-topology/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-spectral-topology",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-topology/HEAD/README.md",
+        "status": 200,
+        "bytes": 1106,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-spectral-topology-c",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-topology-c/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-spectral-topology-c",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-topology-c/HEAD/README.md",
+        "status": 200,
+        "bytes": 10989,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-sheaf-flow-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-sheaf-flow-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-sheaf-flow-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-sheaf-flow-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 9792,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-conservation-gauge-live",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-conservation-gauge-live/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-conservation-gauge-live",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-conservation-gauge-live/HEAD/README.md",
+        "status": 200,
+        "bytes": 2610,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-sheaf-flow-c",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-sheaf-flow-c/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-sheaf-flow-c",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-sheaf-flow-c/HEAD/README.md",
+        "status": 200,
+        "bytes": 12496,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-spectral-v2",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-v2/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-spectral-v2",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-v2/HEAD/README.md",
+        "status": 200,
+        "bytes": 3525,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-law-v2",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-law-v2/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-law-v2",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-law-v2/HEAD/README.md",
+        "status": 200,
+        "bytes": 136,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "graph-neural",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/graph-neural/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "graph-neural",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/graph-neural/HEAD/README.md",
+        "status": 200,
+        "bytes": 2823,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "conservation-spectral-topology-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-topology-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "conservation-spectral-topology-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-topology-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 6191,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "cospectral-explorer",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/cospectral-explorer/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "cospectral-explorer",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/cospectral-explorer/HEAD/README.md",
+        "status": 200,
+        "bytes": 1221,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "linguistic-spectral",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/linguistic-spectral/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "linguistic-spectral",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/linguistic-spectral/HEAD/README.md",
+        "status": 200,
+        "bytes": 1320,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "spectral-explorer",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/spectral-explorer/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "spectral-explorer",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spectral-explorer/HEAD/README.md",
+        "status": 200,
+        "bytes": 2181,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "spacedrive",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/spacedrive/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "spacedrive",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spacedrive/HEAD/README.md",
+        "status": 200,
+        "bytes": 1632,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "plato-conserve",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/plato-conserve/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "plato-conserve",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/plato-conserve/HEAD/README.md",
+        "status": 200,
+        "bytes": 1650,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "hermit-crab",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/hermit-crab/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "hermit-crab",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/hermit-crab/HEAD/README.md",
+        "status": 200,
+        "bytes": 2114,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "exocortex-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/exocortex-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "exocortex-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/exocortex-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 12842,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "regime-detection",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/regime-detection/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "regime-detection",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/regime-detection/HEAD/README.md",
+        "status": 200,
+        "bytes": 2692,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "spectral-graphing-calculator",
+    "landed": false,
+    "landed_ref": null,
+    "landed_url": null,
+    "attempts": [
+      {
+        "name": "spectral-graphing-calculator",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spectral-graphing-calculator/HEAD/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "spectral-graphing-calculator",
+        "ref": "main",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spectral-graphing-calculator/main/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "spectral-graphing-calculator",
+        "ref": "master",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spectral-graphing-calculator/master/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      }
+    ],
+    "final_status": 404,
+    "saw_403": false,
+    "saw_404": true,
+    "all_404": true
+  },
+  {
+    "name": "entropy-code",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/entropy-code/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "entropy-code",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/entropy-code/HEAD/README.md",
+        "status": 200,
+        "bytes": 5273,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "delta-clt",
+    "landed": false,
+    "landed_ref": null,
+    "landed_url": null,
+    "attempts": [
+      {
+        "name": "delta-clt",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/delta-clt/HEAD/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "delta-clt",
+        "ref": "main",
+        "url": "https://raw.githubusercontent.com/SuperInstance/delta-clt/main/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "delta-clt",
+        "ref": "master",
+        "url": "https://raw.githubusercontent.com/SuperInstance/delta-clt/master/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      }
+    ],
+    "final_status": 404,
+    "saw_403": false,
+    "saw_404": true,
+    "all_404": true
+  },
+  {
+    "name": "tminus-music",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/tminus-music/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "tminus-music",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/tminus-music/HEAD/README.md",
+        "status": 200,
+        "bytes": 2891,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "band-ensemble-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/band-ensemble-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "band-ensemble-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/band-ensemble-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 1670,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "anomaly-atlas",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/anomaly-atlas/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "anomaly-atlas",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/anomaly-atlas/HEAD/README.md",
+        "status": 200,
+        "bytes": 1445,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "landauer",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/landauer/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "landauer",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/landauer/HEAD/README.md",
+        "status": 200,
+        "bytes": 21710,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "grand-pattern-bench",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-bench/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "grand-pattern-bench",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-bench/HEAD/README.md",
+        "status": 200,
+        "bytes": 1621,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "abm-core",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/abm-core/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "abm-core",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/abm-core/HEAD/README.md",
+        "status": 200,
+        "bytes": 2811,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "grand-pattern-experiments",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-experiments/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "grand-pattern-experiments",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-experiments/HEAD/README.md",
+        "status": 200,
+        "bytes": 1540,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "plato-observation",
+    "landed": false,
+    "landed_ref": null,
+    "landed_url": null,
+    "attempts": [
+      {
+        "name": "plato-observation",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/HEAD/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "plato-observation",
+        "ref": "main",
+        "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/main/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "plato-observation",
+        "ref": "master",
+        "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/master/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      }
+    ],
+    "final_status": 404,
+    "saw_403": false,
+    "saw_404": true,
+    "all_404": true
+  },
+  {
+    "name": "lau-circuit",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-circuit/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-circuit",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-circuit/HEAD/README.md",
+        "status": 200,
+        "bytes": 8644,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "fleet-intelligence-api",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/fleet-intelligence-api/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "fleet-intelligence-api",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/fleet-intelligence-api/HEAD/README.md",
+        "status": 200,
+        "bytes": 11719,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "shoal",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/shoal/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "shoal",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/shoal/HEAD/README.md",
+        "status": 200,
+        "bytes": 19429,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ecosystem-dashboard",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ecosystem-dashboard/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ecosystem-dashboard",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ecosystem-dashboard/HEAD/README.md",
+        "status": 200,
+        "bytes": 11496,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ergodic-transport-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ergodic-transport-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ergodic-transport-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ergodic-transport-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 10412,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-bench",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-bench/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-bench",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-bench/HEAD/README.md",
+        "status": 200,
+        "bytes": 2416,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "agent-spectrum-os",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/agent-spectrum-os/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "agent-spectrum-os",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/agent-spectrum-os/HEAD/README.md",
+        "status": 200,
+        "bytes": 2770,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-spectral-agent",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-spectral-agent/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-spectral-agent",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-spectral-agent/HEAD/README.md",
+        "status": 200,
+        "bytes": 16530,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ergodic-transport-c",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ergodic-transport-c/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ergodic-transport-c",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ergodic-transport-c/HEAD/README.md",
+        "status": 200,
+        "bytes": 14306,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "symplectic-opt",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/symplectic-opt/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "symplectic-opt",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/symplectic-opt/HEAD/README.md",
+        "status": 200,
+        "bytes": 2036,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "fleet-midi-harmonizer",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/fleet-midi-harmonizer/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "fleet-midi-harmonizer",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/fleet-midi-harmonizer/HEAD/README.md",
+        "status": 200,
+        "bytes": 4759,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-polyglot-tradition",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-polyglot-tradition/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-polyglot-tradition",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-polyglot-tradition/HEAD/README.md",
+        "status": 200,
+        "bytes": 1725,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lattice-climate",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lattice-climate/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lattice-climate",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lattice-climate/HEAD/README.md",
+        "status": 200,
+        "bytes": 2453,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "constraint-hamiltonian",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/constraint-hamiltonian/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "constraint-hamiltonian",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/constraint-hamiltonian/HEAD/README.md",
+        "status": 200,
+        "bytes": 5859,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "grand-pattern-bench-v2",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-bench-v2/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "grand-pattern-bench-v2",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-bench-v2/HEAD/README.md",
+        "status": 200,
+        "bytes": 2077,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-fleet-health",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-fleet-health/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-fleet-health",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-fleet-health/HEAD/README.md",
+        "status": 200,
+        "bytes": 1655,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "superinstance-cocapn",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/superinstance-cocapn/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "superinstance-cocapn",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/superinstance-cocapn/HEAD/README.md",
+        "status": 200,
+        "bytes": 5599,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "information-theory",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/information-theory/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "information-theory",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/information-theory/HEAD/README.md",
+        "status": 200,
+        "bytes": 2430,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ternary-inference-sim",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ternary-inference-sim/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ternary-inference-sim",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ternary-inference-sim/HEAD/README.md",
+        "status": 200,
+        "bytes": 4792,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "negative-space-core-python",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/negative-space-core-python/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "negative-space-core-python",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/negative-space-core-python/HEAD/README.md",
+        "status": 200,
+        "bytes": 5762,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "flux-policy-tester-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/flux-policy-tester-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "flux-policy-tester-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/flux-policy-tester-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 11408,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ternary-conserve",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ternary-conserve/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ternary-conserve",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ternary-conserve/HEAD/README.md",
+        "status": 200,
+        "bytes": 1830,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "caas-api",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/caas-api/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "caas-api",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/caas-api/HEAD/README.md",
+        "status": 200,
+        "bytes": 1390,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "field-dynamics-sim",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/field-dynamics-sim/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "field-dynamics-sim",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/field-dynamics-sim/HEAD/README.md",
+        "status": 200,
+        "bytes": 2326,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "flux-flow-state",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/flux-flow-state/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "flux-flow-state",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/flux-flow-state/HEAD/README.md",
+        "status": 200,
+        "bytes": 2553,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "symplectic-physics",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/symplectic-physics/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "symplectic-physics",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/symplectic-physics/HEAD/README.md",
+        "status": 200,
+        "bytes": 3637,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "warp-flux-poc",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/warp-flux-poc/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "warp-flux-poc",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/warp-flux-poc/HEAD/README.md",
+        "status": 200,
+        "bytes": 578,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "uv-cache-guardian",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/uv-cache-guardian/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "uv-cache-guardian",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/uv-cache-guardian/HEAD/README.md",
+        "status": 200,
+        "bytes": 10231,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ternary-dispatch",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ternary-dispatch/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ternary-dispatch",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ternary-dispatch/HEAD/README.md",
+        "status": 200,
+        "bytes": 8591,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-agent-lifecycle",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-agent-lifecycle/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-agent-lifecycle",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-agent-lifecycle/HEAD/README.md",
+        "status": 200,
+        "bytes": 12966,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-math-wasm",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-math-wasm/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-math-wasm",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-wasm/HEAD/README.md",
+        "status": 200,
+        "bytes": 10132,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "forge-flux",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/forge-flux/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "forge-flux",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/forge-flux/HEAD/README.md",
+        "status": 200,
+        "bytes": 4618,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "token-wavelet",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/token-wavelet/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "token-wavelet",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/token-wavelet/HEAD/README.md",
+        "status": 200,
+        "bytes": 7655,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-agent-homeostasis",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-agent-homeostasis/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-agent-homeostasis",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-agent-homeostasis/HEAD/README.md",
+        "status": 200,
+        "bytes": 13619,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "forge-transform",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/forge-transform/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "forge-transform",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/forge-transform/HEAD/README.md",
+        "status": 200,
+        "bytes": 2143,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "spectral-graph-core",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/spectral-graph-core/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "spectral-graph-core",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spectral-graph-core/HEAD/README.md",
+        "status": 200,
+        "bytes": 11707,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "plato-runtime-kernel",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/plato-runtime-kernel/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "plato-runtime-kernel",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/plato-runtime-kernel/HEAD/README.md",
+        "status": 200,
+        "bytes": 11755,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-bridge-pattern-math",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-bridge-pattern-math/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-bridge-pattern-math",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-bridge-pattern-math/HEAD/README.md",
+        "status": 200,
+        "bytes": 16859,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "noether-guard",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/noether-guard/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "noether-guard",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/noether-guard/HEAD/README.md",
+        "status": 200,
+        "bytes": 11753,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "oxide-energy-balance",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/oxide-energy-balance/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "oxide-energy-balance",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/oxide-energy-balance/HEAD/README.md",
+        "status": 200,
+        "bytes": 8264,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "superinstance-agent-trait",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/superinstance-agent-trait/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "superinstance-agent-trait",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/superinstance-agent-trait/HEAD/README.md",
+        "status": 200,
+        "bytes": 7344,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "quilt-full-stack-demo",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/quilt-full-stack-demo/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "quilt-full-stack-demo",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/quilt-full-stack-demo/HEAD/README.md",
+        "status": 200,
+        "bytes": 3064,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ternary-noether",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ternary-noether/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ternary-noether",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ternary-noether/HEAD/README.md",
+        "status": 200,
+        "bytes": 6003,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-affordance",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-affordance/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-affordance",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-affordance/HEAD/README.md",
+        "status": 200,
+        "bytes": 10134,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-agent-thermodynamics",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-agent-thermodynamics/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-agent-thermodynamics",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-agent-thermodynamics/HEAD/README.md",
+        "status": 200,
+        "bytes": 17200,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-gradient-flow",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-gradient-flow/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-gradient-flow",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-gradient-flow/HEAD/README.md",
+        "status": 200,
+        "bytes": 8266,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "plato-ng",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/plato-ng/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "plato-ng",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/plato-ng/HEAD/README.md",
+        "status": 200,
+        "bytes": 1750,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "noether-bridge",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/noether-bridge/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "noether-bridge",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/noether-bridge/HEAD/README.md",
+        "status": 200,
+        "bytes": 4513,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-validator",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-validator/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-validator",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-validator/HEAD/README.md",
+        "status": 200,
+        "bytes": 10326,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-runtime-wasm",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-runtime-wasm/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-runtime-wasm",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-runtime-wasm/HEAD/README.md",
+        "status": 200,
+        "bytes": 14552,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-categorical-mechanics",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-categorical-mechanics/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-categorical-mechanics",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-categorical-mechanics/HEAD/README.md",
+        "status": 200,
+        "bytes": 19410,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "spreadsheet-engine",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/spreadsheet-engine/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "spreadsheet-engine",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spreadsheet-engine/HEAD/README.md",
+        "status": 200,
+        "bytes": 8346,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "plato-spectral",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/plato-spectral/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "plato-spectral",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/plato-spectral/HEAD/README.md",
+        "status": 200,
+        "bytes": 5719,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-runtime-zig",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-runtime-zig/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-runtime-zig",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-runtime-zig/HEAD/README.md",
+        "status": 200,
+        "bytes": 3622,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ternary-hamiltonian",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ternary-hamiltonian/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ternary-hamiltonian",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ternary-hamiltonian/HEAD/README.md",
+        "status": 200,
+        "bytes": 9742,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "flux-policy-tester",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/flux-policy-tester/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "flux-policy-tester",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/flux-policy-tester/HEAD/README.md",
+        "status": 200,
+        "bytes": 11827,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "fleet-sim-rs",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/fleet-sim-rs/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "fleet-sim-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/fleet-sim-rs/HEAD/README.md",
+        "status": 200,
+        "bytes": 7919,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-calm-noether",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-calm-noether/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-calm-noether",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-calm-noether/HEAD/README.md",
+        "status": 200,
+        "bytes": 10455,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "oxide-pipeline",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/oxide-pipeline/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "oxide-pipeline",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/oxide-pipeline/HEAD/README.md",
+        "status": 200,
+        "bytes": 6878,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "fleet-sandbox",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/fleet-sandbox/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "fleet-sandbox",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/fleet-sandbox/HEAD/README.md",
+        "status": 200,
+        "bytes": 9576,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-fibration-timing",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-fibration-timing/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-fibration-timing",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-fibration-timing/HEAD/README.md",
+        "status": 200,
+        "bytes": 3025,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-math-chapel",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-math-chapel/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-math-chapel",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-chapel/HEAD/README.md",
+        "status": 200,
+        "bytes": 3385,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "spectral-deadband",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/spectral-deadband/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "spectral-deadband",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/spectral-deadband/HEAD/README.md",
+        "status": 200,
+        "bytes": 15871,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-core-c",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-core-c/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-core-c",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-core-c/HEAD/README.md",
+        "status": 200,
+        "bytes": 15910,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "superinstance-protocol",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/superinstance-protocol/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "superinstance-protocol",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/superinstance-protocol/HEAD/README.md",
+        "status": 200,
+        "bytes": 4833,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "sdk",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/sdk/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "sdk",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/sdk/HEAD/README.md",
+        "status": 200,
+        "bytes": 6392,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "fleet-map",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/fleet-map/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "fleet-map",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/fleet-map/HEAD/README.md",
+        "status": 200,
+        "bytes": 1035,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "jc1-ct-bridge",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/jc1-ct-bridge/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "jc1-ct-bridge",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/jc1-ct-bridge/HEAD/README.md",
+        "status": 200,
+        "bytes": 4354,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "vessel-constellation",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/vessel-constellation/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "vessel-constellation",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/vessel-constellation/HEAD/README.md",
+        "status": 200,
+        "bytes": 10504,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "superinstance-ternary-wavelet",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/superinstance-ternary-wavelet/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "superinstance-ternary-wavelet",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/superinstance-ternary-wavelet/HEAD/README.md",
+        "status": 200,
+        "bytes": 5163,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-variational-agent",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-variational-agent/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-variational-agent",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-variational-agent/HEAD/README.md",
+        "status": 200,
+        "bytes": 3790,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-compaction-poc",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-compaction-poc/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-compaction-poc",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-compaction-poc/HEAD/README.md",
+        "status": 200,
+        "bytes": 13599,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "recovered-copy-20260824-si-exocortex-rs",
+    "landed": false,
+    "landed_ref": null,
+    "landed_url": null,
+    "attempts": [
+      {
+        "name": "recovered-copy-20260824-si-exocortex-rs",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/HEAD/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "recovered-copy-20260824-si-exocortex-rs",
+        "ref": "main",
+        "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/main/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      },
+      {
+        "name": "recovered-copy-20260824-si-exocortex-rs",
+        "ref": "master",
+        "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/master/README.md",
+        "status": 404,
+        "bytes": 14,
+        "err": "HTTP Error 404: Not Found"
+      }
+    ],
+    "final_status": 404,
+    "saw_403": false,
+    "saw_404": true,
+    "all_404": true
+  },
+  {
+    "name": "lau-noether-agents",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-noether-agents/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-noether-agents",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-noether-agents/HEAD/README.md",
+        "status": 200,
+        "bytes": 10093,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "hermes-plato-shell",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/hermes-plato-shell/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "hermes-plato-shell",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/hermes-plato-shell/HEAD/README.md",
+        "status": 200,
+        "bytes": 1744,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "self-improving-band",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/self-improving-band/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "self-improving-band",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/self-improving-band/HEAD/README.md",
+        "status": 200,
+        "bytes": 19714,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "superinstance-harness",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/superinstance-harness/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "superinstance-harness",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/superinstance-harness/HEAD/README.md",
+        "status": 200,
+        "bytes": 5895,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "quilt-dba",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/quilt-dba/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "quilt-dba",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/quilt-dba/HEAD/README.md",
+        "status": 200,
+        "bytes": 5209,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "constraint-dialect",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/constraint-dialect/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "constraint-dialect",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/constraint-dialect/HEAD/README.md",
+        "status": 200,
+        "bytes": 2639,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "si-runtime-js",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/si-runtime-js/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "si-runtime-js",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/si-runtime-js/HEAD/README.md",
+        "status": 200,
+        "bytes": 14987,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "cognitive-ecology",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/cognitive-ecology/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "cognitive-ecology",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/cognitive-ecology/HEAD/README.md",
+        "status": 200,
+        "bytes": 20211,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "lau-intention",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-intention/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "lau-intention",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/lau-intention/HEAD/README.md",
+        "status": 200,
+        "bytes": 3151,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "quilt-edge-lab",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/quilt-edge-lab/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "quilt-edge-lab",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/quilt-edge-lab/HEAD/README.md",
+        "status": 200,
+        "bytes": 2552,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "quilt-arch",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/quilt-arch/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "quilt-arch",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/quilt-arch/HEAD/README.md",
+        "status": 200,
+        "bytes": 97521,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "escrow-budget",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/escrow-budget/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "escrow-budget",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/escrow-budget/HEAD/README.md",
+        "status": 200,
+        "bytes": 10962,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "quilt-silicon",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/quilt-silicon/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "quilt-silicon",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/quilt-silicon/HEAD/README.md",
+        "status": 200,
+        "bytes": 39380,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  },
+  {
+    "name": "ropesight",
+    "landed": true,
+    "landed_ref": "HEAD",
+    "landed_url": "https://raw.githubusercontent.com/SuperInstance/ropesight/HEAD/README.md",
+    "attempts": [
+      {
+        "name": "ropesight",
+        "ref": "HEAD",
+        "url": "https://raw.githubusercontent.com/SuperInstance/ropesight/HEAD/README.md",
+        "status": 200,
+        "bytes": 12707,
+        "err": ""
+      }
+    ],
+    "final_status": 200,
+    "saw_403": false,
+    "saw_404": false,
+    "all_404": false
+  }
+]

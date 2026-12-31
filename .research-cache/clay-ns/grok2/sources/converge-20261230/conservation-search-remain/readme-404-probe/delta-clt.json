@@ -1,0 +1,23 @@
+{
+  "name": "delta-clt",
+  "html": {
+    "url": "https://github.com/SuperInstance/delta-clt",
+    "status": 200,
+    "bytes": 226121
+  },
+  "raw_readme": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/delta-clt/HEAD/README",
+    "status": 404,
+    "bytes": 14
+  },
+  "raw_readme_md_lower": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/delta-clt/HEAD/readme.md",
+    "status": 404,
+    "bytes": 14
+  },
+  "raw_readme_rst": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/delta-clt/HEAD/README.rst",
+    "status": 404,
+    "bytes": 14
+  }
+}

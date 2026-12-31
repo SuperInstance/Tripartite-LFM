@@ -1,0 +1,20 @@
+{
+  "name": "superinstance-ternary-wavelet",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/superinstance-ternary-wavelet/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "superinstance-ternary-wavelet",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/superinstance-ternary-wavelet/HEAD/README.md",
+      "status": 200,
+      "bytes": 5163,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

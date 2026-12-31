@@ -1,0 +1,36 @@
+{
+  "name": "plato-observation",
+  "landed": false,
+  "landed_ref": null,
+  "landed_url": null,
+  "attempts": [
+    {
+      "name": "plato-observation",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/HEAD/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "plato-observation",
+      "ref": "main",
+      "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/main/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "plato-observation",
+      "ref": "master",
+      "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/master/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    }
+  ],
+  "final_status": 404,
+  "saw_403": false,
+  "saw_404": true,
+  "all_404": true
+}

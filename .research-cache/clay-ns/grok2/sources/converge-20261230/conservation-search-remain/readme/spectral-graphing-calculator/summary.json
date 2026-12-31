@@ -1,0 +1,36 @@
+{
+  "name": "spectral-graphing-calculator",
+  "landed": false,
+  "landed_ref": null,
+  "landed_url": null,
+  "attempts": [
+    {
+      "name": "spectral-graphing-calculator",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/spectral-graphing-calculator/HEAD/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "spectral-graphing-calculator",
+      "ref": "main",
+      "url": "https://raw.githubusercontent.com/SuperInstance/spectral-graphing-calculator/main/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "spectral-graphing-calculator",
+      "ref": "master",
+      "url": "https://raw.githubusercontent.com/SuperInstance/spectral-graphing-calculator/master/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    }
+  ],
+  "final_status": 404,
+  "saw_403": false,
+  "saw_404": true,
+  "all_404": true
+}

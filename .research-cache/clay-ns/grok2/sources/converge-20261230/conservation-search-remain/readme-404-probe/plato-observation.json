@@ -1,0 +1,23 @@
+{
+  "name": "plato-observation",
+  "html": {
+    "url": "https://github.com/SuperInstance/plato-observation",
+    "status": 200,
+    "bytes": 221640
+  },
+  "raw_readme": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/HEAD/README",
+    "status": 404,
+    "bytes": 14
+  },
+  "raw_readme_md_lower": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/HEAD/readme.md",
+    "status": 404,
+    "bytes": 14
+  },
+  "raw_readme_rst": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/plato-observation/HEAD/README.rst",
+    "status": 404,
+    "bytes": 14
+  }
+}

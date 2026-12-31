@@ -1,0 +1,20 @@
+{
+  "name": "hermes-plato-shell",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/hermes-plato-shell/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "hermes-plato-shell",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/hermes-plato-shell/HEAD/README.md",
+      "status": 200,
+      "bytes": 1744,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

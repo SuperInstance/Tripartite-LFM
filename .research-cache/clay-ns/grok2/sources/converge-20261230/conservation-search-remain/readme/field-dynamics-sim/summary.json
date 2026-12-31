@@ -1,0 +1,20 @@
+{
+  "name": "field-dynamics-sim",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/field-dynamics-sim/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "field-dynamics-sim",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/field-dynamics-sim/HEAD/README.md",
+      "status": 200,
+      "bytes": 2326,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

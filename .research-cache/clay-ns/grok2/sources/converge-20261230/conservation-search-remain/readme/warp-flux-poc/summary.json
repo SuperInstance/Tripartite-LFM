@@ -1,0 +1,20 @@
+{
+  "name": "warp-flux-poc",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/warp-flux-poc/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "warp-flux-poc",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/warp-flux-poc/HEAD/README.md",
+      "status": 200,
+      "bytes": 578,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "vessel-constellation",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/vessel-constellation/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "vessel-constellation",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/vessel-constellation/HEAD/README.md",
+      "status": 200,
+      "bytes": 10504,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

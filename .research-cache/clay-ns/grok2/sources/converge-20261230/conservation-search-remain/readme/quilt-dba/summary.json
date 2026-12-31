@@ -1,0 +1,20 @@
+{
+  "name": "quilt-dba",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/quilt-dba/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "quilt-dba",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/quilt-dba/HEAD/README.md",
+      "status": 200,
+      "bytes": 5209,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

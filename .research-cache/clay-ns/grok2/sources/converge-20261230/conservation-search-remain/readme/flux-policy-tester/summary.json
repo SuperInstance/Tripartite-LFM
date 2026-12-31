@@ -1,0 +1,20 @@
+{
+  "name": "flux-policy-tester",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/flux-policy-tester/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "flux-policy-tester",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/flux-policy-tester/HEAD/README.md",
+      "status": 200,
+      "bytes": 11827,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

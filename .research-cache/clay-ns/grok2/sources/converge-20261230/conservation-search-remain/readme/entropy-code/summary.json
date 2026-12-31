@@ -1,0 +1,20 @@
+{
+  "name": "entropy-code",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/entropy-code/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "entropy-code",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/entropy-code/HEAD/README.md",
+      "status": 200,
+      "bytes": 5273,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

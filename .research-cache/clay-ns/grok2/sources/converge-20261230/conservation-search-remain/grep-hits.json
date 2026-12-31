@@ -1,0 +1,104 @@
+{
+  "terms": [
+    "Navier",
+    "Stokes",
+    "Leray",
+    "incompressible",
+    "continuum",
+    "residual"
+  ],
+  "case_insensitive": true,
+  "hits": [
+    {
+      "name": "conservation-spectral-opencl",
+      "line": 40,
+      "text": "| `anomaly` | Detect conservation anomalies via residual analysis |"
+    },
+    {
+      "name": "lau-agent-thermodynamics",
+      "line": 178,
+      "text": "assert!(ground.residual_entropy(1.0) < ground.residual_entropy(1000.0)); // J/K"
+    },
+    {
+      "name": "lau-noether-agents",
+      "line": 164,
+      "text": "| `discrete_euler_lagrange_residual()` | `discrete` | Discrete EL equation residual |"
+    },
+    {
+      "name": "plato-spectral",
+      "line": 81,
+      "text": "| `HealthDecomposition { trend, seasonal, residual, spectral_energy_trend, spectral_energy_residual }` | Decomposed time series. Growing residual energy = degradation. |"
+    },
+    {
+      "name": "plato-spectral",
+      "line": 82,
+      "text": "| `health_spectral_decomposition(time_series: &[f64])` | Extracts trend, seasonal, and residual via moving average + DFT. |"
+    },
+    {
+      "name": "quilt-silicon",
+      "line": 208,
+      "text": "Iterate until convergence. Convergence check via warp reduction of residuals. For long arches (>32 samples), use a block-level Jacobi with shared memory halo exchange."
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 115,
+      "text": "eigenvalue of A with eigenvector x **if and only if** the residual"
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 116,
+      "text": "\u2016Ax \u2212 \u03bbx\u2016 is ~0, which `eigen_residual()` computes. A near-constant x"
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 159,
+      "text": "| coupling | Rayleigh quotient | residual \u2016Ax \u2212 \u03bbx\u2016 | verdict |"
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 181,
+      "text": "  `eigenvalue_estimate`, `eigen_residual`, `all_settled`."
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 213,
+      "text": "   5 (Rayleigh quotient 1.315, residual 6.01 on P\u2083). *Fix:* one shared"
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 214,
+      "text": "   setpoint, `eigen_residual()` added, claim replaced by the"
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 289,
+      "text": "   the power-iteration residual and expose it next to CR. Done when:"
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 290,
+      "text": "   `examples/basic.rs` prints the residual for K\u2081\u2080 and the"
+    },
+    {
+      "name": "spectral-deadband",
+      "line": 300,
+      "text": "  Johns Hopkins, 2013 \u2014 Rayleigh quotient and residual, QR iteration."
+    },
+    {
+      "name": "superinstance-ternary-wavelet",
+      "line": 7,
+      "text": "Classical wavelet theory operates on real-valued or binary signals. Ternary computation \u2014 where every value is in {-1, 0, +1} \u2014 has no standard multi-resolution analysis. This crate provides one: a Haar-like scheme where the scaling function is **ternary majority vote** and the wavelet function is the residual detail. At each level, three trits collapse into one coarse trit plus three detail residuals, and the sum is exactly conserved."
+    },
+    {
+      "name": "superinstance-ternary-wavelet",
+      "line": 81,
+      "text": "**Core types:** `Trit` (enum: Neg/Zero/Pos), `WaveletLevel` (coarse + detail + conservation), `TernaryWavelet` (levels + residual), `Fidelity` (p/q retention control)."
+    },
+    {
+      "name": "superinstance-ternary-wavelet",
+      "line": 88,
+      "text": "- **\u03b7 (eta)**: the detail residuals \u2014 local perturbation information"
+    }
+  ],
+  "hit_count": 18
+}

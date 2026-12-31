@@ -1,0 +1,20 @@
+{
+  "name": "conservation-sheaf-flow-rs",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/conservation-sheaf-flow-rs/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "conservation-sheaf-flow-rs",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/conservation-sheaf-flow-rs/HEAD/README.md",
+      "status": 200,
+      "bytes": 9792,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

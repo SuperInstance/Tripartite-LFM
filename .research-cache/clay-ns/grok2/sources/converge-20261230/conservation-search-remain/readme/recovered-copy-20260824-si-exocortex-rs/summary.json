@@ -1,0 +1,36 @@
+{
+  "name": "recovered-copy-20260824-si-exocortex-rs",
+  "landed": false,
+  "landed_ref": null,
+  "landed_url": null,
+  "attempts": [
+    {
+      "name": "recovered-copy-20260824-si-exocortex-rs",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/HEAD/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "recovered-copy-20260824-si-exocortex-rs",
+      "ref": "main",
+      "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/main/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "recovered-copy-20260824-si-exocortex-rs",
+      "ref": "master",
+      "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/master/README.md",
+      "status": 404,
+      "bytes": 14,
+      "err": "HTTP Error 404: Not Found"
+    }
+  ],
+  "final_status": 404,
+  "saw_403": false,
+  "saw_404": true,
+  "all_404": true
+}

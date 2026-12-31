@@ -1,0 +1,20 @@
+{
+  "name": "plato-runtime-kernel",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/plato-runtime-kernel/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "plato-runtime-kernel",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/plato-runtime-kernel/HEAD/README.md",
+      "status": 200,
+      "bytes": 11755,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "lattice-climate",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/lattice-climate/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "lattice-climate",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/lattice-climate/HEAD/README.md",
+      "status": 200,
+      "bytes": 2453,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}

@@ -1,0 +1,23 @@
+{
+  "name": "recovered-copy-20260824-si-exocortex-rs",
+  "html": {
+    "url": "https://github.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs",
+    "status": 200,
+    "bytes": 209518
+  },
+  "raw_readme": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/HEAD/README",
+    "status": 404,
+    "bytes": 14
+  },
+  "raw_readme_md_lower": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/HEAD/readme.md",
+    "status": 404,
+    "bytes": 14
+  },
+  "raw_readme_rst": {
+    "url": "https://raw.githubusercontent.com/SuperInstance/recovered-copy-20260824-si-exocortex-rs/HEAD/README.rst",
+    "status": 404,
+    "bytes": 14
+  }
+}

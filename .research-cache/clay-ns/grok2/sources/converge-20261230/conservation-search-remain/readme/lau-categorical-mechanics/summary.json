@@ -1,0 +1,20 @@
+{
+  "name": "lau-categorical-mechanics",
+  "landed": true,
+  "landed_ref": "HEAD",
+  "landed_url": "https://raw.githubusercontent.com/SuperInstance/lau-categorical-mechanics/HEAD/README.md",
+  "attempts": [
+    {
+      "name": "lau-categorical-mechanics",
+      "ref": "HEAD",
+      "url": "https://raw.githubusercontent.com/SuperInstance/lau-categorical-mechanics/HEAD/README.md",
+      "status": 200,
+      "bytes": 19410,
+      "err": ""
+    }
+  ],
+  "final_status": 200,
+  "saw_403": false,
+  "saw_404": false,
+  "all_404": false
+}
