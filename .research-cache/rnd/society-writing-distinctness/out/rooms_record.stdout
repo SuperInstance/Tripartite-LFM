@@ -1,0 +1,15 @@
+# SOCIETY-WRITING-DISTINCTNESS rooms recording
+db /home/proart/grok-desk/wt/grok4-20261231/.research-cache/rnd/society-writing-distinctness/out/rooms.sqlite
+writings_stored 67/67
+visits_recorded 576/576
+instrumented_favorites_via_judge 960/960
+tap_favorites_via_sql 192/192
+tap_room_instrumented 0
+tap_judge_refused true
+tap_judge_error refusing to attach a success criterion to target writings:tap/fixture in non-instrumented room:tap
+rooms_rows 5/5
+agents_rows 13/13
+writings_rows 68/68
+visits_rows 576/576
+favorites_rows 1152/1152
+

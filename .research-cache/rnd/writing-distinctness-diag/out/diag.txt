@@ -1,0 +1,121 @@
+# writing-distinctness diagnosis raw report
+prereg-sha256 ef30517f31f2a340aa90d547121f522bd27a70dcc29b5cdf3fe35a3e5a2cb0de
+
+## D-GRAMMAR train 0
+niche bandit writings 16/16 hash_distinct 4/16 body_distinct 1/16 blank 1024/1024 concept 0/1024 signal 0/1024 bitset_equal 120/120 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 4 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 5 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 6 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 102 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche grid writings 16/16 hash_distinct 12/16 body_distinct 9/16 blank 282/282 concept 0/282 signal 0/282 bitset_equal 120/120 mean_jaccard_milli 1000 dup_body_groups 2
+  seed 1 concepts 0 hash_distinct 3/4 body_distinct 3/4 bits 
+  seed 2 concepts 0 hash_distinct 3/4 body_distinct 3/4 bits 
+  seed 3 concepts 0 hash_distinct 4/4 body_distinct 4/4 bits 
+  seed 101 concepts 0 hash_distinct 2/4 body_distinct 2/4 bits 
+niche sequence writings 16/16 hash_distinct 4/16 body_distinct 1/16 blank 2048/2048 concept 0/2048 signal 0/2048 bitset_equal 120/120 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 7 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 8 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 9 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 103 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche ttt writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 36/36 concept 0/36 signal 0/36 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 104 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+
+## D-LENGTH train 0
+niche bandit writings 12/12 hash_distinct 3/12 body_distinct 1/12 blank 768/768 concept 0/768 signal 0/768 bitset_equal 66/66 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 4 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 5 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 6 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche grid writings 12/12 hash_distinct 10/12 body_distinct 8/12 blank 203/203 concept 0/203 signal 0/203 bitset_equal 66/66 mean_jaccard_milli 1000 dup_body_groups 2
+  seed 1 concepts 0 hash_distinct 3/4 body_distinct 3/4 bits 
+  seed 2 concepts 0 hash_distinct 3/4 body_distinct 3/4 bits 
+  seed 3 concepts 0 hash_distinct 4/4 body_distinct 4/4 bits 
+niche sequence writings 12/12 hash_distinct 3/12 body_distinct 1/12 blank 1536/1536 concept 0/1536 signal 0/1536 bitset_equal 66/66 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 7 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 8 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+  seed 9 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+
+## D-LENGTH train 10
+niche bandit writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/768 concept 756/768 signal 12/768 bitset_equal 66/66 mean_jaccard_milli 1000 dup_body_groups 0
+  seed 4 concepts 15 hash_distinct 4/4 body_distinct 4/4 bits a1,a35,b0,b3,b4,b6,b8
+  seed 5 concepts 15 hash_distinct 4/4 body_distinct 4/4 bits a1,a35,b0,b3,b4,b6,b8
+  seed 6 concepts 15 hash_distinct 4/4 body_distinct 4/4 bits a1,a35,b0,b3,b4,b6,b8
+niche grid writings 12/12 hash_distinct 9/12 body_distinct 9/12 blank 0/57 concept 46/57 signal 11/57 bitset_equal 18/66 mean_jaccard_milli 405 dup_body_groups 3
+  seed 1 concepts 10 hash_distinct 3/4 body_distinct 3/4 bits b0,b1,b13,b16,b18,b2,b23,b24,b25,b3
+  seed 2 concepts 6 hash_distinct 3/4 body_distinct 3/4 bits a0,a1,b11,b13
+  seed 3 concepts 7 hash_distinct 3/4 body_distinct 3/4 bits a0,a1,b11,b13
+niche sequence writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/1536 concept 1514/1536 signal 22/1536 bitset_equal 1/66 mean_jaccard_milli 792 dup_body_groups 0
+  seed 7 concepts 105 hash_distinct 4/4 body_distinct 4/4 bits a35,b0,b1,b10,b11,b12,b13,b14,b15,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 8 concepts 105 hash_distinct 4/4 body_distinct 4/4 bits a0,a3,a4,a5,a6,b0,b1,b10,b11,b12,b13,b14,b15,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 9 concepts 110 hash_distinct 4/4 body_distinct 4/4 bits a35,a5,b0,b1,b10,b11,b12,b13,b14,b15,b19,b2,b3,b4,b5,b6,b7,b8,b9
+
+## D-LENGTH train 60
+niche bandit writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/768 concept 768/768 signal 0/768 bitset_equal 66/66 mean_jaccard_milli 1000 dup_body_groups 0
+  seed 4 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a1,b0,b1,b3,b4,b5,b6,b8
+  seed 5 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a1,b0,b1,b3,b4,b5,b6,b8
+  seed 6 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a1,b0,b1,b3,b4,b5,b6,b8
+niche grid writings 12/12 hash_distinct 9/12 body_distinct 9/12 blank 0/76 concept 76/76 signal 0/76 bitset_equal 3/66 mean_jaccard_milli 456 dup_body_groups 3
+  seed 1 concepts 41 hash_distinct 3/4 body_distinct 3/4 bits a0,a1,b1,b13,b2,b24,b4,b6
+  seed 2 concepts 39 hash_distinct 3/4 body_distinct 3/4 bits a0,a1,b11,b13,b16,b24,b25,b3
+  seed 3 concepts 30 hash_distinct 3/4 body_distinct 3/4 bits a0,a1,b1,b11,b13,b24,b3,b4
+niche sequence writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/1536 concept 1536/1536 signal 0/1536 bitset_equal 4/66 mean_jaccard_milli 865 dup_body_groups 0
+  seed 7 concepts 226 hash_distinct 4/4 body_distinct 4/4 bits a0,a2,a4,a5,a7,b0,b1,b10,b11,b12,b13,b14,b15,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 8 concepts 230 hash_distinct 4/4 body_distinct 4/4 bits a0,a2,a6,a7,b0,b1,b10,b11,b12,b13,b14,b15,b16,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 9 concepts 209 hash_distinct 4/4 body_distinct 4/4 bits a4,a5,a6,a7,b0,b1,b10,b11,b12,b13,b14,b15,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+
+## D-LENGTH train 200
+niche bandit writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/768 concept 768/768 signal 0/768 bitset_equal 66/66 mean_jaccard_milli 1000 dup_body_groups 0
+  seed 4 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a1,b0,b1,b2,b3,b6,b8
+  seed 5 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a1,b0,b1,b2,b3,b6,b8
+  seed 6 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a1,b0,b1,b2,b3,b6,b8
+niche grid writings 12/12 hash_distinct 9/12 body_distinct 9/12 blank 0/69 concept 69/69 signal 0/69 bitset_equal 3/66 mean_jaccard_milli 482 dup_body_groups 3
+  seed 1 concepts 63 hash_distinct 3/4 body_distinct 3/4 bits a1,b11,b13,b16
+  seed 2 concepts 53 hash_distinct 3/4 body_distinct 3/4 bits a0,a1,b1,b11,b13,b24,b5
+  seed 3 concepts 63 hash_distinct 3/4 body_distinct 3/4 bits a0,b1,b11,b13,b2,b23
+niche sequence writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/1536 concept 1536/1536 signal 0/1536 bitset_equal 3/66 mean_jaccard_milli 887 dup_body_groups 0
+  seed 7 concepts 275 hash_distinct 4/4 body_distinct 4/4 bits a0,a2,a4,a5,a6,a7,b0,b1,b10,b11,b12,b13,b14,b15,b16,b17,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 8 concepts 278 hash_distinct 4/4 body_distinct 4/4 bits a0,a1,a2,a4,a6,a7,b0,b1,b10,b11,b12,b13,b14,b15,b16,b17,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 9 concepts 256 hash_distinct 4/4 body_distinct 4/4 bits a2,a4,a5,a6,a7,b0,b1,b10,b11,b12,b13,b14,b15,b16,b17,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+
+## D-FROZEN-LENGTH train 0
+niche bandit writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 256/256 concept 0/256 signal 0/256 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 102 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche grid writings 4/4 hash_distinct 2/4 body_distinct 2/4 blank 79/79 concept 0/79 signal 0/79 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 101 concepts 0 hash_distinct 2/4 body_distinct 2/4 bits 
+niche sequence writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 512/512 concept 0/512 signal 0/512 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 103 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche ttt writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 36/36 concept 0/36 signal 0/36 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 104 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+
+## D-FROZEN-LENGTH train 60
+niche bandit writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 256/256 concept 0/256 signal 0/256 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 102 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche grid writings 4/4 hash_distinct 2/4 body_distinct 2/4 blank 79/79 concept 0/79 signal 0/79 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 101 concepts 0 hash_distinct 2/4 body_distinct 2/4 bits 
+niche sequence writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 512/512 concept 0/512 signal 0/512 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 103 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche ttt writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 36/36 concept 0/36 signal 0/36 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 104 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+
+## D-FROZEN-LENGTH train 200
+niche bandit writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 256/256 concept 0/256 signal 0/256 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 102 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche grid writings 4/4 hash_distinct 2/4 body_distinct 2/4 blank 79/79 concept 0/79 signal 0/79 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 101 concepts 0 hash_distinct 2/4 body_distinct 2/4 bits 
+niche sequence writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 512/512 concept 0/512 signal 0/512 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 103 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+niche ttt writings 4/4 hash_distinct 1/4 body_distinct 1/4 blank 36/36 concept 0/36 signal 0/36 bitset_equal 6/6 mean_jaccard_milli 1000 dup_body_groups 1
+  seed 104 concepts 0 hash_distinct 1/4 body_distinct 1/4 bits 
+
+## D-WORLDSEED train 60
+niche bandit writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/768 concept 768/768 signal 0/768 bitset_equal 34/66 mean_jaccard_milli 731 dup_body_groups 0
+  seed 4 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a7,b0,b14,b3,b4,b5,b6
+  seed 5 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a7,b0,b14,b3,b4,b5,b6
+  seed 6 concepts 21 hash_distinct 4/4 body_distinct 4/4 bits a3,b0,b10,b3,b5,b6
+niche grid writings 12/12 hash_distinct 6/12 body_distinct 6/12 blank 0/62 concept 62/62 signal 0/62 bitset_equal 10/66 mean_jaccard_milli 483 dup_body_groups 3
+  seed 1 concepts 43 hash_distinct 3/4 body_distinct 3/4 bits a0,a1,b1,b11,b13,b2
+  seed 2 concepts 43 hash_distinct 1/4 body_distinct 1/4 bits a0,a1,b13,b24,b25,b5,b6
+  seed 3 concepts 34 hash_distinct 2/4 body_distinct 2/4 bits a1,b11,b13,b2,b23,b5,b6
+niche sequence writings 12/12 hash_distinct 12/12 body_distinct 12/12 blank 0/1536 concept 1536/1536 signal 0/1536 bitset_equal 1/66 mean_jaccard_milli 797 dup_body_groups 0
+  seed 7 concepts 202 hash_distinct 4/4 body_distinct 4/4 bits a1,a2,a3,a5,a6,a7,b0,b1,b10,b11,b12,b13,b14,b15,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 8 concepts 214 hash_distinct 4/4 body_distinct 4/4 bits a0,a1,a2,a3,a5,a6,a7,b0,b1,b10,b12,b13,b14,b15,b18,b19,b2,b3,b4,b5,b6,b7,b8,b9
+  seed 9 concepts 195 hash_distinct 4/4 body_distinct 4/4 bits a0,a3,a6,b0,b1,b10,b11,b12,b13,b14,b15,b18,b19,b3,b4,b5,b6,b7,b8,b9

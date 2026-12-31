@@ -1,0 +1,17 @@
+[package]
+name = "writing-distinctness-diag"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Diagnostic battery: grammar, development length, and niche versus writing distinctness."
+
+[[bin]]
+name = "diag"
+path = "src/main.rs"
+
+[dependencies]
+dianoia-core = "=0.2.0"
+dianoia-worlds = { version = "=0.2.0", default-features = false }
+plato-room-core = "=0.1.0"
+
+[workspace]
