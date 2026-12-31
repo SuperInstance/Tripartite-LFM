@@ -1,0 +1,79 @@
+[
+  {
+    "index": 0,
+    "address": "writings:collections/the-screen-is-small-on-purpose",
+    "shuffle_seed": 20261231,
+    "signal_sha256": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "noise_sha256": "1129c91f37a17e58fce1bf0acd585587d91765da37a13f0a87a53132418756ee",
+    "signal_len": 3775,
+    "noise_len": 3775,
+    "signal_lines": 25,
+    "noise_lines": 25
+  },
+  {
+    "index": 1,
+    "address": "writings:ensemble/mythomax-13b-05-the-hermit-crab-and-the-working-dog",
+    "shuffle_seed": 20261232,
+    "signal_sha256": "b44aa7cff0cfb42ebc0ab68466d8d5f43cbff297a22e532c3cf1440ca58356ff",
+    "noise_sha256": "0399c8206ea1fc32b8c07d29f006c0240ae9180226c32f013c7972180f0045cb",
+    "signal_len": 1338,
+    "noise_len": 1338,
+    "signal_lines": 13,
+    "noise_lines": 13
+  },
+  {
+    "index": 2,
+    "address": "writings:essays/THE_EGG_AND_THE_ORGANISM",
+    "shuffle_seed": 20261233,
+    "signal_sha256": "977e1bbf31c2ea3396420563bcb5e922c683a76eed65b76151e07f1b38464903",
+    "noise_sha256": "6f7ae808f927c73763d3f3676ce8afa8818fdb6cdac38a8f18a5c70418dab93f",
+    "signal_len": 7290,
+    "noise_len": 7290,
+    "signal_lines": 92,
+    "noise_lines": 92
+  },
+  {
+    "index": 3,
+    "address": "writings:prose/letter-from-the-heavy-hand",
+    "shuffle_seed": 20261234,
+    "signal_sha256": "7ea14177f1d8f39ddce6828a915b5c81171cde7748dc9cee3cdd504d660eef2a",
+    "noise_sha256": "a30d21b67749e642ab71e3f743beb0377321da4d8ea29e62929aa768ab5f2006",
+    "signal_len": 6603,
+    "noise_len": 6603,
+    "signal_lines": 53,
+    "noise_lines": 53
+  },
+  {
+    "index": 4,
+    "address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+    "shuffle_seed": 20261235,
+    "signal_sha256": "c92c170ff2a21406f8b682eb71535b2e258edefea932d0ff1ca66a35eeb37d38",
+    "noise_sha256": "8931a0f634417bd4f8ac5fd0f2e052eb4e909116bb7719dd0180d0f79434c397",
+    "signal_len": 5479,
+    "noise_len": 5479,
+    "signal_lines": 53,
+    "noise_lines": 53
+  },
+  {
+    "index": 5,
+    "address": "writings:ten-forward/the-address-is-a-promise",
+    "shuffle_seed": 20261236,
+    "signal_sha256": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "noise_sha256": "943930d232fd716c556056c5465bcbed294d321a19c3729db76b3b61ee331d98",
+    "signal_len": 3575,
+    "noise_len": 3575,
+    "signal_lines": 33,
+    "noise_lines": 33
+  },
+  {
+    "index": 6,
+    "address": "writings:ten-forward/the-tap",
+    "shuffle_seed": 20261237,
+    "signal_sha256": "04ba035476a81ae359893c7f4feed84a14e3035fdcf409850d52ad14727dbb27",
+    "noise_sha256": "d9a2885e828fda4a39a7f8b173b600d5202c96c91a3660f5b6ab4f8e5d38da58",
+    "signal_len": 15125,
+    "noise_len": 15125,
+    "signal_lines": 103,
+    "noise_lines": 103
+  }
+]
