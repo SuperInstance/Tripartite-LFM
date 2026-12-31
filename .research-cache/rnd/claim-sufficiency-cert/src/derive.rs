@@ -207,9 +207,7 @@ pub fn ledger_from_bodies(bodies: &[Body]) -> Result<Ledger, String> {
             u64::from(session),
             None,
         );
-        ledger
-            .push(receipt)
-            .map_err(|e| format!("push: {e}"))?;
+        ledger.push(receipt).map_err(|e| format!("push: {e}"))?;
     }
     Ok(ledger)
 }
@@ -302,7 +300,10 @@ pub struct Coverage {
 
 /// Retained receipt IDs from a ledger: `session-{seq:02}`.
 pub fn retained_ids(ledger: &Ledger) -> Vec<String> {
-    ledger.iter().map(|entry| receipt_id(entry.receipt.seq)).collect()
+    ledger
+        .iter()
+        .map(|entry| receipt_id(entry.receipt.seq))
+        .collect()
 }
 
 /// Coverage of `retained` against `manifest`.
@@ -318,7 +319,8 @@ pub fn coverage_of(retained: &[String], manifest: &Manifest) -> Coverage {
     }
     let mut extra_ids = Vec::new();
     for id in retained {
-        if !manifest.expected_ids.iter().any(|want| want == id) && !extra_ids.iter().any(|e| e == id)
+        if !manifest.expected_ids.iter().any(|want| want == id)
+            && !extra_ids.iter().any(|e| e == id)
         {
             extra_ids.push(id.clone());
         }
@@ -450,7 +452,10 @@ mod tests {
         assert_eq!(fixture.ledger.len(), golden::RECEIPTS);
         assert_eq!(fixture.ledger.to_bytes(), golden::CHAIN_BYTES);
         let anchor = fixture.ledger.anchor();
-        assert_eq!(golden::hex(&anchor.genesis_sha256), golden::ANCHOR_GENESIS_HEX);
+        assert_eq!(
+            golden::hex(&anchor.genesis_sha256),
+            golden::ANCHOR_GENESIS_HEX
+        );
         assert_eq!(anchor.records, golden::RECEIPTS as u64);
         assert!(fixture.ledger.verify(Some(&anchor)).is_ok());
     }

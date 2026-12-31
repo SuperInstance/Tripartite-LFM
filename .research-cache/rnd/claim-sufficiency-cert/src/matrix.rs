@@ -47,10 +47,30 @@ impl ClaimId {
     }
 
     /// Parse a wire name.
-    pub fn from_str(name: &str) -> Option<Self> {
+    pub fn parse(name: &str) -> Option<Self> {
         Self::ALL.iter().copied().find(|id| id.as_str() == name)
     }
 }
+
+impl core::str::FromStr for ClaimId {
+    type Err = ClaimIdParseError;
+
+    fn from_str(name: &str) -> Result<Self, Self::Err> {
+        Self::parse(name).ok_or(ClaimIdParseError)
+    }
+}
+
+/// A wire name that is not one of the six `first-life-bandit/1` claim IDs.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct ClaimIdParseError;
+
+impl core::fmt::Display for ClaimIdParseError {
+    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
+        f.write_str("unknown claim id")
+    }
+}
+
+impl std::error::Error for ClaimIdParseError {}
 
 /// A field group in the frozen matrix.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -99,23 +119,25 @@ impl FieldGroup {
 
 /// Whether removing `group` makes `claim` underdetermined.
 pub fn required(claim: ClaimId, group: FieldGroup) -> bool {
-    match (claim, group) {
-        (ClaimId::ChainRoot, FieldGroup::Chain | FieldGroup::Bodies | FieldGroup::Claimed) => true,
-        (ClaimId::ReceiptCount, FieldGroup::Chain | FieldGroup::Manifest | FieldGroup::Claimed) => {
-            true
-        }
-        (ClaimId::BodyDigest, FieldGroup::Bodies) => true,
+    matches!(
+        (claim, group),
         (
-            ClaimId::EvalScope,
-            FieldGroup::Manifest | FieldGroup::Claimed | FieldGroup::Scope,
-        ) => true,
-        (ClaimId::TwoNumber, FieldGroup::Claimed | FieldGroup::Pair) => true,
-        (
-            ClaimId::DeviceAgreement,
-            FieldGroup::Claimed | FieldGroup::Scope | FieldGroup::Devices,
-        ) => true,
-        _ => false,
-    }
+            ClaimId::ChainRoot,
+            FieldGroup::Chain | FieldGroup::Bodies | FieldGroup::Claimed
+        ) | (
+            ClaimId::ReceiptCount,
+            FieldGroup::Chain | FieldGroup::Manifest | FieldGroup::Claimed
+        ) | (ClaimId::BodyDigest, FieldGroup::Bodies)
+            | (
+                ClaimId::EvalScope,
+                FieldGroup::Manifest | FieldGroup::Claimed | FieldGroup::Scope
+            )
+            | (ClaimId::TwoNumber, FieldGroup::Claimed | FieldGroup::Pair)
+            | (
+                ClaimId::DeviceAgreement,
+                FieldGroup::Claimed | FieldGroup::Scope | FieldGroup::Devices
+            )
+    )
 }
 
 /// Claims whose matrix row marks `group`.

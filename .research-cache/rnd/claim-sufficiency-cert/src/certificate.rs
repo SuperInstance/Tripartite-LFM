@@ -121,7 +121,10 @@ fn claimed_json(claimed: &Claimed) -> Json {
         ("receipt_count".into(), opt_u64(claimed.receipt_count)),
         ("eval_blank".into(), opt_i64(claimed.eval_blank)),
         ("eval_trained".into(), opt_i64(claimed.eval_trained)),
-        ("eval_measured_on".into(), opt_str(&claimed.eval_measured_on)),
+        (
+            "eval_measured_on".into(),
+            opt_str(&claimed.eval_measured_on),
+        ),
         ("tally_numerator".into(), opt_u64(claimed.tally_numerator)),
         (
             "tally_denominator".into(),
@@ -192,7 +195,12 @@ fn verdicts_json(reports: &[ClaimReport]) -> Json {
     Json::Obj(
         reports
             .iter()
-            .map(|report| (report.id.as_str().to_string(), jstr(report.verdict.as_str())))
+            .map(|report| {
+                (
+                    report.id.as_str().to_string(),
+                    jstr(report.verdict.as_str()),
+                )
+            })
             .collect(),
     )
 }
@@ -346,11 +354,13 @@ pub fn issue(
                 ("extra".into(), Json::Int(coverage.extra as i128)),
                 (
                     "status".into(),
-                    jstr(if coverage.missing.is_empty() && manifest.timing == Timing::Prospective {
-                        "PASS"
-                    } else {
-                        "INCONCLUSIVE"
-                    }),
+                    jstr(
+                        if coverage.missing.is_empty() && manifest.timing == Timing::Prospective {
+                            "PASS"
+                        } else {
+                            "INCONCLUSIVE"
+                        },
+                    ),
                 ),
             ]),
         ),
@@ -461,7 +471,10 @@ fn missing_group(claim: ClaimId, evidence: &Evidence<'_>) -> Option<FieldGroup> 
         (FieldGroup::Manifest, evidence.manifest.is_none()),
         (FieldGroup::Claimed, evidence.claimed.is_none()),
         (FieldGroup::Scope, evidence.scope.is_none()),
-        (FieldGroup::Pair, evidence.pair.is_none()),
+        (
+            FieldGroup::Pair,
+            evidence.pair.is_none() && !rate_published_without_denominator(evidence),
+        ),
         (FieldGroup::Devices, evidence.devices.is_none()),
     ];
     for (group, absent) in checks {
@@ -470,6 +483,13 @@ fn missing_group(claim: ClaimId, evidence: &Evidence<'_>) -> Option<FieldGroup> 
         }
     }
     None
+}
+
+fn rate_published_without_denominator(evidence: &Evidence<'_>) -> bool {
+    evidence
+        .claimed
+        .map(|claimed| claimed.tally_numerator.is_some() && claimed.tally_denominator.is_none())
+        .unwrap_or(false)
 }
 
 fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> Report {
@@ -482,7 +502,9 @@ fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> 
         let force_unanchored = matches!(evidence.anchor, Some(None));
         let anchor = match evidence.anchor {
             Some(explicit) => explicit,
-            None => evidence.manifest.and_then(|manifest| manifest.anchor.as_ref()),
+            None => evidence
+                .manifest
+                .and_then(|manifest| manifest.anchor.as_ref()),
         };
         match check_chain(ledger, anchor, force_unanchored) {
             ChainCheck::Anchored { root, .. } => {
@@ -514,7 +536,7 @@ fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> 
             extra_ids: Vec::new(),
         },
     };
-    let coverage_status = coverage_status(evidence, &coverage);
+    let mut coverage_status = coverage_status(evidence, &coverage);
 
     let body_fold = match (evidence.ledger, evidence.bodies) {
         (Some(ledger), Some(bodies)) => Some(fold_bodies(ledger, bodies)),
@@ -527,9 +549,7 @@ fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> 
         .filter(|id| {
             if *id == ClaimId::DeviceAgreement {
                 evidence.devices.is_some()
-                    || cert_doc
-                        .and_then(|doc| doc.get("device_arm"))
-                        .is_some()
+                    || cert_doc.and_then(|doc| doc.get("device_arm")).is_some()
                     || issuing && evidence.devices.is_some()
             } else {
                 true
@@ -541,8 +561,8 @@ fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> 
     // at verify, when the certificate carries the arm and G-devices was
     // not dropped. Dropping G-devices leaves devices = None: then the
     // claim is INCONCLUSIVE if the certificate still carries the arm.
-    let score_device = evidence.devices.is_some()
-        || cert_doc.and_then(|doc| doc.get("device_arm")).is_some();
+    let score_device =
+        evidence.devices.is_some() || cert_doc.and_then(|doc| doc.get("device_arm")).is_some();
 
     for id in ClaimId::ALL {
         if id == ClaimId::DeviceAgreement && !score_device {
@@ -580,10 +600,7 @@ fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> 
                         claim.id,
                         ClaimVerdict::Invalid,
                         Refusal::Inconsistent.code(),
-                        format!(
-                            "{}/{}",
-                            coverage.present, coverage.committed
-                        ),
+                        format!("{}/{}", coverage.present, coverage.committed),
                         "certificate manifest digest does not equal the supplied manifest digest",
                     );
                 }
@@ -605,6 +622,39 @@ fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> 
                 }
             }
         }
+        // F11: a certificate that still reports coverage PASS / 20/20 after a
+        // selective omission is INVALID on the claimed count. Honest omission
+        // (F4) rewrites coverage off PASS, so this check does not fire.
+        if evidence.ledger.is_some() && evidence.manifest.is_some() {
+            let stored_status = doc
+                .get("coverage")
+                .and_then(|coverage_doc| coverage_doc.get("status"))
+                .and_then(|value| value.as_str());
+            let stored_present = doc
+                .get("coverage")
+                .and_then(|coverage_doc| coverage_doc.get("present"))
+                .and_then(|value| value.as_i128());
+            let stored_committed = doc
+                .get("coverage")
+                .and_then(|coverage_doc| coverage_doc.get("committed"))
+                .and_then(|value| value.as_i128());
+            if stored_status == Some("PASS")
+                && (coverage_status != ClaimVerdict::Pass
+                    || stored_present != Some(coverage.present as i128)
+                    || stored_committed != Some(coverage.committed as i128))
+            {
+                coverage_status = ClaimVerdict::Invalid;
+                if let Some(claim) = claims.iter_mut().find(|c| c.id == ClaimId::ReceiptCount) {
+                    *claim = claim_report(
+                        ClaimId::ReceiptCount,
+                        ClaimVerdict::Invalid,
+                        Refusal::Inconsistent.code(),
+                        format!("{}/{}", coverage.present, coverage.committed),
+                        "certificate still reports coverage PASS and 20/20 while the re-fold count disagrees",
+                    );
+                }
+            }
+        }
     }
 
     let all_pass = !claims.is_empty()
@@ -621,7 +671,10 @@ fn rederive(cert_doc: Option<&Json>, evidence: &Evidence<'_>, issuing: bool) -> 
         Some(fold) => (fold.matched, fold.present_bodies, fold.extra_bodies),
         None => (
             0,
-            evidence.bodies.map(|bodies| bodies.len() as u64).unwrap_or(0),
+            evidence
+                .bodies
+                .map(|bodies| bodies.len() as u64)
+                .unwrap_or(0),
             0,
         ),
     };
@@ -661,6 +714,13 @@ fn coverage_status(evidence: &Evidence<'_>, coverage: &Coverage) -> ClaimVerdict
 fn apply_stored_verdict(document: &Json, derived: ClaimReport) -> ClaimReport {
     match stored_verdict(document, derived.id) {
         Some(stored) if stored == derived.verdict => derived,
+        // Missing evidence stays INCONCLUSIVE. A stored PASS is not believed,
+        // and the claim is not upgraded to INVALID: the verifier could not
+        // re-derive a decided verdict to compare against.
+        Some(_) if derived.verdict == ClaimVerdict::Inconclusive => derived,
+        // The re-fold already decided INVALID. Keep that report so a body
+        // mismatch still names the receipt index.
+        Some(_) if derived.verdict == ClaimVerdict::Invalid => derived,
         Some(stored) => claim_report(
             derived.id,
             ClaimVerdict::Invalid,
@@ -1041,10 +1101,7 @@ fn derive_device_agreement(evidence: &Evidence<'_>, cert_doc: Option<&Json>) -> 
         if let Some(envelope) = doc.get("device_arm") {
             let report = cert::verify(envelope);
             if !report.ok {
-                let v020 = report
-                    .errors
-                    .iter()
-                    .any(|error| error.contains("V020"));
+                let v020 = report.errors.iter().any(|error| error.contains("V020"));
                 return claim_report(
                     ClaimId::DeviceAgreement,
                     ClaimVerdict::Invalid,

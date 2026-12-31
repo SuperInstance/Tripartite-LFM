@@ -74,7 +74,7 @@ pub use derive::{
     pinned_evidence, pinned_fixture, Body, Claimed, DeviceArm, Evidence, Fixture, Manifest, Pair,
     Timing,
 };
-pub use matrix::{ClaimId, FieldGroup, CLAIM_CLASS};
+pub use matrix::{ClaimId, ClaimIdParseError, FieldGroup, CLAIM_CLASS};
 pub use verdict::{ClaimReport, ClaimVerdict, Rate, Report};
 
 #[cfg(doctest)]
