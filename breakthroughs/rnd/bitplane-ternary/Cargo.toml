@@ -1,4 +1,4 @@
-# THIS IS A SPIKE CRATE. publish = false. Zero third-party runtime deps.
+# THIS IS A SPIKE CRATE. publish = true. Zero third-party runtime deps.
 
 [package]
 name = "bitplane-ternary"

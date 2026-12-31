@@ -3,7 +3,8 @@ name = "delta-slot-cross-hw"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.70"
-publish = false
+publish = true
+exclude = ["scratch/", "cuda/gpu_receipts"]
 description = "Spike P0.3: CPU<->GPU bit-identity of the 48-byte DELTA_SLOT receipt (integer-only CUDA kernels)"
 license = "MIT OR Apache-2.0"
 
