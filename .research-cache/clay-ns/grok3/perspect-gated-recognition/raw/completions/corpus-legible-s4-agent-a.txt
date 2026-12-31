@@ -1,0 +1,3 @@
+```json
+{"chosen": "ADDRESS writings:ten-forward/the-address-is-a-promise", "reason": "The first address provides a more structured and visually appealing layout, making it easier for the next agent to understand and potentially utilize the information."}
+```

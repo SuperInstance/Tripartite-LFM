@@ -1,0 +1,8 @@
+HTTP/2 200 
+link: <https://www.claymath.org/wp-json/>; rel="https://api.w.org/", <https://www.claymath.org/wp-json/wp/v2/pages/161>; rel="alternate"; title="JSON"; type="application/json", <https://www.claymath.org/?p=161>; rel=shortlink
+strict-transport-security: max-age=63072000
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+date: Thu, 31 Dec 2026 06:08:27 GMT
+server: Apache
+

@@ -1,0 +1,14 @@
+{
+  "window_start": "2026-12-31T07:11:19Z",
+  "first_fetch": "2026-12-31T07:11:31Z",
+  "last_fetch": "2026-12-31T07:11:51Z",
+  "window_end": "2026-12-31T07:11:52Z",
+  "fetches": 15,
+  "http_200": 14,
+  "http_403": 0,
+  "http_404": 1,
+  "http_406": 0,
+  "status_000": 0,
+  "http_404_name": "shoal-navier-stokes-api",
+  "user_agent": "grok-desk-research/1.0"
+}

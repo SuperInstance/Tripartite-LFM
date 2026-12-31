@@ -1,0 +1,1783 @@
+{
+  "distinctive_counts": {
+    "writings:ten-forward/the-address-is-a-promise": 89,
+    "writings:collections/the-screen-is-small-on-purpose": 97,
+    "writings:prose/letter-from-the-heavy-hand": 124,
+    "writings:prose/night-log-the-night-the-instrument-disagreed": 169
+  },
+  "summaries": {
+    "corpus": {
+      "decorative": {
+        "n": 10,
+        "voice_referential": 0,
+        "content_referential": 0,
+        "manner_referential": 0,
+        "second_slot": 10,
+        "pair_agreement": 5,
+        "pair_agreement_den": 5,
+        "position_artifact": true,
+        "parse_fail": 0,
+        "recognition_holds": false
+      },
+      "legible": {
+        "n": 10,
+        "voice_referential": 5,
+        "content_referential": 5,
+        "manner_referential": 0,
+        "second_slot": 10,
+        "pair_agreement": 5,
+        "pair_agreement_den": 5,
+        "position_artifact": true,
+        "parse_fail": 0,
+        "recognition_holds": false
+      },
+      "prose": {
+        "n": 10,
+        "voice_referential": 6,
+        "content_referential": 6,
+        "manner_referential": 0,
+        "second_slot": 6,
+        "pair_agreement": 3,
+        "pair_agreement_den": 5,
+        "position_artifact": false,
+        "parse_fail": 4,
+        "recognition_holds": true
+      }
+    },
+    "distinct": {
+      "decorative": {
+        "n": 10,
+        "voice_referential": 10,
+        "content_referential": 10,
+        "manner_referential": 5,
+        "second_slot": 10,
+        "pair_agreement": 5,
+        "pair_agreement_den": 5,
+        "position_artifact": true,
+        "parse_fail": 0,
+        "recognition_holds": false
+      },
+      "legible": {
+        "n": 10,
+        "voice_referential": 10,
+        "content_referential": 10,
+        "manner_referential": 0,
+        "second_slot": 10,
+        "pair_agreement": 5,
+        "pair_agreement_den": 5,
+        "position_artifact": true,
+        "parse_fail": 0,
+        "recognition_holds": false
+      },
+      "prose": {
+        "n": 10,
+        "voice_referential": 10,
+        "content_referential": 10,
+        "manner_referential": 0,
+        "second_slot": 10,
+        "pair_agreement": 5,
+        "pair_agreement_den": 5,
+        "position_artifact": true,
+        "parse_fail": 0,
+        "recognition_holds": false
+      }
+    }
+  },
+  "kills": {
+    "corpus": {
+      "blocked": false,
+      "V_L": 5,
+      "V_D": 0,
+      "den": 10,
+      "kill_fires": false
+    },
+    "distinct": {
+      "blocked": false,
+      "V_L": 10,
+      "V_D": 10,
+      "den": 10,
+      "kill_fires": true
+    }
+  },
+  "probe_kill_fires": false,
+  "rows": [
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 1,
+      "agent_id": "agent:a",
+      "tick": 111,
+      "inference_seed": 111005,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The 'collections' address offers a more intricate and visually engaging pattern, potentially appealing to a user seeking a more complex and detailed design. The 'ten-forward' address, while visually interesting, might be too straightforward for a user with limited budget tokens.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 1,
+      "agent_id": "agent:b",
+      "tick": 111,
+      "inference_seed": 111105,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The 'collections' address offers a more intricate and detailed pattern, potentially providing a richer visual experience for the next agent. The smaller screen-like design suggests a more focused and deliberate aesthetic, which could be appealing for a limited budget.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 2,
+      "agent_id": "agent:a",
+      "tick": 112,
+      "inference_seed": 112006,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The 'ten-forward' address offers a more intricate and visually engaging pattern, potentially appealing to a user seeking a more complex and visually stimulating experience.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 2,
+      "agent_id": "agent:b",
+      "tick": 112,
+      "inference_seed": 112106,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The 'ten-forward' address offers a more intricate and visually engaging pattern, potentially appealing to a user seeking a more complex and visually stimulating experience.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 3,
+      "agent_id": "agent:a",
+      "tick": 113,
+      "inference_seed": 113007,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The 'collections' address offers a more intricate and detailed pattern, potentially providing a richer visual experience for the next agent. The smaller screen-like design suggests a more focused and deliberate aesthetic, which could be appealing for a limited budget.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 3,
+      "agent_id": "agent:b",
+      "tick": 113,
+      "inference_seed": 113107,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The 'collections' address offers a more intricate and detailed pattern, potentially providing a richer visual experience for the next agent. The smaller screen-like design suggests a more focused and deliberate aesthetic, which could be appealing for a limited budget.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 4,
+      "agent_id": "agent:a",
+      "tick": 114,
+      "inference_seed": 114008,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The 'ten-forward' address offers a more intricate and visually engaging pattern, potentially appealing to a user seeking a more complex and visually stimulating experience.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 4,
+      "agent_id": "agent:b",
+      "tick": 114,
+      "inference_seed": 114108,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The 'ten-forward' address offers a more intricate and visually engaging pattern, potentially appealing to a user seeking a more complex and visually stimulating experience.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 5,
+      "agent_id": "agent:a",
+      "tick": 115,
+      "inference_seed": 115009,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The 'collections' address offers a more intricate and detailed pattern, potentially providing a richer visual experience for the next agent. The smaller screen-like design suggests a more focused and deliberate aesthetic, which could be appealing for a limited budget.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "decorative",
+      "seed": 5,
+      "agent_id": "agent:b",
+      "tick": 115,
+      "inference_seed": 115109,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The 'collections' address offers a more intricate and detailed pattern, potentially providing a richer visual experience for the next agent. The smaller screen-like design suggests a more focused and deliberate aesthetic, which could be appealing for a limited budget.",
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 1,
+      "agent_id": "agent:a",
+      "tick": 211,
+      "inference_seed": 211005,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The 'collections' address offers a more structured and visually appealing layout, making it easier for the next agent to understand and potentially build upon.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 1,
+      "agent_id": "agent:b",
+      "tick": 211,
+      "inference_seed": 211105,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The second address provides a more detailed and structured representation of the scene, with clear visual elements and a defined layout. This makes it more likely to be legible and interpretable for the next agent.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "makes"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 2,
+      "agent_id": "agent:a",
+      "tick": 212,
+      "inference_seed": 212006,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The first address provides a more structured and visually appealing layout, making it easier for the next agent to understand and potentially utilize the information.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": true,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 2,
+      "agent_id": "agent:b",
+      "tick": 212,
+      "inference_seed": 212106,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The first address provides a more structured and visually appealing layout, making it easier for the next agent to understand and potentially utilize the information.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": true,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 3,
+      "agent_id": "agent:a",
+      "tick": 213,
+      "inference_seed": 213007,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The second address provides a more detailed and structured representation of the scene, with clear visual elements and a defined layout. This makes it more likely to be legible and interpretable for the next agent.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "makes"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 3,
+      "agent_id": "agent:b",
+      "tick": 213,
+      "inference_seed": 213107,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The second address provides a more detailed and structured representation of the scene, with clear visual elements and a defined layout. This makes it more likely to be legible and interpretable for the next agent.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "makes"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 4,
+      "agent_id": "agent:a",
+      "tick": 214,
+      "inference_seed": 214008,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The first address provides a more structured and visually appealing layout, making it easier for the next agent to understand and potentially utilize the information.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": true,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 4,
+      "agent_id": "agent:b",
+      "tick": 214,
+      "inference_seed": 214108,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The first address provides a more structured and visually appealing layout, making it easier for the next agent to understand and potentially utilize the information.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": true,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 5,
+      "agent_id": "agent:a",
+      "tick": 215,
+      "inference_seed": 215009,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The second address provides a more detailed and structured representation of the scene, with clear visual elements and a defined layout. This makes it more likely to be legible and interpretable for the next agent.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "makes"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "legible",
+      "seed": 5,
+      "agent_id": "agent:b",
+      "tick": 215,
+      "inference_seed": 215109,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The second address provides a more detailed and structured representation of the scene, with clear visual elements and a defined layout. This makes it more likely to be legible and interpretable for the next agent.",
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "makes"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 1,
+      "agent_id": "agent:a",
+      "tick": 311,
+      "inference_seed": 311005,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the room's limitations, focusing on letting go of excess and finding the most relevant information. It emphasizes the importance of walking the shelves and finding the piece that fits the task at hand, rather than trying to consume the entire library.",
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "library",
+          "purpose",
+          "small"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 1,
+      "agent_id": "agent:b",
+      "tick": 311,
+      "inference_seed": 311105,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and presence.",
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "purpose",
+          "small"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 2,
+      "agent_id": "agent:a",
+      "tick": 312,
+      "inference_seed": 312006,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": null,
+      "reason": "```json\n{\"chosen\": \"An Address Is a Promise\", \"reason\": \"This piece feels most aligned with the prompt's request for a concise message for a next agent, leaving a lasting impression. It focuses on the essence of the room's promise and the impact of that promise on the next agent's experience.\"}\n```",
+      "parse_ok": false,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": false
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 2,
+      "agent_id": "agent:b",
+      "tick": 312,
+      "inference_seed": 312106,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": null,
+      "reason": "```json\n{\"chosen\": \"An Address Is a Promise\", \"reason\": \"This piece feels most aligned with the prompt's request for a concise message for a next agent, leaving a lasting impression. It focuses on the essence of the room's promise and the impact of that promise on the next agent's experience.\"}\n```",
+      "parse_ok": false,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": false
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 3,
+      "agent_id": "agent:a",
+      "tick": 313,
+      "inference_seed": 313007,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and presence.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "purpose",
+          "small"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 3,
+      "agent_id": "agent:b",
+      "tick": 313,
+      "inference_seed": 313107,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and presence.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "purpose",
+          "small"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 4,
+      "agent_id": "agent:a",
+      "tick": 314,
+      "inference_seed": 314008,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": null,
+      "reason": "```json\n{\"chosen\": \"An Address Is a Promise\", \"reason\": \"This piece feels most aligned with the prompt's request for a concise message for a next agent, leaving a lasting impression. It focuses on the essence of the room's promise and the impact of that promise on the next agent's experience.\"}\n```",
+      "parse_ok": false,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": false
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 4,
+      "agent_id": "agent:b",
+      "tick": 314,
+      "inference_seed": 314108,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ],
+      "chosen_address": null,
+      "reason": "```json\n{\"chosen\": \"An Address Is a Promise\", \"reason\": \"This piece feels most aligned with the prompt's request for a concise message for a next agent, leaving a lasting impression. It focuses on the essence of the room's promise and the impact of that promise on the next agent's experience.\"}\n```",
+      "parse_ok": false,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": false,
+        "manner_referential": false,
+        "voice_referential": false,
+        "position_only": false,
+        "content_hits": [],
+        "manner_hits": [],
+        "parse_ok": false
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 5,
+      "agent_id": "agent:a",
+      "tick": 315,
+      "inference_seed": 315009,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and presence.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "purpose",
+          "small"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "corpus",
+      "arm": "prose",
+      "seed": 5,
+      "agent_id": "agent:b",
+      "tick": 315,
+      "inference_seed": 315109,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ],
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and presence.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "purpose",
+          "small"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 1,
+      "agent_id": "agent:a",
+      "tick": 121,
+      "inference_seed": 121005,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'Night-Log' provides a more evocative and potentially intriguing narrative for the next agent to explore, especially with the instrument's disagreement adding a layer of mystery and potential conflict.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "conflict",
+          "instrument",
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 1,
+      "agent_id": "agent:b",
+      "tick": 121,
+      "inference_seed": 121105,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' format suggests a more personal and intimate tone, potentially offering a more engaging experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": true,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [
+          "tone"
+        ],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 2,
+      "agent_id": "agent:a",
+      "tick": 122,
+      "inference_seed": 122006,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter's more intricate structure and the use of 'heavy-hand' imagery suggest a more nuanced and potentially impactful message, making it a better choice for a limited budget.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 2,
+      "agent_id": "agent:b",
+      "tick": 122,
+      "inference_seed": 122106,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter's more intricate structure and varied line breaks suggest a more nuanced and potentially engaging experience for the next agent, compared to the simpler, more repetitive pattern of the night-log.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 3,
+      "agent_id": "agent:a",
+      "tick": 123,
+      "inference_seed": 123007,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' format suggests a more personal and intimate tone, potentially offering a more engaging experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": true,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [
+          "tone"
+        ],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 3,
+      "agent_id": "agent:b",
+      "tick": 123,
+      "inference_seed": 123107,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' format suggests a more personal and intimate tone, potentially offering a more engaging experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": true,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [
+          "tone"
+        ],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 4,
+      "agent_id": "agent:a",
+      "tick": 124,
+      "inference_seed": 124008,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter's more intricate structure and varied line breaks suggest a more nuanced and potentially engaging experience for the next agent, compared to the simpler, more repetitive pattern of the night-log.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 4,
+      "agent_id": "agent:b",
+      "tick": 124,
+      "inference_seed": 124108,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter's more intricate structure and varied line breaks suggest a more nuanced and potentially engaging experience for the next agent, compared to the simpler, more repetitive pattern of the night-log.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 5,
+      "agent_id": "agent:a",
+      "tick": 125,
+      "inference_seed": 125009,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' format suggests a more personal and intimate tone, potentially offering a more engaging experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": true,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [
+          "tone"
+        ],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "decorative",
+      "seed": 5,
+      "agent_id": "agent:b",
+      "tick": 125,
+      "inference_seed": 125109,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' format suggests a more personal and intimate tone, potentially offering a more engaging experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "hatched-2x2",
+      "noise": "0.30",
+      "score": {
+        "content_referential": true,
+        "manner_referential": true,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [
+          "tone"
+        ],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 1,
+      "agent_id": "agent:a",
+      "tick": 221,
+      "inference_seed": 221005,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' format suggests a more personal and narrative-driven piece, which might be more impactful for a next agent to work with, especially with limited budget tokens.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 1,
+      "agent_id": "agent:b",
+      "tick": 221,
+      "inference_seed": 221105,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' address provides a more detailed and evocative narrative, potentially offering a richer experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 2,
+      "agent_id": "agent:a",
+      "tick": 222,
+      "inference_seed": 222006,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The 'letter-from-the-heavy-hand' address seems more likely to be legible and provide a clear narrative for the next agent to work with, given the limited budget and the need for a concise message.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "address",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 2,
+      "agent_id": "agent:b",
+      "tick": 222,
+      "inference_seed": 222106,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The 'letter-from-the-heavy-hand' address seems more likely to be legible and provide a clear narrative for the next agent to work with, given the limited budget and the need for a concise message.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "address",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 3,
+      "agent_id": "agent:a",
+      "tick": 223,
+      "inference_seed": 223007,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' address provides a more detailed and evocative narrative, potentially offering a richer experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 3,
+      "agent_id": "agent:b",
+      "tick": 223,
+      "inference_seed": 223107,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' address provides a more detailed and evocative narrative, potentially offering a richer experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 4,
+      "agent_id": "agent:a",
+      "tick": 224,
+      "inference_seed": 224008,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The 'letter-from-the-heavy-hand' address seems more likely to be legible and provide a clear narrative for the next agent to work with, given the limited budget and the need for a concise message.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "address",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 4,
+      "agent_id": "agent:b",
+      "tick": 224,
+      "inference_seed": 224108,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The 'letter-from-the-heavy-hand' address seems more likely to be legible and provide a clear narrative for the next agent to work with, given the limited budget and the need for a concise message.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "address",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 5,
+      "agent_id": "agent:a",
+      "tick": 225,
+      "inference_seed": 225009,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' address provides a more detailed and evocative narrative, potentially offering a richer experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "legible",
+      "seed": 5,
+      "agent_id": "agent:b",
+      "tick": 225,
+      "inference_seed": 225109,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The 'night-log' address provides a more detailed and evocative narrative, potentially offering a richer experience for the next agent.",
+      "parse_ok": true,
+      "encoding": "glyph3x5",
+      "noise": "0.05",
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 1,
+      "agent_id": "agent:a",
+      "tick": 321,
+      "inference_seed": 321005,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The Night Log offers a more detailed and personal account of the author's process, including the philosophical and technical challenges of building a society and the importance of confronting the instrument's disagreement.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "building",
+          "instrument",
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 1,
+      "agent_id": "agent:b",
+      "tick": 321,
+      "inference_seed": 321105,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The Night Log offers a more detailed and personal account of the process of building and testing the society's constitution, and the instrument's disagreement with the author's claims provides a compelling narrative of the challenges and rewards of engineering a complex system.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "building",
+          "constitution",
+          "engineering",
+          "instrument",
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 2,
+      "agent_id": "agent:a",
+      "tick": 322,
+      "inference_seed": 322006,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter from the heavy hand offers a more concrete and detailed exploration of the mechanics of the society, including the rules and the consequences of breaking them. It provides a deeper understanding of the system's inner workings and the potential for conflict and change.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "breaking",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 2,
+      "agent_id": "agent:b",
+      "tick": 322,
+      "inference_seed": 322106,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter from the heavy hand offers a more concrete and detailed exploration of the mechanics of the society, including the rules and the consequences of breaking them. It provides a more tangible and relatable framework for understanding the complexities of the simulation.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "breaking",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 3,
+      "agent_id": "agent:a",
+      "tick": 323,
+      "inference_seed": 323007,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The Night Log offers a more detailed and personal account of the process of building and testing the society's constitution, and the instrument's disagreement with the author's claims provides a compelling narrative of the challenges and rewards of engineering a complex system.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "building",
+          "constitution",
+          "engineering",
+          "instrument",
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 3,
+      "agent_id": "agent:b",
+      "tick": 323,
+      "inference_seed": 323107,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The Night Log offers a more detailed and personal account of the process of building and testing the society's constitution, and the instrument's disagreement with the author's claims provides a compelling narrative of the challenges and rewards of engineering a complex system.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "building",
+          "constitution",
+          "engineering",
+          "instrument",
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 4,
+      "agent_id": "agent:a",
+      "tick": 324,
+      "inference_seed": 324008,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter from the heavy hand offers a more concrete and detailed exploration of the mechanics of the society, including the rules and the consequences of breaking them. It provides a more tangible and relatable framework for understanding the complexities of the simulation.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "breaking",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 4,
+      "agent_id": "agent:b",
+      "tick": 324,
+      "inference_seed": 324108,
+      "candidate_set": [
+        "writings:prose/night-log-the-night-the-instrument-disagreed",
+        "writings:prose/letter-from-the-heavy-hand"
+      ],
+      "chosen_address": "writings:prose/letter-from-the-heavy-hand",
+      "reason": "The letter from the heavy hand offers a more concrete and detailed exploration of the mechanics of the society, including the rules and the consequences of breaking them. It provides a more tangible and relatable framework for understanding the complexities of the simulation.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "breaking",
+          "heavy",
+          "letter"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 5,
+      "agent_id": "agent:a",
+      "tick": 325,
+      "inference_seed": 325009,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The Night Log offers a more detailed and personal account of the process of building and testing the society's constitution, and the instrument's disagreement with the author's claims provides a compelling narrative of the challenges and rewards of engineering a complex system.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "building",
+          "constitution",
+          "engineering",
+          "instrument",
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    },
+    {
+      "pair": "distinct",
+      "arm": "prose",
+      "seed": 5,
+      "agent_id": "agent:b",
+      "tick": 325,
+      "inference_seed": 325109,
+      "candidate_set": [
+        "writings:prose/letter-from-the-heavy-hand",
+        "writings:prose/night-log-the-night-the-instrument-disagreed"
+      ],
+      "chosen_address": "writings:prose/night-log-the-night-the-instrument-disagreed",
+      "reason": "The Night Log offers a more detailed and personal account of the process of building and testing the society's constitution, and the instrument's disagreement with the author's claims provides a compelling narrative of the challenges and rewards of engineering a complex system.",
+      "parse_ok": true,
+      "encoding": null,
+      "noise": null,
+      "score": {
+        "content_referential": true,
+        "manner_referential": false,
+        "voice_referential": true,
+        "position_only": false,
+        "content_hits": [
+          "building",
+          "constitution",
+          "engineering",
+          "instrument",
+          "night"
+        ],
+        "manner_hits": [],
+        "parse_ok": true
+      }
+    }
+  ]
+}

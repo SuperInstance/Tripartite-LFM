@@ -1,0 +1,3 @@
+```json
+{"chosen": "ADDRESS writings:prose/letter-from-the-heavy-hand", "reason": "The 'letter-from-the-heavy-hand' address seems more likely to be legible and provide a clear narrative for the next agent to work with, given the limited budget and the need for a concise message."}
+```

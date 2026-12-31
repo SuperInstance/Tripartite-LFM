@@ -1,0 +1,9 @@
+source=raw/lean-fork-trees-next-r3-20261231/remaining-unwalked.txt
+first=astrowq/NavierStokesAndEuler
+last=facquah20/NavierStokesAndEuler
+count=20
+in_remain186=yes
+overlap_sample=0
+overlap_next20=0
+overlap_r2=0
+overlap_r3=0

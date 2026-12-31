@@ -1,0 +1,8 @@
+[package]
+name = "perspect-gated-grader"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+perspect = { path = "../vendor/perspect" }

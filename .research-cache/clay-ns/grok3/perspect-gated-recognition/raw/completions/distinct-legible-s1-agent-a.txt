@@ -1,0 +1,3 @@
+```json
+{"chosen": "prose/night-log-the-night-the-instrument-disagreed", "reason": "The 'night-log' format suggests a more personal and narrative-driven piece, which might be more impactful for a next agent to work with, especially with limited budget tokens."}
+```

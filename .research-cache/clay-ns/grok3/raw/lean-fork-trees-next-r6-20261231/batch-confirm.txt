@@ -1,0 +1,11 @@
+source=raw/lean-fork-trees-next-r5-20261231/remaining-unwalked.txt
+first=kalmancito/NavierStokesAndEuler
+last=nu-ink/NavierStokesAndEuler
+count=20
+in_remain186=yes
+overlap_sample=0
+overlap_next20=0
+overlap_r2=0
+overlap_r3=0
+overlap_r4=0
+overlap_r5=0

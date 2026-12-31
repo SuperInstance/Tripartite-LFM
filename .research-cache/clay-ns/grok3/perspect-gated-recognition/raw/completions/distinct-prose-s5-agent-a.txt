@@ -1,0 +1,3 @@
+```json
+{"chosen": "ADDRESS writings:prose/night-log-the-night-the-instrument-disagreed", "reason": "The Night Log offers a more detailed and personal account of the process of building and testing the society's constitution, and the instrument's disagreement with the author's claims provides a compelling narrative of the challenges and rewards of engineering a complex system."}
+```

@@ -1,0 +1,16 @@
+2026-12-31T05:54:36Z
+batch_closed=yes
+next20=20
+tree_http_200=20
+tree_http_403=0
+tree_http_404=0
+tree_status_000=0
+repo_status_000_original=1
+repo_000_retry_http_200=1
+identical_to_openai_HEAD=8
+identical_to_openai_8937a8f=12
+neither=0
+unread=0
+pins_match_openai_HEAD=20
+remaining_unwalked_after_batch=151
+user_agent=grok-desk-research/1.0
