@@ -6,7 +6,7 @@ Three adaptation loops — **Ethos** (hardware), **Logos** (application), **Path
 (user) — share one trunk, and each keeps private state the other two cannot read.
 The target is NVIDIA Jetson AGX Thor.
 
-Alongside the plan, this line has shipped 66 published Rust crates + 2 PyPI packages (ledger API-verified 2026-12-31), and a
+Alongside the plan, this line has shipped 72 published Rust crates + 2 PyPI packages (ledger API-verified 2026-12-31), and a
 conformance-corpus discipline: the full ledger is [docs/PUBLICATIONS.md](docs/PUBLICATIONS.md), and
 [docs/VERIFY.md](docs/VERIFY.md) lists the exact commands to reproduce every headline number on
 your own machine, without our hardware or API keys.
