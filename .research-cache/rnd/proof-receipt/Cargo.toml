@@ -4,10 +4,14 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.70"
 publish = false
-description = "Bounded receipt certificate for a Lean verification: axiom-audit, hazard-scan, MAV pins, and a byte-exact export rebuild a stranger re-walks."
+description = "Bounded receipt certificate for a mock Lean fixture: hazard-scan, ingested axiom-audit, MAV pins, and a byte-exact mock-export rebuild a stranger re-walks."
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/SuperInstance/tripartite-lfm"
+homepage = "https://crates.io/crates/proof-verification-receipt"
+documentation = "https://docs.rs/proof-verification-receipt"
 readme = "README.md"
+keywords = ["lean", "certificate", "receipt", "axiom-audit", "verification"]
+categories = ["cryptography", "science"]
 
 [dependencies]
 # Estate organs, pinned exactly. Zero third-party crates.

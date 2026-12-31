@@ -1,15 +1,19 @@
 //! # proof-verification-receipt
 //!
-//! This crate packages a verification receipt. It is not a Lean kernel.
-//! A clean hazard scan is not soundness. A matching export hash is not a
-//! faithfulness verdict.
-//!
-//! `issue()` writes a receipt chain over a small fixture corpus. `verify()`
+//! This crate packages a verification receipt over a bounded mock corpus.
+//! `issue()` writes a receipt chain over a small fixture. `verify()`
 //! re-derives that chain from the retained bodies. The stored verdict is
 //! never trusted.
 //!
-//! Live independent kernels and `lean-export-index` stay `[design]` on this
-//! bounded run. The ingest path for kernel exit codes is in scope.
+//! Implemented stages: `pin-toolchain`, `source-tree`, `hazard-scan`,
+//! `axiom-audit`, `export`, `kernel-independent`, `rebuild`, and `verdict`.
+//! The export is a mock. The axiom-audit bodies are ingested mock
+//! footprints. The rebuild regenerates that mock export.
+//!
+//! Stages `build`, `index`, `kernel-lean`, and `compare` stay `[design]`.
+//! Live independent kernels and a live Lean rebuild stay `[design]`. The
+//! ingest path for kernel exit codes is in scope. A clean hazard scan
+//! records findings. The receipt emits no faithfulness verdict.
 //!
 //! ```rust
 //! use proof_verification_receipt::{issue, verify};
