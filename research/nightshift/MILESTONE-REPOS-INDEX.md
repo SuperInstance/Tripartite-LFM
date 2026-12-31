@@ -65,8 +65,12 @@ verifiable life**. The make-or-break frontier is **cross-model voice recognition
 
 ## Honest limits (cluster-wide)
 
-- Cross-process replay is [measured]; cross-hardware replay rests on the integer island
-  [inferred] until integer-island-cert ships and a second device runs the life.
+- Cross-process replay is [measured]; **cross-hardware replay is now [measured]** (grok3
+  DIANOIA-GPU-KERNEL): the first-life bandit mind replayed on the RTX 4050 via a sequential
+  integer GPU kernel — 100 launches, 0/100 divergent, chain root a07e1d71… + SHA 6fe4c339…
+  + 2445 bytes byte-identical to the CPU crate (cmp), GPU-vs-oracle 6/6, C-oracle-vs-Rust 4/4
+  + 20/20 session traces. The kernel is a GPU execution of the mind (1 block/1 thread), not
+  a parallel speedup; no throughput claim. The life is the same life on CPU and GPU.
 - The bridge verdict is NOT-SUPPORTED at n=16 (pre-registered, not re-run); the next step
   is a niche-scoped referentiality measure + n≥64 + writing-distinctness gate + symmetric
   frozen-author arm.
