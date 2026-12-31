@@ -1,0 +1,46 @@
+{
+  "name": "conservation-verify-c",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "master",
+  "pushed_at": "2026-06-10T16:39:37Z",
+  "language": "C",
+  "stars": 0,
+  "description": "C implementation of conservation law verification for ternary agents",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-verify-c",
+  "head_http": "200",
+  "head_sha": "e82da02176de05c22367ee9dd59d3e28f7aa8195",
+  "head_date": "2026-06-10T16:39:04Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "e82da02176de05c22367ee9dd59d3e28f7aa8195",
+  "blob_count": 8,
+  "first_party_paths": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "docs/FUTURE-INTEGRATION.md",
+    "src/conservation_verify.c",
+    "src/conservation_verify.h",
+    "test_verify",
+    "tests/test_verify.c"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 4,
+  "source_selected": [
+    "src/conservation_verify.c",
+    "src/conservation_verify.h",
+    "tests/test_verify.c",
+    "docs/FUTURE-INTEGRATION.md"
+  ],
+  "source_http": {
+    "src/conservation_verify.c": "200",
+    "src/conservation_verify.h": "200",
+    "tests/test_verify.c": "200",
+    "docs/FUTURE-INTEGRATION.md": "200"
+  }
+}

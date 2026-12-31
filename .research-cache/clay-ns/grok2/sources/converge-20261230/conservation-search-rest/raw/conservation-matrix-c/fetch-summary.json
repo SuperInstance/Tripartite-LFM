@@ -1,0 +1,46 @@
+{
+  "name": "conservation-matrix-c",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "master",
+  "pushed_at": "2026-06-13T19:49:43Z",
+  "language": "C",
+  "stars": 0,
+  "description": "C implementation of conservation laws in ternary agent systems",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-matrix-c",
+  "head_http": "200",
+  "head_sha": "ae31568da7d1b60af51345700057a9225758e754",
+  "head_date": "2026-06-13T19:49:43Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "ae31568da7d1b60af51345700057a9225758e754",
+  "blob_count": 8,
+  "first_party_paths": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "docs/FUTURE-INTEGRATION.md",
+    "src/conservation_matrix.c",
+    "src/conservation_matrix.h",
+    "test_conservation",
+    "tests/test_conservation.c"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 4,
+  "source_selected": [
+    "src/conservation_matrix.c",
+    "src/conservation_matrix.h",
+    "tests/test_conservation.c",
+    "docs/FUTURE-INTEGRATION.md"
+  ],
+  "source_http": {
+    "src/conservation_matrix.c": "200",
+    "src/conservation_matrix.h": "200",
+    "tests/test_conservation.c": "200",
+    "docs/FUTURE-INTEGRATION.md": "200"
+  }
+}

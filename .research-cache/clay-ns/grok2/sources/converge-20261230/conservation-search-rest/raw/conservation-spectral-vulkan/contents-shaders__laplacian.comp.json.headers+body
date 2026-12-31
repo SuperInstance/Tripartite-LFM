@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2417
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:31:43 GMT
+Etag: "dba1f9568191233b3c1592dfe6276d537f6dea3a"
+Last-Modified: Sun, 12 Jul 2026 03:53:16 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D989:198291:881E02:D71840:6B35E8BF
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3414
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1586
+X-Xss-Protection: 0
+
+{"name":"laplacian.comp","path":"shaders/laplacian.comp","sha":"dba1f9568191233b3c1592dfe6276d537f6dea3a","size":1012,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/contents/shaders/laplacian.comp?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-vulkan/blob/main/shaders/laplacian.comp","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/git/blobs/dba1f9568191233b3c1592dfe6276d537f6dea3a","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-vulkan/main/shaders/laplacian.comp","type":"file","content":"I3ZlcnNpb24gNDUwCgovLyBMYXBsYWNpYW4gbWF0cml4IGNvbnN0cnVjdGlv\nbjogTCA9IEQgLSBBCi8vIEZvciBlYWNoIGVkZ2UgKGksaiksIHN1YnRyYWN0\nIEFbaSxqXSBmcm9tIExbaSxpXSBhbmQgTFtqLGpdLCB0aGVuIHNldCBMW2ks\nal0gPSBMW2osaV0gPSAtQVtpLGpdCi8vIElucHV0OiBhZGphY2VuY3kgbWF0\ncml4IEEgKG4geCBuKSwgc3RvcmVkIGFzIGZsb2F0IGFycmF5Ci8vIE91dHB1\ndDogTGFwbGFjaWFuIG1hdHJpeCBMIChuIHggbikKCmxheW91dChsb2NhbF9z\naXplX3ggPSA2NCkgaW47CgpsYXlvdXQoc2V0ID0gMCwgYmluZGluZyA9IDAp\nIHJlYWRvbmx5IGJ1ZmZlciBBZGpCdWYgICAgeyBmbG9hdCBhZGphY2VuY3lb\nXTsgfTsKbGF5b3V0KHNldCA9IDAsIGJpbmRpbmcgPSAxKSB3cml0ZW9ubHkg\nYnVmZmVyIExhcEJ1ZiAgICB7IGZsb2F0IGxhcGxhY2lhbltdOyB9OwoKbGF5\nb3V0KHB1c2hfY29uc3RhbnQpIHVuaWZvcm0gUHVzaENvbnN0cyB7CiAgICB1\naW50IG47IC8vIG1hdHJpeCBkaW1lbnNpb24KfSBwYzsKCnZvaWQgbWFpbigp\nIHsKICAgIHVpbnQgaWR4ID0gZ2xfR2xvYmFsSW52b2NhdGlvbklELng7CiAg\nICB1aW50IHRvdGFsID0gcGMubiAqIHBjLm47CiAgICBpZiAoaWR4ID49IHRv\ndGFsKSByZXR1cm47CgogICAgdWludCBpID0gaWR4IC8gcGMubjsKICAgIHVp\nbnQgaiA9IGlkeCAlIHBjLm47CgogICAgaWYgKGkgPT0gaikgewogICAgICAg\nIC8vIERpYWdvbmFsOiBkZWdyZWUgPSBzdW0gb2Ygcm93IGkKICAgICAgICBm\nbG9hdCBkZWdyZWUgPSAwLjA7CiAgICAgICAgZm9yICh1aW50IGsgPSAwOyBr\nIDwgcGMubjsgaysrKSB7CiAgICAgICAgICAgIGRlZ3JlZSArPSBhZGphY2Vu\nY3lbaSAqIHBjLm4gKyBrXTsKICAgICAgICB9CiAgICAgICAgbGFwbGFjaWFu\nW2lkeF0gPSBkZWdyZWU7CiAgICB9IGVsc2UgewogICAgICAgIC8vIE9mZi1k\naWFnb25hbDogLUFbaSxqXQogICAgICAgIGxhcGxhY2lhbltpZHhdID0gLWFk\namFjZW5jeVtpZHhdOwogICAgfQp9Cg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/contents/shaders/laplacian.comp?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/git/blobs/dba1f9568191233b3c1592dfe6276d537f6dea3a","html":"https://github.com/SuperInstance/conservation-spectral-vulkan/blob/main/shaders/laplacian.comp"}}

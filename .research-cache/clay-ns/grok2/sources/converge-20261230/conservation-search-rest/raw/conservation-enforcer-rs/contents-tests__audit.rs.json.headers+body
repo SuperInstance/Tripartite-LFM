@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2140
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:16:48 GMT
+Etag: "3c706a5b540b2c8397268c5d099b46f469237943"
+Last-Modified: Sat, 26 Dec 2026 01:14:56 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E111:28D503:849197:D30F14:6B35E53F
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1514
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3486
+X-Xss-Protection: 0
+
+{"name":"audit.rs","path":"tests/audit.rs","sha":"3c706a5b540b2c8397268c5d099b46f469237943","size":871,"url":"https://api.github.com/repos/SuperInstance/conservation-enforcer-rs/contents/tests/audit.rs?ref=main","html_url":"https://github.com/SuperInstance/conservation-enforcer-rs/blob/main/tests/audit.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-enforcer-rs/git/blobs/3c706a5b540b2c8397268c5d099b46f469237943","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-enforcer-rs/main/tests/audit.rs","type":"file","content":"dXNlIGNvbnNlcnZhdGlvbl9lbmZvcmNlcl9yczo6Q29uc2VydmF0aW9uRW5m\nb3JjZXI7CgpmbiBydW4ocGF0aDogT3B0aW9uPFN0cmluZz4pIC0+IGNvbnNl\ncnZhdGlvbl9lbmZvcmNlcl9yczo6RW5mb3JjZW1lbnRSZXN1bHQgewogICAg\nQ29uc2VydmF0aW9uRW5mb3JjZXI6Om5ldyh2ZWMhWzB4ODBdLCAxMDAwLCBO\nb25lLCB0cnVlLCBwYXRoKQogICAgICAgIC51bndyYXAoKQogICAgICAgIC5l\nbmZvcmNlKCJxIiwgImEiKQp9CgojW3Rlc3RdCmZuIGFuX3Vud3JpdGFibGVf\nYXVkaXRfaXNfcmVwb3J0ZWQoKSB7CiAgICBsZXQgZGlyID0gc3RkOjplbnY6\nOnRlbXBfZGlyKCkuam9pbigibm8tc3VjaC1kaXItZm9yLWF1ZGl0L2F1ZGl0\nLmpzb25sIik7CiAgICBhc3NlcnQhKHJ1bihTb21lKGRpci50b19zdHJpbmdf\nbG9zc3koKS5pbnRvX293bmVkKCkpKQogICAgICAgIC5hdWRpdF9lcnJvcgog\nICAgICAgIC5pc19zb21lKCkpOwogICAgYXNzZXJ0IShydW4oTm9uZSkuYXVk\naXRfZXJyb3IuaXNfc29tZSgpKTsKfQoKI1t0ZXN0XQpmbiBhX3dyaXR0ZW5f\nYXVkaXRfaGFzX25vX2Vycm9yKCkgewogICAgbGV0IHBhdGggPSBzdGQ6OmVu\ndjo6dGVtcF9kaXIoKS5qb2luKGZvcm1hdCEoImF1ZGl0LW9rLXt9Lmpzb25s\nIiwgc3RkOjpwcm9jZXNzOjppZCgpKSk7CiAgICBsZXQgciA9IHJ1bihTb21l\nKHBhdGgudG9fc3RyaW5nX2xvc3N5KCkuaW50b19vd25lZCgpKSk7CiAgICBh\nc3NlcnRfZXEhKHIuYXVkaXRfZXJyb3IsIE5vbmUpOwogICAgYXNzZXJ0X2Vx\nIShzdGQ6OmZzOjpyZWFkX3RvX3N0cmluZygmcGF0aCkudW53cmFwKCkubGlu\nZXMoKS5jb3VudCgpLCAxKTsKICAgIHN0ZDo6ZnM6OnJlbW92ZV9maWxlKHBh\ndGgpLnVud3JhcCgpOwp9Cg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-enforcer-rs/contents/tests/audit.rs?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-enforcer-rs/git/blobs/3c706a5b540b2c8397268c5d099b46f469237943","html":"https://github.com/SuperInstance/conservation-enforcer-rs/blob/main/tests/audit.rs"}}

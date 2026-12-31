@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1439
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:19:13 GMT
+Etag: "81203e83d3ea4f7a7ea43a8c3568521597f39358"
+Last-Modified: Sun, 12 Jul 2026 03:51:40 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E125:22AF48:83888B:D2516A:6B35E5D1
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3947
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1053
+X-Xss-Protection: 0
+
+{"name":"Makefile","path":"Makefile","sha":"81203e83d3ea4f7a7ea43a8c3568521597f39358","size":396,"url":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/contents/Makefile?ref=main","html_url":"https://github.com/SuperInstance/conservation-guardian-c/blob/main/Makefile","git_url":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/git/blobs/81203e83d3ea4f7a7ea43a8c3568521597f39358","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-guardian-c/main/Makefile","type":"file","content":"Q0MgICAgICA9IGdjYwpDRkxBR1MgID0gLVdhbGwgLVdleHRyYSAtc3RkPWMx\nMSAtSWluY2x1ZGUKTERGTEFHUyA9IC1sbQoKU1JDUyAgICA9IHNyYy9jb25z\nZXJ2YXRpb25fZ3VhcmRpYW4uYwpURVNUU1JDID0gdGVzdHMvdGVzdF9jb25z\nZXJ2YXRpb25fZ3VhcmRpYW4uYwoKLlBIT05ZOiBhbGwgY2xlYW4gdGVzdAoK\nYWxsOiBidWlsZC90ZXN0X3J1bm5lcgoKYnVpbGQvdGVzdF9ydW5uZXI6ICQo\nU1JDUykgJChURVNUU1JDKSB8IGJ1aWxkCgkkKENDKSAkKENGTEFHUykgLW8g\nJEAgJChTUkNTKSAkKFRFU1RTUkMpICQoTERGTEFHUykKCmJ1aWxkOgoJbWtk\naXIgLXAgYnVpbGQKCnRlc3Q6IGJ1aWxkL3Rlc3RfcnVubmVyCglALi9idWls\nZC90ZXN0X3J1bm5lcgoKY2xlYW46CglybSAtcmYgYnVpbGQK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/contents/Makefile?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/git/blobs/81203e83d3ea4f7a7ea43a8c3568521597f39358","html":"https://github.com/SuperInstance/conservation-guardian-c/blob/main/Makefile"}}

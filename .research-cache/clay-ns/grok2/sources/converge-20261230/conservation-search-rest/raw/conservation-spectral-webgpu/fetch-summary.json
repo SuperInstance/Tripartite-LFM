@@ -1,0 +1,39 @@
+{
+  "name": "conservation-spectral-webgpu",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T03:53:22Z",
+  "language": "HTML",
+  "stars": 1,
+  "description": "Conservation Spectral SDK \u2014 WebGPU single-file implementation. Spectral graph theory for conservation analysis, running entirely in the browser.",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-spectral-webgpu",
+  "head_http": "200",
+  "head_sha": "1f42fb604c9a8adc03b7ee47ae14136a5ef4febc",
+  "head_date": "2026-07-12T03:53:19Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "1f42fb604c9a8adc03b7ee47ae14136a5ef4febc",
+  "blob_count": 4,
+  "first_party_paths": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "index.html"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 0,
+  "source_selected": [
+    "index.html"
+  ],
+  "source_http": {
+    "index.html": "200"
+  },
+  "fill_http": {
+    "index.html": "200"
+  }
+}

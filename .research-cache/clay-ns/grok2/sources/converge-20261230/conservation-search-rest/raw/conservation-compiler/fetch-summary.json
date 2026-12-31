@@ -1,0 +1,45 @@
+{
+  "name": "conservation-compiler",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "master",
+  "pushed_at": "2026-06-13T21:09:26Z",
+  "language": "Rust",
+  "stars": 0,
+  "description": "Experiment: mini compiler that verifies energy conservation at each compilation step. Rejects transforms that violate ternary algebra invari",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-compiler",
+  "head_http": "200",
+  "head_sha": "3bbc1abd2692284bc6ff8c16d6e792ecec93de58",
+  "head_date": "2026-06-13T21:09:26Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "3bbc1abd2692284bc6ff8c16d6e792ecec93de58",
+  "blob_count": 9,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "INSIGHT.md",
+    "LICENSE",
+    "README.md",
+    "src/lib.rs"
+  ],
+  "results_http": "404",
+  "cargo_http": "200",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 3,
+  "source_selected": [
+    "src/lib.rs",
+    ".github/workflows/ci.yml",
+    "INSIGHT.md"
+  ],
+  "source_http": {
+    "src/lib.rs": "200",
+    ".github/workflows/ci.yml": "200",
+    "INSIGHT.md": "200"
+  }
+}

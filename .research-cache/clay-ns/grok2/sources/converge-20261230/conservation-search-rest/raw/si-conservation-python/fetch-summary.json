@@ -1,0 +1,52 @@
+{
+  "name": "si-conservation-python",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T05:09:46Z",
+  "language": "Rust",
+  "stars": 1,
+  "description": "Python bindings for SuperInstance conservation law \u2014 gamma + eta = total_budget via PyO3",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/si-conservation-python",
+  "head_http": "200",
+  "head_sha": "8add6dc8dc41a5ae6f0756a62a9196336c8e64c3",
+  "head_date": "2026-07-12T05:09:44Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "8add6dc8dc41a5ae6f0756a62a9196336c8e64c3",
+  "blob_count": 13,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "AGENT.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "LICENSE",
+    "README.md",
+    "pyproject.toml",
+    "src/conservation.rs",
+    "src/lib.rs",
+    "src/types.rs",
+    "tests/test_conservation.py"
+  ],
+  "results_http": "404",
+  "cargo_http": "200",
+  "pyproject_http": "200",
+  "readme_http": "200",
+  "source_candidates": 5,
+  "source_selected": [
+    "src/conservation.rs",
+    "src/lib.rs",
+    "src/types.rs",
+    ".github/workflows/ci.yml",
+    "tests/test_conservation.py"
+  ],
+  "source_http": {
+    "src/conservation.rs": "200",
+    "src/lib.rs": "200",
+    "src/types.rs": "200",
+    ".github/workflows/ci.yml": "200",
+    "tests/test_conservation.py": "200"
+  }
+}

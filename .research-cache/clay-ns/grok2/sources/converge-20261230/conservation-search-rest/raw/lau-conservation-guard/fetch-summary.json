@@ -1,0 +1,46 @@
+{
+  "name": "lau-conservation-guard",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-12-26T18:55:07Z",
+  "language": "Rust",
+  "stars": 1,
+  "description": "Budget enforcement for LAU construct \u2014 receipt-based accounting, per-room/model cost tracking, graceful degradation",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/lau-conservation-guard",
+  "head_http": "200",
+  "head_sha": "810a6744bd446306fb9ae9948546261c8bac1763",
+  "head_date": "2026-12-26T18:55:07Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "810a6744bd446306fb9ae9948546261c8bac1763",
+  "blob_count": 11,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "AGENT.md",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "LICENSE",
+    "README.md",
+    "src/lib.rs",
+    "tests/repair.rs"
+  ],
+  "results_http": "404",
+  "cargo_http": "200",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 3,
+  "source_selected": [
+    "src/lib.rs",
+    ".github/workflows/ci.yml",
+    "tests/repair.rs"
+  ],
+  "source_http": {
+    "src/lib.rs": "200",
+    ".github/workflows/ci.yml": "200",
+    "tests/repair.rs": "200"
+  }
+}

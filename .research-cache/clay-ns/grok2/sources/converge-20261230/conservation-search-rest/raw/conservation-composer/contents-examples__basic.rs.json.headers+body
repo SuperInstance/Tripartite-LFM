@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3580
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:34:34 GMT
+Etag: "f691c0a1c09113003938b1c9e51ad2cc8508c76d"
+Last-Modified: Tue, 09 Jun 2026 01:26:12 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5B7:28797F:860B07:D590D5:6B35E969
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3259
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1741
+X-Xss-Protection: 0
+
+{"name":"basic.rs","path":"examples/basic.rs","sha":"f691c0a1c09113003938b1c9e51ad2cc8508c76d","size":1919,"url":"https://api.github.com/repos/SuperInstance/conservation-composer/contents/examples/basic.rs?ref=main","html_url":"https://github.com/SuperInstance/conservation-composer/blob/main/examples/basic.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-composer/git/blobs/f691c0a1c09113003938b1c9e51ad2cc8508c76d","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-composer/main/examples/basic.rs","type":"file","content":"Ly8hIEJhc2ljIGV4YW1wbGU6IGNvbXBvc2UgbXVzaWMgZnJvbSBkaWZmZXJl\nbnQgZ3JhcGggdG9wb2xvZ2llcwovLyEKLy8hIFJ1biB3aXRoOiBgY2FyZ28g\ncnVuIC0tZXhhbXBsZSBiYXNpY2AKCnVzZSBjb25zZXJ2YXRpb25fY29tcG9z\nZXI6Oio7CgpmbiBtYWluKCkgewogICAgcHJpbnRsbiEoIj09PSBDb25zZXJ2\nYXRpb24gQ29tcG9zZXI6IEdyYXBoIOKGkiBNdXNpYyA9PT1cbiIpOwoKICAg\nIGxldCBncmFwaHM6IFZlYzwoJnN0ciwgR3JhcGgpPiA9IHZlYyFbCiAgICAg\nICAgKCJQYXRoKDgpIOKAlCBjb250ZW1wbGF0aXZlIiwgR3JhcGg6OnBhdGgo\nOCkpLAogICAgICAgICgiQ3ljbGUoOCkg4oCUIGN5Y2xpY2FsIiwgR3JhcGg6\nOmN5Y2xlKDgpKSwKICAgICAgICAoIkNvbXBsZXRlKDYpIOKAlCByaWNoIiwg\nR3JhcGg6OmNvbXBsZXRlKDYpKSwKICAgICAgICAoIlN0YXIoNikg4oCUIGFz\neW1tZXRyaWNhbCIsIEdyYXBoOjpzdGFyKDYpKSwKICAgICAgICAoIkJhcmJl\nbGwoNCkg4oCUIGRyYW1hdGljIiwgR3JhcGg6OmJhcmJlbGwoNCkpLAogICAg\nICAgICgiSmF6eiBpaS1WLUkg4oCUIGhhcm1vbmljIiwgR3JhcGg6Omphenpf\naWlfdl9pKCkpLAogICAgXTsKCiAgICBmb3IgKG5hbWUsIGdyYXBoKSBpbiAm\nZ3JhcGhzIHsKICAgICAgICBsZXQgcGFyYW1zID0gY29tcG9zZShncmFwaCk7\nCiAgICAgICAgcHJpbnRsbiEoIuKUgOKUgCB7fSDilIDilIAiLCBuYW1lKTsK\nICAgICAgICBwcmludGxuISgiICBDUjogICAgezouNH0g4oaSIHt9IiwgcGFy\nYW1zLmNyLCBwYXJhbXMuc3R5bGVfbmFtZSgpKTsKICAgICAgICBwcmludGxu\nISgiICBLZXk6ICAge30iLCBwYXJhbXMua2V5X25hbWUoKSk7CiAgICAgICAg\ncHJpbnRsbiEoIiAgQlBNOiAgIHt9IiwgcGFyYW1zLmJwbSk7CiAgICAgICAg\ncHJpbnRsbiEoIiAgTm90ZXM6IHt9IHZvaWNlcyIsIHBhcmFtcy5ub3Rlcy5s\nZW4oKSk7CiAgICAgICAgZm9yIG5vdGUgaW4gJnBhcmFtcy5ub3RlcyB7CiAg\nICAgICAgICAgIHByaW50bG4hKAogICAgICAgICAgICAgICAgIiAgICB7Oj42\nfSB8IHs6PjN9ICh7Oj42fSBIeikgfCBhbXAgezouMn0gfCBkdXIgezouMn0g\nfCDOuz17Oi40fSIsCiAgICAgICAgICAgICAgICBub3RlLnJvbGUsCiAgICAg\nICAgICAgICAgICBub3RlLm5hbWUsCiAgICAgICAgICAgICAgICBmb3JtYXQh\nKCJ7Oi4xfSIsIG5vdGUuZnJlcSksCiAgICAgICAgICAgICAgICBub3RlLmFt\ncGxpdHVkZSwKICAgICAgICAgICAgICAgIG5vdGUuZHVyYXRpb25fbXVsdCwK\nICAgICAgICAgICAgICAgIG5vdGUuZWlnZW5fdmFsdWUKICAgICAgICAgICAg\nKTsKICAgICAgICB9CiAgICAgICAgcHJpbnRsbiEoKTsKICAgIH0KCiAgICAv\nLyBHZW5lcmF0ZSBhIHNjb3JlCiAgICBwcmludGxuISgi4pSA4pSAIEdlbmVy\nYXRpbmcgU2NvcmUgKEN5Y2xlIDgsIDE2IGJlYXRzKSDilIDilIAiKTsKICAg\nIGxldCBnID0gR3JhcGg6OmN5Y2xlKDgpOwogICAgbGV0IHBhcmFtcyA9IGNv\nbXBvc2UoJmcpOwogICAgbGV0IGV2ZW50cyA9IGdlbmVyYXRlX3Njb3JlKCZw\nYXJhbXMsIDE2KTsKICAgIHByaW50bG4hKCIgIHt9IG5vdGUgZXZlbnRzIGdl\nbmVyYXRlZCIsIGV2ZW50cy5sZW4oKSk7CiAgICBmb3IgZXZlbnQgaW4gZXZl\nbnRzLml0ZXIoKS50YWtlKDIwKSB7CiAgICAgICAgcHJpbnRsbiEoCiAgICAg\nICAgICAgICIgICAgYmVhdCB7Oj4yfSB8IE1JREkgezo+M30gfCBkdXIgezou\nMn0gfCB2ZWwgezouMn0iLAogICAgICAgICAgICBldmVudC5iZWF0LCBldmVu\ndC5taWRpLCBldmVudC5kdXJhdGlvbl9iZWF0cywgZXZlbnQudmVsb2NpdHkK\nICAgICAgICApOwogICAgfQogICAgaWYgZXZlbnRzLmxlbigpID4gMjAgewog\nICAgICAgIHByaW50bG4hKCIgICAgLi4uIGFuZCB7fSBtb3JlIGV2ZW50cyIs\nIGV2ZW50cy5sZW4oKSAtIDIwKTsKICAgIH0KfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-composer/contents/examples/basic.rs?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-composer/git/blobs/f691c0a1c09113003938b1c9e51ad2cc8508c76d","html":"https://github.com/SuperInstance/conservation-composer/blob/main/examples/basic.rs"}}

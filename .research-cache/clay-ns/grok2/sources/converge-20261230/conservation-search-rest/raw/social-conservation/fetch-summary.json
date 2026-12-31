@@ -1,0 +1,45 @@
+{
+  "name": "social-conservation",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T05:13:23Z",
+  "language": "Python",
+  "stars": 1,
+  "description": "Spectral conservation analysis of social networks \u2014 bot detection, echo chambers, influence",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/social-conservation",
+  "head_http": "200",
+  "head_sha": "070a72f8e6747a25e435ed7f4d52be3ae4bf4adc",
+  "head_date": "2026-07-12T05:13:21Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "070a72f8e6747a25e435ed7f4d52be3ae4bf4adc",
+  "blob_count": 12,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "1_baseline_network.png",
+    "2_echo_chamber.png",
+    "3_influence_propagation.png",
+    "4_platform_comparison.png",
+    "5_bot_detection.png",
+    "AGENT.md",
+    "LICENSE",
+    "README.md",
+    "analysis.py"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 2,
+  "source_selected": [
+    "analysis.py",
+    ".github/workflows/ci.yml"
+  ],
+  "source_http": {
+    "analysis.py": "200",
+    ".github/workflows/ci.yml": "200"
+  }
+}

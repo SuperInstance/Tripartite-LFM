@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:32:05 GMT
+Etag: W/"f4df9c16310fe1215be39b520d613e91cb27c55747264e2162145bb5e8123d4c"
+Last-Modified: Mon, 13 Jul 2026 05:10:32 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FE9C:31F999:83B40A:D2948D:6B35E8D5
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3391
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1609
+X-Xss-Protection: 0
+
+{"sha":"fce39d6035b770a6e7e0bc4e3007912d5f50c067","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/trees/fce39d6035b770a6e7e0bc4e3007912d5f50c067","tree":[{"path":".github","mode":"040000","type":"tree","sha":"c2acce16b3a7ef75c07d56defbe56d8349838bb4","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/trees/c2acce16b3a7ef75c07d56defbe56d8349838bb4"},{"path":".github/workflows","mode":"040000","type":"tree","sha":"3977e02addb254b7a44c4c95929ef860286dcc9a","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/trees/3977e02addb254b7a44c4c95929ef860286dcc9a"},{"path":".github/workflows/ci.yml","mode":"100644","type":"blob","sha":"058cfbd93000b15d223d9179f8e04e626ceac1ac","size":899,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/058cfbd93000b15d223d9179f8e04e626ceac1ac"},{"path":".gitignore","mode":"100644","type":"blob","sha":"f2e56d3f724c10629b63aa5bb29903a9a37f9838","size":27,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/f2e56d3f724c10629b63aa5bb29903a9a37f9838"},{"path":"CONTRIBUTING.md","mode":"100644","type":"blob","sha":"28d7fb7a69bb254293dbb4cee4d289c58b98f1e0","size":592,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/28d7fb7a69bb254293dbb4cee4d289c58b98f1e0"},{"path":"Cargo.toml","mode":"100644","type":"blob","sha":"61814ea9827df9f1a16c87a47df371ccd8300eff","size":432,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/61814ea9827df9f1a16c87a47df371ccd8300eff"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"fde6acb2c56af11defabf2f8f1b816349e716515","size":1659,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/fde6acb2c56af11defabf2f8f1b816349e716515"},{"path":"README.md","mode":"100644","type":"blob","sha":"abb4f6032a6b26752b25adc3e00dac15cdb05819","size":5451,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/abb4f6032a6b26752b25adc3e00dac15cdb05819"},{"path":"docs","mode":"040000","type":"tree","sha":"441220cec230d6a8f78f54f5ba80c74eac4cb4c1","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/trees/441220cec230d6a8f78f54f5ba80c74eac4cb4c1"},{"path":"docs/FUTURE-INTEGRATION.md","mode":"100644","type":"blob","sha":"4ed906595c0ad44c6783785b8bb4ae02e26239c9","size":2628,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/4ed906595c0ad44c6783785b8bb4ae02e26239c9"},{"path":"src","mode":"040000","type":"tree","sha":"806e28d6e9bff8958d5d2cddcb028c2b71a34c4c","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/trees/806e28d6e9bff8958d5d2cddcb028c2b71a34c4c"},{"path":"src/lib.rs","mode":"100644","type":"blob","sha":"71332d89df28a1dcc8bfbe997683cac70c6243f2","size":25673,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-rs/git/blobs/71332d89df28a1dcc8bfbe997683cac70c6243f2"}],"truncated":false}

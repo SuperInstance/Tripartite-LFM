@@ -1,0 +1,18 @@
+[package]
+name = "lau-conservation-matrix"
+version = "0.1.0"
+edition = "2021"
+description = "Conservation matrix — doubly stochastic transition matrices, Birkhoff decomposition, Sinkhorn balancing, exchange graphs, conservation flows, and stochastic processes"
+license = "MIT"
+repository = "https://github.com/SuperInstance/lau-conservation-matrix"
+
+homepage = "https://github.com/SuperInstance/lau-conservation-matrix"
+documentation = "https://docs.rs/lau-conservation-matrix"
+readme = "README.md"
+keywords = ["lau", "conservation", "matrix", "mathematics", "rust"]
+categories = ["mathematics", "science"]
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1.0.150"

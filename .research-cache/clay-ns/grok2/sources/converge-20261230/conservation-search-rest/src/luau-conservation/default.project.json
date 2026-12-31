@@ -1,0 +1,11 @@
+{
+  "name": "luau-conservation",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "luau-conservation": {
+        "$path": "src"
+      }
+    }
+  }
+}

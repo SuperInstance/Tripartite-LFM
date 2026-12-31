@@ -1,0 +1,45 @@
+{
+  "name": "conservation-conformance",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T03:51:25Z",
+  "language": "Python",
+  "stars": 1,
+  "description": "Cross-language conformance tests for the Conservation Spectral SDK",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-conformance",
+  "head_http": "200",
+  "head_sha": "9c616e4e268aa36f9bca4122d2e93b04d313f0ff",
+  "head_date": "2026-07-12T03:51:23Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "9c616e4e268aa36f9bca4122d2e93b04d313f0ff",
+  "blob_count": 10,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "AGENT.md",
+    "LICENSE",
+    "README.md",
+    "compute_reference.py",
+    "expected_results.json",
+    "run_conformance.py",
+    "test_vectors.json"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 3,
+  "source_selected": [
+    "compute_reference.py",
+    "run_conformance.py",
+    ".github/workflows/ci.yml"
+  ],
+  "source_http": {
+    "compute_reference.py": "200",
+    "run_conformance.py": "200",
+    ".github/workflows/ci.yml": "200"
+  }
+}

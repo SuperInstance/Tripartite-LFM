@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3688
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:02:14 GMT
+Etag: "47996487eb2e933228789b87593eb8cd350dc142"
+Last-Modified: Sun, 12 Jul 2026 05:07:57 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5EA:30816F:8AF814:D92FB1:6B35E1D6
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4843
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 157
+X-Xss-Protection: 0
+
+{"name":"ci.yml","path":".github/workflows/ci.yml","sha":"47996487eb2e933228789b87593eb8cd350dc142","size":1957,"url":"https://api.github.com/repos/SuperInstance/screenpipe-conservation/contents/.github/workflows/ci.yml?ref=main","html_url":"https://github.com/SuperInstance/screenpipe-conservation/blob/main/.github/workflows/ci.yml","git_url":"https://api.github.com/repos/SuperInstance/screenpipe-conservation/git/blobs/47996487eb2e933228789b87593eb8cd350dc142","download_url":"https://raw.githubusercontent.com/SuperInstance/screenpipe-conservation/main/.github/workflows/ci.yml","type":"file","content":"bmFtZTogQ0kKCm9uOgogIHB1c2g6CiAgICBicmFuY2hlczogW21haW5dCiAg\ncHVsbF9yZXF1ZXN0OgogICAgYnJhbmNoZXM6IFttYWluXQoKZW52OgogIENB\nUkdPX1RFUk1fQ09MT1I6IGFsd2F5cwogIFJVU1RGTEFHUzogLUQgd2Fybmlu\nZ3MKICBSVVNUX0JBQ0tUUkFDRTogZnVsbAoKam9iczoKICBjaGVjazoKICAg\nIG5hbWU6IENoZWNrICYgQ2xpcHB5CiAgICBydW5zLW9uOiB1YnVudHUtbGF0\nZXN0CiAgICBzdHJhdGVneToKICAgICAgbWF0cml4OgogICAgICAgIHJ1c3Q6\nIFtzdGFibGUsIG5pZ2h0bHldCiAgICBzdGVwczoKICAgICAgLSB1c2VzOiBh\nY3Rpb25zL2NoZWNrb3V0QHY0CiAgICAgIC0gdXNlczogYWN0aW9ucy1ydXN0\nLWxhbmcvc2V0dXAtcnVzdC10b29sY2hhaW5AdjEKICAgICAgICB3aXRoOgog\nICAgICAgICAgdG9vbGNoYWluOiAke3sgbWF0cml4LnJ1c3QgfX0KICAgICAg\nICAgIGNvbXBvbmVudHM6IGNsaXBweQogICAgICAtIG5hbWU6IEluc3RhbGwg\nZGVwZW5kZW5jaWVzCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzdWRvIGFw\ndC1nZXQgdXBkYXRlIC1xcQogICAgICAgICAgc3VkbyBhcHQtZ2V0IGluc3Rh\nbGwgLXkgLXFxIGxpYndlYmtpdDJndGstNC4xLWRldiBsaWJndGstMy1kZXYg\nbGliYXlhdGFuYS1hcHBpbmRpY2F0b3IzLWRldiBsaWJyc3ZnMi1kZXYKICAg\nICAgLSBuYW1lOiBDaGVjayAobm8gZmVhdHVyZXMpCiAgICAgICAgcnVuOiBj\nYXJnbyBjaGVjayAtcCBzY3JlZW5waXBlLWVuZ2luZSAtLW5vLWRlZmF1bHQt\nZmVhdHVyZXMKICAgICAgLSBuYW1lOiBDbGlwcHkKICAgICAgICBydW46IGNh\ncmdvIGNsaXBweSAtcCBzY3JlZW5waXBlLWVuZ2luZSAtLSAtRCB3YXJuaW5n\ncwoKICB0ZXN0OgogICAgbmFtZTogVGVzdAogICAgcnVucy1vbjogdWJ1bnR1\nLWxhdGVzdAogICAgc3RlcHM6CiAgICAgIC0gdXNlczogYWN0aW9ucy9jaGVj\na291dEB2NAogICAgICAtIHVzZXM6IGFjdGlvbnMtcnVzdC1sYW5nL3NldHVw\nLXJ1c3QtdG9vbGNoYWluQHYxCiAgICAgICAgd2l0aDoKICAgICAgICAgIHRv\nb2xjaGFpbjogc3RhYmxlCiAgICAgIC0gbmFtZTogSW5zdGFsbCBkZXBlbmRl\nbmNpZXMKICAgICAgICBydW46IHwKICAgICAgICAgIHN1ZG8gYXB0LWdldCB1\ncGRhdGUgLXFxCiAgICAgICAgICBzdWRvIGFwdC1nZXQgaW5zdGFsbCAteSAt\ncXEgbGlid2Via2l0Mmd0ay00LjEtZGV2IGxpYmd0ay0zLWRldiBsaWJheWF0\nYW5hLWFwcGluZGljYXRvcjMtZGV2IGxpYnJzdmcyLWRldgogICAgICAtIG5h\nbWU6IFJ1biBjb25zZXJ2YXRpb24gdGVzdHMKICAgICAgICBydW46IGNhcmdv\nIHRlc3QgLXAgc2NyZWVucGlwZS1lbmdpbmUgLS0gY29uc2VydmF0aW9uIC0t\nY29sb3IgYWx3YXlzCgogIGJ1aWxkOgogICAgbmFtZTogQnVpbGQKICAgIHJ1\nbnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0cmF0ZWd5OgogICAgICBtYXRy\naXg6CiAgICAgICAgb3M6IFt1YnVudHUtbGF0ZXN0LCBtYWNvcy1sYXRlc3Rd\nCiAgICBzdGVwczoKICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0\nCiAgICAgIC0gdXNlczogYWN0aW9ucy1ydXN0LWxhbmcvc2V0dXAtcnVzdC10\nb29sY2hhaW5AdjEKICAgICAgICB3aXRoOgogICAgICAgICAgdG9vbGNoYWlu\nOiBzdGFibGUKICAgICAgLSBuYW1lOiBJbnN0YWxsIGRlcGVuZGVuY2llcyAo\nTGludXgpCiAgICAgICAgaWY6IHJ1bm5lci5vcyA9PSAnTGludXgnCiAgICAg\nICAgcnVuOiB8CiAgICAgICAgICBzdWRvIGFwdC1nZXQgdXBkYXRlIC1xcQog\nICAgICAgICAgc3VkbyBhcHQtZ2V0IGluc3RhbGwgLXkgLXFxIGxpYndlYmtp\ndDJndGstNC4xLWRldiBsaWJndGstMy1kZXYgbGliYXlhdGFuYS1hcHBpbmRp\nY2F0b3IzLWRldiBsaWJyc3ZnMi1kZXYKICAgICAgLSBuYW1lOiBCdWlsZAog\nICAgICAgIHJ1bjogY2FyZ28gYnVpbGQgLXAgc2NyZWVucGlwZS1lbmdpbmUg\nLS1uby1kZWZhdWx0LWZlYXR1cmVzCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/screenpipe-conservation/contents/.github/workflows/ci.yml?ref=main","git":"https://api.github.com/repos/SuperInstance/screenpipe-conservation/git/blobs/47996487eb2e933228789b87593eb8cd350dc142","html":"https://github.com/SuperInstance/screenpipe-conservation/blob/main/.github/workflows/ci.yml"}}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 4151
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:13:42 GMT
+Etag: "c3c5073b24856a7accc63baf5040133e6b674f84"
+Last-Modified: Tue, 09 Jun 2026 18:04:32 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5CE:190167:814FE2:CF56B5:6B35E484
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4274
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 726
+X-Xss-Protection: 0
+
+{"name":"diagnostic.rs","path":"src/diagnostic.rs","sha":"c3c5073b24856a7accc63baf5040133e6b674f84","size":2342,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/contents/src/diagnostic.rs?ref=master","html_url":"https://github.com/SuperInstance/conservation-lint/blob/master/src/diagnostic.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/c3c5073b24856a7accc63baf5040133e6b674f84","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-lint/master/src/diagnostic.rs","type":"file","content":"Ly8hIERpYWdub3N0aWMgb3V0cHV0IGluIGNhcmdvLWRpYWdub3N0aWMgSlNP\nTiBmb3JtYXQuCgp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXpl\nfTsKdXNlIHN0ZDo6cGF0aDo6UGF0aEJ1ZjsKCi8vLyBTZXZlcml0eSBsZXZl\nbCBmb3IgZGlhZ25vc3RpY3MuCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgU2Vy\naWFsaXplLCBEZXNlcmlhbGl6ZSwgUGFydGlhbEVxLCBFcSldCiNbc2VyZGUo\ncmVuYW1lX2FsbCA9ICJsb3dlcmNhc2UiKV0KcHViIGVudW0gRGlhZ25vc3Rp\nY0xldmVsIHsKICAgIEVycm9yLAogICAgV2FybmluZywKICAgIE5vdGUsCn0K\nCi8vLyBTb3VyY2Ugc3BhbiBmb3IgYSBkaWFnbm9zdGljLgojW2Rlcml2ZShE\nZWJ1ZywgQ2xvbmUsIFNlcmlhbGl6ZSwgRGVzZXJpYWxpemUsIFBhcnRpYWxF\ncSwgRXEpXQpwdWIgc3RydWN0IFNwYW4gewogICAgcHViIGZpbGU6IFBhdGhC\ndWYsCiAgICBwdWIgbGluZV9zdGFydDogdXNpemUsCiAgICBwdWIgbGluZV9l\nbmQ6IHVzaXplLAogICAgcHViIGNvbHVtbl9zdGFydDogdXNpemUsCiAgICBw\ndWIgY29sdW1uX2VuZDogdXNpemUsCn0KCi8vLyBTb3VyY2UgbG9jYXRpb24g\nZm9yIGEgZGlhZ25vc3RpYy4KI1tkZXJpdmUoRGVidWcsIENsb25lLCBTZXJp\nYWxpemUsIERlc2VyaWFsaXplLCBQYXJ0aWFsRXEsIEVxKV0KcHViIHN0cnVj\ndCBMb2NhdGlvbiB7CiAgICBwdWIgZmlsZTogUGF0aEJ1ZiwKICAgIHB1YiBs\naW5lOiB1c2l6ZSwKICAgIHB1YiBjb2x1bW46IHVzaXplLAp9CgovLy8gQSBz\naW5nbGUgZGlhZ25vc3RpYyBmaW5kaW5nLCBjb21wYXRpYmxlIHdpdGggY2Fy\nZ28ncyBKU09OIG1lc3NhZ2UgZm9ybWF0LgojW2Rlcml2ZShEZWJ1ZywgQ2xv\nbmUsIFNlcmlhbGl6ZSwgRGVzZXJpYWxpemUsIFBhcnRpYWxFcSldCnB1YiBz\ndHJ1Y3QgRGlhZ25vc3RpYyB7CiAgICBwdWIgbGV2ZWw6IERpYWdub3N0aWNM\nZXZlbCwKICAgIHB1YiBtZXNzYWdlOiBTdHJpbmcsCiAgICBwdWIgY29kZTog\nT3B0aW9uPFN0cmluZz4sCiAgICBwdWIgbG9jYXRpb246IE9wdGlvbjxMb2Nh\ndGlvbj4sCiAgICAjW3NlcmRlKHNraXBfc2VyaWFsaXppbmdfaWYgPSAiT3B0\naW9uOjppc19ub25lIildCiAgICBwdWIgcmVuZGVyZWQ6IE9wdGlvbjxTdHJp\nbmc+LAp9CgppbXBsIERpYWdub3N0aWMgewogICAgcHViIGZuIGVycm9yKG1z\nZzogaW1wbCBJbnRvPFN0cmluZz4pIC0+IFNlbGYgewogICAgICAgIFNlbGYg\newogICAgICAgICAgICBsZXZlbDogRGlhZ25vc3RpY0xldmVsOjpFcnJvciwK\nICAgICAgICAgICAgbWVzc2FnZTogbXNnLmludG8oKSwKICAgICAgICAgICAg\nY29kZTogTm9uZSwKICAgICAgICAgICAgbG9jYXRpb246IE5vbmUsCiAgICAg\nICAgICAgIHJlbmRlcmVkOiBOb25lLAogICAgICAgIH0KICAgIH0KCiAgICBw\ndWIgZm4gd2FybmluZyhtc2c6IGltcGwgSW50bzxTdHJpbmc+KSAtPiBTZWxm\nIHsKICAgICAgICBTZWxmIHsKICAgICAgICAgICAgbGV2ZWw6IERpYWdub3N0\naWNMZXZlbDo6V2FybmluZywKICAgICAgICAgICAgbWVzc2FnZTogbXNnLmlu\ndG8oKSwKICAgICAgICAgICAgY29kZTogTm9uZSwKICAgICAgICAgICAgbG9j\nYXRpb246IE5vbmUsCiAgICAgICAgICAgIHJlbmRlcmVkOiBOb25lLAogICAg\nICAgIH0KICAgIH0KCiAgICBwdWIgZm4gbm90ZShtc2c6IGltcGwgSW50bzxT\ndHJpbmc+KSAtPiBTZWxmIHsKICAgICAgICBTZWxmIHsKICAgICAgICAgICAg\nbGV2ZWw6IERpYWdub3N0aWNMZXZlbDo6Tm90ZSwKICAgICAgICAgICAgbWVz\nc2FnZTogbXNnLmludG8oKSwKICAgICAgICAgICAgY29kZTogTm9uZSwKICAg\nICAgICAgICAgbG9jYXRpb246IE5vbmUsCiAgICAgICAgICAgIHJlbmRlcmVk\nOiBOb25lLAogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gd2l0aF9jb2Rl\nKG11dCBzZWxmLCBjb2RlOiBpbXBsIEludG88U3RyaW5nPikgLT4gU2VsZiB7\nCiAgICAgICAgc2VsZi5jb2RlID0gU29tZShjb2RlLmludG8oKSk7CiAgICAg\nICAgc2VsZgogICAgfQoKICAgIHB1YiBmbiBhdChtdXQgc2VsZiwgZmlsZTog\nUGF0aEJ1ZiwgbGluZTogdXNpemUsIGNvbHVtbjogdXNpemUpIC0+IFNlbGYg\newogICAgICAgIHNlbGYubG9jYXRpb24gPSBTb21lKExvY2F0aW9uIHsKICAg\nICAgICAgICAgZmlsZSwKICAgICAgICAgICAgbGluZSwKICAgICAgICAgICAg\nY29sdW1uLAogICAgICAgIH0pOwogICAgICAgIHNlbGYKICAgIH0KCiAgICBw\ndWIgZm4gd2l0aF9yZW5kZXJlZChtdXQgc2VsZiwgcmVuZGVyZWQ6IGltcGwg\nSW50bzxTdHJpbmc+KSAtPiBTZWxmIHsKICAgICAgICBzZWxmLnJlbmRlcmVk\nID0gU29tZShyZW5kZXJlZC5pbnRvKCkpOwogICAgICAgIHNlbGYKICAgIH0K\nfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-lint/contents/src/diagnostic.rs?ref=master","git":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/c3c5073b24856a7accc63baf5040133e6b674f84","html":"https://github.com/SuperInstance/conservation-lint/blob/master/src/diagnostic.rs"}}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3272
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:31:39 GMT
+Etag: "2042837c69d5076da65726baa7d942300382e625"
+Last-Modified: Sun, 12 Jul 2026 03:53:16 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5E7:146B6D:869D4C:D6074E:6B35E8BB
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3419
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1581
+X-Xss-Protection: 0
+
+{"name":"conservation.comp","path":"shaders/conservation.comp","sha":"2042837c69d5076da65726baa7d942300382e625","size":1620,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/contents/shaders/conservation.comp?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-vulkan/blob/main/shaders/conservation.comp","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/git/blobs/2042837c69d5076da65726baa7d942300382e625","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-vulkan/main/shaders/conservation.comp","type":"file","content":"I3ZlcnNpb24gNDUwCgovLyBDb25zZXJ2YXRpb24gZW5mb3JjZW1lbnQ6IHBy\nb2plY3Qgd2VpZ2h0cyBvbnRvIGNvbnNlcnZhdGlvbiBzdWJzcGFjZQovLyBG\nb3Igc3BlY3RyYWwgY29uc2VydmF0aW9uOiB3X291dCA9IHcgLSAod15UICog\ndikgKiB2ICAob3J0aG9nb25hbCB0byBlaWdlbnZlY3RvciB2KQovLyBUaGVu\nIGFwcGx5IG5vbi1uZWdhdGl2aXR5IGFuZCBub3JtYWxpemF0aW9uCgpsYXlv\ndXQobG9jYWxfc2l6ZV94ID0gNjQpIGluOwoKbGF5b3V0KHNldCA9IDAsIGJp\nbmRpbmcgPSAwKSByZWFkb25seSBidWZmZXIgRWlnVmVjQnVmICB7IGZsb2F0\nIGVpZ2VudmVjdG9yW107IH07CmxheW91dChzZXQgPSAwLCBiaW5kaW5nID0g\nMSkgcmVhZG9ubHkgYnVmZmVyIFdlaWdodHNJbiAgeyBmbG9hdCB3ZWlnaHRz\nX2luW107IH07CmxheW91dChzZXQgPSAwLCBiaW5kaW5nID0gMikgd3JpdGVv\nbmx5IGJ1ZmZlciBXZWlnaHRzT3V0IHsgZmxvYXQgd2VpZ2h0c19vdXRbXTsg\nfTsKbGF5b3V0KHNldCA9IDAsIGJpbmRpbmcgPSAzKSBidWZmZXIgU2NyYXRj\naEJ1ZiAgICAgICAgICB7IGZsb2F0IHNjcmF0Y2hbXTsgfTsKCmxheW91dChw\ndXNoX2NvbnN0YW50KSB1bmlmb3JtIFB1c2hDb25zdHMgewogICAgdWludCBu\nOwogICAgdWludCBzdGVwOyAvLyAwPWNvbXB1dGVfZG90LCAxPXByb2plY3Rf\nYW5kX25vcm1hbGl6ZQp9IHBjOwoKc2hhcmVkIGZsb2F0IHNoYXJlZF9yZWR1\nY2VbNjRdOwoKdm9pZCBtYWluKCkgewogICAgdWludCBpID0gZ2xfR2xvYmFs\nSW52b2NhdGlvbklELng7CiAgICB1aW50IGxpZCA9IGdsX0xvY2FsSW52b2Nh\ndGlvbklELng7CgogICAgaWYgKHBjLnN0ZXAgPT0gMCkgewogICAgICAgIC8v\nIENvbXB1dGUgZG90IHByb2R1Y3Q6IHN1bSh3ZWlnaHRzW2ldICogZWlnZW52\nZWN0b3JbaV0pCiAgICAgICAgZmxvYXQgdmFsID0gMC4wOwogICAgICAgIGlm\nIChpIDwgcGMubikgewogICAgICAgICAgICB2YWwgPSB3ZWlnaHRzX2luW2ld\nICogZWlnZW52ZWN0b3JbaV07CiAgICAgICAgfQogICAgICAgIHNoYXJlZF9y\nZWR1Y2VbbGlkXSA9IHZhbDsKICAgICAgICBiYXJyaWVyKCk7CgogICAgICAg\nIGZvciAodWludCBzdHJpZGUgPSAzMjsgc3RyaWRlID4gMDsgc3RyaWRlID4+\nPSAxKSB7CiAgICAgICAgICAgIGlmIChsaWQgPCBzdHJpZGUpIHNoYXJlZF9y\nZWR1Y2VbbGlkXSArPSBzaGFyZWRfcmVkdWNlW2xpZCArIHN0cmlkZV07CiAg\nICAgICAgICAgIGJhcnJpZXIoKTsKICAgICAgICB9CgogICAgICAgIGlmIChs\naWQgPT0gMCkgewogICAgICAgICAgICBzY3JhdGNoWzBdICs9IHNoYXJlZF9y\nZWR1Y2VbMF07IC8vIGFjY3VtdWxhdGUgZG90CiAgICAgICAgfQogICAgfQoK\nICAgIGlmIChwYy5zdGVwID09IDEpIHsKICAgICAgICAvLyBQcm9qZWN0OiB3\nX291dCA9IHcgLSBkb3QgKiB2LCB0aGVuIGNsYW1wIHRvIG5vbi1uZWdhdGl2\nZSwgbm9ybWFsaXplCiAgICAgICAgaWYgKGkgPCBwYy5uKSB7CiAgICAgICAg\nICAgIGZsb2F0IHByb2plY3RlZCA9IHdlaWdodHNfaW5baV0gLSBzY3JhdGNo\nWzBdICogZWlnZW52ZWN0b3JbaV07CiAgICAgICAgICAgIHdlaWdodHNfb3V0\nW2ldID0gbWF4KHByb2plY3RlZCwgMC4wKTsKICAgICAgICB9CiAgICB9Cn0K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/contents/shaders/conservation.comp?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-vulkan/git/blobs/2042837c69d5076da65726baa7d942300382e625","html":"https://github.com/SuperInstance/conservation-spectral-vulkan/blob/main/shaders/conservation.comp"}}

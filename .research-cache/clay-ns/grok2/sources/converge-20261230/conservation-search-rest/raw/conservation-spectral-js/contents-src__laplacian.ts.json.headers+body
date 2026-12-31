@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 4059
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:23:03 GMT
+Etag: "7f415c44912fe27cf383fb816410e3065657cfa2"
+Last-Modified: Sun, 18 Oct 2026 01:37:31 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5D4:22A9E6:83F304:D2BDE5:6B35E6B7
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3792
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1208
+X-Xss-Protection: 0
+
+{"name":"laplacian.ts","path":"src/laplacian.ts","sha":"7f415c44912fe27cf383fb816410e3065657cfa2","size":2252,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/contents/src/laplacian.ts?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-js/blob/main/src/laplacian.ts","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/git/blobs/7f415c44912fe27cf383fb816410e3065657cfa2","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-js/main/src/laplacian.ts","type":"file","content":"LyoqCiAqIExhcGxhY2lhbiBjb25zdHJ1Y3Rpb24g4oCUIGZsYXQgRmxvYXQ2\nNEFycmF5IHN0b3JhZ2UKICovCgppbXBvcnQgdHlwZSB7IExhcGxhY2lhbiwg\nTGFwbGFjaWFuVHlwZSB9IGZyb20gIi4vdHlwZXMiOwoKLyoqCiAqIEJ1aWxk\nIGEgTGFwbGFjaWFuIGZyb20gYSBmbGF0IHJvdy1tYWpvciB3ZWlnaHQvdHJh\nbnNpdGlvbiBtYXRyaXguCiAqCiAqIEBwYXJhbSB0cmFuc2l0aW9ucyAgZmxh\ndCByb3ctbWFqb3IgbsOXbiBGbG9hdDY0QXJyYXkKICogQHBhcmFtIG4gICAg\nICAgICAgICBtYXRyaXggZGltZW5zaW9uCiAqIEBwYXJhbSBzaW1pbGFyaXR5\nS2VybmVsICBvcHRpb25hbCAoaSxqKeKGkm51bWJlcjsgZGVmYXVsdHMgdG8g\nMS4wCiAqIEBwYXJhbSB0eXBlICAgICAgICAgTGFwbGFjaWFuIHZhcmlhbnQK\nICovCmV4cG9ydCBmdW5jdGlvbiBidWlsZExhcGxhY2lhbigKICB0cmFuc2l0\naW9uczogRmxvYXQ2NEFycmF5LAogIG46IG51bWJlciwKICBzaW1pbGFyaXR5\nS2VybmVsPzogKGk6IG51bWJlciwgajogbnVtYmVyKSA9PiBudW1iZXIsCiAg\ndHlwZTogTGFwbGFjaWFuVHlwZSA9ICJ1bm5vcm1hbGl6ZWQiCik6IExhcGxh\nY2lhbiB7CiAgY29uc3Qga2VybmVsID0gc2ltaWxhcml0eUtlcm5lbCA/PyAo\nKCkgPT4gMS4wKTsKCiAgLy8gQnVpbGQgd2VpZ2h0ZWQgYWRqYWNlbmN5IFcK\nICBjb25zdCBXID0gbmV3IEZsb2F0NjRBcnJheShuICogbik7CiAgZm9yIChs\nZXQgaSA9IDA7IGkgPCBuOyBpKyspIHsKICAgIGZvciAobGV0IGogPSAwOyBq\nIDwgbjsgaisrKSB7CiAgICAgIFdbaSAqIG4gKyBqXSA9IHRyYW5zaXRpb25z\nW2kgKiBuICsgal0gKiBrZXJuZWwoaSwgaik7CiAgICB9CiAgfQoKICAvLyBE\nZWdyZWUgdmVjdG9yCiAgY29uc3QgZGVncmVlcyA9IG5ldyBGbG9hdDY0QXJy\nYXkobik7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBuOyBpKyspIHsKICAgIGxl\ndCBkID0gMDsKICAgIGZvciAobGV0IGogPSAwOyBqIDwgbjsgaisrKSBkICs9\nIFdbaSAqIG4gKyBqXTsKICAgIGRlZ3JlZXNbaV0gPSBkOwogIH0KCiAgLy8g\nRGVncmVlIG1hdHJpeCAoZmxhdCkKICBjb25zdCBEID0gbmV3IEZsb2F0NjRB\ncnJheShuICogbik7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBuOyBpKyspIERb\naSAqIG4gKyBpXSA9IGRlZ3JlZXNbaV07CgogIGNvbnN0IEwgPSBuZXcgRmxv\nYXQ2NEFycmF5KG4gKiBuKTsKCiAgaWYgKHR5cGUgPT09ICJ1bm5vcm1hbGl6\nZWQiKSB7CiAgICAvLyBMID0gRCAtIFcKICAgIGZvciAobGV0IGkgPSAwOyBp\nIDwgbiAqIG47IGkrKykgTFtpXSA9IERbaV0gLSBXW2ldOwogIH0gZWxzZSBp\nZiAodHlwZSA9PT0gInN5bW1ldHJpY19ub3JtYWxpemVkIikgewogICAgLy8g\nTF9ub3JtID0gSSAtIEReey0xLzJ9IFcgRF57LTEvMn0KICAgIGZvciAobGV0\nIGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgIGZvciAobGV0IGogPSAwOyBq\nIDwgbjsgaisrKSB7CiAgICAgICAgaWYgKGkgPT09IGopIHsKICAgICAgICAg\nIExbaSAqIG4gKyBpXSA9IGRlZ3JlZXNbaV0gPiAwID8gMSA6IDA7CiAgICAg\nICAgfSBlbHNlIHsKICAgICAgICAgIGNvbnN0IGRpID0gTWF0aC5zcXJ0KGRl\nZ3JlZXNbaV0pOwogICAgICAgICAgY29uc3QgZGogPSBNYXRoLnNxcnQoZGVn\ncmVlc1tqXSk7CiAgICAgICAgICBpZiAoZGkgPiAwICYmIGRqID4gMCkgewog\nICAgICAgICAgICBMW2kgKiBuICsgal0gPSAtV1tpICogbiArIGpdIC8gKGRp\nICogZGopOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgfQog\nIH0gZWxzZSB7CiAgICAvLyByYW5kb21fd2Fsa19ub3JtYWxpemVkOiBMX3J3\nID0gSSAtIEReey0xfSBXCiAgICBmb3IgKGxldCBpID0gMDsgaSA8IG47IGkr\nKykgewogICAgICBmb3IgKGxldCBqID0gMDsgaiA8IG47IGorKykgewogICAg\nICAgIGlmIChpID09PSBqKSB7CiAgICAgICAgICBMW2kgKiBuICsgaV0gPSBk\nZWdyZWVzW2ldID4gMCA/IDEgOiAwOwogICAgICAgIH0gZWxzZSB7CiAgICAg\nICAgICBpZiAoZGVncmVlc1tpXSA+IDApIHsKICAgICAgICAgICAgTFtpICog\nbiArIGpdID0gLVdbaSAqIG4gKyBqXSAvIGRlZ3JlZXNbaV07CiAgICAgICAg\nICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfQoKICByZXR1cm4gewog\nICAgbWF0cml4OiBMLAogICAgZGVncmVlTWF0cml4OiBELAogICAgd2VpZ2h0\nTWF0cml4OiBXLAogICAgZGVncmVlcywKICAgIG5vcm1hbGl6ZWQ6IHR5cGUg\nIT09ICJ1bm5vcm1hbGl6ZWQiLAogICAgbnVtVmVydGljZXM6IG4sCiAgfTsK\nfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/contents/src/laplacian.ts?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/git/blobs/7f415c44912fe27cf383fb816410e3065657cfa2","html":"https://github.com/SuperInstance/conservation-spectral-js/blob/main/src/laplacian.ts"}}

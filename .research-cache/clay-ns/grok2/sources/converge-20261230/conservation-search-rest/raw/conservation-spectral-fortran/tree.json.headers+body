@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:22:03 GMT
+Etag: W/"ba060a8289a8aec305eefb89afae9773f95c6d1dbe78fdd2bf6fd3b732a801db"
+Last-Modified: Sun, 12 Jul 2026 03:52:43 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5C4:78C29:853E0A:D3FFB3:6B35E67B
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3832
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1168
+X-Xss-Protection: 0
+
+{"sha":"3ed8cc2421ecc2eb2c1bcaad16d5b03f461b11c5","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/trees/3ed8cc2421ecc2eb2c1bcaad16d5b03f461b11c5","tree":[{"path":".gitignore","mode":"100644","type":"blob","sha":"942d7086f4aa2eed5a38cc4b299ad13412834b00","size":21,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/942d7086f4aa2eed5a38cc4b299ad13412834b00"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"Makefile","mode":"100644","type":"blob","sha":"effb29cd251d5c0474967b48b3a59e820d260db4","size":2460,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/effb29cd251d5c0474967b48b3a59e820d260db4"},{"path":"README.md","mode":"100644","type":"blob","sha":"3f4897201fe5935a1da8268d3996606edb75ddcc","size":3433,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/3f4897201fe5935a1da8268d3996606edb75ddcc"},{"path":"examples","mode":"040000","type":"tree","sha":"7f542f112530576b37c39560f1a6c9d588bc3e22","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/trees/7f542f112530576b37c39560f1a6c9d588bc3e22"},{"path":"examples/example_analysis.f90","mode":"100644","type":"blob","sha":"9283bc773cf532f886275229d5c0a09afb72d25b","size":3654,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/9283bc773cf532f886275229d5c0a09afb72d25b"},{"path":"src","mode":"040000","type":"tree","sha":"2ce6d86235a7cc13f2576de909bbbf3280b8e624","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/trees/2ce6d86235a7cc13f2576de909bbbf3280b8e624"},{"path":"src/conservation.f90","mode":"100644","type":"blob","sha":"18a0ba9cfe04a79df240313ae2fe64e5a51e9f20","size":4005,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/18a0ba9cfe04a79df240313ae2fe64e5a51e9f20"},{"path":"src/conservation_spectral.f90","mode":"100644","type":"blob","sha":"9ccc908ab4c108246447d8a9b363ea0f2f7ad20c","size":3484,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/9ccc908ab4c108246447d8a9b363ea0f2f7ad20c"},{"path":"src/eigen.f90","mode":"100644","type":"blob","sha":"98a25fcbd41c5d2e177faa7f5145a1edf8326a3c","size":1776,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/98a25fcbd41c5d2e177faa7f5145a1edf8326a3c"},{"path":"src/laplacian.f90","mode":"100644","type":"blob","sha":"ad36bd0f03d0770de3c52ac0c6b6f29744fd27bf","size":2610,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/ad36bd0f03d0770de3c52ac0c6b6f29744fd27bf"},{"path":"src/tension_graph.f90","mode":"100644","type":"blob","sha":"523c53000c5883e5dcdcf778d5f74f1020f05280","size":3524,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/523c53000c5883e5dcdcf778d5f74f1020f05280"},{"path":"src/tracker.f90","mode":"100644","type":"blob","sha":"9513a9f24cd58e86ab42d616326b67ca4d07db3b","size":3034,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/9513a9f24cd58e86ab42d616326b67ca4d07db3b"},{"path":"tests","mode":"040000","type":"tree","sha":"2eb725a4552eb126a420dc3163a7d4cf96f4689f","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/trees/2eb725a4552eb126a420dc3163a7d4cf96f4689f"},{"path":"tests/test_chords.f90","mode":"100644","type":"blob","sha":"439c69b4e5cd37b2f2213136d18e29fbf3d8ee95","size":6247,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortran/git/blobs/439c69b4e5cd37b2f2213136d18e29fbf3d8ee95"}],"truncated":false}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3563
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:12:52 GMT
+Etag: "fef954a060f2c6c3abf22a0dc3a532ad828b5373"
+Last-Modified: Sun, 27 Dec 2026 08:39:42 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D94C:2BC0CE:82F0D9:D10A1A:6B35E454
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1706
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3294
+X-Xss-Protection: 0
+
+{"name":"repair.rs","path":"tests/repair.rs","sha":"fef954a060f2c6c3abf22a0dc3a532ad828b5373","size":1906,"url":"https://api.github.com/repos/SuperInstance/spectral-conservation/contents/tests/repair.rs?ref=master","html_url":"https://github.com/SuperInstance/spectral-conservation/blob/master/tests/repair.rs","git_url":"https://api.github.com/repos/SuperInstance/spectral-conservation/git/blobs/fef954a060f2c6c3abf22a0dc3a532ad828b5373","download_url":"https://raw.githubusercontent.com/SuperInstance/spectral-conservation/master/tests/repair.rs","type":"file","content":"dXNlIG5hbGdlYnJhOjp7RE1hdHJpeCwgRFZlY3Rvcn07CnVzZSBzcGVjdHJh\nbF9jb25zZXJ2YXRpb246Oio7CgpmbiBzdGF0ZShpOiBmNjQpIC0+IFNwZWN0\ncmFsU3RhdGUgewogICAgbGV0IG11dCBzID0gc3BlY3RyYWxfc3RhdGUoJkRN\nYXRyaXg6OmlkZW50aXR5KDMsIDMpKS51bndyYXAoKTsKICAgIHMuaW52YXJp\nYW50ID0gaTsKICAgIHMKfQoKI1t0ZXN0XQpmbiBhbl9pbnZhcmlhbnRfdGhh\ndF9qdW1wc19pc19uZXZlcl9yZXBvcnRlZF9hc19jb25zZXJ2ZWQoKSB7CiAg\nICBsZXQgbXV0IG0gPSBDb25zZXJ2YXRpb25Nb25pdG9yOjpkZWZhdWx0X3Ro\ncmVzaG9sZCgpOwogICAgZm9yIGsgaW4gMC4uNiB7CiAgICAgICAgbGV0IHN0\nID0gbS5zdGVwKCZzdGF0ZShpZiBrICUgMiA9PSAwIHsgMS4wIH0gZWxzZSB7\nIDEwMC4wIH0pKTsKICAgICAgICBpZiBrID4gMCB7CiAgICAgICAgICAgIGFz\nc2VydF9lcSEoc3QuYWxlcnQsIEFsZXJ0OjpDaG9wLCAic3RlcCB7a30iKTsK\nICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhc3NlcnRfbmUhKHN0LmFs\nZXJ0LCBBbGVydDo6Tm9uZSk7CiAgICAgICAgfQogICAgfQp9CgojW3Rlc3Rd\nCmZuIHJhbmRvbV9jb3VwbGluZ19oYXNfYm90aF9zaWducygpIHsKICAgIGxl\ndCBjID0gcmFuZG9tX2NvdXBsaW5nKDEwLCA0Mik7CiAgICBhc3NlcnQhKGMu\naXRlcigpLmFueSh8JnZ8IHYgPiAwLjApICYmIGMuaXRlcigpLmFueSh8JnZ8\nIHYgPCAwLjApKTsKfQoKI1t0ZXN0XQpmbiByYW5rX29uZV9nYXBfaXNfdGhl\nX2VpZ2VudmFsdWUoKSB7CiAgICBsZXQgcyA9IHNwZWN0cmFsX3N0YXRlKCZE\nTWF0cml4Ojpmcm9tX2RpYWdvbmFsKCZEVmVjdG9yOjpmcm9tX3ZlYyh2ZWMh\nWzUuMCwgMC4wXSkpKS51bndyYXAoKTsKICAgIGFzc2VydCEoKHMuZ2FtbWEg\nLSA1LjApLmFicygpIDwgMWUtMTIgJiYgKHMuaW52YXJpYW50IC0gcy5nYW1t\nYSAtIHMuZW50cm9weSkuYWJzKCkgPCAxZS0xMik7Cn0KCiNbdGVzdF0KZm4g\nYV9iYWRfY291cGxpbmdfaXNfYW5fZXJyb3Jfbm90X2FfemVybygpIHsKICAg\nIGxldCB4ID0gRFZlY3Rvcjo6ZnJvbV92ZWModmVjIVsxLjAsIDEuMF0pOwog\nICAgbGV0IGYgPSB8XzogJkRWZWN0b3I8ZjY0PnwgLURNYXRyaXg6OjxmNjQ+\nOjppZGVudGl0eSgyLCAyKTsKICAgIGFzc2VydCEocnVuX3RyYWplY3Rvcnko\nJngsICZmLCAmdGFuaF9hY3RpdmF0aW9uLCAzKS5pc19lcnIoKSk7Cn0KCiNb\ndGVzdF0KZm4gYW5fYXN5bW1ldHJpY19tYXRyaXhfaXNfcmVmdXNlZCgpIHsK\nICAgIGxldCBjID0gRE1hdHJpeDo6ZnJvbV9yb3dfc2xpY2UoMiwgMiwgJlsx\nLjAsIDUuMCwgLTUuMCwgMS4wXSk7CiAgICBhc3NlcnQhKHNwZWN0cmFsX3N0\nYXRlKCZjKS5pc19lcnIoKSk7Cn0KCiNbdGVzdF0KZm4gaW5wdXRfb3V0c2lk\nZV93aGF0X2lzX3N1cHBvcnRlZF9pc19yZWZ1c2VkKCkgewogICAgYXNzZXJ0\nIShzcGVjdHJhbF9zdGF0ZSgmRE1hdHJpeDo6ZnJvbV9lbGVtZW50KDIsIDIs\nIGY2NDo6TkFOKSkuaXNfZXJyKCkpOwogICAgYXNzZXJ0IShzcGVjdHJhbF9z\ndGF0ZSgmRE1hdHJpeDo6emVyb3MoMiwgMykpLmlzX2VycigpKTsKICAgIGxl\ndCB4ID0gRFZlY3Rvcjo6ZnJvbV92ZWModmVjIVsxLjAsIDEuMF0pOwogICAg\nbGV0IHdyb25nID0gfF86ICZEVmVjdG9yPGY2ND58IERNYXRyaXg6OjxmNjQ+\nOjppZGVudGl0eSgzLCAzKTsKICAgIGFzc2VydCEocnVuX3RyYWplY3Rvcnko\nJngsICZ3cm9uZywgJnRhbmhfYWN0aXZhdGlvbiwgMykuaXNfZXJyKCkpOwog\nICAgYXNzZXJ0IShydW5fdHJhamVjdG9yeSgmeCwgJndyb25nLCAmdGFuaF9h\nY3RpdmF0aW9uLCB1c2l6ZTo6TUFYKS5pc19lcnIoKSk7CiAgICBhc3NlcnQh\nKGNvbW11dGF0b3Jfbm9ybSgmeCwgJkRNYXRyaXg6OmlkZW50aXR5KDMsIDMp\nKS5pc19ub25lKCkpOwp9Cg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/spectral-conservation/contents/tests/repair.rs?ref=master","git":"https://api.github.com/repos/SuperInstance/spectral-conservation/git/blobs/fef954a060f2c6c3abf22a0dc3a532ad828b5373","html":"https://github.com/SuperInstance/spectral-conservation/blob/master/tests/repair.rs"}}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2146
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:29:52 GMT
+Etag: "888295e73440f270cb986ff4d5e730e0254adffb"
+Last-Modified: Sat, 13 Jun 2026 21:48:40 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DE9C:100EF5:83B18E:D2B83B:6B35E84F
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3451
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1549
+X-Xss-Protection: 0
+
+{"name":"middleware-insertion-facade.js","path":".wrangler/tmp/bundle-vIfLzW/middleware-insertion-facade.js","sha":"888295e73440f270cb986ff4d5e730e0254adffb","size":662,"url":"https://api.github.com/repos/SuperInstance/edge-conservation-worker/contents/.wrangler/tmp/bundle-vIfLzW/middleware-insertion-facade.js?ref=master","html_url":"https://github.com/SuperInstance/edge-conservation-worker/blob/master/.wrangler/tmp/bundle-vIfLzW/middleware-insertion-facade.js","git_url":"https://api.github.com/repos/SuperInstance/edge-conservation-worker/git/blobs/888295e73440f270cb986ff4d5e730e0254adffb","download_url":"https://raw.githubusercontent.com/SuperInstance/edge-conservation-worker/master/.wrangler/tmp/bundle-vIfLzW/middleware-insertion-facade.js","type":"file","content":"CQkJCWltcG9ydCB3b3JrZXIsICogYXMgT1RIRVJfRVhQT1JUUyBmcm9tICIv\naG9tZS9waG9lbml4L3JlcG9zL2VkZ2UtY29uc2VydmF0aW9uLXdvcmtlci9z\ncmMvd29ya2VyLnRzIjsKCQkJCWltcG9ydCAqIGFzIF9fTUlERExFV0FSRV8w\nX18gZnJvbSAiL2hvbWUvcGhvZW5peC9yZXBvcy9lZGdlLWNvbnNlcnZhdGlv\nbi13b3JrZXIvbm9kZV9tb2R1bGVzL3dyYW5nbGVyL3RlbXBsYXRlcy9taWRk\nbGV3YXJlL21pZGRsZXdhcmUtZW5zdXJlLXJlcS1ib2R5LWRyYWluZWQudHMi\nOwppbXBvcnQgKiBhcyBfX01JRERMRVdBUkVfMV9fIGZyb20gIi9ob21lL3Bo\nb2VuaXgvcmVwb3MvZWRnZS1jb25zZXJ2YXRpb24td29ya2VyL25vZGVfbW9k\ndWxlcy93cmFuZ2xlci90ZW1wbGF0ZXMvbWlkZGxld2FyZS9taWRkbGV3YXJl\nLW1pbmlmbGFyZTMtanNvbi1lcnJvci50cyI7CgoJCQkJZXhwb3J0ICogZnJv\nbSAiL2hvbWUvcGhvZW5peC9yZXBvcy9lZGdlLWNvbnNlcnZhdGlvbi13b3Jr\nZXIvc3JjL3dvcmtlci50cyI7CgoJCQkJZXhwb3J0IGNvbnN0IF9fSU5URVJO\nQUxfV1JBTkdMRVJfTUlERExFV0FSRV9fID0gWwoJCQkJCQoJCQkJCV9fTUlE\nRExFV0FSRV8wX18uZGVmYXVsdCxfX01JRERMRVdBUkVfMV9fLmRlZmF1bHQK\nCQkJCV0KCQkJCWV4cG9ydCBkZWZhdWx0IHdvcmtlcjs=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/edge-conservation-worker/contents/.wrangler/tmp/bundle-vIfLzW/middleware-insertion-facade.js?ref=master","git":"https://api.github.com/repos/SuperInstance/edge-conservation-worker/git/blobs/888295e73440f270cb986ff4d5e730e0254adffb","html":"https://github.com/SuperInstance/edge-conservation-worker/blob/master/.wrangler/tmp/bundle-vIfLzW/middleware-insertion-facade.js"}}

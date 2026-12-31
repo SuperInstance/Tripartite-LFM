@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2585
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:05:51 GMT
+Etag: "bcc77e74612e563529081b0d2e1681b7125b7dcb"
+Last-Modified: Sun, 12 Jul 2026 05:13:21 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DE8C:386C5:815130:CF1CAA:6B35E2AE
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 2035
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 2965
+X-Xss-Protection: 0
+
+{"name":"README.md","path":"README.md","sha":"bcc77e74612e563529081b0d2e1681b7125b7dcb","size":1242,"url":"https://api.github.com/repos/SuperInstance/social-conservation/contents/README.md?ref=main","html_url":"https://github.com/SuperInstance/social-conservation/blob/main/README.md","git_url":"https://api.github.com/repos/SuperInstance/social-conservation/git/blobs/bcc77e74612e563529081b0d2e1681b7125b7dcb","download_url":"https://raw.githubusercontent.com/SuperInstance/social-conservation/main/README.md","type":"file","content":"IyBzb2NpYWwtY29uc2VydmF0aW9uCgoqKlNvY2lhbCBuZXR3b3JrIGNvbnNl\ncnZhdGlvbiBhbmFseXNpcyDigJQgZW5nYWdlbWVudCBsZXZlbCBjb25zZXJ2\nYXRpb24gb24gc3RvY2hhc3RpYyBibG9jayBtb2RlbCBncmFwaHMgdmlhIGdy\nYXBoIExhcGxhY2lhbi4qKgoKQW5hbHl6ZXMgY29uc2VydmF0aW9uIG9mICJl\nbmdhZ2VtZW50IGxldmVsIiBvbiBzb2NpYWwgbmV0d29yayBncmFwaHMgdXNp\nbmcgdGhlIGdyYXBoIExhcGxhY2lhbi4gVXNlcyBzdG9jaGFzdGljIGJsb2Nr\nIG1vZGVscyB0byBnZW5lcmF0ZSByZWFsaXN0aWMgY29tbXVuaXR5IHN0cnVj\ndHVyZS4gTWVhc3VyZXMgaG93IHdlbGwgZW5nYWdlbWVudCBpcyBjb25zZXJ2\nZWQgKHNtb290aCkgYWNyb3NzIHRoZSBzb2NpYWwgZ3JhcGgg4oCUIGhpZ2gg\nY29uc2VydmF0aW9uIG1lYW5zIGNvbW11bml0aWVzIGFyZSBob21vZ2VuZW91\ncy4KCiMjIFdoYXQgVGhpcyBHaXZlcyBZb3UKCi0gKipTdG9jaGFzdGljIGJs\nb2NrIG1vZGVsKiog4oCUIGNvbmZpZ3VyYWJsZSBjb21tdW5pdHkgc3RydWN0\ndXJlIHdpdGggZW5nYWdlbWVudCBhdHRyaWJ1dGVzCi0gKipDb25zZXJ2YXRp\nb24gb2YgZW5nYWdlbWVudCoqIOKAlCBzbW9vdGhuZXNzIG9mIGVuZ2FnZW1l\nbnQgYWNyb3NzIHRoZSBzb2NpYWwgZ3JhcGgKLSAqKkNvbW11bml0eSBkZXRl\nY3Rpb24qKiDigJQgc3BlY3RyYWwgcGFydGl0aW9uaW5nIHZzIGdyb3VuZCB0\ncnV0aAotICoqQnJpZGdlIGRldGVjdGlvbioqIOKAlCBpbnRlci1jb21tdW5p\ndHkgZWRnZXMgd2hlcmUgY29uc2VydmF0aW9uIGJyZWFrcwotICoqQXR0cmli\ndXRlIGluZmx1ZW5jZSoqIOKAlCBjb3JyZWxhdGlvbiwgaG9tb3BoaWx5LCBp\nbmZsdWVuY2UsIGFuZCByYW5kb20gYXR0cmlidXRlIHR5cGVzCgojIyBRdWlj\nayBTdGFydAoKYGBgYmFzaApwaXAgaW5zdGFsbCBudW1weSBuZXR3b3JreCBt\nYXRwbG90bGliCnB5dGhvbiBhbmFseXNpcy5weQpgYGAKCiMjIEhvdyBJdCBG\naXRzCgpQYXJ0IG9mIHRoZSBTdXBlckluc3RhbmNlIGVjb3N5c3RlbToKCi0g\nKipbcGVyc2lzdGVudC1zb2NpYWxdKGh0dHBzOi8vZ2l0aHViLmNvbS9TdXBl\nckluc3RhbmNlL3BlcnNpc3RlbnQtc29jaWFsKSoqIOKAlCBTb2NpYWwgbmV0\nd29yayBUREEgaW4gR28KLSAqKnNvY2lhbC1jb25zZXJ2YXRpb24qKiDigJQg\nU29jaWFsIG5ldHdvcmsgc3BlY3RyYWwgYW5hbHlzaXMgaW4gUHl0aG9uICh0\naGlzIHJlcG8pCgojIyBMaWNlbnNlCgpNSVQK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/social-conservation/contents/README.md?ref=main","git":"https://api.github.com/repos/SuperInstance/social-conservation/git/blobs/bcc77e74612e563529081b0d2e1681b7125b7dcb","html":"https://github.com/SuperInstance/social-conservation/blob/main/README.md"}}

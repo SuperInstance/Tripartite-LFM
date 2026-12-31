@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3723
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:20:51 GMT
+Etag: "53f9ac3e1b08c5f03ae7b10eef0511447fb05a48"
+Last-Modified: Wed, 10 Jun 2026 16:39:04 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5C5:68D0F:84F5B6:D39302:6B35E633
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3872
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1128
+X-Xss-Protection: 0
+
+{"name":"FUTURE-INTEGRATION.md","path":"docs/FUTURE-INTEGRATION.md","sha":"53f9ac3e1b08c5f03ae7b10eef0511447fb05a48","size":1966,"url":"https://api.github.com/repos/SuperInstance/conservation-verify-c/contents/docs/FUTURE-INTEGRATION.md?ref=master","html_url":"https://github.com/SuperInstance/conservation-verify-c/blob/master/docs/FUTURE-INTEGRATION.md","git_url":"https://api.github.com/repos/SuperInstance/conservation-verify-c/git/blobs/53f9ac3e1b08c5f03ae7b10eef0511447fb05a48","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-verify-c/master/docs/FUTURE-INTEGRATION.md","type":"file","content":"IyBGdXR1cmUgSW50ZWdyYXRpb246IGNvbnNlcnZhdGlvbi12ZXJpZnktYwoK\nIyMgQ3VycmVudCBTdGF0ZQpDIGltcGxlbWVudGF0aW9uIG9mIGNvbnNlcnZh\ndGlvbiBsYXcgdmVyaWZpY2F0aW9uIGZvciB0ZXJuYXJ5IGFnZW50cy4gQ2hl\nY2tzIHRoYXQgZW5lcmd5LCBzdXJwcmlzZSwgYW5kIHBvcHVsYXRpb24gYXJl\nIGNvbnNlcnZlZCBhY3Jvc3MgdGVybmFyeSB0cmFuc2Zvcm1hdGlvbnMsIHdp\ndGggdmlvbGF0aW9uIHJlcG9ydGluZy4KCiMjIEludGVncmF0aW9uIE9wcG9y\ndHVuaXRpZXMKCiMjIyBXaXRoIGNvbnNlcnZhdGlvbi1tYXRyaXgtYwpUaGUg\nbWF0cml4IGltcGxlbWVudHMgY29uc2VydmF0aW9uOyB2ZXJpZmljYXRpb24g\nY2hlY2tzIGl0LiBUb2dldGhlciBvbiBFU1AzMjogdGhlIG1hdHJpeCBydW5z\nIGluIHRoZSBob3QgcGF0aCAoZXZlcnkgY2VsbCB0aWNrKSwgdGhlIHZlcmlm\naWVyIHJ1bnMgcGVyaW9kaWNhbGx5IChldmVyeSBOIHRpY2tzKS4gSWYgdGhl\nIHZlcmlmaWVyIGZpbmRzIGEgZHJpZnQsIGl0IHRyaWdnZXJzIGEgcmVjYWxp\nYnJhdGlvbiBvZiB0aGUgY29uc2VydmF0aW9uIG1hdHJpeC4KCiMjIyBXaXRo\nIHRlcm5hcnktZW5lcmd5IChSdXN0KQpSdXN0IHByb3ZpZGVzIHRoZSB0aGVv\ncmV0aWNhbCBjb25zZXJ2YXRpb24gZnJhbWV3b3JrOyBDIHByb3ZpZGVzIHRo\nZSBvbi1kZXZpY2UgdmVyaWZpY2F0aW9uLiBDcm9zcy1sYW5ndWFnZSBjb25z\naXN0ZW5jeTogdGhlIHNhbWUgY29uc2VydmF0aW9uIHRlc3QgaW4gUnVzdCBh\nbmQgQyBtdXN0IHByb2R1Y2UgaWRlbnRpY2FsIHJlc3VsdHMuIEFueSBkaXNj\ncmVwYW5jeSBpcyBhIGJ1Zy4KCiMjIyBXaXRoIHRlcm5hcnktZmFpbHVyZQpD\nb25zZXJ2YXRpb24gdmlvbGF0aW9ucyBhcmUgZmFpbHVyZSBldmVudHMuIFdo\nZW4gdGhlIHZlcmlmaWVyIGRldGVjdHMgYSB2aW9sYXRpb24sIGl0IGZlZWRz\nIGludG8gdGhlIGZhaWx1cmUgYW5hbHlzaXMgZnJhbWV3b3JrLiBgRmFpbHVy\nZU1vZGU6OkNyaXRpY2FsYCBmb3IgZW5lcmd5IGNvbnNlcnZhdGlvbiB2aW9s\nYXRpb25zIChzaG91bGQgbmV2ZXIgaGFwcGVuKSwgYE5lZ2xpZ2libGVgIGZv\nciBmbG9hdGluZy1wb2ludCByb3VuZGluZyBkcmlmdC4KCiMjIFBvdGVudGlh\nbCBpbiBNYXR1cmUgU3lzdGVtcwpJbiByb29tLWFzLWNvZGVzcGFjZSwgY29u\nc2VydmF0aW9uIHZlcmlmaWNhdGlvbiBpcyB0aGUgaW50ZWdyaXR5IGNoZWNr\nLiBFdmVyeSByb29tIHJ1bnMgdGhlIHZlcmlmaWVyLiBJZiBhIHJvb20gdmlv\nbGF0ZXMgY29uc2VydmF0aW9uIGxhd3MsIGl0IGlzIGZsYWdnZWQgZm9yIGlu\ndmVzdGlnYXRpb24uIFBMQVRPIGFnZ3JlZ2F0ZXMgdmVyaWZpY2F0aW9uIHJl\nc3VsdHMgYWNyb3NzIHRoZSBmbGVldCwgaWRlbnRpZnlpbmcgc3lzdGVtaWMg\nY29uc2VydmF0aW9uIGlzc3VlcyBiZWZvcmUgdGhleSBjYXNjYWRlLgoKIyMg\nQ3Jvc3MtUG9sbGluYXRpb24gSWRlYXMKLSBWZXJpZmljYXRpb24gYXMgYSBj\nb250aW51b3VzIGludGVncml0eSBjaGVjayDigJQgcm9vbXMgc2VsZi1hdWRp\ndCB0aGVpciBjb25zZXJ2YXRpb24gY29tcGxpYW5jZQotIENyb3NzLWRldmlj\nZSB2ZXJpZmljYXRpb246IGNvbXBhcmUgY29uc2VydmF0aW9uIG1hdHJpY2Vz\nIGJldHdlZW4gZGV2aWNlcyBydW5uaW5nIHRoZSBzYW1lIHJvb20KLSBWZXJp\nZmljYXRpb24gZnJlcXVlbmN5IHR1bmluZzogdmVyaWZ5IG9mdGVuIG9uIHZv\nbGF0aWxlIHJvb21zLCByYXJlbHkgb24gc3RhYmxlIG9uZXMKCiMjIERlcGVu\nZGVuY2llcyBmb3IgTmV4dCBTdGVwcwotIEludGVncmF0aW9uIHdpdGggY29u\nc2VydmF0aW9uLW1hdHJpeC1jIGZvciBob3QtcGF0aCArIGJhY2tncm91bmQg\ndmVyaWZpY2F0aW9uCi0gQ3Jvc3MtdmFsaWRhdGlvbiB0ZXN0IHN1aXRlIHdp\ndGggUnVzdCB0ZXJuYXJ5LWVuZXJneQotIFZpb2xhdGlvbiByZXBvcnRpbmcg\ncHJvdG9jb2wgZm9yIFBMQVRPIGFnZ3JlZ2F0aW9uCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-verify-c/contents/docs/FUTURE-INTEGRATION.md?ref=master","git":"https://api.github.com/repos/SuperInstance/conservation-verify-c/git/blobs/53f9ac3e1b08c5f03ae7b10eef0511447fb05a48","html":"https://github.com/SuperInstance/conservation-verify-c/blob/master/docs/FUTURE-INTEGRATION.md"}}

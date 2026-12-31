@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3931
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:00:27 GMT
+Etag: "5450c88d23dddfb28c60f412c432001e452ebed5"
+Last-Modified: Sun, 12 Jul 2026 03:49:52 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D941:11020:825D33:CFE8DE:6B35E16B
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 2246
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 2754
+X-Xss-Protection: 0
+
+{"name":"clean-python.py","path":"samples/clean-python.py","sha":"5450c88d23dddfb28c60f412c432001e452ebed5","size":2163,"url":"https://api.github.com/repos/SuperInstance/code-conservation/contents/samples/clean-python.py?ref=main","html_url":"https://github.com/SuperInstance/code-conservation/blob/main/samples/clean-python.py","git_url":"https://api.github.com/repos/SuperInstance/code-conservation/git/blobs/5450c88d23dddfb28c60f412c432001e452ebed5","download_url":"https://raw.githubusercontent.com/SuperInstance/code-conservation/main/samples/clean-python.py","type":"file","content":"IyBDbGVhbiBQeXRob24gZGF0YSBwcm9jZXNzaW5nIHBpcGVsaW5lCgpkZWYg\ncmVhZF9kYXRhKGZpbGVwYXRoKToKICAgIHdpdGggb3BlbihmaWxlcGF0aCwg\nJ3InKSBhcyBmOgogICAgICAgIGxpbmVzID0gZi5yZWFkbGluZXMoKQogICAg\ncmV0dXJuIGxpbmVzCgpkZWYgcGFyc2VfbGluZShsaW5lKToKICAgIHBhcnRz\nID0gbGluZS5zdHJpcCgpLnNwbGl0KCcsJykKICAgIHJldHVybiB7J25hbWUn\nOiBwYXJ0c1swXSwgJ3ZhbHVlJzogZmxvYXQocGFydHNbMV0pLCAnY2F0ZWdv\ncnknOiBwYXJ0c1syXX0KCmRlZiBmaWx0ZXJfYnlfY2F0ZWdvcnkocmVjb3Jk\ncywgY2F0ZWdvcnkpOgogICAgcmV0dXJuIFtyIGZvciByIGluIHJlY29yZHMg\naWYgclsnY2F0ZWdvcnknXSA9PSBjYXRlZ29yeV0KCmRlZiBjb21wdXRlX2F2\nZXJhZ2UocmVjb3Jkcyk6CiAgICBpZiBub3QgcmVjb3JkczoKICAgICAgICBy\nZXR1cm4gMC4wCiAgICB0b3RhbCA9IHN1bShyWyd2YWx1ZSddIGZvciByIGlu\nIHJlY29yZHMpCiAgICByZXR1cm4gdG90YWwgLyBsZW4ocmVjb3JkcykKCmRl\nZiBjb21wdXRlX21lZGlhbihyZWNvcmRzKToKICAgIHZhbHVlcyA9IHNvcnRl\nZChbclsndmFsdWUnXSBmb3IgciBpbiByZWNvcmRzXSkKICAgIG4gPSBsZW4o\ndmFsdWVzKQogICAgaWYgbiAlIDIgPT0gMDoKICAgICAgICByZXR1cm4gKHZh\nbHVlc1tuIC8vIDIgLSAxXSArIHZhbHVlc1tuIC8vIDJdKSAvIDIKICAgIHJl\ndHVybiB2YWx1ZXNbbiAvLyAyXQoKZGVmIGNvbXB1dGVfc3RkZGV2KHJlY29y\nZHMsIG1lYW4pOgogICAgaWYgbm90IHJlY29yZHM6CiAgICAgICAgcmV0dXJu\nIDAuMAogICAgdmFyaWFuY2UgPSBzdW0oKHJbJ3ZhbHVlJ10gLSBtZWFuKSAq\nKiAyIGZvciByIGluIHJlY29yZHMpIC8gbGVuKHJlY29yZHMpCiAgICByZXR1\ncm4gdmFyaWFuY2UgKiogMC41CgpkZWYgZ3JvdXBfYnlfY2F0ZWdvcnkocmVj\nb3Jkcyk6CiAgICBncm91cHMgPSB7fQogICAgZm9yIHIgaW4gcmVjb3JkczoK\nICAgICAgICBjYXQgPSByWydjYXRlZ29yeSddCiAgICAgICAgaWYgY2F0IG5v\ndCBpbiBncm91cHM6CiAgICAgICAgICAgIGdyb3Vwc1tjYXRdID0gW10KICAg\nICAgICBncm91cHNbY2F0XS5hcHBlbmQocikKICAgIHJldHVybiBncm91cHMK\nCmRlZiBjb21wdXRlX3N0YXRzKHJlY29yZHMpOgogICAgYXZnID0gY29tcHV0\nZV9hdmVyYWdlKHJlY29yZHMpCiAgICBtZWQgPSBjb21wdXRlX21lZGlhbihy\nZWNvcmRzKQogICAgc3RkID0gY29tcHV0ZV9zdGRkZXYocmVjb3JkcywgYXZn\nKQogICAgcmV0dXJuIHsnYXZlcmFnZSc6IGF2ZywgJ21lZGlhbic6IG1lZCwg\nJ3N0ZGRldic6IHN0ZCwgJ2NvdW50JzogbGVuKHJlY29yZHMpfQoKZGVmIGZv\ncm1hdF9yZXBvcnQoc3RhdHMsIGNhdGVnb3J5KToKICAgIGxpbmVzID0gWwog\nICAgICAgIGYiPT09IFJlcG9ydCBmb3Ige2NhdGVnb3J5fSA9PT0iLAogICAg\nICAgIGYiICBDb3VudDogICB7c3RhdHNbJ2NvdW50J119IiwKICAgICAgICBm\nIiAgQXZlcmFnZToge3N0YXRzWydhdmVyYWdlJ106LjJmfSIsCiAgICAgICAg\nZiIgIE1lZGlhbjogIHtzdGF0c1snbWVkaWFuJ106LjJmfSIsCiAgICAgICAg\nZiIgIFN0ZERldjogIHtzdGF0c1snc3RkZGV2J106LjJmfSIsCiAgICBdCiAg\nICByZXR1cm4gJ1xuJy5qb2luKGxpbmVzKQoKZGVmIHN1bW1hcml6ZV9hbGwo\ncmVjb3Jkcyk6CiAgICBncm91cHMgPSBncm91cF9ieV9jYXRlZ29yeShyZWNv\ncmRzKQogICAgcmVwb3J0cyA9IFtdCiAgICBmb3IgY2F0ZWdvcnksIHJlY3Mg\naW4gZ3JvdXBzLml0ZW1zKCk6CiAgICAgICAgc3RhdHMgPSBjb21wdXRlX3N0\nYXRzKHJlY3MpCiAgICAgICAgcmVwb3J0ID0gZm9ybWF0X3JlcG9ydChzdGF0\ncywgY2F0ZWdvcnkpCiAgICAgICAgcmVwb3J0cy5hcHBlbmQocmVwb3J0KQog\nICAgcmV0dXJuICdcblxuJy5qb2luKHJlcG9ydHMpCgpkZWYgcnVuX3BpcGVs\naW5lKGZpbGVwYXRoKToKICAgIHJhdyA9IHJlYWRfZGF0YShmaWxlcGF0aCkK\nICAgIHJlY29yZHMgPSBbcGFyc2VfbGluZShsaW5lKSBmb3IgbGluZSBpbiBy\nYXcgaWYgbGluZS5zdHJpcCgpXQogICAgcmVwb3J0ID0gc3VtbWFyaXplX2Fs\nbChyZWNvcmRzKQogICAgcmV0dXJuIHJlcG9ydAoKaWYgX19uYW1lX18gPT0g\nJ19fbWFpbl9fJzoKICAgIHByaW50KHJ1bl9waXBlbGluZSgnZGF0YS5jc3Yn\nKSkK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/code-conservation/contents/samples/clean-python.py?ref=main","git":"https://api.github.com/repos/SuperInstance/code-conservation/git/blobs/5450c88d23dddfb28c60f412c432001e452ebed5","html":"https://github.com/SuperInstance/code-conservation/blob/main/samples/clean-python.py"}}

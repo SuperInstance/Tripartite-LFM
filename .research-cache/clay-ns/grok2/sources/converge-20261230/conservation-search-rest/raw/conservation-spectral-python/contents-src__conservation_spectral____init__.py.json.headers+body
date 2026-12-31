@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2694
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:19:36 GMT
+Etag: "653940c0139d1974cee3ba15bffb5853173bed94"
+Last-Modified: Sun, 12 Jul 2026 03:53:04 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FE8C:33F6C0:801829:CEA7D2:6B35E5E7
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3931
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1069
+X-Xss-Protection: 0
+
+{"name":"__init__.py","path":"src/conservation_spectral/__init__.py","sha":"653940c0139d1974cee3ba15bffb5853173bed94","size":1150,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-python/contents/src/conservation_spectral/__init__.py?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-python/blob/main/src/conservation_spectral/__init__.py","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-python/git/blobs/653940c0139d1974cee3ba15bffb5853173bed94","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-python/main/src/conservation_spectral/__init__.py","type":"file","content":"IiIiQ29uc2VydmF0aW9uIFNwZWN0cmFsIFNESyDigJQgc3BlY3RyYWwgYW5h\nbHlzaXMgb2YgdGVuc2lvbiBncmFwaHMuIiIiCgpfX3ZlcnNpb25fXyA9ICIw\nLjEuMCIKCmZyb20gLmdyYXBoIGltcG9ydCBUZW5zaW9uR3JhcGgKZnJvbSAu\nbGFwbGFjaWFuIGltcG9ydCBMYXBsYWNpYW4sIGJ1aWxkX2xhcGxhY2lhbgpm\ncm9tIC5laWdlbiBpbXBvcnQgRWlnZW5EZWNvbXBvc2l0aW9uLCBlaWdlbmRl\nY29tcG9zZQpmcm9tIC5jb25zZXJ2YXRpb24gaW1wb3J0ICgKICAgIGNvbnNl\ncnZhdGlvbl9yYXRpbywKICAgIGNvbnNlcnZhdGlvbl9yYXRpb3MsCiAgICBz\ncGVjdHJhbF9nYXAsCiAgICBjaGVlZ2VyX2NvbnN0YW50LAogICAgYW5hbHl6\nZSwKICAgIENvbnNlcnZhdGlvblJlcG9ydCwKICAgIENvbnNlcnZhdGlvblJh\ndGlvLAopCmZyb20gLnRyYWNrZXIgaW1wb3J0IENvbnNlcnZhdGlvblRyYWNr\nZXIsIEFsZXJ0CmZyb20gLmZpbmdlcnByaW50IGltcG9ydCBzcGVjdHJhbF9m\naW5nZXJwcmludF9oYXNoLCBjb21wYXJlX2ZpbmdlcnByaW50cywgc3BlY3Ry\nYWxfZmluZ2VycHJpbnQKZnJvbSAuYW5vbWFseSBpbXBvcnQgQW5vbWFseSwg\nQW5vbWFseVR5cGUsIEZpeCwgZGV0ZWN0X2Fub21hbGllcywgc3VnZ2VzdF9j\nb3JyZWN0aW9uCgpfX2FsbF9fID0gWwogICAgIlRlbnNpb25HcmFwaCIsCiAg\nICAiTGFwbGFjaWFuIiwKICAgICJidWlsZF9sYXBsYWNpYW4iLAogICAgIkVp\nZ2VuRGVjb21wb3NpdGlvbiIsCiAgICAiZWlnZW5kZWNvbXBvc2UiLAogICAg\nImNvbnNlcnZhdGlvbl9yYXRpbyIsCiAgICAiY29uc2VydmF0aW9uX3JhdGlv\ncyIsCiAgICAic3BlY3RyYWxfZ2FwIiwKICAgICJjaGVlZ2VyX2NvbnN0YW50\nIiwKICAgICJhbmFseXplIiwKICAgICJDb25zZXJ2YXRpb25SZXBvcnQiLAog\nICAgIkNvbnNlcnZhdGlvblJhdGlvIiwKICAgICJDb25zZXJ2YXRpb25UcmFj\na2VyIiwKICAgICJBbGVydCIsCiAgICAic3BlY3RyYWxfZmluZ2VycHJpbnRf\naGFzaCIsCiAgICAiY29tcGFyZV9maW5nZXJwcmludHMiLAogICAgInNwZWN0\ncmFsX2ZpbmdlcnByaW50IiwKICAgICJBbm9tYWx5IiwKICAgICJBbm9tYWx5\nVHlwZSIsCiAgICAiRml4IiwKICAgICJkZXRlY3RfYW5vbWFsaWVzIiwKICAg\nICJzdWdnZXN0X2NvcnJlY3Rpb24iLApdCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-python/contents/src/conservation_spectral/__init__.py?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-python/git/blobs/653940c0139d1974cee3ba15bffb5853173bed94","html":"https://github.com/SuperInstance/conservation-spectral-python/blob/main/src/conservation_spectral/__init__.py"}}

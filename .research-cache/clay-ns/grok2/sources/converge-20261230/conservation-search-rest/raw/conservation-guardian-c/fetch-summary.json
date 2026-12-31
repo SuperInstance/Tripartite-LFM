@@ -1,0 +1,49 @@
+{
+  "name": "conservation-guardian-c",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T03:51:42Z",
+  "language": "C",
+  "stars": 0,
+  "description": "C11 resource conservation monitor \u2014 budget, profile, detect, report pattern for CPU, memory, disk, and bandwidth tracking",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-guardian-c",
+  "head_http": "200",
+  "head_sha": "7351b23ec6f9ccdd45275e7f7ee4d00c308b7483",
+  "head_date": "2026-07-12T03:51:40Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "7351b23ec6f9ccdd45275e7f7ee4d00c308b7483",
+  "blob_count": 10,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "AGENT.md",
+    "LICENSE",
+    "Makefile",
+    "README.md",
+    "include/conservation_guardian.h",
+    "src/conservation_guardian.c",
+    "tests/test_conservation_guardian.c"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 5,
+  "source_selected": [
+    "src/conservation_guardian.c",
+    ".github/workflows/ci.yml",
+    "include/conservation_guardian.h",
+    "tests/test_conservation_guardian.c",
+    "Makefile"
+  ],
+  "source_http": {
+    "src/conservation_guardian.c": "200",
+    ".github/workflows/ci.yml": "200",
+    "include/conservation_guardian.h": "200",
+    "tests/test_conservation_guardian.c": "200",
+    "Makefile": "200"
+  }
+}

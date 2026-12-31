@@ -1,0 +1,12 @@
+[package]
+name = "lau-conservation-guard"
+version = "0.2.0"
+edition = "2021"
+description = "In-memory spend and refund ledger with a fixed budget and per-room, per-model and per-operation totals, for the LAU construct"
+exclude = ["AGENT.md", "CLAUDE.md", "memory/"]
+license = "MIT"
+repository = "https://github.com/SuperInstance/lau-conservation-guard"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

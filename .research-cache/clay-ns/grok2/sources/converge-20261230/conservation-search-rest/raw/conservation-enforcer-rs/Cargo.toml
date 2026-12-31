@@ -1,0 +1,22 @@
+[package]
+name = "conservation-enforcer-rs"
+version = "0.2.0"
+edition = "2021"
+description = "Passes LLM output through only if a FLUX bytecode policy halts within a cycle limit. Does not inspect the text."
+license = "MIT"
+repository = "https://github.com/SuperInstance/conservation-enforcer-rs"
+homepage = "https://github.com/SuperInstance/conservation-enforcer-rs"
+readme = "README.md"
+keywords = ["flux", "vm", "conservation", "enforcement", "llm"]
+categories = ["virtualization", "embedded"]
+
+[dependencies]
+fluxvm = "0.1.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+async-trait = "0.1"
+tokio = { version = "1", features = ["full"] }
+
+[dev-dependencies]
+tokio-test = "0.4"

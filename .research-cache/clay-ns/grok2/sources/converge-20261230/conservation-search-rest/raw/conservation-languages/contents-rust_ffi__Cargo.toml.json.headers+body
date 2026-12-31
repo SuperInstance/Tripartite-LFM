@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1394
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:03:19 GMT
+Etag: "1e0be8865b8988fad2d07288cf4447067fd6cf9e"
+Last-Modified: Sun, 12 Jul 2026 03:51:43 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEEB:250DEF:8584E5:D383F8:6B35E217
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 2147
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 2853
+X-Xss-Protection: 0
+
+{"name":"Cargo.toml","path":"rust_ffi/Cargo.toml","sha":"1e0be8865b8988fad2d07288cf4447067fd6cf9e","size":312,"url":"https://api.github.com/repos/SuperInstance/conservation-languages/contents/rust_ffi/Cargo.toml?ref=master","html_url":"https://github.com/SuperInstance/conservation-languages/blob/master/rust_ffi/Cargo.toml","git_url":"https://api.github.com/repos/SuperInstance/conservation-languages/git/blobs/1e0be8865b8988fad2d07288cf4447067fd6cf9e","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-languages/master/rust_ffi/Cargo.toml","type":"file","content":"W3BhY2thZ2VdCm5hbWUgPSAiZmxlZXQtY29tcHV0ZSIKdmVyc2lvbiA9ICIw\nLjEuMCIKZWRpdGlvbiA9ICIyMDIxIgpkZXNjcmlwdGlvbiA9ICJGRkkgbGli\ncmFyeSBmb3IgQ2hhcGVsIGludGVncmF0aW9uIOKAlCBicmFuY2hsZXNzIHRl\ncm5hcnkgZmxlZXQgY29tcHV0ZSIKbGljZW5zZSA9ICJNSVQiCgpbbGliXQpu\nYW1lID0gImZsZWV0X2NvbXB1dGUiCmNyYXRlLXR5cGUgPSBbImNkeWxpYiIs\nICJybGliIl0KCltwcm9maWxlLnJlbGVhc2VdCm9wdC1sZXZlbCA9IDMKbHRv\nID0gdHJ1ZQpjb2RlZ2VuLXVuaXRzID0gMQpwYW5pYyA9ICJhYm9ydCIK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-languages/contents/rust_ffi/Cargo.toml?ref=master","git":"https://api.github.com/repos/SuperInstance/conservation-languages/git/blobs/1e0be8865b8988fad2d07288cf4447067fd6cf9e","html":"https://github.com/SuperInstance/conservation-languages/blob/master/rust_ffi/Cargo.toml"}}

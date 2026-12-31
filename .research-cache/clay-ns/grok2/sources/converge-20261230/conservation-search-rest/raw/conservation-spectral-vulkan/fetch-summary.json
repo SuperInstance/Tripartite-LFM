@@ -1,0 +1,60 @@
+{
+  "name": "conservation-spectral-vulkan",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T03:53:18Z",
+  "language": "C++",
+  "stars": 1,
+  "description": "Conservation Spectral SDK \u2014 Vulkan compute shaders for GPU-accelerated spectral graph analysis",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-spectral-vulkan",
+  "head_http": "200",
+  "head_sha": "9517a8bf96dcb2bfb0dfa402ac579ee2ea156921",
+  "head_date": "2026-07-12T03:53:16Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "9517a8bf96dcb2bfb0dfa402ac579ee2ea156921",
+  "blob_count": 11,
+  "first_party_paths": [
+    ".gitignore",
+    "CMakeLists.txt",
+    "LICENSE",
+    "README.md",
+    "include/conservation_spectral/vulkan_engine.h",
+    "shaders/conservation.comp",
+    "shaders/fiedler.comp",
+    "shaders/laplacian.comp",
+    "shaders/power_iteration.comp",
+    "src/vulkan_engine.cpp",
+    "tests/test_chord.cpp"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 7,
+  "source_selected": [
+    "src/vulkan_engine.cpp",
+    "include/conservation_spectral/vulkan_engine.h",
+    "shaders/conservation.comp",
+    "shaders/fiedler.comp",
+    "shaders/laplacian.comp",
+    "shaders/power_iteration.comp",
+    "tests/test_chord.cpp",
+    "CMakeLists.txt"
+  ],
+  "source_http": {
+    "src/vulkan_engine.cpp": "200",
+    "include/conservation_spectral/vulkan_engine.h": "200",
+    "shaders/conservation.comp": "200",
+    "shaders/fiedler.comp": "200",
+    "shaders/laplacian.comp": "200",
+    "shaders/power_iteration.comp": "200",
+    "tests/test_chord.cpp": "200",
+    "CMakeLists.txt": "200"
+  },
+  "fill_http": {
+    "CMakeLists.txt": "200"
+  }
+}

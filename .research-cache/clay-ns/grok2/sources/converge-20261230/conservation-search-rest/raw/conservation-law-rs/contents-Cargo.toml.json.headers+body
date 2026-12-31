@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1851
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:15:17 GMT
+Etag: "bf537c2770151bbe50c5c4d9941b45adf6e90d2d"
+Last-Modified: Mon, 13 Jul 2026 05:10:17 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: C46E:2CD7FB:83D793:D27525:6B35E4E5
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1595
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3405
+X-Xss-Protection: 0
+
+{"name":"Cargo.toml","path":"Cargo.toml","sha":"bf537c2770151bbe50c5c4d9941b45adf6e90d2d","size":703,"url":"https://api.github.com/repos/SuperInstance/conservation-law-rs/contents/Cargo.toml?ref=main","html_url":"https://github.com/SuperInstance/conservation-law-rs/blob/main/Cargo.toml","git_url":"https://api.github.com/repos/SuperInstance/conservation-law-rs/git/blobs/bf537c2770151bbe50c5c4d9941b45adf6e90d2d","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-law-rs/main/Cargo.toml","type":"file","content":"W3BhY2thZ2VdCm5hbWUgPSAiY29uc2VydmF0aW9uLWxhdyIKdmVyc2lvbiA9\nICIwLjEuMCIKZWRpdGlvbiA9ICIyMDIxIgphdXRvZXhhbXBsZXMgPSBmYWxz\nZQphdXRob3JzID0gWyJTdXBlckluc3RhbmNlIDxkZXZAc3VwZXJpbnN0YW5j\nZS5haT4iXQpkZXNjcmlwdGlvbiA9ICJDb25zZXJ2YXRpb24gbGF3cyBmb3Ig\nYWdlbnQgZHluYW1pY3Mg4oCUIExhZ3JhbmdpYW4gbWVjaGFuaWNzLCBOb2V0\naGVyIHRoZW9yZW0sIGFuZCBzeW1tZXRyeS1iYXNlZCBjb25zZXJ2YXRpb24g\ndmVyaWZpY2F0aW9uIgpsaWNlbnNlID0gIk1JVCBPUiBBcGFjaGUtMi4wIgpy\nZXBvc2l0b3J5ID0gImh0dHBzOi8vZ2l0aHViLmNvbS9TdXBlckluc3RhbmNl\nL2NvbnNlcnZhdGlvbi1sYXctcnMiCgpbZGVwZW5kZW5jaWVzXQpudW0tdHJh\naXRzID0gIjAuMiIKdGhpc2Vycm9yID0gIjEuMCIKCltkZXYtZGVwZW5kZW5j\naWVzXQpwcm9wdGVzdCA9ICIxLjUiCmFwcHJveCA9ICIwLjUiCnJhbmQgPSAi\nMC44IgoKW1tleGFtcGxlXV0KbmFtZSA9ICJoYXJtb25pY19vc2NpbGxhdG9y\nIgoKW1tleGFtcGxlXV0KbmFtZSA9ICJub2V0aGVyX3ZlcmlmaWNhdGlvbiIK\nCltbZXhhbXBsZV1dCm5hbWUgPSAiY29uc2VydmF0aW9uX2J1ZGdldCIKCltb\nZXhhbXBsZV1dCm5hbWUgPSAidGhlcm1vc3RhdF9hZ2VudCIKCltbZXhhbXBs\nZV1dCm5hbWUgPSAibGxtX2Rpc3BhdGNoZXIiCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-law-rs/contents/Cargo.toml?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-law-rs/git/blobs/bf537c2770151bbe50c5c4d9941b45adf6e90d2d","html":"https://github.com/SuperInstance/conservation-law-rs/blob/main/Cargo.toml"}}

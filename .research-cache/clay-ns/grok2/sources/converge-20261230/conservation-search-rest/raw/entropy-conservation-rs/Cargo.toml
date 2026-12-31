@@ -1,0 +1,16 @@
+[package]
+license = "MIT"
+name = "entropy-conservation-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Entropy conservation tracking with transfer protocol, budget allocation, and double-entry accounting"
+
+repository = "https://github.com/SuperInstance/entropy-conservation-rs"
+homepage = "https://github.com/SuperInstance/entropy-conservation-rs"
+documentation = "https://docs.rs/entropy-conservation-rs"
+readme = "README.md"
+keywords = ["entropy", "conservation", "mathematics", "rust"]
+categories = ["mathematics", "science"]
+[dependencies]
+
+[dev-dependencies]

@@ -1,0 +1,48 @@
+{
+  "name": "entropy-conservation-rs",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "master",
+  "pushed_at": "2026-12-28T22:04:34Z",
+  "language": "Rust",
+  "stars": 1,
+  "description": "Entropy conservation tracking with Hodge decomposition \u2014 gradient, curl, and harmonic components for fleet systems",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/entropy-conservation-rs",
+  "head_http": "200",
+  "head_sha": "9cc85dee394052c5e4c49abfa5ef0b478edc0461",
+  "head_date": "2026-12-28T22:04:30Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "9cc85dee394052c5e4c49abfa5ef0b478edc0461",
+  "blob_count": 11,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "AGENT.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "INTEGRATION.md",
+    "LICENSE",
+    "README.md",
+    "src/hodge_decomposition.rs",
+    "src/lib.rs"
+  ],
+  "results_http": "404",
+  "cargo_http": "200",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 4,
+  "source_selected": [
+    "src/hodge_decomposition.rs",
+    "src/lib.rs",
+    ".github/workflows/ci.yml",
+    "INTEGRATION.md"
+  ],
+  "source_http": {
+    "src/hodge_decomposition.rs": "200",
+    "src/lib.rs": "200",
+    ".github/workflows/ci.yml": "200",
+    "INTEGRATION.md": "200"
+  }
+}

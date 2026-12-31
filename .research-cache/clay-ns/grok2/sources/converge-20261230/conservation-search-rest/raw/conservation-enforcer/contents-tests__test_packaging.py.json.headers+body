@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1834
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:09:52 GMT
+Etag: "bd2bda99e37022bfd4dc2ca5e4b8c1132942b4ce"
+Last-Modified: Thu, 24 Dec 2026 22:47:53 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5C3:6DB41:813CC1:CFD476:6B35E39F
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4495
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 505
+X-Xss-Protection: 0
+
+{"name":"test_packaging.py","path":"tests/test_packaging.py","sha":"bd2bda99e37022bfd4dc2ca5e4b8c1132942b4ce","size":620,"url":"https://api.github.com/repos/SuperInstance/conservation-enforcer/contents/tests/test_packaging.py?ref=main","html_url":"https://github.com/SuperInstance/conservation-enforcer/blob/main/tests/test_packaging.py","git_url":"https://api.github.com/repos/SuperInstance/conservation-enforcer/git/blobs/bd2bda99e37022bfd4dc2ca5e4b8c1132942b4ce","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-enforcer/main/tests/test_packaging.py","type":"file","content":"IiIiV2hhdCBwZW9wbGUgaW5zdGFsbCBpcyB3aGF0IGlzIGluIHRoaXMgcmVw\nb3NpdG9yeS4iIiIKaW1wb3J0IGltcG9ydGxpYi5tZXRhZGF0YQppbXBvcnQg\nc3VicHJvY2VzcwppbXBvcnQgc3lzCgppbXBvcnQgY29uc2VydmF0aW9uX2Vu\nZm9yY2VyCgoKZGVmIHRlc3RfdmVyc2lvbl9tYXRjaGVzX3RoZV9pbnN0YWxs\nZWRfcGFja2FnZSgpOgogICAgYXNzZXJ0IGNvbnNlcnZhdGlvbl9lbmZvcmNl\nci5fX3ZlcnNpb25fXyA9PSBpbXBvcnRsaWIubWV0YWRhdGEudmVyc2lvbigi\nY29uc2VydmF0aW9uLWVuZm9yY2VyIikKCgpkZWYgdGVzdF9ib3RfaW1wb3J0\nc193aXRob3V0X3B5Z2l0aHViKCk6CiAgICBjb2RlID0gKCJpbXBvcnQgc3lz\nOyBzeXMubW9kdWxlc1snZ2l0aHViJ10gPSBOb25lOyAiCiAgICAgICAgICAg\nICJpbXBvcnQgZ2l0aHViX2JvdC5jb25zZXJ2YXRpb25fZ2l0aHViX2JvdCBh\ncyBiOyBhc3NlcnQgbm90IGIuR0lUSFVCX0FWQUlMQUJMRSIpCiAgICBwcm9j\nID0gc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCAiLWMiLCBjb2Rl\nXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgYXNzZXJ0\nIHByb2MucmV0dXJuY29kZSA9PSAwLCBwcm9jLnN0ZGVycgo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-enforcer/contents/tests/test_packaging.py?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-enforcer/git/blobs/bd2bda99e37022bfd4dc2ca5e4b8c1132942b4ce","html":"https://github.com/SuperInstance/conservation-enforcer/blob/main/tests/test_packaging.py"}}

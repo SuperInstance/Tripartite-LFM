@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1400
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:14:17 GMT
+Etag: "6713103f5460fdb1103f9d889fe6b20ade297269"
+Last-Modified: Sun, 27 Dec 2026 11:15:21 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D96C:28AFFE:842E48:D24F2D:6B35E4A8
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1648
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3352
+X-Xss-Protection: 0
+
+{"name":"contract_example.rs","path":"examples/contract_example.rs","sha":"6713103f5460fdb1103f9d889fe6b20ade297269","size":302,"url":"https://api.github.com/repos/SuperInstance/conservation-core/contents/examples/contract_example.rs?ref=main","html_url":"https://github.com/SuperInstance/conservation-core/blob/main/examples/contract_example.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/6713103f5460fdb1103f9d889fe6b20ade297269","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-core/main/examples/contract_example.rs","type":"file","content":"Ly8gQ29tcGlsZS12ZXJpZmllZCBjb3B5IG9mIHRoZSBDT05UUkFDVC5tZCBl\neGFtcGxlLgpmbiBtYWluKCkgewogICAgdXNlIGNvbnNlcnZhdGlvbl9jb3Jl\nOjpMZWRnZXI7CiAgICBsZXQgbXV0IGwgPSBMZWRnZXI6Om5ldyh2ZWMhWygi\nZ2FtbWEiLmludG8oKSwgMy4wKSwgKCJoIi5pbnRvKCksIDQuMCldKTsKICAg\nIGxldCBiZWZvcmUgPSBsLnNuYXBzaG90KCk7CiAgICBsLnRyYW5zZmVyKCJn\nYW1tYSIsICJoIiwgMS4wKS51bndyYXAoKTsKICAgIGFzc2VydCEobC5hdWRp\ndCgmYmVmb3JlLCAxZS0xMikuY29uc2VydmVkKTsKfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-core/contents/examples/contract_example.rs?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/6713103f5460fdb1103f9d889fe6b20ade297269","html":"https://github.com/SuperInstance/conservation-core/blob/main/examples/contract_example.rs"}}

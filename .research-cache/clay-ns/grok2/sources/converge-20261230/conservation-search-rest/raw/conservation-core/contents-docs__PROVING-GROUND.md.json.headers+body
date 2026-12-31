@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2322
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:14:22 GMT
+Etag: "cce89815199fb6c5776881b7f9f9de9245ec3b46"
+Last-Modified: Sun, 27 Dec 2026 11:15:21 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E0E2:2CD7FB:83C6CF:D2593D:6B35E4AE
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4242
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 758
+X-Xss-Protection: 0
+
+{"name":"PROVING-GROUND.md","path":"docs/PROVING-GROUND.md","sha":"cce89815199fb6c5776881b7f9f9de9245ec3b46","size":999,"url":"https://api.github.com/repos/SuperInstance/conservation-core/contents/docs/PROVING-GROUND.md?ref=main","html_url":"https://github.com/SuperInstance/conservation-core/blob/main/docs/PROVING-GROUND.md","git_url":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/cce89815199fb6c5776881b7f9f9de9245ec3b46","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-core/main/docs/PROVING-GROUND.md","type":"file","content":"IyBQcm92aW5nIGdyb3VuZCDigJQgMjAyNi0xMi0yNgoKYGNhcmdvIHJ1biAt\nLXJlbGVhc2UgLS1leGFtcGxlIHByb3ZpbmdfZ3JvdW5kYCwgUHJvQXJ0ICh4\nODZfNjQsIFdTTCkgYW5kClRob3IgKGFhcmNoNjQpLiBEZXRlcm1pbmlzdGlj\nIHZhbHVlcyBpZGVudGljYWwgb24gYm90aCBtYWNoaW5lczoKCnwgcXVhbnRp\ndHkgfCB2YWx1ZSB8IHBhcml0eSBzb3VyY2UgfAp8LS0tfC0tLXwtLS18Cnwg\ncGF0aC0yNTYgc3BlY3RyYWwgZ2FwIHwgMC4wMDAxNTA1OTYzIHwgY29uc2Vy\ndmF0aW9uLXNoZWFmLWZsb3cgMC4yLjAgfAp8IGN5Y2xlLTI1NiBzcGVjdHJh\nbCBnYXAgfCAwLjAwMDYwMjM2MjYgfCBjb25zZXJ2YXRpb24tc2hlYWYtZmxv\ndyAwLjIuMCB8CnwgY29tcGxldGUtMTI4IHNwZWN0cmFsIGdhcCB8IDEyOC4w\nMDAwMDAwMDAwIHwgY29uc2VydmF0aW9uLXNoZWFmLWZsb3cgMC4yLjAgfAp8\nIHVuaWZvcm0tNjU1MzYgZW50cm9weSB8IDE2IGJpdHMgZXhhY3RseSB8IGVk\nZ2UtY29uc2VydmF0aW9uIDAuMi4wIHwKfCBkaWZmdXNpb24gMTAyNC1jeWNs\nZSDDlzIwMCBzdGVwcywgdG90YWwgfCAxMDI0LjAwMDAwMDAwMDAwMCB8IGNv\nbnNlcnZhdGlvbi1zaGVhZi1mbG93IDAuMi4wIHwKfCBkaWZmdXNpb24gY2hl\nY2tzdW0gzqMoaSsxKcK3eOG1oiB8IDQ5MjE5OC43OTg2NTYgfCBib3RoIG1h\nY2hpbmVzIHwKClRocm91Z2hwdXQgKHNpbmdsZSBydW4sIHNoYXJlZCBtYWNo\naW5lcyk6IDFNLXBhcnQgbGVkZ2VyIGF1ZGl0IMOXMTAg4oCUClByb0FydCAx\nMy42OSBtcywgVGhvciAxMi42NyBtcy4gUGF0aC0yNTYgc3BlY3RyYWwgZ2Fw\nIChkZW5zZSBKYWNvYmkpIOKAlApQcm9BcnQgNjMyLjk0IG1zLCBUaG9yIDMy\nOS42NiBtcy4KClRoZSByZWludmVudGlvbiBjbGFpbSBpcyBwYXJpdHksIG5v\ndCBzcGVlZDogb25lIHplcm8tZGVwZW5kZW5jeSBjb3JlCnJlcHJvZHVjZXMg\ndGhlIG5hcnJvdyBvcmlnaW5hbHMnIHByb3ZpbmctZ3JvdW5kIG51bWJlcnMg\nZXhhY3RseS4K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-core/contents/docs/PROVING-GROUND.md?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/cce89815199fb6c5776881b7f9f9de9245ec3b46","html":"https://github.com/SuperInstance/conservation-core/blob/main/docs/PROVING-GROUND.md"}}

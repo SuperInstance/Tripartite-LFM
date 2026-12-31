@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:31:51 GMT
+Etag: W/"785c4705c16b2a3b13ad81646aa5830e9f9c3b37865784b5b45390e8a821c9c3"
+Last-Modified: Sun, 12 Jul 2026 03:53:25 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D96A:BC384:843F7B:D325BD:6B35E8C7
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3400
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1600
+X-Xss-Protection: 0
+
+{"sha":"1f42fb604c9a8adc03b7ee47ae14136a5ef4febc","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-webgpu/git/trees/1f42fb604c9a8adc03b7ee47ae14136a5ef4febc","tree":[{"path":".gitignore","mode":"100644","type":"blob","sha":"369382c12d7464ca1f9d67e81d9919e15eae1c55","size":21,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-webgpu/git/blobs/369382c12d7464ca1f9d67e81d9919e15eae1c55"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-webgpu/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"README.md","mode":"100644","type":"blob","sha":"bfd832e62a8121a9e7ec8df39ce6fcce36e77f97","size":1929,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-webgpu/git/blobs/bfd832e62a8121a9e7ec8df39ce6fcce36e77f97"},{"path":"index.html","mode":"100644","type":"blob","sha":"578dfe2c2487b2c6a2aba21ec2cac16a08f9f399","size":40125,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-webgpu/git/blobs/578dfe2c2487b2c6a2aba21ec2cac16a08f9f399"}],"truncated":false}

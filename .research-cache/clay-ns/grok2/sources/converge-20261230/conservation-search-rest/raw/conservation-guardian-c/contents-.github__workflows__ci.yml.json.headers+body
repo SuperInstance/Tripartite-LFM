@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1347
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:19:01 GMT
+Etag: "d5b710515023ad95489aafc17a09843e1690657c"
+Last-Modified: Sun, 12 Jul 2026 03:51:40 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEC3:46137:83A801:D1FEB2:6B35E5C5
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1426
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3574
+X-Xss-Protection: 0
+
+{"name":"ci.yml","path":".github/workflows/ci.yml","sha":"d5b710515023ad95489aafc17a09843e1690657c","size":261,"url":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/contents/.github/workflows/ci.yml?ref=main","html_url":"https://github.com/SuperInstance/conservation-guardian-c/blob/main/.github/workflows/ci.yml","git_url":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/git/blobs/d5b710515023ad95489aafc17a09843e1690657c","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-guardian-c/main/.github/workflows/ci.yml","type":"file","content":"bmFtZTogQ0kKb246CiAgcHVzaDoKICAgIGJyYW5jaGVzOiBbIG1haW4sIG1h\nc3RlciBdCiAgcHVsbF9yZXF1ZXN0OgogICAgYnJhbmNoZXM6IFsgbWFpbiwg\nbWFzdGVyIF0Kam9iczoKICB0ZXN0OgogICAgcnVucy1vbjogdWJ1bnR1LWxh\ndGVzdAogICAgc3RlcHM6CiAgICAgIC0gdXNlczogYWN0aW9ucy9jaGVja291\ndEB2NAogICAgICAtIHJ1bjogZWNobyAiTm8gQ0kgY29uZmlndXJlZCDigJQg\nY3VzdG9taXplIHBlciBwcm9qZWN0IHJlcXVpcmVtZW50cyIK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/contents/.github/workflows/ci.yml?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-guardian-c/git/blobs/d5b710515023ad95489aafc17a09843e1690657c","html":"https://github.com/SuperInstance/conservation-guardian-c/blob/main/.github/workflows/ci.yml"}}

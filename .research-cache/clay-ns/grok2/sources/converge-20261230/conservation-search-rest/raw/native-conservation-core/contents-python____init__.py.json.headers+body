@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2337
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:21:20 GMT
+Etag: "25b53b63a201734555d4d6f028714760f716b6f4"
+Last-Modified: Sun, 12 Jul 2026 04:50:39 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEA2:180D72:85AA10:D46718:6B35E64F
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1311
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3689
+X-Xss-Protection: 0
+
+{"name":"__init__.py","path":"python/__init__.py","sha":"25b53b63a201734555d4d6f028714760f716b6f4","size":988,"url":"https://api.github.com/repos/SuperInstance/native-conservation-core/contents/python/__init__.py?ref=master","html_url":"https://github.com/SuperInstance/native-conservation-core/blob/master/python/__init__.py","git_url":"https://api.github.com/repos/SuperInstance/native-conservation-core/git/blobs/25b53b63a201734555d4d6f028714760f716b6f4","download_url":"https://raw.githubusercontent.com/SuperInstance/native-conservation-core/master/python/__init__.py","type":"file","content":"IiIiCm5hdGl2ZS1jb25zZXJ2YXRpb24tY29yZSDigJQgUHl0aG9uIGJpbmRp\nbmdzIHBhY2thZ2UuCgpBIGN0eXBlcy1iYXNlZCBiaW5kaW5nIGxheWVyIGZv\nciB0aGUgbmF0aXZlIGNvbnNlcnZhdGlvbiBsYXcgQyBsaWJyYXJ5LgpQcm92\naWRlcyBjb25zZXJ2YXRpb24gbWV0cmljcyAozrMgKyDOtyA9IEMpLCBNb250\nZSBDYXJsbyB2ZXJpZmljYXRpb24sCmFuZCBhIGxvY2stZnJlZSByaW5nIGJ1\nZmZlciB3aXRoIGEgUHl0aG9uaWMsIHR5cGUtc2FmZSBBUEkuCgpRdWljayBz\ndGFydAotLS0tLS0tLS0tLQogICAgZnJvbSBjb25zZXJ2YXRpb24gaW1wb3J0\nIENvbnNlcnZhdGlvbkNvcmUKCiAgICBjb3JlID0gQ29uc2VydmF0aW9uQ29y\nZSgpCiAgICBwcmludChjb3JlLmVmZmljaWVuY3koNTApKSAgICAgICAgIyB+\nMC44NjMKICAgIHByaW50KGNvcmUuZGVsdGEoMTAwKSkgICAgICAgICAgICAj\nIH4wLjA4NQogICAgY2FuY2VsbGF0aW9uID0gY29yZS5tb250ZV9jYXJsbyg1\nMCwgMTBfMDAwKQoiIiIKCmZyb20gLmNvbnNlcnZhdGlvbiBpbXBvcnQgKAog\nICAgQ29uc2VydmF0aW9uQ29yZSwKICAgIENvbnNlcnZhdGlvbkVycm9yLAog\nICAgQ29uc2VydmF0aW9uU3RhdGUsCiAgICBTaWduYWxSaW5nQnVmZmVyLAog\nICAgVGVybmFyeVNpZ25hbCwKICAgIGJlbmNobWFyaywKICAgIGZvcm1hdF9i\nZW5jaG1hcmtfcmVzdWx0cywKICAgIGxvYWRfbGlicmFyeSwKKQoKX192ZXJz\naW9uX18gPSAiMS4wLjAiCl9fYXV0aG9yX18gPSAiU3VwZXJJbnN0YW5jZSIK\nX19saWNlbnNlX18gPSAiTUlUIgoKX19hbGxfXyA9IFsKICAgICJDb25zZXJ2\nYXRpb25Db3JlIiwKICAgICJDb25zZXJ2YXRpb25FcnJvciIsCiAgICAiQ29u\nc2VydmF0aW9uU3RhdGUiLAogICAgIlNpZ25hbFJpbmdCdWZmZXIiLAogICAg\nIlRlcm5hcnlTaWduYWwiLAogICAgImJlbmNobWFyayIsCiAgICAiZm9ybWF0\nX2JlbmNobWFya19yZXN1bHRzIiwKICAgICJsb2FkX2xpYnJhcnkiLApdCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/native-conservation-core/contents/python/__init__.py?ref=master","git":"https://api.github.com/repos/SuperInstance/native-conservation-core/git/blobs/25b53b63a201734555d4d6f028714760f716b6f4","html":"https://github.com/SuperInstance/native-conservation-core/blob/master/python/__init__.py"}}

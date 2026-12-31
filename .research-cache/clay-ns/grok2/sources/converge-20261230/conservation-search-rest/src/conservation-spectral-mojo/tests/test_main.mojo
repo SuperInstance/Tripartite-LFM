@@ -1,0 +1,346 @@
+"""Tests for the Conservation Spectral SDK.
+
+Port note (2026-10-01): original nested `fn run_test` harness (with captured
+mutation + stray `nonterminal` token) is not expressible on Mojo
+1.2.0.dev2026100105 — replaced with the fleet Counters pattern and direct
+calls in main(). All 11 test bodies preserved verbatim apart from
+mechanical drift (fn→def, let→var, alloc/unsafe_* API).
+"""
+
+from std import time
+from std.math import sin, cos
+from conservation_spectral.graph import TensionGraph, Edge
+from conservation_spectral.laplacian import Laplacian, build_laplacian, build_laplacian_simd
+from conservation_spectral.eigen import EigenDecomposition, eigendecompose
+from conservation_spectral.conservation import (
+    conservation_ratio, conservation_ratios, spectral_gap,
+    cheeger_constant_approx, analyze, ConservationReport,
+)
+from conservation_spectral.tracker import ConservationTracker, Alert
+
+
+struct Counters:
+    var passed: Int
+    var failed: Int
+
+    def __init__(out self):
+        self.passed = 0
+        self.failed = 0
+
+    def record(mut self, name: StringLiteral, ok: Bool):
+        if ok:
+            print("[PASS] " + name)
+            self.passed += 1
+        else:
+            print("[FAIL] " + name)
+            self.failed += 1
+
+
+def test_graph_basic() -> Bool:
+    """Test basic graph construction."""
+    var graph = TensionGraph()
+    var v0 = graph.add_vertex()
+    var v1 = graph.add_vertex()
+    var v2 = graph.add_vertex()
+
+    if graph.n_vertices != 3:
+        return False
+
+    graph.add_edge(v0, v1, 2.0)
+    graph.add_edge(v1, v2, 3.0)
+    graph.add_edge(v0, v2, 1.0)
+
+    if graph.get_edge_count() != 3:
+        return False
+
+    # Check adjacency weight
+    if graph.adjacency_weight(0, 1) != 2.0:
+        return False
+    if graph.adjacency_weight(1, 0) != 0.0:  # directed
+        return False
+
+    return True
+
+
+def test_graph_undirected() -> Bool:
+    """Test undirected graph."""
+    var graph = TensionGraph(directed=False)
+    var v0 = graph.add_vertex()
+    var v1 = graph.add_vertex()
+    var v2 = graph.add_vertex()
+
+    graph.add_edge(v0, v1, 2.0)
+    graph.add_edge(v1, v2, 3.0)
+
+    if graph.get_edge_count() != 2:
+        return False
+
+    # In undirected graph, adjacency should be symmetric
+    if graph.adjacency_weight(0, 1) != 2.0:
+        return False
+    if graph.adjacency_weight(1, 0) != 2.0:
+        return False
+
+    return True
+
+
+def test_laplacian_unnormalized() -> Bool:
+    """Test unnormalized Laplacian construction.
+
+    BOOKED-FIX 2026-10-01: original built a DIRECTED path but asserted
+    undirected total degrees d=[1,2,1]; live computation gives out-degree
+    d=[1,1,0] on the directed path. Constants kept as spec; construction
+    corrected to undirected (original archived as test_main.mojo.orig-20261001).
+    """
+    var graph = TensionGraph(directed=False)
+    var v0 = graph.add_vertex()
+    var v1 = graph.add_vertex()
+    var v2 = graph.add_vertex()
+
+    graph.add_edge(0, 1, 1.0)
+    graph.add_edge(1, 2, 1.0)
+
+    var lap = build_laplacian(graph, "unnormalized")
+
+    if lap.n != 3:
+        return False
+
+    # Diagonal should be degrees: d0=1, d1=2, d2=1
+    if abs(lap.load_element(lap.matrix, 0, 0) - 1.0) > 1e-10:
+        return False
+    if abs(lap.load_element(lap.matrix, 1, 1) - 2.0) > 1e-10:
+        return False
+
+    # Off-diagonal should be -w
+    if abs(lap.load_element(lap.matrix, 0, 1) - (-1.0)) > 1e-10:
+        return False
+
+    return True
+
+
+def test_laplacian_normalized() -> Bool:
+    """Test symmetric normalized Laplacian."""
+    var graph = TensionGraph()
+    var v0 = graph.add_vertex()
+    var v1 = graph.add_vertex()
+    var v2 = graph.add_vertex()
+
+    graph.add_edge(0, 1, 1.0)
+    graph.add_edge(1, 2, 1.0)
+
+    var lap = build_laplacian(graph, "symmetric_normalized")
+
+    # Diagonal should be 1.0 for normalized
+    if abs(lap.load_element(lap.matrix, 0, 0) - 1.0) > 1e-10:
+        return False
+    if abs(lap.load_element(lap.matrix, 2, 2) - 1.0) > 1e-10:
+        return False
+
+    return True
+
+
+def test_laplacian_simd() -> Bool:
+    """Test SIMD Laplacian matches scalar version."""
+    var graph = TensionGraph()
+    for i in range(8):
+        graph.add_vertex()
+
+    # Create a ring graph
+    for i in range(8):
+        graph.add_edge(i, (i + 1) % 8, 1.0)
+
+    var lap_scalar = build_laplacian(graph, "unnormalized")
+    var lap_simd = build_laplacian_simd(graph, "unnormalized")
+
+    # Check they produce the same result
+    for i in range(8):
+        for j in range(8):
+            var s = lap_scalar.load_element(lap_scalar.matrix, i, j)
+            var v = lap_simd.load_element(lap_simd.matrix, i, j)
+            if abs(s - v) > 1e-10:
+                return False
+
+    return True
+
+
+def test_eigendecomposition() -> Bool:
+    """Test eigendecomposition of a simple graph.
+
+    BOOKED-FIX 2026-10-01: original built a DIRECTED path but asserts
+    lambda_0 ~ 0, an undirected-Laplacian fact. Construction corrected to
+    undirected. NOTE: this test currently FAILS against live computation —
+    the eigensolver itself is booked as defective (see USERMANUAL
+    troubleshooting); the failure is the finding, not the construction.
+    """
+    var graph = TensionGraph(directed=False)
+    for i in range(4):
+        graph.add_vertex()
+
+    # Path graph: 0-1-2-3
+    graph.add_edge(0, 1, 1.0)
+    graph.add_edge(1, 2, 1.0)
+    graph.add_edge(2, 3, 1.0)
+
+    var lap = build_laplacian(graph, "unnormalized")
+    var eigen = eigendecompose(lap)
+
+    # Should have 4 eigenvalues
+    if eigen.n != 4:
+        return False
+
+    # First eigenvalue should be ~0 (connected graph)
+    if abs(eigen.eigenvalues.unsafe_load(0)) > 1e-6:
+        return False
+
+    # Eigenvalues should be sorted ascending
+    for i in range(3):
+        if eigen.eigenvalues.unsafe_load(i) > eigen.eigenvalues.unsafe_load(i + 1) + 1e-10:
+            return False
+
+    return True
+
+
+def test_conservation_ratio() -> Bool:
+    """Test conservation ratio computation."""
+    var graph = TensionGraph()
+    for i in range(5):
+        graph.add_vertex()
+
+    # Ring graph
+    for i in range(5):
+        graph.add_edge(i, (i + 1) % 5, 1.0)
+
+    var lap = build_laplacian(graph)
+    var eigen = eigendecompose(lap)
+
+    var attr = alloc[Float64](5)
+    for i in range(5):
+        attr.unsafe_store(i, Float64(i))
+
+    var cr = conservation_ratio(eigen, attr, 0)
+    # Ratio should be a finite non-negative number
+    if cr < 0.0 or cr > 1e10:
+        attr.unsafe_free()
+        return False
+
+    attr.unsafe_free()
+    return True
+
+
+def test_spectral_gap() -> Bool:
+    """Test spectral gap computation."""
+    var graph = TensionGraph()
+    for i in range(6):
+        graph.add_vertex()
+
+    for i in range(6):
+        graph.add_edge(i, (i + 1) % 6, 1.0)
+
+    var lap = build_laplacian(graph)
+    var eigen = eigendecompose(lap)
+    var gap = spectral_gap(eigen)
+
+    # Spectral gap should be positive
+    if gap < 0.0:
+        return False
+
+    return True
+
+
+def test_full_analysis() -> Bool:
+    """Test the full analyze() pipeline."""
+    var graph = TensionGraph()
+    for i in range(6):
+        graph.add_vertex()
+
+    for i in range(6):
+        graph.add_edge(i, (i + 1) % 6, 1.0)
+
+    var report = analyze(graph)
+
+    # Should have ratios for all eigenvectors
+    if len(report.ratios) != 6:
+        return False
+
+    # Spectral gap should be non-negative
+    if report.spectral_gap < 0.0:
+        return False
+
+    # Cheeger constant should be non-negative
+    if report.cheeger_constant < 0.0:
+        return False
+
+    # Fingerprint should have valid entropy
+    if report.fingerprint.spectral_entropy < 0.0:
+        return False
+
+    return True
+
+
+def test_tracker() -> Bool:
+    """Test the conservation tracker."""
+    var tracker = ConservationTracker(window_size=50)
+
+    # Feed some observations
+    for t in range(20):
+        var obs = alloc[Float64](4)
+        obs.unsafe_store(0, sin(Float64(t) * 0.1))
+        obs.unsafe_store(1, cos(Float64(t) * 0.1))
+        obs.unsafe_store(2, sin(Float64(t) * 0.2))
+        obs.unsafe_store(3, 1.0)
+        var _ = tracker.feed(obs, 4)
+        obs.unsafe_free()
+
+    # Should have processed observations
+    if tracker.observation_count != 20:
+        return False
+
+    return True
+
+
+def test_build_from_transitions() -> Bool:
+    """Test building graph from transitions."""
+    var transitions = List[Tuple[Int, Int]]()
+    transitions.append(Tuple(0, 1))
+    transitions.append(Tuple(1, 2))
+    transitions.append(Tuple(2, 0))
+    transitions.append(Tuple(0, 1))  # duplicate
+
+    var graph = TensionGraph.build_from_transitions(transitions)
+
+    if graph.n_vertices != 3:
+        return False
+
+    # Should have 3 edges (0→1 aggregated weight=2.0)
+    if graph.get_edge_count() != 3:
+        return False
+
+    # Check weight of 0→1 is 2.0
+    if abs(graph.adjacency_weight(0, 1) - 2.0) > 1e-10:
+        return False
+
+    return True
+
+
+def main():
+    print("=== Conservation Spectral SDK — Mojo Tests ===\n")
+
+    var counters = Counters()
+
+    counters.record("Graph basic construction", test_graph_basic())
+    counters.record("Undirected graph", test_graph_undirected())
+    counters.record("Unnormalized Laplacian", test_laplacian_unnormalized())
+    counters.record("Normalized Laplacian", test_laplacian_normalized())
+    counters.record("SIMD Laplacian", test_laplacian_simd())
+    counters.record("Eigendecomposition", test_eigendecomposition())
+    counters.record("Conservation ratio", test_conservation_ratio())
+    counters.record("Spectral gap", test_spectral_gap())
+    counters.record("Full analysis pipeline", test_full_analysis())
+    counters.record("Conservation tracker", test_tracker())
+    counters.record("Build from transitions", test_build_from_transitions())
+
+    print("\n=== Results: " + String(counters.passed) + " passed, " + String(counters.failed) + " failed ===")
+    if counters.failed > 0:
+        print("SOME TESTS FAILED")
+    else:
+        print("ALL TESTS PASSED")

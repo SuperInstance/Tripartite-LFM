@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3032
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:18:08 GMT
+Etag: "b37c8cd859e3dc666bfa5fb74a8a78ff2db2839b"
+Last-Modified: Sun, 12 Jul 2026 03:52:41 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FECD:3F99D5:834613:D1C2B5:6B35E590
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4002
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 998
+X-Xss-Protection: 0
+
+{"name":"anom.f","path":"anom.f","sha":"b37c8cd859e3dc666bfa5fb74a8a78ff2db2839b","size":1520,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/contents/anom.f?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-fortraniv/blob/main/anom.f","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/git/blobs/b37c8cd859e3dc666bfa5fb74a8a78ff2db2839b","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-fortraniv/main/anom.f","type":"file","content":"QyAgICAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09\nPT09PT09PT09PT09PT09PT09PT09PT09PQpDICAgICBDT05TRVJWQVRJT04g\nU1BFQ1RSQUwgU0RLIC0gRk9SVFJBTiBJViAoMTk2MFMgU1RZTEUpCkMgICAg\nIEFOT01BTFkgREVURUNUSU9OIChTTElESU5HIFdJTkRPVykKQyAgICAgPT09\nPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09\nPT09PT09PT09PT09PT09PQpDCiAgICAgIFNVQlJPVVRJTkUgU1BBTk1JKFdT\nSVpFKQogICAgICBDT01NT04gL1NQVFJLLyBTUEhJU1QoMTAwKSwgU1BNRUFO\nLCBTUFNURFYsIFNQQ05ULCBTUFdJTkQKQwogICAgICBTUFdJTkQgPSBXU0la\nRQogICAgICBTUENOVCA9IDAKICAgICAgU1BNRUFOID0gMC4wCiAgICAgIFNQ\nU1REViA9IDAuMAogICAgICBETyAxMCBJPTEsMTAwCiAgICAgIFNQSElTVChJ\nKSA9IDAuMAogICAxMCBDT05USU5VRQogICAgICBSRVRVUk4KICAgICAgRU5E\nCkMKICAgICAgU1VCUk9VVElORSBTUEFOT00oT0JTLElTVEFUKQogICAgICBD\nT01NT04gL1NQVFJLLyBTUEhJU1QoMTAwKSwgU1BNRUFOLCBTUFNURFYsIFNQ\nQ05ULCBTUFdJTkQKQwogICAgICBJU1RBVCA9IDAKICAgICAgSVdJTkQgPSBJ\nRklYKFNQV0lORCArIDAuNSkKICAgICAgSUNOVCA9IElGSVgoU1BDTlQgKyAw\nLjUpCkMKICAgICAgSUYgKElDTlQtSVdJTkQpIDEwLDIwLDIwCkMKICAgMTAg\nQ09OVElOVUUKICAgICAgSUNOVCA9IElDTlQgKyAxCiAgICAgIFNQSElTVChJ\nQ05UKSA9IE9CUwogICAgICBTUENOVCA9IElDTlQKQwogICAgICBJRiAoSUNO\nVC1JV0lORCkgMTAwLDMwLDMwCkMKICAgMzAgQ09OVElOVUUKICAgICAgU1VN\nID0gMC4wCiAgICAgIERPIDQwIEk9MSxJV0lORAogICAgICBTVU0gPSBTVU0g\nKyBTUEhJU1QoSSkKICAgNDAgQ09OVElOVUUKICAgICAgRklXID0gSVdJTkQK\nICAgICAgU1BNRUFOID0gU1VNIC8gRklXCkMKICAgICAgVkFSID0gMC4wCiAg\nICAgIERPIDUwIEk9MSxJV0lORAogICAgICBEID0gU1BISVNUKEkpIC0gU1BN\nRUFOCiAgICAgIFZBUiA9IFZBUiArIEQqRAogICA1MCBDT05USU5VRQogICAg\nICBWQVIgPSBWQVIgLyBGSVcKICAgICAgU1BTVERWID0gU1FSVChWQVIpCiAg\nICAgIElTVEFUID0gMAogICAgICBHT1RPIDEwMApDCiAgIDIwIENPTlRJTlVF\nCiAgICAgIERPIDYwIEk9MixJV0lORAogICAgICBJTTEgPSBJIC0gMQogICAg\nICBTUEhJU1QoSU0xKSA9IFNQSElTVChJKQogICA2MCBDT05USU5VRQogICAg\nICBTUEhJU1QoSVdJTkQpID0gT0JTCkMKICAgICAgSUYgKFNQU1REViAuTFQu\nIDEuMEUtMTUpIEdPVE8gMTAwCkMKICAgICAgWlNDT1JFID0gQUJTKE9CUyAt\nIFNQTUVBTikgLyBTUFNURFYKQwogICAgICBJRiAoWlNDT1JFLTMuMCkgNzAs\nODAsOTAKICAgNzAgSUYgKFpTQ09SRS0yLjApIDEwMCw4MCw4MAogICA4MCBJ\nU1RBVCA9IDEKICAgICAgR09UTyAxMDAKICAgOTAgSVNUQVQgPSAyCkMKICAx\nMDAgQ09OVElOVUUKICAgICAgUkVUVVJOCiAgICAgIEVORAo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/contents/anom.f?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/git/blobs/b37c8cd859e3dc666bfa5fb74a8a78ff2db2839b","html":"https://github.com/SuperInstance/conservation-spectral-fortraniv/blob/main/anom.f"}}

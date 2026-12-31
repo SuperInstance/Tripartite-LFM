@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2528
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:21:48 GMT
+Etag: "9ec55f7327fb2ace9788da9dea347361aa06e558"
+Last-Modified: Sun, 12 Jul 2026 03:02:07 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D936:1D36FC:874874:D6161F:6B35E66C
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1300
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3700
+X-Xss-Protection: 0
+
+{"name":"ConservationSpectral.chpl","path":"src/ConservationSpectral.chpl","sha":"9ec55f7327fb2ace9788da9dea347361aa06e558","size":1054,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/contents/src/ConservationSpectral.chpl?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-chapel/blob/main/src/ConservationSpectral.chpl","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/git/blobs/9ec55f7327fb2ace9788da9dea347361aa06e558","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-chapel/main/src/ConservationSpectral.chpl","type":"file","content":"LyogQ29uc2VydmF0aW9uU3BlY3RyYWwuY2hwbCDigJQgTWFpbiBtb2R1bGUg\nZm9yIHRoZSBDb25zZXJ2YXRpb24gU3BlY3RyYWwgU0RLIChDaGFwZWwpCiAq\nCiAqIFRoaXMgbW9kdWxlIHJlLWV4cG9ydHMgdGhlIHB1YmxpYyBBUEkuIFVz\nZXJzIGltcG9ydCB0aGlzIHNpbmdsZSBtb2R1bGUuCiAqCiAqIFZlcnNpb246\nIDAuMS4wCiAqLwoKbW9kdWxlIENvbnNlcnZhdGlvblNwZWN0cmFsIHsKICB1\nc2UgVGVuc2lvbkdyYXBoOwogIHVzZSBMYXBsYWNpYW47CiAgdXNlIEVpZ2Vu\nOwogIHVzZSBDb25zZXJ2YXRpb247CiAgdXNlIFRyYWNrZXI7CgogIHB1Ymxp\nYyB1c2UgVGVuc2lvbkdyYXBoOwogIHB1YmxpYyB1c2UgTGFwbGFjaWFuOwog\nIHB1YmxpYyB1c2UgRWlnZW47CiAgcHVibGljIHVzZSBDb25zZXJ2YXRpb247\nCiAgcHVibGljIHVzZSBUcmFja2VyOwoKICAvKiBWZXJzaW9uIGNvbnN0YW50\ncyAqLwogIHBhcmFtIENTX1ZFUlNJT05fTUFKT1IgPSAwOwogIHBhcmFtIENT\nX1ZFUlNJT05fTUlOT1IgPSAxOwogIHBhcmFtIENTX1ZFUlNJT05fUEFUQ0gg\nPSAwOwoKICBwcm9jIGNzVmVyc2lvbigpOiBzdHJpbmcgewogICAgcmV0dXJu\nIENTX1ZFUlNJT05fTUFKT1I6c3RyaW5nICsgIi4iICsgQ1NfVkVSU0lPTl9N\nSU5PUjpzdHJpbmcgKyAiLiIgKyBDU19WRVJTSU9OX1BBVENIOnN0cmluZzsK\nICB9CgogIC8qIENvbnZlbmllbmNlOiBmdWxsIGFuYWx5c2lzIHBpcGVsaW5l\nIGluIG9uZSBjYWxsICovCiAgcHJvYyBjc0FuYWx5emUoZ3JhcGg6IGJvcnJv\nd2VkIFRlbnNpb25HcmFwaCwgazogaW50ID0gMCk6IENvbnNlcnZhdGlvblJl\ncG9ydCB7CiAgICB2YXIgbiA9IGdyYXBoLm47CiAgICB2YXIga2sgPSBpZiBr\nIDw9IDAgdGhlbiBuIGVsc2UgazsKCiAgICB2YXIgbGFwID0gYnVpbGRMYXBs\nYWNpYW4oZ3JhcGgsIG5vcm1hbGl6ZWQ9ZmFsc2UpOwogICAgdmFyIGVpZ2Vu\nID0gZWlnZW5kZWNvbXBvc2UobGFwLCBrayk7CiAgICB2YXIgcmVwb3J0ID0g\nY29uc2VydmF0aW9uUmVwb3J0KGdyYXBoLCBlaWdlbiwgbGFwKTsKICAgIHJl\ndHVybiByZXBvcnQ7CiAgfQp9Cg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/contents/src/ConservationSpectral.chpl?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/git/blobs/9ec55f7327fb2ace9788da9dea347361aa06e558","html":"https://github.com/SuperInstance/conservation-spectral-chapel/blob/main/src/ConservationSpectral.chpl"}}

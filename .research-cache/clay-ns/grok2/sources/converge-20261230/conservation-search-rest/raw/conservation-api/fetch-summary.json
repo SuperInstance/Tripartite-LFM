@@ -1,0 +1,45 @@
+{
+  "name": "conservation-api",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-06-14T08:22:38Z",
+  "language": "Python",
+  "stars": 1,
+  "description": "REST API for conservation spectral analysis",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-api",
+  "head_http": "200",
+  "head_sha": "f1b3f4151290ebe5d723e7541d6eb877e59c7193",
+  "head_date": "2026-05-29T17:53:30Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "f1b3f4151290ebe5d723e7541d6eb877e59c7193",
+  "blob_count": 6,
+  "first_party_paths": [
+    ".gitignore",
+    "Dockerfile",
+    "LICENSE",
+    "README.md",
+    "main.py",
+    "requirements.txt"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 2,
+  "source_selected": [
+    "main.py",
+    "Dockerfile",
+    "requirements.txt"
+  ],
+  "source_http": {
+    "main.py": "200",
+    "Dockerfile": "200",
+    "requirements.txt": "200"
+  },
+  "fill_http": {
+    "requirements.txt": "200"
+  }
+}

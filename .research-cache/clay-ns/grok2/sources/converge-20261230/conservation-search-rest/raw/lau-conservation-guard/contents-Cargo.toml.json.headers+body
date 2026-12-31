@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1500
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:30:18 GMT
+Etag: "7ea5905f6c30e074dd7bf3971a44b29c4c0b6da2"
+Last-Modified: Sat, 26 Dec 2026 18:55:07 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEDC:24A216:873AD4:D5F779:6B35E869
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3439
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1561
+X-Xss-Protection: 0
+
+{"name":"Cargo.toml","path":"Cargo.toml","sha":"7ea5905f6c30e074dd7bf3971a44b29c4c0b6da2","size":435,"url":"https://api.github.com/repos/SuperInstance/lau-conservation-guard/contents/Cargo.toml?ref=main","html_url":"https://github.com/SuperInstance/lau-conservation-guard/blob/main/Cargo.toml","git_url":"https://api.github.com/repos/SuperInstance/lau-conservation-guard/git/blobs/7ea5905f6c30e074dd7bf3971a44b29c4c0b6da2","download_url":"https://raw.githubusercontent.com/SuperInstance/lau-conservation-guard/main/Cargo.toml","type":"file","content":"W3BhY2thZ2VdCm5hbWUgPSAibGF1LWNvbnNlcnZhdGlvbi1ndWFyZCIKdmVy\nc2lvbiA9ICIwLjIuMCIKZWRpdGlvbiA9ICIyMDIxIgpkZXNjcmlwdGlvbiA9\nICJJbi1tZW1vcnkgc3BlbmQgYW5kIHJlZnVuZCBsZWRnZXIgd2l0aCBhIGZp\neGVkIGJ1ZGdldCBhbmQgcGVyLXJvb20sIHBlci1tb2RlbCBhbmQgcGVyLW9w\nZXJhdGlvbiB0b3RhbHMsIGZvciB0aGUgTEFVIGNvbnN0cnVjdCIKZXhjbHVk\nZSA9IFsiQUdFTlQubWQiLCAiQ0xBVURFLm1kIiwgIm1lbW9yeS8iXQpsaWNl\nbnNlID0gIk1JVCIKcmVwb3NpdG9yeSA9ICJodHRwczovL2dpdGh1Yi5jb20v\nU3VwZXJJbnN0YW5jZS9sYXUtY29uc2VydmF0aW9uLWd1YXJkIgoKW2RlcGVu\nZGVuY2llc10Kc2VyZGUgPSB7IHZlcnNpb24gPSAiMSIsIGZlYXR1cmVzID0g\nWyJkZXJpdmUiXSB9CnNlcmRlX2pzb24gPSAiMSIK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/lau-conservation-guard/contents/Cargo.toml?ref=main","git":"https://api.github.com/repos/SuperInstance/lau-conservation-guard/git/blobs/7ea5905f6c30e074dd7bf3971a44b29c4c0b6da2","html":"https://github.com/SuperInstance/lau-conservation-guard/blob/main/Cargo.toml"}}

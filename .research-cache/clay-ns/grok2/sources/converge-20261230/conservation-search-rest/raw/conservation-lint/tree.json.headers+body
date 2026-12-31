@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:13:23 GMT
+Etag: W/"301a4d8dc88cd3625d4359168eebeace0e9c83f71803beaa25e83813a1bb60e0"
+Last-Modified: Thu, 11 Jun 2026 23:01:40 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5AE:21E8BB:843C81:D27286:6B35E473
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4291
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 709
+X-Xss-Protection: 0
+
+{"sha":"24f36767af1401d7b477aea915d765d26f153de1","url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/trees/24f36767af1401d7b477aea915d765d26f153de1","tree":[{"path":".github","mode":"040000","type":"tree","sha":"c2acce16b3a7ef75c07d56defbe56d8349838bb4","url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/trees/c2acce16b3a7ef75c07d56defbe56d8349838bb4"},{"path":".github/workflows","mode":"040000","type":"tree","sha":"3977e02addb254b7a44c4c95929ef860286dcc9a","url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/trees/3977e02addb254b7a44c4c95929ef860286dcc9a"},{"path":".github/workflows/ci.yml","mode":"100644","type":"blob","sha":"058cfbd93000b15d223d9179f8e04e626ceac1ac","size":899,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/058cfbd93000b15d223d9179f8e04e626ceac1ac"},{"path":".gitignore","mode":"100644","type":"blob","sha":"5e075e1cc8d9498736c0716e2fc8023076ff85ea","size":36,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/5e075e1cc8d9498736c0716e2fc8023076ff85ea"},{"path":"CONTRIBUTING.md","mode":"100644","type":"blob","sha":"28d7fb7a69bb254293dbb4cee4d289c58b98f1e0","size":592,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/28d7fb7a69bb254293dbb4cee4d289c58b98f1e0"},{"path":"Cargo.lock","mode":"100644","type":"blob","sha":"aa3353a6ec13ecf548c0a5bbddb676974355066a","size":16424,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/aa3353a6ec13ecf548c0a5bbddb676974355066a"},{"path":"Cargo.toml","mode":"100644","type":"blob","sha":"0e7b92d45929578d7541b63e46bb94eab1a8ae9f","size":526,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/0e7b92d45929578d7541b63e46bb94eab1a8ae9f"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"fde6acb2c56af11defabf2f8f1b816349e716515","size":1659,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/fde6acb2c56af11defabf2f8f1b816349e716515"},{"path":"README.md","mode":"100644","type":"blob","sha":"7a7b1e46f734587e7583aae6bde723d4a394817b","size":4874,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/7a7b1e46f734587e7583aae6bde723d4a394817b"},{"path":"src","mode":"040000","type":"tree","sha":"ec4e13fff3d52cdab82cd246bd090fcece0cf321","url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/trees/ec4e13fff3d52cdab82cd246bd090fcece0cf321"},{"path":"src/bin","mode":"040000","type":"tree","sha":"1467c5d91d09f42004df26524641ceb41e986dfb","url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/trees/1467c5d91d09f42004df26524641ceb41e986dfb"},{"path":"src/bin/conservation-lint.rs","mode":"100644","type":"blob","sha":"45d450413d37d59686cf052e27a0cfe1102688b0","size":2529,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/45d450413d37d59686cf052e27a0cfe1102688b0"},{"path":"src/checker.rs","mode":"100644","type":"blob","sha":"83796bd0f6c665f12b6ee124259667059462d55b","size":10501,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/83796bd0f6c665f12b6ee124259667059462d55b"},{"path":"src/diagnostic.rs","mode":"100644","type":"blob","sha":"c3c5073b24856a7accc63baf5040133e6b674f84","size":2342,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/c3c5073b24856a7accc63baf5040133e6b674f84"},{"path":"src/extractor.rs","mode":"100644","type":"blob","sha":"b33716e49b44798a14259dbad4ff3b937284cf96","size":7672,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/b33716e49b44798a14259dbad4ff3b937284cf96"},{"path":"src/lib.rs","mode":"100644","type":"blob","sha":"368a4b44146cae06dc9417b76ca9f4eb984efc37","size":1790,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/368a4b44146cae06dc9417b76ca9f4eb984efc37"},{"path":"tests","mode":"040000","type":"tree","sha":"773073d1e0d292ce01cbc24605dd6797ff9ebe09","url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/trees/773073d1e0d292ce01cbc24605dd6797ff9ebe09"},{"path":"tests/integration_tests.rs","mode":"100644","type":"blob","sha":"6e301ccddec5da600c1e08e186f859e363b81694","size":11354,"url":"https://api.github.com/repos/SuperInstance/conservation-lint/git/blobs/6e301ccddec5da600c1e08e186f859e363b81694"}],"truncated":false}

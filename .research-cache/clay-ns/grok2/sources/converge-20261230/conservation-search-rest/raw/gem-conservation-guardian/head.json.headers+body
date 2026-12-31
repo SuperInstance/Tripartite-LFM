@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:26:47 GMT
+Etag: W/"a56069b68f5dff0e83ac4388b28ce938b495c85fc1b04b42cb9bc04bf99a70b5"
+Last-Modified: Sun, 12 Jul 2026 04:20:31 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: C7CC:3183CC:8AAA06:D985EA:6B35E795
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4872
+X-Ratelimit-Reset: 1798698165
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 128
+X-Xss-Protection: 0
+
+{"sha":"23c04e0534d365dc1b212dfd10dde3006f8f4b4c","node_id":"C_kwDOSvKmkdoAKDIzYzA0ZTA1MzRkMzY1ZGMxYjIxMmRmZDEwZGRlMzAwNmY4ZjRiNGM","commit":{"author":{"name":"SuperInstance DocBot","email":"docbot@superinstance.ai","date":"2026-07-12T04:20:31Z"},"committer":{"name":"SuperInstance DocBot","email":"docbot@superinstance.ai","date":"2026-07-12T04:20:31Z"},"message":"Add MIT license","tree":{"sha":"e00fda4bd1f50158e2d77275d4ed5b6a489d598a","url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/git/trees/e00fda4bd1f50158e2d77275d4ed5b6a489d598a"},"url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/git/commits/23c04e0534d365dc1b212dfd10dde3006f8f4b4c","comment_count":0,"verification":{"verified":false,"reason":"no_user","signature":"-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCgAdFiEETKHZjurjWkWCWHAdsKgci/5SdyQFAmpTFg8ACgkQsKgci/5S\ndyT8Kw/+L/kBO9iE031ExFeciEEnGgDvVhoOnRCXBZ26eMI49uMz1M91ehv5F+pU\nGMknfq2ORq2ICmFeBUTpQQZh9yMce40QqXBEPvdsuIxnil/uVR3nl5SAoW045O5Z\nuRVryzad4AgCSxFr1s063b+PxlsO/D4pyHSd/V4ytMy1pHyc6IOjTGa9344Vr5J3\n4r5CCRmdTaGCBVPsJg9WEpvtGgVXVhtGOUxxE0O0b6VsezU/KIQTh2WmsUBcRnux\nrAc8X04FJoNiRSqnMFJRIQ9tA5F1oH6mZbF/qUsYEtYfVNDpEC74Pb12Vj1LJM2H\ncR0yk0Sxf6qIiCoJxUcuDvcOvK2u/fExPp5A/qiy+LQVNbhLY7lDCiPciZzr9+Vl\nm84fy6Nr0R5VE86Y+pNw8lq30JUqfpueorgI8evhh9IHPK871/8W5OJ5S/ZjlLTq\nApnIcERz+slk7ncPIc8uXCZxph4AFvO71JgeP9PR0UJeHwHnc/Tt4OcGhhhuCEb6\nU+SNSJjF0379WliKr9RZ+lAG2O26yIHdt2u8Q5BfcEgn3V8ud33tBswY64XManB0\nV4l+kWrNUunH33Dm51+rLXceESJQ00oYw2Cf9TBGfrEI8KKiIJdmxFGUgE0O6XGE\nd0uj0jowgHL0kASU3bCLjbd5wrSGT4IpFhheVygFHKtJM1WiFjI=\n=jWMB\n-----END PGP SIGNATURE-----","payload":"tree e00fda4bd1f50158e2d77275d4ed5b6a489d598a\nparent e8c10468fc178a256bc7a297377051264175c312\nauthor SuperInstance DocBot <docbot@superinstance.ai> 1783830031 +0000\ncommitter SuperInstance DocBot <docbot@superinstance.ai> 1783830031 +0000\n\nAdd MIT license\n","verified_at":null}},"url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/commits/23c04e0534d365dc1b212dfd10dde3006f8f4b4c","html_url":"https://github.com/SuperInstance/gem-conservation-guardian/commit/23c04e0534d365dc1b212dfd10dde3006f8f4b4c","comments_url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/commits/23c04e0534d365dc1b212dfd10dde3006f8f4b4c/comments","author":null,"committer":null,"parents":[{"sha":"e8c10468fc178a256bc7a297377051264175c312","url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/commits/e8c10468fc178a256bc7a297377051264175c312","html_url":"https://github.com/SuperInstance/gem-conservation-guardian/commit/e8c10468fc178a256bc7a297377051264175c312"}],"stats":{"total":21,"additions":21,"deletions":0},"files":[{"sha":"462c428082497fafbdd22761b459b1f0fc8175c8","filename":"LICENSE","status":"added","additions":21,"deletions":0,"changes":21,"blob_url":"https://github.com/SuperInstance/gem-conservation-guardian/blob/23c04e0534d365dc1b212dfd10dde3006f8f4b4c/LICENSE","raw_url":"https://github.com/SuperInstance/gem-conservation-guardian/raw/23c04e0534d365dc1b212dfd10dde3006f8f4b4c/LICENSE","contents_url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/contents/LICENSE?ref=23c04e0534d365dc1b212dfd10dde3006f8f4b4c","patch":"@@ -0,0 +1,21 @@\n+MIT License\n+\n+Copyright (c) 2025 SuperInstance\n+\n+Permission is hereby granted, free of charge, to any person obtaining a copy\n+of this software and associated documentation files (the \"Software\"), to deal\n+in the Software without restriction, including without limitation the rights\n+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n+copies of the Software, and to permit persons to whom the Software is\n+furnished to do so, subject to the following conditions:\n+\n+The above copyright notice and this permission notice shall be included in all\n+copies or substantial portions of the Software.\n+\n+THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n+SOFTWARE."}]}

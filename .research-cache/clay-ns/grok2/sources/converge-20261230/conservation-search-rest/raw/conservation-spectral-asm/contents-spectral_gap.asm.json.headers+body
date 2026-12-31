@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2315
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:33:16 GMT
+Etag: "cc45551ae7c2861f1e57d2dd33d2a300ed331490"
+Last-Modified: Sun, 12 Jul 2026 03:52:22 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEDD:BC384:845AEA:D35206:6B35E91B
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3325
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1675
+X-Xss-Protection: 0
+
+{"name":"spectral_gap.asm","path":"spectral_gap.asm","sha":"cc45551ae7c2861f1e57d2dd33d2a300ed331490","size":980,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/contents/spectral_gap.asm?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-asm/blob/main/spectral_gap.asm","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/cc45551ae7c2861f1e57d2dd33d2a300ed331490","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-asm/main/spectral_gap.asm","type":"file","content":"OyBzcGVjdHJhbF9nYXAuYXNtIOKAlCBGaW5kIGxhcmdlc3QgZ2FwIGJldHdl\nZW4gY29uc2VjdXRpdmUgZWlnZW52YWx1ZXMKOyBkb3VibGUgc3BlY3RyYWxf\nZ2FwKGRvdWJsZSAqZWlnZW52YWx1ZXMsIGludCBuKQo7ICAgcmRpID0gZWln\nZW52YWx1ZXMgKHNvcnRlZCBhc2NlbmRpbmcpLCByc2kgPSBuCjsgUmV0dXJu\ncyBtYXggZ2FwIGluIHhtbTAKCnNlY3Rpb24gLnRleHQKZ2xvYmFsIHNwZWN0\ncmFsX2dhcAphbGlnbiAzMgoKc3BlY3RyYWxfZ2FwOgogICAgcHVzaCAgICBy\nYngKICAgIHB1c2ggICAgcjEyCgogICAgbW92ICAgICByMTIsIHJzaSAgICAg\nICAgICAgIDsgbgogICAgbW92ICAgICByYngsIHJkaSAgICAgICAgICAgIDsg\nZWlnZW52YWx1ZXMKCiAgICBjbXAgICAgIHIxMiwgMgogICAgamwgICAgICAu\ndG9vX3NtYWxsCgogICAgeG9ycGQgICB4bW0wLCB4bW0wICAgICAgICAgOyBt\nYXhfZ2FwID0gMAogICAgeG9yICAgICBlY3gsIGVjeCAgICAgICAgICAgIDsg\naSA9IDAKCi5nYXBfbG9vcDoKICAgIGxlYSAgICAgZWF4LCBbcmN4ICsgMV0K\nICAgIGNtcCAgICAgcmF4LCByMTIKICAgIGpnZSAgICAgLmdhcF9kb25lCgog\nICAgbW92c2QgICB4bW0xLCBbcmJ4ICsgcmF4KjhdICAgICA7IGVpZ2VudmFs\ndWVzW2krMV0KICAgIHN1YnNkICAgeG1tMSwgW3JieCArIHJjeCo4XSAgICAg\nOyBnYXAgPSBldltpKzFdIC0gZXZbaV0KCiAgICA7IGlmIHhtbTEgPiB4bW0w\nLCB4bW0wID0geG1tMQogICAgdWNvbWlzZCB4bW0xLCB4bW0wCiAgICBqYmUg\nICAgIC5nYXBfc2tpcAogICAgbW92YXBkICB4bW0wLCB4bW0xCgouZ2FwX3Nr\naXA6CiAgICBpbmMgICAgIGVjeAogICAgam1wICAgICAuZ2FwX2xvb3AKCi5n\nYXBfZG9uZToKICAgIHBvcCAgICAgcjEyCiAgICBwb3AgICAgIHJieAogICAg\ncmV0CgoudG9vX3NtYWxsOgogICAgeG9ycGQgICB4bW0wLCB4bW0wCiAgICBw\nb3AgICAgIHIxMgogICAgcG9wICAgICByYngKICAgIHJldAo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/contents/spectral_gap.asm?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/cc45551ae7c2861f1e57d2dd33d2a300ed331490","html":"https://github.com/SuperInstance/conservation-spectral-asm/blob/main/spectral_gap.asm"}}

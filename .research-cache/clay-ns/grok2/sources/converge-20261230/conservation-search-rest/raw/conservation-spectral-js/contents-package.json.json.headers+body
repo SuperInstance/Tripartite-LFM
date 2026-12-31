@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2236
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:23:28 GMT
+Etag: "7d803edbf293d5eaa347e760f83296b39c1de98f"
+Last-Modified: Sun, 18 Oct 2026 01:37:31 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DE99:31656A:847E78:D32B2B:6B35E6CF
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4978
+X-Ratelimit-Reset: 1798698165
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 22
+X-Xss-Protection: 0
+
+{"name":"package.json","path":"package.json","sha":"7d803edbf293d5eaa347e760f83296b39c1de98f","size":948,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/contents/package.json?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-js/blob/main/package.json","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/git/blobs/7d803edbf293d5eaa347e760f83296b39c1de98f","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-js/main/package.json","type":"file","content":"ewogICJuYW1lIjogImNvbnNlcnZhdGlvbi1zcGVjdHJhbCIsCiAgInZlcnNp\nb24iOiAiMC4xLjEiLAogICJkZXNjcmlwdGlvbiI6ICJDb25zZXJ2YXRpb24g\nU3BlY3RyYWwgU0RLIFx1MjAxNCBzcGVjdHJhbCBncmFwaCB0aGVvcnkgZm9y\nIGNvbnNlcnZhdGlvbiBhbmFseXNpcyIsCiAgIm1haW4iOiAiZGlzdC9pbmRl\neC5qcyIsCiAgInR5cGVzIjogImRpc3QvaW5kZXguZC50cyIsCiAgImZpbGVz\nIjogWwogICAgImRpc3QiCiAgXSwKICAic2NyaXB0cyI6IHsKICAgICJidWls\nZCI6ICJ0c2MiLAogICAgInRlc3QiOiAibm9kZSAtLWV4cGVyaW1lbnRhbC12\nbS1tb2R1bGVzIG5vZGVfbW9kdWxlcy8uYmluL3ZpdGVzdCBydW4iLAogICAg\nInRlc3Q6d2F0Y2giOiAidml0ZXN0IiwKICAgICJwcmVwdWJsaXNoT25seSI6\nICJucG0gcnVuIGJ1aWxkIgogIH0sCiAgImtleXdvcmRzIjogWwogICAgInNw\nZWN0cmFsIiwKICAgICJncmFwaCIsCiAgICAibGFwbGFjaWFuIiwKICAgICJj\nb25zZXJ2YXRpb24iLAogICAgImVpZ2VudmFsdWUiLAogICAgImZpbmdlcnBy\naW50IgogIF0sCiAgImxpY2Vuc2UiOiAiTUlUIiwKICAicmVwb3NpdG9yeSI6\nIHsKICAgICJ0eXBlIjogImdpdCIsCiAgICAidXJsIjogImdpdCtodHRwczov\nL2dpdGh1Yi5jb20vU3VwZXJJbnN0YW5jZS9jb25zZXJ2YXRpb24tc3BlY3Ry\nYWwtanMuZ2l0IgogIH0sCiAgImRldkRlcGVuZGVuY2llcyI6IHsKICAgICJ0\neXBlc2NyaXB0IjogIl41LjQuMCIsCiAgICAidml0ZXN0IjogIl4yLjAuMCIK\nICB9LAogICJob21lcGFnZSI6ICJodHRwczovL2dpdGh1Yi5jb20vU3VwZXJJ\nbnN0YW5jZS9jb25zZXJ2YXRpb24tc3BlY3RyYWwtanMjcmVhZG1lIiwKICAi\nYnVncyI6IHsKICAgICJ1cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL1N1cGVy\nSW5zdGFuY2UvY29uc2VydmF0aW9uLXNwZWN0cmFsLWpzL2lzc3VlcyIKICB9\nCn0K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/contents/package.json?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-js/git/blobs/7d803edbf293d5eaa347e760f83296b39c1de98f","html":"https://github.com/SuperInstance/conservation-spectral-js/blob/main/package.json"}}

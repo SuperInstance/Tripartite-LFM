@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:30:42 GMT
+Etag: W/"6d46b5d6d240ba128177a8da36ea97b1b976e33fa98f3900000179d5f6192ae3"
+Last-Modified: Sun, 12 Jul 2026 03:52:37 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEBF:2BC0CE:8450EE:D34127:6B35E882
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3433
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1567
+X-Xss-Protection: 0
+
+{"sha":"f477364ce814ec6088c00b714d6515c3cfa24c04","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/trees/f477364ce814ec6088c00b714d6515c3cfa24c04","tree":[{"path":".gitignore","mode":"100644","type":"blob","sha":"5d7d74cbd14c366350e94099259ac13aa4549c86","size":16,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/5d7d74cbd14c366350e94099259ac13aa4549c86"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"Makefile","mode":"100644","type":"blob","sha":"119193a176636d8d0dea9897ce571b252cae4db2","size":2417,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/119193a176636d8d0dea9897ce571b252cae4db2"},{"path":"README.md","mode":"100644","type":"blob","sha":"ea041e220848c84bbf2dc41d6f952612957c06c3","size":5629,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/ea041e220848c84bbf2dc41d6f952612957c06c3"},{"path":"benchmarks","mode":"040000","type":"tree","sha":"ac2d39a76bbd244675a3c9fd4f5cfd62373c4027","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/trees/ac2d39a76bbd244675a3c9fd4f5cfd62373c4027"},{"path":"benchmarks/bench_scale.cu","mode":"100644","type":"blob","sha":"c56161955015a3eff5421b9832653b85214842dd","size":10778,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/c56161955015a3eff5421b9832653b85214842dd"},{"path":"include","mode":"040000","type":"tree","sha":"8053a46239a8704d5798b29bbaf39048559c3118","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/trees/8053a46239a8704d5798b29bbaf39048559c3118"},{"path":"include/conservation_spectral_cuda.h","mode":"100644","type":"blob","sha":"46f40b487b6cc6f5b0cc133c20801ed6b2b7523c","size":7821,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/46f40b487b6cc6f5b0cc133c20801ed6b2b7523c"},{"path":"src","mode":"040000","type":"tree","sha":"ac315adc533ea6e95d6144601c9a08f03cbdee29","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/trees/ac315adc533ea6e95d6144601c9a08f03cbdee29"},{"path":"src/conservation.cu","mode":"100644","type":"blob","sha":"d0693f965962fc7ed8d94c86b146369f4aac53bb","size":12780,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/d0693f965962fc7ed8d94c86b146369f4aac53bb"},{"path":"src/eigen.cu","mode":"100644","type":"blob","sha":"9313902b4ec2cc348727c4a5c0f53072a0bbfc11","size":14196,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/9313902b4ec2cc348727c4a5c0f53072a0bbfc11"},{"path":"src/laplacian.cu","mode":"100644","type":"blob","sha":"ce0ee38d245ec327a0a219a33eaa3d4bad0c3aaa","size":16993,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/ce0ee38d245ec327a0a219a33eaa3d4bad0c3aaa"},{"path":"src/tracker.cu","mode":"100644","type":"blob","sha":"194092039d14cd37cf250199a32859a082ca7731","size":7080,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/194092039d14cd37cf250199a32859a082ca7731"},{"path":"tests","mode":"040000","type":"tree","sha":"d83aaaac685a24f97fe0f7dfe9f072416ad18cae","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/trees/d83aaaac685a24f97fe0f7dfe9f072416ad18cae"},{"path":"tests/test_basic.cu","mode":"100644","type":"blob","sha":"8e3cf89510673e454bb5d539aa435e02ab28503e","size":10749,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/8e3cf89510673e454bb5d539aa435e02ab28503e"},{"path":"tests/test_chords.cu","mode":"100644","type":"blob","sha":"18c94d4a21d17df695cd9d216d906833ed521bbc","size":10157,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-cuda/git/blobs/18c94d4a21d17df695cd9d216d906833ed521bbc"}],"truncated":false}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3601
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:09:56 GMT
+Etag: "c0451e7ae9e49ae3e11a9cb7a5a0af656c303263"
+Last-Modified: Thu, 24 Dec 2026 22:47:53 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E108:125A4A:818E2E:CFBA37:6B35E3A4
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4491
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 509
+X-Xss-Protection: 0
+
+{"name":"AUDIT_v0.2.2.md","path":"AUDIT_v0.2.2.md","sha":"c0451e7ae9e49ae3e11a9cb7a5a0af656c303263","size":1938,"url":"https://api.github.com/repos/SuperInstance/conservation-enforcer/contents/AUDIT_v0.2.2.md?ref=main","html_url":"https://github.com/SuperInstance/conservation-enforcer/blob/main/AUDIT_v0.2.2.md","git_url":"https://api.github.com/repos/SuperInstance/conservation-enforcer/git/blobs/c0451e7ae9e49ae3e11a9cb7a5a0af656c303263","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-enforcer/main/AUDIT_v0.2.2.md","type":"file","content":"IyBBVURJVCB2MC4yLjIg4oCUIElESVYvSU1PRCBTaWduZWQgRGl2aXNpb24g\nRml4CgoqKkF1ZGl0IGRhdGU6KiogMjAyNi0wNy0xNwoqKkF1ZGl0b3I6Kiog\nR0xNLTUuMiAobWFpbiBzZXNzaW9uLCB3aGVlbCByb3RhdGlvbikKKipQYWNr\nYWdlOioqIGNvbnNlcnZhdGlvbi1lbmZvcmNlcgoqKlZlcnNpb246KiogMC4y\nLjEg4oaSIDAuMi4yCgojIyBCdWcgRm91bmQKCiMjIyBDUklUSUNBTDogSURJ\nViB1c2VzIFB5dGhvbiBmbG9vciBkaXZpc2lvbiBpbnN0ZWFkIG9mIEMtc3R5\nbGUgdHJ1bmNhdGVkIGRpdmlzaW9uCgoqKkZpbGU6KiogYHNyYy9jb25zZXJ2\nYXRpb25fZW5mb3JjZXIvdm0ucHlgLCBgX2hfaWRpdigpYAoKKipJbXBhY3Q6\nKiogQW55IEZMVVggYnl0ZWNvZGUgcG9saWN5IHVzaW5nIElESVYgd2l0aCBu\nZWdhdGl2ZSBkaXZpZGVuZHMKKHN0b3JlZCBhcyAyJ3MgY29tcGxlbWVudCB1\nbnNpZ25lZCB2YWx1ZXMpIGdldHMgd3JvbmcgcmVzdWx0cy4KCioqUm9vdCBj\nYXVzZToqKiBQeXRob24gYC8vYCBpcyBmbG9vciBkaXZpc2lvbi4gRm9yIHBv\nc2l0aXZlIG9wZXJhbmRzIHRoaXMKbWF0Y2hlcyBDIHRydW5jYXRpb24uIEJ1\ndCBmb3IgbmVnYXRpdmUgZGl2aWRlbmRzIHN0b3JlZCBhcyB1bnNpZ25lZCAz\nMi1iaXQKKGUuZy4sIC03IHN0b3JlZCBhcyAweEZGRkZGRkY5KSwgZmxvb3Ig\nZGl2aXNpb24gZ2l2ZXM6CgpgYGAKMHhGRkZGRkZGOSAvLyAyID0gMjE0NzQ4\nMzY0NCAoMHg3RkZGRkZGQykKYGBgCgpXaGVuIHRoZSBjb3JyZWN0IEMtc3R5\nbGUgdHJ1bmNhdGVkIHJlc3VsdCBzaG91bGQgYmU6CgpgYGAKLTcgLyAyID0g\nLTMg4oaSIDB4RkZGRkZGRkQgPSA0Mjk0OTY3MjkzCmBgYAoKKipTYW1lIGJ1\nZyBpbiBJTU9EOioqIFB5dGhvbiBgJWAgZm9sbG93cyB0aGUgZGl2aXNvcidz\nIHNpZ24sIHdoaWxlIEMvaGFyZHdhcmUKZm9sbG93cyB0aGUgZGl2aWRlbmQn\ncyBzaWduLiBgLTcgJSAyYCBzaG91bGQgYmUgYC0xYCAoQykgbm90IGAxYCAo\nUHl0aG9uKS4KCioqQmVmb3JlIChidWdneSk6KioKYGBgcHl0aG9uCnNlbGYu\ncmVncy5zZXQocmQsIHNlbGYucmVncy5nZXQocnMxKSAvLyBkKQpgYGAKCioq\nQWZ0ZXIgKGZpeGVkKToqKgpgYGBweXRob24KYSA9IHNlbGYuX3RvX3NpZ25l\nZChzZWxmLnJlZ3MuZ2V0KHJzMSkpCmIgPSBzZWxmLl90b19zaWduZWQoZCkK\ncSA9IGFicyhhKSAvLyBhYnMoYikKaWYgKGEgPCAwKSAhPSAoYiA8IDApOiBx\nID0gLXEKc2VsZi5yZWdzLnNldChyZCwgcSAmIDB4RkZGRkZGRkYpCmBgYAoK\nIyMgUmVncmVzc2lvbiBUZXN0cwoKNiBuZXcgdGVzdHMgaW4gYHRlc3RzL3Rl\nc3Rfdm0ucHk6OlRlc3RTaWduZWREaXZpc2lvbmA6CgoxLiBgdGVzdF9pZGl2\nX25lZ2F0aXZlX2RpdmlkZW5kX3Bvc2l0aXZlX2Rpdmlzb3JgIOKAlCAtNyAv\nIDIgPSAtMwoyLiBgdGVzdF9pZGl2X25lZ2F0aXZlX2RpdmlkZW5kX2V2ZW5g\nIOKAlCAtOCAvIDIgPSAtNAozLiBgdGVzdF9pZGl2X2JvdGhfbmVnYXRpdmVg\nIOKAlCAtNyAvIC0yID0gMwo0LiBgdGVzdF9pbW9kX25lZ2F0aXZlX2Rpdmlk\nZW5kYCDigJQgLTcgJSAyID0gLTEKNS4gYHRlc3RfaW1vZF9ib3RoX25lZ2F0\naXZlYCDigJQgLTcgJSAtMiA9IC0xCjYuIGB0ZXN0X2lkaXZfcG9zaXRpdmVf\nc3RpbGxfY29ycmVjdGAg4oCUIDEwMCAvIDcgPSAxNCAocmVncmVzc2lvbiBn\ndWFyZCkKCiMjIFRlc3QgQ291bnQKCi0gQmVmb3JlOiAyMDEgdGVzdHMKLSBB\nZnRlcjogMjA3IHRlc3RzICgyMDEgb3JpZ2luYWwgKyA2IG5ldyByZWdyZXNz\naW9uIHRlc3RzKQotIEFsbCBwYXNzLgoKIyMgUHVibGlzaGVkCgotIFB5UEk6\nIGh0dHBzOi8vcHlwaS5vcmcvcHJvamVjdC9jb25zZXJ2YXRpb24tZW5mb3Jj\nZXIvMC4yLjIvCi0gR2l0SHViOiBodHRwczovL2dpdGh1Yi5jb20vU3VwZXJJ\nbnN0YW5jZS9jb25zZXJ2YXRpb24tZW5mb3JjZXIKLSBDb21taXQ6IGIzOGI1\nZjUK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-enforcer/contents/AUDIT_v0.2.2.md?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-enforcer/git/blobs/c0451e7ae9e49ae3e11a9cb7a5a0af656c303263","html":"https://github.com/SuperInstance/conservation-enforcer/blob/main/AUDIT_v0.2.2.md"}}

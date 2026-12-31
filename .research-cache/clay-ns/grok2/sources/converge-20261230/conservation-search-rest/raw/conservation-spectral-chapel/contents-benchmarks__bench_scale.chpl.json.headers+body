@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3727
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:21:54 GMT
+Etag: "5a8670e8b178355fa426a1f35783f2b7af65e5e3"
+Last-Modified: Sun, 12 Jul 2026 03:02:07 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E119:A237A:82BD4E:D19882:6B35E672
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1295
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3705
+X-Xss-Protection: 0
+
+{"name":"bench_scale.chpl","path":"benchmarks/bench_scale.chpl","sha":"5a8670e8b178355fa426a1f35783f2b7af65e5e3","size":1940,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/contents/benchmarks/bench_scale.chpl?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-chapel/blob/main/benchmarks/bench_scale.chpl","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/git/blobs/5a8670e8b178355fa426a1f35783f2b7af65e5e3","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-chapel/main/benchmarks/bench_scale.chpl","type":"file","content":"LyogYmVuY2hfc2NhbGUuY2hwbCDigJQgQmVuY2htYXJrIHNjYWxpbmcgb2Yg\ncGFyYWxsZWwgTGFwbGFjaWFuIGNvbnN0cnVjdGlvbgogKgogKiBHZW5lcmF0\nZXMgcmFuZG9tIGdyYXBocyBvZiBpbmNyZWFzaW5nIHNpemUgYW5kIGJlbmNo\nbWFya3MKICogTGFwbGFjaWFuIGNvbnN0cnVjdGlvbiBhbmQgZWlnZW5kZWNv\nbXBvc2l0aW9uIHVzaW5nIENoYXBlbCdzIHRpbWVycy4KICovCgp1c2UgQ29u\nc2VydmF0aW9uU3BlY3RyYWw7CnVzZSBJTzsKdXNlIFJhbmRvbTsKdXNlIFRp\nbWU7Cgpjb25maWcgY29uc3QgbWluU2l6ZSA9IDUwOwpjb25maWcgY29uc3Qg\nbWF4U2l6ZSA9IDUwMDsKY29uZmlnIGNvbnN0IHN0ZXAgPSA1MDsKY29uZmln\nIGNvbnN0IGVkZ2VEZW5zaXR5ID0gMC4zOwpjb25maWcgY29uc3Qgc2VlZCA9\nIDQyOwoKcHJvYyBtYWluKCkgewogIHdyaXRlbG4oIj09PSBDb25zZXJ2YXRp\nb24gU3BlY3RyYWwgU0RLIOKAlCBTY2FsaW5nIEJlbmNobWFyayA9PT0iKTsK\nICB3cml0ZWxuKCk7CiAgd3JpdGVsbigiICBHcmFwaCBzaXplczogIiwgbWlu\nU2l6ZSwgIiB0byAiLCBtYXhTaXplLCAiIChzdGVwICIsIHN0ZXAsICIpIik7\nCiAgd3JpdGVsbigiICBFZGdlIGRlbnNpdHk6ICIsIGVkZ2VEZW5zaXR5KTsK\nICB3cml0ZWxuKCk7CgogIHdyaXRlbG4oInwgbiAgICAgfCBlZGdlcyB8IExh\ncGxhY2lhbiAobXMpIHwgRWlnZW5kZWNvbXAgKG1zKSB8IFRvdGFsIChtcykg\nfCIpOwogIHdyaXRlbG4oInwtLS0tLS0tfC0tLS0tLS18LS0tLS0tLS0tLS0t\nLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLXwiKTsKCiAg\ndmFyIHJuZyA9IG5ldyByYW5kb21TdHJlYW0ocmVhbCwgc2VlZCk7CgogIGZv\nciBzaXplIGluIG1pblNpemUuLm1heFNpemUgYnkgc3RlcCB7CiAgICAvLyBC\ndWlsZCByYW5kb20gZ3JhcGgKICAgIHZhciBncmFwaCA9IGNyZWF0ZUdyYXBo\nKHNpemUpOwoKICAgIC8vIFJhbmRvbSB2ZXJ0ZXggYXR0cmlidXRlcwogICAg\nZm9yIGkgaW4gMC4uI3NpemUgZG8KICAgICAgZ3JhcGguYWRkVmVydGV4KGks\nIHJuZy5nZXROZXh0KCkpOwoKICAgIC8vIFJhbmRvbSBlZGdlcyBiYXNlZCBv\nbiBkZW5zaXR5CiAgICBmb3IgaSBpbiAwLi4jc2l6ZSB7CiAgICAgIGZvciBq\nIGluIChpICsgMSkuLiMoc2l6ZSAtIGkgLSAxKSB7CiAgICAgICAgaWYgcm5n\nLmdldE5leHQoKSA8IGVkZ2VEZW5zaXR5IHRoZW4KICAgICAgICAgIGdyYXBo\nLmFkZEVkZ2UoaSwgaiwgcm5nLmdldE5leHQoKSk7CiAgICAgIH0KICAgIH0K\nCiAgICAvLyBCZW5jaG1hcmsgTGFwbGFjaWFuCiAgICB2YXIgdExhcCA9IG5l\ndyBUaW1lcigpOwogICAgdExhcC5zdGFydCgpOwogICAgdmFyIGxhcCA9IGJ1\naWxkTGFwbGFjaWFuKGdyYXBoLCBub3JtYWxpemVkPWZhbHNlKTsKICAgIHRM\nYXAuc3RvcCgpOwoKICAgIC8vIEJlbmNobWFyayBlaWdlbmRlY29tcG9zaXRp\nb24gKGxpbWl0IGsgZm9yIGxhcmdlIGdyYXBocykKICAgIHZhciBrID0gaWYg\nc2l6ZSA8PSAxMDAgdGhlbiBzaXplIGVsc2UgMjA7CiAgICB2YXIgdEVpZ2Vu\nID0gbmV3IFRpbWVyKCk7CiAgICB0RWlnZW4uc3RhcnQoKTsKICAgIHZhciBl\naWdlbiA9IGVpZ2VuZGVjb21wb3NlKGxhcCwgayk7CiAgICB0RWlnZW4uc3Rv\ncCgpOwoKICAgIHZhciB0b3RhbE1zID0gdExhcC5lbGFwc2VkKCkgKiAxMDAw\nICsgdEVpZ2VuLmVsYXBzZWQoKSAqIDEwMDA7CiAgICB3cml0ZWxuKCJ8ICIs\nIHNpemUsICIgfCAiLCBncmFwaC5udW1FZGdlcygpLCAiIHwgIiwKICAgICAg\nICAgICAgKHRMYXAuZWxhcHNlZCgpICogMTAwMCk6aW50LCAiIHwgIiwKICAg\nICAgICAgICAgKHRFaWdlbi5lbGFwc2VkKCkgKiAxMDAwKTppbnQsICIgfCAi\nLAogICAgICAgICAgICB0b3RhbE1zOmludCwgIiB8Iik7CiAgfQoKICB3cml0\nZWxuKCk7CiAgd3JpdGVsbigiPT09IEJlbmNobWFyayBjb21wbGV0ZSA9PT0i\nKTsKfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/contents/benchmarks/bench_scale.chpl?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/git/blobs/5a8670e8b178355fa426a1f35783f2b7af65e5e3","html":"https://github.com/SuperInstance/conservation-spectral-chapel/blob/main/benchmarks/bench_scale.chpl"}}

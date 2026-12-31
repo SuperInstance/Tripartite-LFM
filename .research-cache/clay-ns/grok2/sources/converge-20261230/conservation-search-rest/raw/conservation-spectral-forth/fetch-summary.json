@@ -1,0 +1,36 @@
+{
+  "name": "conservation-spectral-forth",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T03:52:37Z",
+  "language": "Forth",
+  "stars": 1,
+  "description": "Conservation Spectral SDK in Forth \u2014 stack-based sheaf-theoretic implementation",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-spectral-forth",
+  "head_http": "200",
+  "head_sha": "0ce52ed6d2674ca0efb466cc38271f7a7743bf9b",
+  "head_date": "2026-07-12T03:52:35Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "0ce52ed6d2674ca0efb466cc38271f7a7743bf9b",
+  "blob_count": 4,
+  "first_party_paths": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "conservation_spectral.fs"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 1,
+  "source_selected": [
+    "conservation_spectral.fs"
+  ],
+  "source_http": {
+    "conservation_spectral.fs": "200"
+  }
+}

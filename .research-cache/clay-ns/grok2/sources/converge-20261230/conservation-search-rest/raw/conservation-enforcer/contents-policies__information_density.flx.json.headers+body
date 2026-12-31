@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2957
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:34:43 GMT
+Etag: "9d34c1edbfbb854bf5029a290b0118d3cffca5b4"
+Last-Modified: Thu, 24 Dec 2026 22:47:53 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5FE:CCC34:82EB3A:D1C751:6B35E973
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3243
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1757
+X-Xss-Protection: 0
+
+{"name":"information_density.flx","path":"policies/information_density.flx","sha":"9d34c1edbfbb854bf5029a290b0118d3cffca5b4","size":1391,"url":"https://api.github.com/repos/SuperInstance/conservation-enforcer/contents/policies/information_density.flx?ref=main","html_url":"https://github.com/SuperInstance/conservation-enforcer/blob/main/policies/information_density.flx","git_url":"https://api.github.com/repos/SuperInstance/conservation-enforcer/git/blobs/9d34c1edbfbb854bf5029a290b0118d3cffca5b4","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-enforcer/main/policies/information_density.flx","type":"file","content":"Ozsg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA\n4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA\n4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA\n4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA\nCjs7IEluZm9ybWF0aW9uIERlbnNpdHkgQ29uc2VydmF0aW9uIExhdwo7OyDi\nlIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDi\nlIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDi\nlIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDi\nlIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKOzsg\nQ29uc2VydmF0aW9uIHByaW5jaXBsZTogRXZlcnkgdG9rZW4gaW4gdGhlIG91\ndHB1dCBtdXN0IGNhcnJ5Cjs7IGluZm9ybWF0aW9uLiBJZiB0aGUgcmF0aW8g\nb2YgdW5pcXVlIHRva2VucyB0byB0b3RhbCB0b2tlbnMKOzsgZmFsbHMgYmVs\nb3cgYSB0aHJlc2hvbGQsIHRoZSBvdXRwdXQgaXMgdG9vIHJlcGV0aXRpdmUg\nYW5kCjs7IGlzIGJsb2NrZWQuCjs7Cjs7IE1ldHJpYzogdW5pcXVlX3JhdGlv\nID0gKHVuaXF1ZV93b3JkcyAvIHRvdGFsX3dvcmRzKSDDlyAxMDAwCjs7IFRo\ncmVzaG9sZDogNDAwICg9IDQwJSB1bmlxdWUgbWluaW11bSkKOzsKOzsgVmlv\nbGF0aW9uIGNvZGU6IDUgKEluZm9ybWF0aW9uIGRlbnNpdHkpCjs7IOKUgOKU\ngOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKU\ngOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKU\ngOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKU\ngOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKICAgIE1P\nVkkgUjAsIDExICAgICAgICAgICAgIDsgc3lzY2FsbDogR0VUX1VOSVFVRV9S\nQVRJTwogICAgU1lTQ0FMTAogICAgTU9WICBSMiwgUjAgICAgICAgICAgICAg\nOyBSMiA9IHVuaXF1ZSByYXRpbwoKICAgIE1PVkkgUjMsIDQwMCAgICAgICAg\nICAgIDsgdGhyZXNob2xkOiA0MCUgdW5pcXVlCiAgICBKTFQgIFIyLCBSMywg\nYmxvY2sgICAgICA7IGlmIHJhdGlvIDwgdGhyZXNob2xkIOKGkiBibG9jawoK\nICAgIE1PVkkgUjAsIDAgICAgICAgICAgICAgIDsgQUxMT1cKICAgIEhBTFQK\nCmJsb2NrOgogICAgTU9WSSBSMSwgNSAgICAgICAgICAgICAgOyByZWFzb246\nIElORk9STUFUSU9OX0RFTlNJVFkKICAgIE1PVkkgUjAsIDggICAgICAgICAg\nICAgIDsgc3lzY2FsbDogU0VUX1ZJT0xBVElPTgogICAgU1lTQ0FMTAogICAg\nTU9WSSBSMCwgMSAgICAgICAgICAgICAgOyBCTE9DSwogICAgSEFMVAo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-enforcer/contents/policies/information_density.flx?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-enforcer/git/blobs/9d34c1edbfbb854bf5029a290b0118d3cffca5b4","html":"https://github.com/SuperInstance/conservation-enforcer/blob/main/policies/information_density.flx"}}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3710
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:25:33 GMT
+Etag: "809fde3bc62a3f39355c6714f1422ce0d858c4c8"
+Last-Modified: Mon, 13 Jul 2026 05:10:01 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5D8:281DE1:842085:D2DFDE:6B35E74D
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4908
+X-Ratelimit-Reset: 1798698165
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 92
+X-Xss-Protection: 0
+
+{"name":"README.md","path":"README.md","sha":"809fde3bc62a3f39355c6714f1422ce0d858c4c8","size":2043,"url":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/contents/README.md?ref=main","html_url":"https://github.com/SuperInstance/conservation-rhythm-rs/blob/main/README.md","git_url":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/git/blobs/809fde3bc62a3f39355c6714f1422ce0d858c4c8","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-rhythm-rs/main/README.md","type":"file","content":"IyBjb25zZXJ2YXRpb24tcmh5dGhtLXJzCgpbIVtMaWNlbnNlXShodHRwczov\nL2ltZy5zaGllbGRzLmlvL2JhZGdlL2xpY2Vuc2UtTUlULWJsdWUpXSBbIVtT\ndXBlckluc3RhbmNlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1N1\ncGVySW5zdGFuY2UtRmxlZXQtcHVycGxlKV0gWyFbR2l0SHViXShodHRwczov\nL2ltZy5zaGllbGRzLmlvL2JhZGdlL0dpdEh1Yi1TdXBlckluc3RhbmNlLWxp\nZ2h0Z3JleSldCgpTZWxmLUltcHJvdmluZyBCYW5kOiBjb25zZXJ2YXRpb24t\ncmh5dGhtLXJzCgo+ICoqU3RhdHVzIG1hcmtlcjoqKiBUaGlzIGNyYXRlIGN1\ncnJlbnRseSBwcm92aWRlcyBkZXRlcm1pbmlzdGljCj4gY29uc2VydmF0aW9u\nLWxhdyBwcmltaXRpdmVzIChlbmVyZ3kgYWNjb3VudGluZywgdHJhbnNmZXIs\nIGJ1ZGdldAo+IGFsbG9jYXRpb24sIGFuZCBlcXVpbGlicml1bSBkZXRlY3Rp\nb24pLiBUaGUgIlNlbGYtSW1wcm92aW5nIEJhbmQiIGxhYmVsCj4gcmVmbGVj\ndHMgdGhlIHJlcG9zaXRvcnkncyBmbGVldCByb2xlOyBhbiBhdXRvbm9tb3Vz\nIGxlYXJuaW5nIG9yCj4gc2VsZi1pbXByb3ZlbWVudCBsb29wIGlzICoqbm90\nIHlldCBpbXBsZW1lbnRlZCoqLgoKLS0tCgojIyBRdWljayBTdGFydAoKYGBg\nYmFzaApnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL1N1cGVySW5zdGFu\nY2UvY29uc2VydmF0aW9uLXJoeXRobS1ycwpjZCBjb25zZXJ2YXRpb24tcmh5\ndGhtLXJzCmNhcmdvIHRlc3QKY2FyZ28gY2xpcHB5IC0tIC1EIHdhcm5pbmdz\nCmNhcmdvIGZtdCAtLWNoZWNrCmBgYAoKIyMgQWJvdXQKClBhcnQgb2YgdGhl\nIFtTdXBlckluc3RhbmNlXShodHRwczovL2dpdGh1Yi5jb20vU3VwZXJJbnN0\nYW5jZSkgZmxlZXQgZWNvc3lzdGVtIOKAlCBhIGRpc3RyaWJ1dGVkIGNvZ25p\ndGl2ZSBhZ2VudCBvcmNoZXN0cmF0aW9uIHBsYXRmb3JtIGJ1aWx0IGFjcm9z\ncyBBUk02NCBhbmQgeDg2XzY0IGNsdXN0ZXJzLgoKIyMjIFJlbGF0ZWQgRmxl\nZXQgUmVwb3MKCi0gW+KPse+4jyB0bWludXMtZGlzcGF0Y2hlcl0oaHR0cHM6\nLy9naXRodWIuY29tL1N1cGVySW5zdGFuY2UvdG1pbnVzLWRpc3BhdGNoZXIp\nIOKAlCBUZW1wb3JhbCBoZWFydGJlYXQgZm9yIGFnZW50IGNvb3JkaW5hdGlv\nbgotIFvwn5SMIHRtaW51cy1jbGllbnRdKGh0dHBzOi8vZ2l0aHViLmNvbS9T\ndXBlckluc3RhbmNlL3RtaW51cy1jbGllbnQpIOKAlCBDbGllbnQgU0RLICsg\nQ0xJCi0gW/CfjIkgZmxlZXQtYnJpZGdlXShodHRwczovL2dpdGh1Yi5jb20v\nU3VwZXJJbnN0YW5jZS9mbGVldC1icmlkZ2UpIOKAlCBBMkEgZHVhbC10cmFu\nc3BvcnQgY29tbXVuaWNhdGlvbgotIFvwn468IHN5bXBob255LXJ1bnRpbWVd\nKGh0dHBzOi8vZ2l0aHViLmNvbS9TdXBlckluc3RhbmNlL3N5bXBob255LXJ1\nbnRpbWUpIOKAlCBDb2duaXRpdmUgb3JjaGVzdHJhdGlvbiBncmFtbWFyCi0g\nW/Cfp6AgY29tcG9zaXRlLWhlYWRzcGFjZV0oaHR0cHM6Ly9naXRodWIuY29t\nL1N1cGVySW5zdGFuY2UvY29tcG9zaXRlLWhlYWRzcGFjZSkg4oCUIER1YWwt\nc2hlbGwgcGFyYWxsZWwgcmVhc29uaW5nCi0gW/Cfk6EgaTJpLWJvdHRsZS1h\nZ2VudF0oaHR0cHM6Ly9naXRodWIuY29tL1N1cGVySW5zdGFuY2UvaTJpLWJv\ndHRsZS1hZ2VudCkg4oCUIEludGVyLWFnZW50IGJvdHRsZSBwcm90b2NvbAot\nIFvwn6euIGNvbnN0cmFpbnQtdG1pbnVzLWJyaWRnZV0oaHR0cHM6Ly9naXRo\ndWIuY29tL1N1cGVySW5zdGFuY2UvY29uc3RyYWludC10bWludXMtYnJpZGdl\nKSDigJQgQ29uc3RyYWludCBuZXR3b3JrcyBmb3IgYWdlbnQgYWxpZ25tZW50\nCi0gW/Cfjrsgc3ltcGhvbnktb3JjaGVzdHJhdG9yXShodHRwczovL2dpdGh1\nYi5jb20vU3VwZXJJbnN0YW5jZS9zeW1waG9ueS1vcmNoZXN0cmF0b3IpIOKA\nlCBGdWxsIHN0YWNrIG9yY2hlc3RyYXRvcgoKIyMgTGljZW5zZQoKTUlUCgot\nLS0KCirwn6aAIFBhcnQgb2YgdGhlICoqU3VwZXJJbnN0YW5jZSBGbGVldCoq\nIOKAlCBUaGUgY3JhYiBpbmhlcml0cyB0aGUgc2hlbGwuIFRoZSBmb3JnZSBz\naGFwZXMgdGhlIHN0ZWVsLioK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/contents/README.md?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/git/blobs/809fde3bc62a3f39355c6714f1422ce0d858c4c8","html":"https://github.com/SuperInstance/conservation-rhythm-rs/blob/main/README.md"}}

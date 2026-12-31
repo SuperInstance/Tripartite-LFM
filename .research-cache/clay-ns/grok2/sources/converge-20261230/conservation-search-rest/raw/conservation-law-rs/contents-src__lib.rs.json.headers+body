@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2700
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:15:44 GMT
+Etag: "637d3eb590b78403186a364882102f94dbdb5d66"
+Last-Modified: Mon, 13 Jul 2026 05:10:17 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEB8:2699AA:80E2BC:CEC671:6B35E4FF
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1569
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3431
+X-Xss-Protection: 0
+
+{"name":"lib.rs","path":"src/lib.rs","sha":"637d3eb590b78403186a364882102f94dbdb5d66","size":1322,"url":"https://api.github.com/repos/SuperInstance/conservation-law-rs/contents/src/lib.rs?ref=main","html_url":"https://github.com/SuperInstance/conservation-law-rs/blob/main/src/lib.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-law-rs/git/blobs/637d3eb590b78403186a364882102f94dbdb5d66","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-law-rs/main/src/lib.rs","type":"file","content":"Ly8hIENvbnNlcnZhdGlvbiBsYXdzIGZvciBhZ2VudCBkeW5hbWljcy4KLy8h\nCi8vISBUaGlzIGNyYXRlIHByb3ZpZGVzIHRvb2xzIGZvciBtb2RlbGluZyBh\nZ2VudCBkeW5hbWljcyB1c2luZyBMYWdyYW5naWFuCi8vISBtZWNoYW5pY3Ms\nIHZlcmlmeWluZyBOb2V0aGVyJ3MgdGhlb3JlbSBmb3Igc3ltbWV0cnktZGVy\naXZlZCBjb25zZXJ2YXRpb24KLy8hIGxhd3MsIGFuZCBjaGVja2luZyBjb25z\nZXJ2YXRpb24gb2YgcXVhbnRpdGllcyBsaWtlIGVuZXJneSBhbmQgbW9tZW50\ndW0uCgpwdWIgbW9kIGNvbnNlcnZlZDsKcHViIG1vZCBmbGVldF9pbnRlZ3Jh\ndGlvbjsKcHViIG1vZCBoYW1pbHRvbmlhbjsKcHViIG1vZCBsYWdyYW5naWFu\nOwpwdWIgbW9kIG5vZXRoZXI7Cgp1c2UgbnVtX3RyYWl0czo6RmxvYXQ7Cgov\nLy8gVHJhaXQgZm9yIGRpZmZlcmVudGlhYmxlIHNjYWxhciBmaWVsZHMgdXNl\nZCBpbiBkeW5hbWljcy4KcHViIHRyYWl0IFNjYWxhcjogRmxvYXQgKyBzdGQ6\nOmZtdDo6RGVidWcgKyAnc3RhdGljIHt9CmltcGw8VDogRmxvYXQgKyBzdGQ6\nOmZtdDo6RGVidWcgKyAnc3RhdGljPiBTY2FsYXIgZm9yIFQge30KCi8vLyBD\nb21wdXRlIGEgY2VudHJhbCBkaWZmZXJlbmNlIGdyYWRpZW50IG9mIGBmYCBh\ndCBgeGAgd2l0aCBzdGVwIGBoYC4KcHViIGZuIGNlbnRyYWxfZGlmZjxGLCBT\nPihmOiBGLCB4OiBTLCBoOiBTKSAtPiBTCndoZXJlCiAgICBGOiBGbihTKSAt\nPiBTLAogICAgUzogU2NhbGFyLAp7CiAgICBsZXQgdHdvID0gUzo6b25lKCkg\nKyBTOjpvbmUoKTsKICAgIChmKHggKyBoKSAtIGYoeCAtIGgpKSAvICh0d28g\nKiBoKQp9CgovLy8gQ29tcHV0ZSBhIGNlbnRyYWwgZGlmZmVyZW5jZSB0aW1l\nIGRlcml2YXRpdmUgb2YgYSB0cmFqZWN0b3J5IGBxKHQpYC4KcHViIGZuIHRp\nbWVfZGVyaXZhdGl2ZTxTOiBTY2FsYXI+KHE6ICZbU10sIGR0OiBTKSAtPiBW\nZWM8Uz4gewogICAgbGV0IHR3byA9IFM6Om9uZSgpICsgUzo6b25lKCk7CiAg\nICBsZXQgbiA9IHEubGVuKCk7CiAgICBsZXQgbXV0IGRxID0gVmVjOjp3aXRo\nX2NhcGFjaXR5KG4pOwogICAgLy8gRm9yd2FyZCBkaWZmZXJlbmNlIGF0IHN0\nYXJ0CiAgICBkcS5wdXNoKChxWzFdIC0gcVswXSkgLyBkdCk7CiAgICAvLyBD\nZW50cmFsIGRpZmZlcmVuY2UgaW4gaW50ZXJpb3IKICAgIGZvciBpIGluIDEu\nLm4gLSAxIHsKICAgICAgICBkcS5wdXNoKChxW2kgKyAxXSAtIHFbaSAtIDFd\nKSAvICh0d28gKiBkdCkpOwogICAgfQogICAgLy8gQmFja3dhcmQgZGlmZmVy\nZW5jZSBhdCBlbmQKICAgIGRxLnB1c2goKHFbbiAtIDFdIC0gcVtuIC0gMl0p\nIC8gZHQpOwogICAgZHEKfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-law-rs/contents/src/lib.rs?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-law-rs/git/blobs/637d3eb590b78403186a364882102f94dbdb5d66","html":"https://github.com/SuperInstance/conservation-law-rs/blob/main/src/lib.rs"}}

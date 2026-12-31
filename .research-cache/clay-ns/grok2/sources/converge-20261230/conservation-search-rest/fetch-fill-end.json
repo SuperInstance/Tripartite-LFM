@@ -1,0 +1,63 @@
+{
+  "end": "2026-12-31T05:34:52Z",
+  "results": {
+    "conservation-explorer": {
+      "index.html": "200"
+    },
+    "conservation-spectral-webgpu": {
+      "index.html": "200"
+    },
+    "conservation-papers": {
+      "paper1-theory/main.tex": "200",
+      "paper1-theory/references.bib": "200",
+      "paper2-applications/main.tex": "200",
+      "paper2-applications/references.bib": "200",
+      "paper3-agents/main.tex": "200",
+      "paper3-agents/references.bib": "200"
+    },
+    "gem-conservation-guardian": {
+      "conservation-guardian.gemspec": "200",
+      "lib/conservation_guardian.rb": "200",
+      "lib/conservation_guardian/budget.rb": "200",
+      "lib/conservation_guardian/detector.rb": "200",
+      "lib/conservation_guardian/profiler.rb": "200",
+      "lib/conservation_guardian/report.rb": "200",
+      "test/test_guardian.rb": "200"
+    },
+    "conservation-languages": {
+      "cobol/CONSERVATION.cbl": "200",
+      "elixir/bench/runner.exs": "200",
+      "elixir/lib/conservation.ex": "200",
+      "elixir/lib/fleet_agent.ex": "200",
+      "elixir/lib/fleet_supervisor.ex": "200",
+      "elixir/mix.exs": "200"
+    },
+    "conservation-composer": {
+      "examples/basic.rs": "200",
+      "index.html": "200"
+    },
+    "lau-conservation-engine": {
+      "src/conservation_error.rs": "200"
+    },
+    "conservation-enforcer": {
+      "policies/budget_decay.flx": "200",
+      "policies/information_density.flx": "200",
+      "policies/scope_discipline.flx": "200"
+    },
+    "si-conservation-wasm": {
+      "demo.html": "200"
+    },
+    "conservation-spectral-asm": {
+      "avx_helpers.inc": "200"
+    },
+    "conservation-spectral-vulkan": {
+      "CMakeLists.txt": "200"
+    },
+    "luau-conservation": {
+      "default.project.json": "200"
+    },
+    "conservation-api": {
+      "requirements.txt": "200"
+    }
+  }
+}

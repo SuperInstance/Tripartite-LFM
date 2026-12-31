@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:23:37 GMT
+Etag: W/"97bf1efcec180787c8f9dc7a6ceaad151c8c6fa61cf2789a75d357d0f8eae3af"
+Last-Modified: Sun, 12 Jul 2026 03:52:53 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D930:1CE585:845426:D31E4F:6B35E6D9
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3772
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1228
+X-Xss-Protection: 0
+
+{"sha":"43f884d3326b2d15a168beae6afc615f1f4d9fbc","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/trees/43f884d3326b2d15a168beae6afc615f1f4d9fbc","tree":[{"path":".gitignore","mode":"100644","type":"blob","sha":"369382c12d7464ca1f9d67e81d9919e15eae1c55","size":21,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/369382c12d7464ca1f9d67e81d9919e15eae1c55"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"README.md","mode":"100644","type":"blob","sha":"705baff1e2a6ae8ec25c1373818faecb68c2400a","size":4170,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/705baff1e2a6ae8ec25c1373818faecb68c2400a"},{"path":"conservation.lisp","mode":"100644","type":"blob","sha":"d17861b0714ec72dbd2708027d3684d41b1cbbe7","size":17311,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/d17861b0714ec72dbd2708027d3684d41b1cbbe7"},{"path":"debug.lisp","mode":"100644","type":"blob","sha":"476170a9afa3212a297bf1e47ee7b10004ae0d19","size":1187,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/476170a9afa3212a297bf1e47ee7b10004ae0d19"},{"path":"debug2.lisp","mode":"100644","type":"blob","sha":"2979411ef9ae8c74b2544ac4f92d12da89efa021","size":475,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/2979411ef9ae8c74b2544ac4f92d12da89efa021"},{"path":"matrix.lisp","mode":"100644","type":"blob","sha":"4f6e4cbadc9842a0040cf7bcab2cc3f47e773cee","size":5597,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/4f6e4cbadc9842a0040cf7bcab2cc3f47e773cee"},{"path":"prover.lisp","mode":"100644","type":"blob","sha":"3d41649951227c97a5f857c5536bf2b0d1828e6d","size":10763,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/3d41649951227c97a5f857c5536bf2b0d1828e6d"},{"path":"symbolic.lisp","mode":"100644","type":"blob","sha":"8d8c1397cb093ff48ec033113a5d36d5469593f7","size":13016,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/8d8c1397cb093ff48ec033113a5d36d5469593f7"},{"path":"test.lisp","mode":"100644","type":"blob","sha":"e1a3263d70521fc1d6a1ffb5d52a8112d8cbf36e","size":15446,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/e1a3263d70521fc1d6a1ffb5d52a8112d8cbf36e"}],"truncated":false}

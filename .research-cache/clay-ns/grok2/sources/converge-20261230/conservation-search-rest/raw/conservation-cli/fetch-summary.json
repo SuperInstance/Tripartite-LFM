@@ -1,0 +1,47 @@
+{
+  "name": "conservation-cli",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "master",
+  "pushed_at": "2026-07-13T05:11:18Z",
+  "language": "Rust",
+  "stars": 0,
+  "description": "\ud83d\udd27 si-conservation CLI \u2014 unified conservation law benchmark + proof tool (Rust)",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-cli",
+  "head_http": "200",
+  "head_sha": "a8d9a616ed98e1294f03be1f829b1d56becb2d2c",
+  "head_date": "2026-07-13T05:11:16Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "a8d9a616ed98e1294f03be1f829b1d56becb2d2c",
+  "blob_count": 9,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "Cargo.lock",
+    "Cargo.toml",
+    "LICENSE",
+    "README.md",
+    "src/benchmark.rs",
+    "src/conservation.rs",
+    "src/main.rs"
+  ],
+  "results_http": "404",
+  "cargo_http": "200",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 4,
+  "source_selected": [
+    "src/benchmark.rs",
+    "src/conservation.rs",
+    "src/main.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "source_http": {
+    "src/benchmark.rs": "200",
+    "src/conservation.rs": "200",
+    "src/main.rs": "200",
+    ".github/workflows/ci.yml": "200"
+  }
+}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3305
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:34:18 GMT
+Etag: "b96544362b3e3deafdd97ebde6689b4a01c852ce"
+Last-Modified: Sun, 12 Jul 2026 04:20:31 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D97A:21E8BB:8607C3:D53D15:6B35E959
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3275
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1725
+X-Xss-Protection: 0
+
+{"name":"detector.rb","path":"lib/conservation_guardian/detector.rb","sha":"b96544362b3e3deafdd97ebde6689b4a01c852ce","size":1611,"url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/contents/lib/conservation_guardian/detector.rb?ref=main","html_url":"https://github.com/SuperInstance/gem-conservation-guardian/blob/main/lib/conservation_guardian/detector.rb","git_url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/git/blobs/b96544362b3e3deafdd97ebde6689b4a01c852ce","download_url":"https://raw.githubusercontent.com/SuperInstance/gem-conservation-guardian/main/lib/conservation_guardian/detector.rb","type":"file","content":"IyBmcm96ZW5fc3RyaW5nX2xpdGVyYWw6IHRydWUKCm1vZHVsZSBDb25zZXJ2\nYXRpb25HdWFyZGlhbgogIGNsYXNzIERldGVjdG9yCiAgICBhdHRyX3JlYWRl\nciA6YnVkZ2V0LCA6cHJvZmlsZXIKCiAgICBkZWYgaW5pdGlhbGl6ZShidWRn\nZXQsIHByb2ZpbGVyKQogICAgICBAYnVkZ2V0ICAgPSBidWRnZXQKICAgICAg\nQHByb2ZpbGVyID0gcHJvZmlsZXIKICAgIGVuZAoKICAgIGRlZiBkZXRlY3QK\nICAgICAgZmluZGluZ3MgPSBbXQogICAgICBmaW5kaW5ncy5jb25jYXQoZGV0\nZWN0X292ZXJfYnVkZ2V0KQogICAgICBmaW5kaW5ncy5jb25jYXQoZGV0ZWN0\nX2Fub21hbGllcykKICAgICAgZmluZGluZ3MKICAgIGVuZAoKICAgIHByaXZh\ndGUKCiAgICBkZWYgZGV0ZWN0X292ZXJfYnVkZ2V0CiAgICAgIHByb2ZpbGVy\nLm92ZXJfYnVkZ2V0X3NhbXBsZXMubWFwIGRvIHxzYW1wbGV8CiAgICAgICAg\newogICAgICAgICAgdHlwZTogICAgICAgOm92ZXJfYnVkZ2V0LAogICAgICAg\nICAgc2V2ZXJpdHk6ICAgOmhpZ2gsCiAgICAgICAgICBjYXRlZ29yeTogICBz\nYW1wbGVbOmNhdGVnb3J5XSwKICAgICAgICAgIHZhbHVlOiAgICAgIHNhbXBs\nZVs6dmFsdWVdLAogICAgICAgICAgbGltaXQ6ICAgICAgYnVkZ2V0LmxpbWl0\nX2ZvcihzYW1wbGVbOmNhdGVnb3J5XSksCiAgICAgICAgICBsYWJlbDogICAg\nICBzYW1wbGVbOmxhYmVsXSwKICAgICAgICAgIG1lc3NhZ2U6ICAgICIje3Nh\nbXBsZVs6bGFiZWxdfSAoI3tzYW1wbGVbOnZhbHVlXX0pIGV4Y2VlZHMgbGlt\naXQgI3tidWRnZXQubGltaXRfZm9yKHNhbXBsZVs6Y2F0ZWdvcnldKX0gZm9y\nICN7c2FtcGxlWzpjYXRlZ29yeV19IgogICAgICAgIH0KICAgICAgZW5kCiAg\nICBlbmQKCiAgICBkZWYgZGV0ZWN0X2Fub21hbGllcwogICAgICBmaW5kaW5n\ncyA9IFtdCiAgICAgIHByb2ZpbGVyLnNhbXBsZXMubWFwIHsgfHN8IHNbOmNh\ndGVnb3J5XSB9LnVuaXEuZWFjaCBkbyB8Y2F0fAogICAgICAgIHN0YXRzID0g\ncHJvZmlsZXIuc3RhdHNfZm9yKGNhdCkKICAgICAgICBuZXh0IHVubGVzcyBz\ndGF0cyAmJiBzdGF0c1s6Y291bnRdID49IDIKCiAgICAgICAgdGhyZXNob2xk\nID0gc3RhdHNbOmF2Z10gKiAyCiAgICAgICAgcHJvZmlsZXIuc2FtcGxlcy5z\nZWxlY3QgeyB8c3wgc1s6Y2F0ZWdvcnldID09IGNhdCAmJiBzWzp2YWx1ZV0g\nPiB0aHJlc2hvbGQgfS5lYWNoIGRvIHxzYW1wbGV8CiAgICAgICAgICBmaW5k\naW5ncyA8PCB7CiAgICAgICAgICAgIHR5cGU6ICAgICA6YW5vbWFseSwKICAg\nICAgICAgICAgc2V2ZXJpdHk6IDptZWRpdW0sCiAgICAgICAgICAgIGNhdGVn\nb3J5OiBjYXQsCiAgICAgICAgICAgIHZhbHVlOiAgICBzYW1wbGVbOnZhbHVl\nXSwKICAgICAgICAgICAgYXZnOiAgICAgIHN0YXRzWzphdmddLAogICAgICAg\nICAgICBsYWJlbDogICAgc2FtcGxlWzpsYWJlbF0sCiAgICAgICAgICAgIG1l\nc3NhZ2U6ICAiI3tzYW1wbGVbOmxhYmVsXX0gKCN7c2FtcGxlWzp2YWx1ZV19\nKSBpcyA+MnggdGhlIGF2ZXJhZ2UgKCN7c3RhdHNbOmF2Z10ucm91bmQoMil9\nKSBmb3IgI3tjYXR9IgogICAgICAgICAgfQogICAgICAgIGVuZAogICAgICBl\nbmQKICAgICAgZmluZGluZ3MKICAgIGVuZAogIGVuZAplbmQK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/contents/lib/conservation_guardian/detector.rb?ref=main","git":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/git/blobs/b96544362b3e3deafdd97ebde6689b4a01c852ce","html":"https://github.com/SuperInstance/gem-conservation-guardian/blob/main/lib/conservation_guardian/detector.rb"}}

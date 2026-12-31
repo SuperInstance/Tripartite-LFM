@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1900
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:07:20 GMT
+Etag: "74cbe8b8d7d9c4a59a76cec061c37c7289e3e27c"
+Last-Modified: Fri, 29 May 2026 17:54:42 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: C807:0E8D:48D229:745E3D:6B35E307
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1971
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3029
+X-Xss-Protection: 0
+
+{"name":"analyze.py","path":"src/conservation_tension/analyze.py","sha":"74cbe8b8d7d9c4a59a76cec061c37c7289e3e27c","size":625,"url":"https://api.github.com/repos/SuperInstance/conservation-tension/contents/src/conservation_tension/analyze.py?ref=main","html_url":"https://github.com/SuperInstance/conservation-tension/blob/main/src/conservation_tension/analyze.py","git_url":"https://api.github.com/repos/SuperInstance/conservation-tension/git/blobs/74cbe8b8d7d9c4a59a76cec061c37c7289e3e27c","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-tension/main/src/conservation_tension/analyze.py","type":"file","content":"IiIiSGlnaC1sZXZlbCBhbmFseXNpcyBvZiBhIHBpZWNlIG9yIHBhc3NhZ2Uu\nIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9t\nIC5wcm9ncmVzc2lvbiBpbXBvcnQgQ2hvcmRQcm9ncmVzc2lvbiwgUHJvZ3Jl\nc3Npb25BbmFseXNpcwoKCmRlZiBhbmFseXplKAogICAgY2hvcmRzOiBsaXN0\nW3N0cl0gfCBzdHIsCiAgICBrZXk6IHN0ciA9ICJDIiwKICAgIHRocmVzaG9s\nZDogZmxvYXQgPSAwLjEsCikgLT4gUHJvZ3Jlc3Npb25BbmFseXNpczoKICAg\nICIiIkFuYWx5emUgYSBjaG9yZCBwcm9ncmVzc2lvbiAobGlzdCBvZiBzeW1i\nb2xzIG9yIHBpcGUtc2VwYXJhdGVkIHN0cmluZykuCgogICAgRXhhbXBsZTo6\nCgogICAgICAgIHJlc3VsdCA9IGFuYWx5emUoIkNtYWo3IHwgRG03IHwgRzcg\nfCBDbWFqNyIsIGtleT0iQyIpCiAgICAgICAgcHJpbnQocmVzdWx0LnRlbnNp\nb25fY3VydmUpCiAgICAiIiIKICAgIGlmIGlzaW5zdGFuY2UoY2hvcmRzLCBz\ndHIpOgogICAgICAgIGNob3JkcyA9IFtjLnN0cmlwKCkgZm9yIGMgaW4gY2hv\ncmRzLnNwbGl0KCJ8IildCiAgICBwcm9nID0gQ2hvcmRQcm9ncmVzc2lvbihj\naG9yZHMpCiAgICByZXR1cm4gcHJvZy5hbmFseXplKGtleT1rZXkpCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-tension/contents/src/conservation_tension/analyze.py?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-tension/git/blobs/74cbe8b8d7d9c4a59a76cec061c37c7289e3e27c","html":"https://github.com/SuperInstance/conservation-tension/blob/main/src/conservation_tension/analyze.py"}}

@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:27:52 GMT
+Etag: W/"6f198ed05e7358c93f93cffa67f8bd796273eeeb17381e42571f70691eae4625"
+Last-Modified: Sat, 13 Jun 2026 19:49:46 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEC2:37CABA:817070:D037B4:6B35E7D7
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3528
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1472
+X-Xss-Protection: 0
+
+{"sha":"ae31568da7d1b60af51345700057a9225758e754","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/trees/ae31568da7d1b60af51345700057a9225758e754","tree":[{"path":".gitignore","mode":"100644","type":"blob","sha":"2c96eb1b6517f2617f9ddeae9f07f5fd7bd7ddef","size":19,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/2c96eb1b6517f2617f9ddeae9f07f5fd7bd7ddef"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"6739ae477cdc8f0446b93cbc2a84f9783ae027dc","size":11230,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/6739ae477cdc8f0446b93cbc2a84f9783ae027dc"},{"path":"README.md","mode":"100644","type":"blob","sha":"ee4e62afc26636b881c3af637f8988d46e943569","size":9194,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/ee4e62afc26636b881c3af637f8988d46e943569"},{"path":"docs","mode":"040000","type":"tree","sha":"0d55a5926f96b1c88ae176773fc8f40cbca7f747","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/trees/0d55a5926f96b1c88ae176773fc8f40cbca7f747"},{"path":"docs/FUTURE-INTEGRATION.md","mode":"100644","type":"blob","sha":"f572e22b794071e9e50f385871763fb4940e8b0a","size":1967,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/f572e22b794071e9e50f385871763fb4940e8b0a"},{"path":"src","mode":"040000","type":"tree","sha":"25632f59800e75a8a8b6af3a00f65472fb524604","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/trees/25632f59800e75a8a8b6af3a00f65472fb524604"},{"path":"src/conservation_matrix.c","mode":"100644","type":"blob","sha":"3d1c06fbf329d8ab424974d03f269aec78ed965b","size":4942,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/3d1c06fbf329d8ab424974d03f269aec78ed965b"},{"path":"src/conservation_matrix.h","mode":"100644","type":"blob","sha":"778c9876c8e7e3b9b7fdf07594407ef4b63c50a3","size":2666,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/778c9876c8e7e3b9b7fdf07594407ef4b63c50a3"},{"path":"test_conservation","mode":"100755","type":"blob","sha":"ba17f6d931bd493b20623bd355b006a631bd2bff","size":26920,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/ba17f6d931bd493b20623bd355b006a631bd2bff"},{"path":"tests","mode":"040000","type":"tree","sha":"ce2c887bb0f92cd40faa4c96b18497459b7b32e0","url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/trees/ce2c887bb0f92cd40faa4c96b18497459b7b32e0"},{"path":"tests/test_conservation.c","mode":"100644","type":"blob","sha":"323d3f4bd85bdd59260eb3e1bf18c9c60005bd05","size":7818,"url":"https://api.github.com/repos/SuperInstance/conservation-matrix-c/git/blobs/323d3f4bd85bdd59260eb3e1bf18c9c60005bd05"}],"truncated":false}

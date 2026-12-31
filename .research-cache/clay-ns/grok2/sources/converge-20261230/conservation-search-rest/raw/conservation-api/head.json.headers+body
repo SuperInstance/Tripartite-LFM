@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:05:01 GMT
+Etag: W/"33915c9da5c27149d253c88cfffd1532bbfc99241103a7674dc114fd8ee31bc0"
+Last-Modified: Fri, 29 May 2026 17:53:30 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEC4:2CD7FB:8305D7:D1271E:6B35E27D
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 2062
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 2938
+X-Xss-Protection: 0
+
+{"sha":"f1b3f4151290ebe5d723e7541d6eb877e59c7193","node_id":"C_kwDOSq-0Y9oAKGYxYjNmNDE1MTI5MGViZTVkNzIzZTc1NDFkNmViODc3ZTU5YzcxOTM","commit":{"author":{"name":"Casey Digennaro","email":"193104091+SuperInstance@users.noreply.github.com","date":"2026-05-29T17:53:30Z"},"committer":{"name":"Casey Digennaro","email":"193104091+SuperInstance@users.noreply.github.com","date":"2026-05-29T17:53:30Z"},"message":"Add OpenConstruct ecosystem link","tree":{"sha":"c76ba9ff0c4d36120fb3f31884737ab56b5bb9f7","url":"https://api.github.com/repos/SuperInstance/conservation-api/git/trees/c76ba9ff0c4d36120fb3f31884737ab56b5bb9f7"},"url":"https://api.github.com/repos/SuperInstance/conservation-api/git/commits/f1b3f4151290ebe5d723e7541d6eb877e59c7193","comment_count":0,"verification":{"verified":false,"reason":"unsigned","signature":null,"payload":null,"verified_at":null}},"url":"https://api.github.com/repos/SuperInstance/conservation-api/commits/f1b3f4151290ebe5d723e7541d6eb877e59c7193","html_url":"https://github.com/SuperInstance/conservation-api/commit/f1b3f4151290ebe5d723e7541d6eb877e59c7193","comments_url":"https://api.github.com/repos/SuperInstance/conservation-api/commits/f1b3f4151290ebe5d723e7541d6eb877e59c7193/comments","author":{"login":"SuperInstance","id":193104091,"node_id":"U_kgDOC4KI2w","avatar_url":"https://avatars.githubusercontent.com/u/193104091?v=4","gravatar_id":"","url":"https://api.github.com/users/SuperInstance","html_url":"https://github.com/SuperInstance","followers_url":"https://api.github.com/users/SuperInstance/followers","following_url":"https://api.github.com/users/SuperInstance/following{/other_user}","gists_url":"https://api.github.com/users/SuperInstance/gists{/gist_id}","starred_url":"https://api.github.com/users/SuperInstance/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/SuperInstance/subscriptions","organizations_url":"https://api.github.com/users/SuperInstance/orgs","repos_url":"https://api.github.com/users/SuperInstance/repos","events_url":"https://api.github.com/users/SuperInstance/events{/privacy}","received_events_url":"https://api.github.com/users/SuperInstance/received_events","type":"User","user_view_type":"public","site_admin":false},"committer":{"login":"SuperInstance","id":193104091,"node_id":"U_kgDOC4KI2w","avatar_url":"https://avatars.githubusercontent.com/u/193104091?v=4","gravatar_id":"","url":"https://api.github.com/users/SuperInstance","html_url":"https://github.com/SuperInstance","followers_url":"https://api.github.com/users/SuperInstance/followers","following_url":"https://api.github.com/users/SuperInstance/following{/other_user}","gists_url":"https://api.github.com/users/SuperInstance/gists{/gist_id}","starred_url":"https://api.github.com/users/SuperInstance/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/SuperInstance/subscriptions","organizations_url":"https://api.github.com/users/SuperInstance/orgs","repos_url":"https://api.github.com/users/SuperInstance/repos","events_url":"https://api.github.com/users/SuperInstance/events{/privacy}","received_events_url":"https://api.github.com/users/SuperInstance/received_events","type":"User","user_view_type":"public","site_admin":false},"parents":[{"sha":"75c43df87a0a4fdd2ef471e7066b526ffe3424da","url":"https://api.github.com/repos/SuperInstance/conservation-api/commits/75c43df87a0a4fdd2ef471e7066b526ffe3424da","html_url":"https://github.com/SuperInstance/conservation-api/commit/75c43df87a0a4fdd2ef471e7066b526ffe3424da"}],"stats":{"total":2,"additions":2,"deletions":0},"files":[{"sha":"e8bbf5ef4f80f0fb61d4cde7021844ce72719ff8","filename":"README.md","status":"modified","additions":2,"deletions":0,"changes":2,"blob_url":"https://github.com/SuperInstance/conservation-api/blob/f1b3f4151290ebe5d723e7541d6eb877e59c7193/README.md","raw_url":"https://github.com/SuperInstance/conservation-api/raw/f1b3f4151290ebe5d723e7541d6eb877e59c7193/README.md","contents_url":"https://api.github.com/repos/SuperInstance/conservation-api/contents/README.md?ref=f1b3f4151290ebe5d723e7541d6eb877e59c7193","patch":"@@ -102,3 +102,5 @@ curl http://localhost:8000/domains/music\n ## License\n \n MIT\n+\n+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem."}]}

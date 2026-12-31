@@ -1,0 +1,47 @@
+{
+  "name": "conservation-enforcer-rs",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-12-26T09:50:05Z",
+  "language": "Rust",
+  "stars": 0,
+  "description": "Rust implementation of FLUX bytecode conservation-law enforcement for LLM outputs",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-enforcer-rs",
+  "head_http": "200",
+  "head_sha": "24fb0fe3357554410a3f242464e3017f76886448",
+  "head_date": "2026-12-26T01:14:56Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "24fb0fe3357554410a3f242464e3017f76886448",
+  "blob_count": 9,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "LICENSE",
+    "README.md",
+    "src/lib.rs",
+    "tests/audit.rs",
+    "tests/fail_closed.rs"
+  ],
+  "results_http": "404",
+  "cargo_http": "200",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 4,
+  "source_selected": [
+    "src/lib.rs",
+    ".github/workflows/ci.yml",
+    "tests/audit.rs",
+    "tests/fail_closed.rs"
+  ],
+  "source_http": {
+    "src/lib.rs": "200",
+    ".github/workflows/ci.yml": "200",
+    "tests/audit.rs": "200",
+    "tests/fail_closed.rs": "200"
+  }
+}

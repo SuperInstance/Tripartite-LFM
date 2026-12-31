@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1646
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:11:54 GMT
+Etag: "c31df8daa6af02628dff0ac9b9a740cd9cfad15c"
+Last-Modified: Sat, 26 Dec 2026 09:43:46 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E106:123CF:8171FF:CF5C76:6B35E419
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1748
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3252
+X-Xss-Protection: 0
+
+{"name":"Cargo.toml","path":"Cargo.toml","sha":"c31df8daa6af02628dff0ac9b9a740cd9cfad15c","size":561,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/contents/Cargo.toml?ref=main","html_url":"https://github.com/SuperInstance/fleet-conservation/blob/main/Cargo.toml","git_url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/c31df8daa6af02628dff0ac9b9a740cd9cfad15c","download_url":"https://raw.githubusercontent.com/SuperInstance/fleet-conservation/main/Cargo.toml","type":"file","content":"W3BhY2thZ2VdCm5hbWUgPSAiZmxlZXQtY29uc2VydmF0aW9uIgp2ZXJzaW9u\nID0gIjAuMi4wIgplZGl0aW9uID0gIjIwMjEiCmRlc2NyaXB0aW9uID0gIkdl\nbmVyYXRpb24gKM6zKSBhbmQgaW5ub3ZhdGlvbiAozrcpIHNjb3JlIHRyYWNr\nZXIgZm9yIGFnZW50IG9wZXJhdGlvbnMiCmxpY2Vuc2UgPSAiTUlUIgpyZXBv\nc2l0b3J5ID0gImh0dHBzOi8vZ2l0aHViLmNvbS9TdXBlckluc3RhbmNlL2Zs\nZWV0LWNvbnNlcnZhdGlvbiIKcmVhZG1lID0gIlJFQURNRS5tZCIKCltbYmlu\nXV0KbmFtZSA9ICJmbGVldC1jb25zZXJ2YXRpb24iCnBhdGggPSAic3JjL21h\naW4ucnMiCgpbZGVwZW5kZW5jaWVzXQpzZXJkZSA9IHsgdmVyc2lvbiA9ICIx\nIiwgZmVhdHVyZXMgPSBbImRlcml2ZSJdIH0Kc2VyZGVfanNvbiA9ICIxIgpj\naHJvbm8gPSB7IHZlcnNpb24gPSAiMC40IiwgZmVhdHVyZXMgPSBbInNlcmRl\nIl0gfQpjbGFwID0geyB2ZXJzaW9uID0gIjQiLCBmZWF0dXJlcyA9IFsiZGVy\naXZlIl0gfQpjb2xvcmVkID0gIjIiCgpbZGV2LWRlcGVuZGVuY2llc10KcHJl\ndHR5X2Fzc2VydGlvbnMgPSAiMSIK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/fleet-conservation/contents/Cargo.toml?ref=main","git":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/c31df8daa6af02628dff0ac9b9a740cd9cfad15c","html":"https://github.com/SuperInstance/fleet-conservation/blob/main/Cargo.toml"}}

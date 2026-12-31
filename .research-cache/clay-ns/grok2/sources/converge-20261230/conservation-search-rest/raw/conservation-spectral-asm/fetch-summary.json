@@ -1,0 +1,57 @@
+{
+  "name": "conservation-spectral-asm",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T03:52:24Z",
+  "language": "Assembly",
+  "stars": 1,
+  "description": "Conservation Spectral SDK \u2014 x86-64 assembly implementation for maximum-performance spectral graph primitives",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-spectral-asm",
+  "head_http": "200",
+  "head_sha": "598bdcefeb0535225ab52fd6ec7ed81599fd6e88",
+  "head_date": "2026-07-12T03:52:22Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "598bdcefeb0535225ab52fd6ec7ed81599fd6e88",
+  "blob_count": 10,
+  "first_party_paths": [
+    ".gitignore",
+    "LICENSE",
+    "Makefile",
+    "README.md",
+    "avx_helpers.inc",
+    "conservation_ratio.asm",
+    "laplacian_kernel.asm",
+    "power_iteration.asm",
+    "spectral_gap.asm",
+    "test_main.c"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 6,
+  "source_selected": [
+    "test_main.c",
+    "conservation_ratio.asm",
+    "laplacian_kernel.asm",
+    "power_iteration.asm",
+    "spectral_gap.asm",
+    "Makefile",
+    "avx_helpers.inc"
+  ],
+  "source_http": {
+    "test_main.c": "200",
+    "conservation_ratio.asm": "200",
+    "laplacian_kernel.asm": "200",
+    "power_iteration.asm": "200",
+    "spectral_gap.asm": "200",
+    "Makefile": "200",
+    "avx_helpers.inc": "200"
+  },
+  "fill_http": {
+    "avx_helpers.inc": "200"
+  }
+}

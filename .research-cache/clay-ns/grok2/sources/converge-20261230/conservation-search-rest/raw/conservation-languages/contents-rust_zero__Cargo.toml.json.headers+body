@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1224
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:03:30 GMT
+Etag: "243a08cc6b2e170a1228f3d5c628b245bcf0ee00"
+Last-Modified: Sun, 12 Jul 2026 03:51:43 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEDF:28AFFE:834171:D0DFBA:6B35E221
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 2139
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 2861
+X-Xss-Protection: 0
+
+{"name":"Cargo.toml","path":"rust_zero/Cargo.toml","sha":"243a08cc6b2e170a1228f3d5c628b245bcf0ee00","size":181,"url":"https://api.github.com/repos/SuperInstance/conservation-languages/contents/rust_zero/Cargo.toml?ref=master","html_url":"https://github.com/SuperInstance/conservation-languages/blob/master/rust_zero/Cargo.toml","git_url":"https://api.github.com/repos/SuperInstance/conservation-languages/git/blobs/243a08cc6b2e170a1228f3d5c628b245bcf0ee00","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-languages/master/rust_zero/Cargo.toml","type":"file","content":"W3BhY2thZ2VdCm5hbWUgPSAiemVyb19hbGxvY19iZW5jaG1hcmsiCnZlcnNp\nb24gPSAiMC4xLjAiCmVkaXRpb24gPSAiMjAyMSIKCltkZXBlbmRlbmNpZXNd\nCnJheW9uID0gIjEiCgpbcHJvZmlsZS5yZWxlYXNlXQpvcHQtbGV2ZWwgPSAz\nCmx0byA9IHRydWUKY29kZWdlbi11bml0cyA9IDEKcGFuaWMgPSAiYWJvcnQi\nCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-languages/contents/rust_zero/Cargo.toml?ref=master","git":"https://api.github.com/repos/SuperInstance/conservation-languages/git/blobs/243a08cc6b2e170a1228f3d5c628b245bcf0ee00","html":"https://github.com/SuperInstance/conservation-languages/blob/master/rust_zero/Cargo.toml"}}

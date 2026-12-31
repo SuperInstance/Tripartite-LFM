@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3255
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:14:18 GMT
+Etag: "5db57d35c0a1d6756e3ef9fe0aa7137e27fdea5b"
+Last-Modified: Sun, 27 Dec 2026 11:15:21 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DED6:2FB28C:834484:D1E3C7:6B35E4A9
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1646
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3354
+X-Xss-Protection: 0
+
+{"name":"proving_ground.rs","path":"examples/proving_ground.rs","sha":"5db57d35c0a1d6756e3ef9fe0aa7137e27fdea5b","size":1659,"url":"https://api.github.com/repos/SuperInstance/conservation-core/contents/examples/proving_ground.rs?ref=main","html_url":"https://github.com/SuperInstance/conservation-core/blob/main/examples/proving_ground.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/5db57d35c0a1d6756e3ef9fe0aa7137e27fdea5b","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-core/main/examples/proving_ground.rs","type":"file","content":"dXNlIGNvbnNlcnZhdGlvbl9jb3JlOjp7ZW50cm9weSwgR3JhcGgsIExlZGdl\ncn07CnVzZSBzdGQ6OnRpbWU6Okluc3RhbnQ7CgpmbiBtYWluKCkgewogICAg\nLy8gRGV0ZXJtaW5pc3RpYyB2YWx1ZXMgZmlyc3Qg4oCUIHRoZXNlIG11c3Qg\nbWF0Y2ggb24gZXZlcnkgbWFjaGluZS4KICAgIHByaW50bG4hKCJwYXRoMjU2\nX2dhcD17Oi4xMH0iLCBHcmFwaDo6cGF0aCgyNTYpLnNwZWN0cmFsX2dhcCgp\nKTsKICAgIHByaW50bG4hKCJjeWNsZTI1Nl9nYXA9ezouMTB9IiwgR3JhcGg6\nOmN5Y2xlKDI1Nikuc3BlY3RyYWxfZ2FwKCkpOwogICAgcHJpbnRsbiEoCiAg\nICAgICAgImNvbXBsZXRlMTI4X2dhcD17Oi4xMH0iLAogICAgICAgIEdyYXBo\nOjpjb21wbGV0ZSgxMjgpLnNwZWN0cmFsX2dhcCgpCiAgICApOwogICAgcHJp\nbnRsbiEoCiAgICAgICAgInVuaWZvcm02NTUzNl9lbnRyb3B5PXt9IiwKICAg\nICAgICBlbnRyb3B5OjpzaGFubm9uKCZ2ZWMhWzEuMDsgNjU1MzZdKQogICAg\nKTsKCiAgICBsZXQgZyA9IEdyYXBoOjpjeWNsZSgxMDI0KTsKICAgIGxldCBt\ndXQgeCA9IHZlYyFbMC4wOyAxMDI0XTsKICAgIHhbMF0gPSAxMDI0LjA7CiAg\nICBmb3IgXyBpbiAwLi4yMDAgewogICAgICAgIGcuZGlmZnVzZSgmbXV0IHgs\nIDAuMSk7CiAgICB9CiAgICBsZXQgY2hlY2tzdW06IGY2NCA9IHgKICAgICAg\nICAuaXRlcigpCiAgICAgICAgLmVudW1lcmF0ZSgpCiAgICAgICAgLm1hcCh8\nKGksIHYpfCAoaSBhcyBmNjQgKyAxLjApICogdikKICAgICAgICAuc3VtKCk7\nCiAgICBwcmludGxuISgiZGlmZnVzZTEwMjRfdG90YWw9ezouMTJ9IiwgeC5p\ndGVyKCkuc3VtOjo8ZjY0PigpKTsKICAgIHByaW50bG4hKCJkaWZmdXNlMTAy\nNF9jaGVja3N1bT17Oi42fSIsIGNoZWNrc3VtKTsKCiAgICAvLyBUaHJvdWdo\ncHV0OiAxTS1wYXJ0IGxlZGdlciBhdWRpdCAoZWRnZS1jb25zZXJ2YXRpb24g\ncGFyaXR5IHNjYWxlKS4KICAgIGxldCBlbnRyaWVzOiBWZWM8KFN0cmluZywg\nZjY0KT4gPSAoMC4uMV8wMDBfMDAwKS5tYXAofGl8IChmb3JtYXQhKCJxe2l9\nIiksIDEuMCkpLmNvbGxlY3QoKTsKICAgIGxldCBsZWRnZXIgPSBMZWRnZXI6\nOm5ldyhlbnRyaWVzKTsKICAgIGxldCBiZWZvcmUgPSBsZWRnZXIuc25hcHNo\nb3QoKTsKICAgIGxldCB0ID0gSW5zdGFudDo6bm93KCk7CiAgICBsZXQgbXV0\nIGNvbnNlcnZlZCA9IGZhbHNlOwogICAgZm9yIF8gaW4gMC4uMTAgewogICAg\nICAgIGNvbnNlcnZlZCA9IGxlZGdlci5hdWRpdCgmYmVmb3JlLCAxZS05KS5j\nb25zZXJ2ZWQ7CiAgICB9CiAgICBwcmludGxuISgKICAgICAgICAiYXVkaXRf\nMW1feDEwX21zPXs6LjJ9IGNvbnNlcnZlZD17fSIsCiAgICAgICAgdC5lbGFw\nc2VkKCkuYXNfc2Vjc19mNjQoKSAqIDEwMDAuMCwKICAgICAgICBjb25zZXJ2\nZWQKICAgICk7CgogICAgLy8gU3BlY3RyYWwgZ2FwIHRpbWluZyBhdCBwYXRo\nLTI1NiAoSmFjb2JpLCBkZW5zZSkuCiAgICBsZXQgdCA9IEluc3RhbnQ6Om5v\ndygpOwogICAgbGV0IGdhcCA9IEdyYXBoOjpwYXRoKDI1Nikuc3BlY3RyYWxf\nZ2FwKCk7CiAgICBwcmludGxuISgKICAgICAgICAicGF0aDI1Nl9nYXBfbXM9\nezouMn0gZ2FwPXs6LjEwfSIsCiAgICAgICAgdC5lbGFwc2VkKCkuYXNfc2Vj\nc19mNjQoKSAqIDEwMDAuMCwKICAgICAgICBnYXAKICAgICk7Cn0K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-core/contents/examples/proving_ground.rs?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/5db57d35c0a1d6756e3ef9fe0aa7137e27fdea5b","html":"https://github.com/SuperInstance/conservation-core/blob/main/examples/proving_ground.rs"}}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1473
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:04:51 GMT
+Etag: "7760f421f4393c5218d4ee269bd900d0ab5322d9"
+Last-Modified: Sun, 12 Jul 2026 03:51:56 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D93B:204F19:858E78:D3D007:6B35E273
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 2066
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 2934
+X-Xss-Protection: 0
+
+{"name":"Makefile","path":"paper2-applications/Makefile","sha":"7760f421f4393c5218d4ee269bd900d0ab5322d9","size":352,"url":"https://api.github.com/repos/SuperInstance/conservation-papers/contents/paper2-applications/Makefile?ref=main","html_url":"https://github.com/SuperInstance/conservation-papers/blob/main/paper2-applications/Makefile","git_url":"https://api.github.com/repos/SuperInstance/conservation-papers/git/blobs/7760f421f4393c5218d4ee269bd900d0ab5322d9","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-papers/main/paper2-applications/Makefile","type":"file","content":"LlBIT05ZOiBhbGwgY2xlYW4gdmlldwoKYWxsOiBtYWluLnBkZgoKbWFpbi5w\nZGY6IG1haW4udGV4CglwZGZsYXRleCAtaW50ZXJhY3Rpb249bm9uc3RvcG1v\nZGUgbWFpbi50ZXgKCXBkZmxhdGV4IC1pbnRlcmFjdGlvbj1ub25zdG9wbW9k\nZSBtYWluLnRleAoJcGRmbGF0ZXggLWludGVyYWN0aW9uPW5vbnN0b3Btb2Rl\nIG1haW4udGV4Cgp2aWV3OiBtYWluLnBkZgoJeGRnLW9wZW4gbWFpbi5wZGYg\nMj4vZGV2L251bGwgfHwgb3BlbiBtYWluLnBkZiAyPi9kZXYvbnVsbCB8fCB0\ncnVlCgpjbGVhbjoKCXJtIC1mIG1haW4uYXV4IG1haW4ubG9nIG1haW4ub3V0\nIG1haW4udG9jIG1haW4ucGRmIG1haW4uYmJsIG1haW4uYmxnCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-papers/contents/paper2-applications/Makefile?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-papers/git/blobs/7760f421f4393c5218d4ee269bd900d0ab5322d9","html":"https://github.com/SuperInstance/conservation-papers/blob/main/paper2-applications/Makefile"}}

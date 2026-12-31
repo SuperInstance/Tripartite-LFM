@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1888
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:12:55 GMT
+Etag: "349d5a90bfaf36879c76a84d78c73a35b42b443c"
+Last-Modified: Sun, 27 Dec 2026 08:39:42 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEDC:100EF5:8265D5:D0A017:6B35E457
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4321
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 679
+X-Xss-Protection: 0
+
+{"name":"PROVING-GROUND.md","path":"docs/PROVING-GROUND.md","sha":"349d5a90bfaf36879c76a84d78c73a35b42b443c","size":656,"url":"https://api.github.com/repos/SuperInstance/spectral-conservation/contents/docs/PROVING-GROUND.md?ref=master","html_url":"https://github.com/SuperInstance/spectral-conservation/blob/master/docs/PROVING-GROUND.md","git_url":"https://api.github.com/repos/SuperInstance/spectral-conservation/git/blobs/349d5a90bfaf36879c76a84d78c73a35b42b443c","download_url":"https://raw.githubusercontent.com/SuperInstance/spectral-conservation/master/docs/PROVING-GROUND.md","type":"file","content":"IyBQcm92aW5nIGdyb3VuZCDigJQgc3BlY3RyYWwtY29uc2VydmF0aW9uIDAu\nMi4wCgpNZWFzdXJlZCAyMDI2LTEyLTI2IChDcmV3IEQgbWF0aC1jcmF0ZSBz\nd2VlcCksIGZyZXNoIGNsb25lIG9mIHRoZSBkZWZhdWx0IGJyYW5jaC4KCi0g\nSG9zdDogUHJvQXJ0IChlaWxlZW4sIFdTTDIpLEFNRCBSeXplbiBBSSA5IEhY\nIDM3MCB3LyBSYWRlb24gODkwTSwgUlRYIDQwNTAgcHJlc2VudCAoQ1BVIGNy\nYXRlOyBHUFUgdW51c2VkKQotIFRvb2xjaGFpbjogY2FyZ28gMS45My4xICgw\nODNhYzUxMzUgMjAyNS0xMi0xNSkgKGJ1aWx0IGZyb20gYSBzb3VyY2UgdGFy\nYmFsbCksIENBUkdPX0JVSUxEX0pPQlM9MgotIGBjYXJnbyB0ZXN0YDogMTkg\ndGVzdHMgcGFzc2VkLCAxNS42cyB3YWxsIChzaGFyZWQgdGFyZ2V0IGRpciwg\nZGVwcyB3YXJtKQotIGBjYXJnbyBjbGlwcHkgLS1hbGwtdGFyZ2V0cyAtLSAt\nRCB3YXJuaW5nc2A6IGNsZWFuCi0gYGNhcmdvIGZtdCAtLWNoZWNrYDogY2xl\nYW4KLSBDSSBvbiB0aGUgZGVmYXVsdCBicmFuY2g6IGdyZWVuIGF0IG1lcmdl\nIHRpbWUgKHNlZSByZXBvIEFjdGlvbnMpCgpSZXByb2R1Y2U6IGBjYXJnbyB0\nZXN0ICYmIGNhcmdvIGNsaXBweSAtLWFsbC10YXJnZXRzIC0tIC1EIHdhcm5p\nbmdzICYmIGNhcmdvIGZtdCAtLWNoZWNrYAo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/spectral-conservation/contents/docs/PROVING-GROUND.md?ref=master","git":"https://api.github.com/repos/SuperInstance/spectral-conservation/git/blobs/349d5a90bfaf36879c76a84d78c73a35b42b443c","html":"https://github.com/SuperInstance/spectral-conservation/blob/master/docs/PROVING-GROUND.md"}}

@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1489
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:29:21 GMT
+Etag: "d8e03f3f21d48e95b8dc631abc3a3d39d6e89221"
+Last-Modified: Mon, 28 Dec 2026 09:52:14 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D94C:2BC0CE:843A47:D319DC:6B35E831
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4827
+X-Ratelimit-Reset: 1798698165
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 173
+X-Xss-Protection: 0
+
+{"name":"lib.rs","path":"src/lib.rs","sha":"d8e03f3f21d48e95b8dc631abc3a3d39d6e89221","size":417,"url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/contents/src/lib.rs?ref=master","html_url":"https://github.com/SuperInstance/lau-conservation-matrix/blob/master/src/lib.rs","git_url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/git/blobs/d8e03f3f21d48e95b8dc631abc3a3d39d6e89221","download_url":"https://raw.githubusercontent.com/SuperInstance/lau-conservation-matrix/master/src/lib.rs","type":"file","content":"bW9kIGJpcmtob2ZmOwptb2QgY29uc2VydmF0aW9uX2Zsb3c7Cm1vZCBjb25z\nZXJ2YXRpb25fbWF0cml4Owptb2QgZXJyb3I7Cm1vZCBleGNoYW5nZV9ncmFw\naDsKbW9kIHNpbmtob3JuOwptb2Qgc3RvY2hhc3RpY19wcm9jZXNzOwoKcHVi\nIHVzZSBiaXJraG9mZjo6Qmlya2hvZmZEZWNvbXBvc2l0aW9uOwpwdWIgdXNl\nIGNvbnNlcnZhdGlvbl9mbG93OjpDb25zZXJ2YXRpb25GbG93OwpwdWIgdXNl\nIGNvbnNlcnZhdGlvbl9tYXRyaXg6OkNvbnNlcnZhdGlvbk1hdHJpeDsKcHVi\nIHVzZSBlcnJvcjo6TWF0cml4RXJyb3I7CnB1YiB1c2UgZXhjaGFuZ2VfZ3Jh\ncGg6OkV4Y2hhbmdlR3JhcGg7CnB1YiB1c2Ugc2lua2hvcm46OlNpbmtob3Ju\nQmFsYW5jZXI7CnB1YiB1c2Ugc3RvY2hhc3RpY19wcm9jZXNzOjpTdG9jaGFz\ndGljUHJvY2VzczsK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/contents/src/lib.rs?ref=master","git":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/git/blobs/d8e03f3f21d48e95b8dc631abc3a3d39d6e89221","html":"https://github.com/SuperInstance/lau-conservation-matrix/blob/master/src/lib.rs"}}

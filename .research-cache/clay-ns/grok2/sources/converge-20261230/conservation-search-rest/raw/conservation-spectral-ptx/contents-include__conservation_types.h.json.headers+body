@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2918
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:26:35 GMT
+Etag: "c8e742e0a001d5df96a337c01d62e5eb7f07a42d"
+Last-Modified: Sun, 12 Jul 2026 03:53:00 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEC1:3DE671:84FA47:D3B760:6B35E78B
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4875
+X-Ratelimit-Reset: 1798698165
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 125
+X-Xss-Protection: 0
+
+{"name":"conservation_types.h","path":"include/conservation_types.h","sha":"c8e742e0a001d5df96a337c01d62e5eb7f07a42d","size":1362,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-ptx/contents/include/conservation_types.h?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-ptx/blob/main/include/conservation_types.h","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-ptx/git/blobs/c8e742e0a001d5df96a337c01d62e5eb7f07a42d","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-ptx/main/include/conservation_types.h","type":"file","content":"I3ByYWdtYSBvbmNlCiNpbmNsdWRlIDxjc3RkaW50PgoKLy8gQ29uc2VydmF0\naW9uIFNwZWN0cmFsIFNESyAtIENvcmUgVHlwZXMKLy8gUFRYLW5hdGl2ZSBr\nZXJuZWwgZGVmaW5pdGlvbnMgZm9yIEdQVS1hY2NlbGVyYXRlZCBzcGVjdHJh\nbCBncmFwaCB0aGVvcnkKCnN0YXRpYyBjb25zdCBpbnQgQ09OU0VSVkFUSU9O\nX01BWF9OT0RFUyA9IDI1NjsKc3RhdGljIGNvbnN0IGludCBDT05TRVJWQVRJ\nT05fV0FSUF9TSVpFID0gMzI7CnN0YXRpYyBjb25zdCBpbnQgQ09OU0VSVkFU\nSU9OX0JMT0NLX1NJWkUgPSAyNTY7CgovLyBFcnJvciBjb2RlcwojZGVmaW5l\nIENPTlNFUlZBVElPTl9PSyAgICAgICAgICAgMAojZGVmaW5lIENPTlNFUlZB\nVElPTl9FUlJfQ1VEQSAgICAtMQojZGVmaW5lIENPTlNFUlZBVElPTl9FUlJf\nUFRYICAgICAtMgojZGVmaW5lIENPTlNFUlZBVElPTl9FUlJfTUVNT1JZICAt\nMwojZGVmaW5lIENPTlNFUlZBVElPTl9FUlJfTEFVTkNIICAtNAoKLy8gS2Vy\nbmVsIHJlc3VsdCBzdHJ1Y3R1cmUgLSBtYXRjaGVzIFBUWCBsYXlvdXQgZXhw\nZWN0YXRpb25zCnN0cnVjdCBDb25zZXJ2YXRpb25SZXN1bHQgewogICAgZmxv\nYXQgZWlnZW52YWx1ZTsgICAgICAgLy8gRG9taW5hbnQgZWlnZW52YWx1ZQog\nICAgaW50IGl0ZXJhdGlvbnM7ICAgICAgICAgLy8gUG93ZXIgaXRlcmF0aW9u\nIGNvdW50CiAgICBmbG9hdCByZXNpZHVhbDsgICAgICAgICAvLyBGaW5hbCBy\nZXNpZHVhbCBub3JtCiAgICBpbnQgY29udmVyZ2VkOyAgICAgICAgICAvLyAx\nIGlmIGNvbnZlcmdlZCwgMCBvdGhlcndpc2UKfTsKCi8vIEdyYXBoIHN0cnVj\ndHVyZSBmb3IgR1BVCnN0cnVjdCBDb25zZXJ2YXRpb25HcmFwaCB7CiAgICBm\nbG9hdCBhZGphY2VuY3lbQ09OU0VSVkFUSU9OX01BWF9OT0RFUyAqIENPTlNF\nUlZBVElPTl9NQVhfTk9ERVNdOwogICAgZmxvYXQgZGVncmVlW0NPTlNFUlZB\nVElPTl9NQVhfTk9ERVNdOwogICAgZmxvYXQgbGFwbGFjaWFuW0NPTlNFUlZB\nVElPTl9NQVhfTk9ERVMgKiBDT05TRVJWQVRJT05fTUFYX05PREVTXTsKICAg\nIGludCBudW1fbm9kZXM7CiAgICBmbG9hdCBjb25zZXJ2YXRpb25fcGFyYW1l\ndGVyOyAgLy8gYWxwaGEgaW4gY29uc2VydmF0aW9uIGxhdwp9OwoKLy8gQmVu\nY2htYXJrIHJlc3VsdApzdHJ1Y3QgQmVuY2htYXJrUmVzdWx0IHsKICAgIGRv\ndWJsZSBjcHVfbXM7CiAgICBkb3VibGUgY3VkYV9tczsKICAgIGRvdWJsZSBw\ndHhfbXM7CiAgICBmbG9hdCBjcHVfZWlnZW52YWx1ZTsKICAgIGZsb2F0IGN1\nZGFfZWlnZW52YWx1ZTsKICAgIGZsb2F0IHB0eF9laWdlbnZhbHVlOwogICAg\naW50IGNwdV9pdGVyczsKICAgIGludCBjdWRhX2l0ZXJzOwogICAgaW50IHB0\neF9pdGVyczsKfTsK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-ptx/contents/include/conservation_types.h?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-ptx/git/blobs/c8e742e0a001d5df96a337c01d62e5eb7f07a42d","html":"https://github.com/SuperInstance/conservation-spectral-ptx/blob/main/include/conservation_types.h"}}

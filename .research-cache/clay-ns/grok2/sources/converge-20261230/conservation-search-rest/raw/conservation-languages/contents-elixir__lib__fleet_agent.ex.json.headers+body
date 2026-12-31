@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2258
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:34:27 GMT
+Etag: "91f99a09ae19fcfe05d9fb8926938b9e68da45a7"
+Last-Modified: Sun, 12 Jul 2026 03:51:43 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5AC:142C07:89B5CD:D934BB:6B35E963
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3265
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1735
+X-Xss-Protection: 0
+
+{"name":"fleet_agent.ex","path":"elixir/lib/fleet_agent.ex","sha":"91f99a09ae19fcfe05d9fb8926938b9e68da45a7","size":907,"url":"https://api.github.com/repos/SuperInstance/conservation-languages/contents/elixir/lib/fleet_agent.ex?ref=master","html_url":"https://github.com/SuperInstance/conservation-languages/blob/master/elixir/lib/fleet_agent.ex","git_url":"https://api.github.com/repos/SuperInstance/conservation-languages/git/blobs/91f99a09ae19fcfe05d9fb8926938b9e68da45a7","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-languages/master/elixir/lib/fleet_agent.ex","type":"file","content":"ZGVmbW9kdWxlIENvbnNlcnZhdGlvbi5GbGVldEFnZW50IGRvCiAgQG1vZHVs\nZWRvYyAiIiIKICBHZW5TZXJ2ZXIgcmVwcmVzZW50aW5nIGEgc2luZ2xlIGZs\nZWV0IGFnZW50IHdpdGggdGVybmFyeSBzdGF0ZSB7LTEsIDAsICsxfS4KICAK\nICBJbiB0aGUgQkVBTSBtb2RlbCwgZWFjaCBhZ2VudCBpcyBhIGxpZ2h0d2Vp\nZ2h0IHByb2Nlc3MgKH4yS0IpLgogIE1pbGxpb25zIGNhbiBjb2V4aXN0IOKA\nlCBlYWNoIHdpdGggaW5kZXBlbmRlbnQgc3RhdGUsIGZhaWx1cmUgaXNvbGF0\naW9uLAogIGFuZCBwcmVlbXB0aXZlIHNjaGVkdWxpbmcuCiAgIiIiCiAgdXNl\nIEdlblNlcnZlcgoKICBkZWYgc3RhcnRfbGluayhvcHRzIFxcIFtdKSBkbwog\nICAgR2VuU2VydmVyLnN0YXJ0X2xpbmsoX19NT0RVTEVfXywgb3B0cykKICBl\nbmQKCiAgZGVmIHNpZ25hbChwaWQpLCBkbzogR2VuU2VydmVyLmNhbGwocGlk\nLCA6c2lnbmFsKQoKICBkZWYgc2V0X3ZhbGVuY2UocGlkLCB2YWxlbmNlKSwg\nZG86IEdlblNlcnZlci5jYXN0KHBpZCwgezpzZXQsIHZhbGVuY2V9KQoKICBA\naW1wbCB0cnVlCiAgZGVmIGluaXQoX29wdHMpIGRvCiAgICB2YWxlbmNlID0g\nY2FzZSA6cmFuZC51bmlmb3JtKDMpIGRvCiAgICAgIDEgLT4gLTEKICAgICAg\nMiAtPiAwCiAgICAgIF8gLT4gMQogICAgZW5kCiAgICB7Om9rLCAle3ZhbGVu\nY2U6IHZhbGVuY2V9fQogIGVuZAoKICBAaW1wbCB0cnVlCiAgZGVmIGhhbmRs\nZV9jYWxsKDpzaWduYWwsIF9mcm9tLCBzdGF0ZSkgZG8KICAgIHs6cmVwbHks\nIHN0YXRlLnZhbGVuY2UsIHN0YXRlfQogIGVuZAoKICBAaW1wbCB0cnVlCiAg\nZGVmIGhhbmRsZV9jYXN0KHs6c2V0LCB2YWxlbmNlfSwgc3RhdGUpIGRvCiAg\nICB7Om5vcmVwbHksICV7c3RhdGUgfCB2YWxlbmNlOiB2YWxlbmNlfX0KICBl\nbmQKZW5kCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-languages/contents/elixir/lib/fleet_agent.ex?ref=master","git":"https://api.github.com/repos/SuperInstance/conservation-languages/git/blobs/91f99a09ae19fcfe05d9fb8926938b9e68da45a7","html":"https://github.com/SuperInstance/conservation-languages/blob/master/elixir/lib/fleet_agent.ex"}}

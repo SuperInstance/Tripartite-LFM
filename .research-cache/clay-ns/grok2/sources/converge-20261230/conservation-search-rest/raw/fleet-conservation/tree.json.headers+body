@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:11:51 GMT
+Etag: W/"0ad6d7d25a5671dc71558b7404dbd812c7724d97dc6dc35bbc50a69cb92e1d4f"
+Last-Modified: Sun, 12 Jul 2026 04:04:09 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E0FF:24C323:864E5D:D4D43C:6B35E416
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4379
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 621
+X-Xss-Protection: 0
+
+{"sha":"048571a7dafbf327db7a206489a7745eb3ed3b2f","url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/trees/048571a7dafbf327db7a206489a7745eb3ed3b2f","tree":[{"path":".github","mode":"040000","type":"tree","sha":"7a2cf9ae710dc7ce3cf9e68ba142077eb0b20a5a","url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/trees/7a2cf9ae710dc7ce3cf9e68ba142077eb0b20a5a"},{"path":".github/workflows","mode":"040000","type":"tree","sha":"da016374cdb41440cdb17e1e8ac17b52e7c2b3cd","url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/trees/da016374cdb41440cdb17e1e8ac17b52e7c2b3cd"},{"path":".github/workflows/ci.yml","mode":"100644","type":"blob","sha":"d210f46e622e9b529cae2c2e7b673cf4a91e0238","size":391,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/d210f46e622e9b529cae2c2e7b673cf4a91e0238"},{"path":".gitignore","mode":"100644","type":"blob","sha":"2b7738feb91598a3adc86227974099d8cf541a9f","size":44,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/2b7738feb91598a3adc86227974099d8cf541a9f"},{"path":"CHANGELOG.md","mode":"100644","type":"blob","sha":"ad1ea85ca947ea3305cde22c05632e77587dd3af","size":547,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/ad1ea85ca947ea3305cde22c05632e77587dd3af"},{"path":"Cargo.lock","mode":"100644","type":"blob","sha":"828fd9fcbb3afdd7f11932123a610a1d96196909","size":17139,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/828fd9fcbb3afdd7f11932123a610a1d96196909"},{"path":"Cargo.toml","mode":"100644","type":"blob","sha":"c31df8daa6af02628dff0ac9b9a740cd9cfad15c","size":561,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/c31df8daa6af02628dff0ac9b9a740cd9cfad15c"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"README.md","mode":"100644","type":"blob","sha":"5c3f6046337e07772cf143468ad53aa2ef1bd22e","size":2881,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/5c3f6046337e07772cf143468ad53aa2ef1bd22e"},{"path":"src","mode":"040000","type":"tree","sha":"cb0f0daaf70268c04b4264ec5d73436c41eaae7b","url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/trees/cb0f0daaf70268c04b4264ec5d73436c41eaae7b"},{"path":"src/budget.rs","mode":"100644","type":"blob","sha":"18c638578205a6925da8630c827bd22bd81f3156","size":7100,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/18c638578205a6925da8630c827bd22bd81f3156"},{"path":"src/eta.rs","mode":"100644","type":"blob","sha":"d047f55305fef8116cbe0e1710eca1666760986b","size":7011,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/d047f55305fef8116cbe0e1710eca1666760986b"},{"path":"src/gamma.rs","mode":"100644","type":"blob","sha":"44d0ca057fe3c29bab75e018ce63fad3622ffb35","size":6145,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/44d0ca057fe3c29bab75e018ce63fad3622ffb35"},{"path":"src/lib.rs","mode":"100644","type":"blob","sha":"e137890b7f0a498791ff832cc5736f35f5addca8","size":6622,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/e137890b7f0a498791ff832cc5736f35f5addca8"},{"path":"src/main.rs","mode":"100644","type":"blob","sha":"85dc5cb548ff70d63aa4a51bca7097875d1c896c","size":3797,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/85dc5cb548ff70d63aa4a51bca7097875d1c896c"},{"path":"src/report.rs","mode":"100644","type":"blob","sha":"3b866381aac469b0640b6b7bbd60f2fe028dab12","size":12377,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/3b866381aac469b0640b6b7bbd60f2fe028dab12"},{"path":"tests","mode":"040000","type":"tree","sha":"4cc7d7149a7f92bfb5f6c1f68e2f56fea22c30eb","url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/trees/4cc7d7149a7f92bfb5f6c1f68e2f56fea22c30eb"},{"path":"tests/integration.rs","mode":"100644","type":"blob","sha":"c5caa9eea3f9382cb9beaf8f3f121bccc21b5d0d","size":8462,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/c5caa9eea3f9382cb9beaf8f3f121bccc21b5d0d"},{"path":"tests/repair.rs","mode":"100644","type":"blob","sha":"055f26d5efbbc823a8914af80306fe88e0563d42","size":2304,"url":"https://api.github.com/repos/SuperInstance/fleet-conservation/git/blobs/055f26d5efbbc823a8914af80306fe88e0563d42"}],"truncated":false}

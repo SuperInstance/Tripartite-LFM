@@ -1,0 +1,47 @@
+{
+  "name": "conservation-spectral-c",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-07-12T03:52:27Z",
+  "language": "C",
+  "stars": 1,
+  "description": "Header-only C library for spectral graph analysis with conservation law detection. STB-style, zero dependencies.",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-spectral-c",
+  "head_http": "200",
+  "head_sha": "a66638eb10eada805e9da3d96ed362a3f17306d6",
+  "head_date": "2026-07-12T03:52:25Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "a66638eb10eada805e9da3d96ed362a3f17306d6",
+  "blob_count": 9,
+  "first_party_paths": [
+    ".gitignore",
+    "LICENSE",
+    "Makefile",
+    "README.md",
+    "conservation_spectral.h",
+    "test_basic",
+    "test_basic.c",
+    "test_chords",
+    "test_chords.c"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 4,
+  "source_selected": [
+    "test_basic.c",
+    "test_chords.c",
+    "conservation_spectral.h",
+    "Makefile"
+  ],
+  "source_http": {
+    "test_basic.c": "200",
+    "test_chords.c": "200",
+    "conservation_spectral.h": "200",
+    "Makefile": "200"
+  }
+}

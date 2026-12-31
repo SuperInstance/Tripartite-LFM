@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2524
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:14:12 GMT
+Etag: "00ec22afbbc02f8b44e869be2534659c15202dae"
+Last-Modified: Sun, 27 Dec 2026 11:15:21 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEAF:2A3F77:859EC8:D3E86C:6B35E4A3
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1652
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3348
+X-Xss-Protection: 0
+
+{"name":"basic.rs","path":"examples/basic.rs","sha":"00ec22afbbc02f8b44e869be2534659c15202dae","size":1173,"url":"https://api.github.com/repos/SuperInstance/conservation-core/contents/examples/basic.rs?ref=main","html_url":"https://github.com/SuperInstance/conservation-core/blob/main/examples/basic.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/00ec22afbbc02f8b44e869be2534659c15202dae","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-core/main/examples/basic.rs","type":"file","content":"dXNlIGNvbnNlcnZhdGlvbl9jb3JlOjp7ZW50cm9weSwgR3JhcGgsIExhdywg\nTGVkZ2VyfTsKCmZuIG1haW4oKSB7CiAgICAvLyBCdWRnZXQgKyBhdWRpdDog\ndGhlIGNoZWNrZXIvZ3VhcmQvdHJhY2tlciBqb2IgaW4gZml2ZSBsaW5lcy4K\nICAgIGxldCBtdXQgbGVkZ2VyID0gTGVkZ2VyOjpuZXcodmVjIVsKICAgICAg\nICAoImdhbW1hIi5pbnRvKCksIDMuMCksCiAgICAgICAgKCJoIi5pbnRvKCks\nIDQuMCksCiAgICAgICAgKCJyZXNlcnZlIi5pbnRvKCksIDEwLjApLAogICAg\nXSk7CiAgICBsZXQgYmVmb3JlID0gbGVkZ2VyLnNuYXBzaG90KCk7CiAgICBs\nZWRnZXIudHJhbnNmZXIoInJlc2VydmUiLCAiZ2FtbWEiLCAyLjApLnVud3Jh\ncCgpOwogICAgbGVkZ2VyLnRyYW5zZmVyKCJnYW1tYSIsICJoIiwgMS41KS51\nbndyYXAoKTsKICAgIGxldCBhdWRpdCA9IGxlZGdlci5hdWRpdCgmYmVmb3Jl\nLCAxZS0xMik7CiAgICBwcmludGxuISgKICAgICAgICAidG90YWwge30gLT4g\ne30sIGRyaWZ0IHt9LCBjb25zZXJ2ZWQge30iLAogICAgICAgIGF1ZGl0LnRv\ndGFsX2JlZm9yZSwgYXVkaXQudG90YWxfYWZ0ZXIsIGF1ZGl0LmRyaWZ0LCBh\ndWRpdC5jb25zZXJ2ZWQKICAgICk7CgogICAgLy8gVGhlIGxhdyDOsyArIEgg\nPSBDLgogICAgbGV0IGxhdyA9IExhdzo6bmV3KDMuNSwgMy41KTsKICAgIHBy\naW50bG4hKAogICAgICAgICJsYXcgY29uc3RhbnQge30sIGhvbGRzKDIsNSk9\ne30iLAogICAgICAgIGxhdy5jb25zdGFudCgpLAogICAgICAgIGxhdy5ob2xk\ncygyLjAsIDUuMCwgMWUtMTIpCiAgICApOwoKICAgIC8vIERpZmZ1c2lvbiBj\nb25zZXJ2ZXM7IHNwZWN0cmFsIGdhcCBwcmljZXMgdGhlIG1peGluZy4KICAg\nIGxldCBnID0gR3JhcGg6OmN5Y2xlKDY0KTsKICAgIGxldCBtdXQgeCA9IHZl\nYyFbMC4wOyA2NF07CiAgICB4WzBdID0gNjQuMDsKICAgIGZvciBfIGluIDAu\nLjUwMCB7CiAgICAgICAgZy5kaWZmdXNlKCZtdXQgeCwgMC4xKTsKICAgIH0K\nICAgIHByaW50bG4hKAogICAgICAgICJkaWZmdXNlZCB0b3RhbCB7Oi4xMn0s\nIHNwZWN0cmFsIGdhcCB7Oi4xMH0sIGVudHJvcHkgezouNH0gYml0cyIsCiAg\nICAgICAgeC5pdGVyKCkuc3VtOjo8ZjY0PigpLAogICAgICAgIGcuc3BlY3Ry\nYWxfZ2FwKCksCiAgICAgICAgZW50cm9weTo6c2hhbm5vbigmeCkKICAgICk7\nCn0K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-core/contents/examples/basic.rs?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-core/git/blobs/00ec22afbbc02f8b44e869be2534659c15202dae","html":"https://github.com/SuperInstance/conservation-core/blob/main/examples/basic.rs"}}

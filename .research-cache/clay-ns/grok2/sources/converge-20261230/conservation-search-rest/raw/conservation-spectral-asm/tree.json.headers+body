@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:33:01 GMT
+Etag: W/"5b084a0a5722bdec684f4e1925f90b369caba8bd658dfe18655931166692e662"
+Last-Modified: Sun, 12 Jul 2026 03:52:28 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5C9:92692:87DA43:D712C0:6B35E90D
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3346
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1654
+X-Xss-Protection: 0
+
+{"sha":"598bdcefeb0535225ab52fd6ec7ed81599fd6e88","url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/trees/598bdcefeb0535225ab52fd6ec7ed81599fd6e88","tree":[{"path":".gitignore","mode":"100644","type":"blob","sha":"7d4831d125830ca394fae513717a9b3b43e36b6b","size":33,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/7d4831d125830ca394fae513717a9b3b43e36b6b"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"Makefile","mode":"100644","type":"blob","sha":"84b61bbca24fc7a1624fd58742cbf5ca827ab87f","size":431,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/84b61bbca24fc7a1624fd58742cbf5ca827ab87f"},{"path":"README.md","mode":"100644","type":"blob","sha":"da4218ca29ae7346d9ba331af6231900431ccf2e","size":1453,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/da4218ca29ae7346d9ba331af6231900431ccf2e"},{"path":"avx_helpers.inc","mode":"100644","type":"blob","sha":"bf55e756f44e9c62e7cd84f146a42f47329b64bd","size":435,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/bf55e756f44e9c62e7cd84f146a42f47329b64bd"},{"path":"conservation_ratio.asm","mode":"100644","type":"blob","sha":"b4ded5d3a343c41f6daae939098b263792835964","size":3437,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/b4ded5d3a343c41f6daae939098b263792835964"},{"path":"laplacian_kernel.asm","mode":"100644","type":"blob","sha":"5d3f3e4845f674beadd78d74e9b4bcc475e61209","size":3036,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/5d3f3e4845f674beadd78d74e9b4bcc475e61209"},{"path":"power_iteration.asm","mode":"100644","type":"blob","sha":"154fc2051aa87da5571a3439b837daac15025c72","size":4914,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/154fc2051aa87da5571a3439b837daac15025c72"},{"path":"spectral_gap.asm","mode":"100644","type":"blob","sha":"cc45551ae7c2861f1e57d2dd33d2a300ed331490","size":980,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/cc45551ae7c2861f1e57d2dd33d2a300ed331490"},{"path":"test_main.c","mode":"100644","type":"blob","sha":"a25cd777350eb6cf6994608533c23758e40e3909","size":4771,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-asm/git/blobs/a25cd777350eb6cf6994608533c23758e40e3909"}],"truncated":false}

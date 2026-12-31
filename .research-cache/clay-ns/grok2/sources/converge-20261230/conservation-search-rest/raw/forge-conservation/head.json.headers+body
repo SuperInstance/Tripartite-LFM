@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:10:38 GMT
+Etag: W/"3e4ad899d4b7f9ed7bb072708b5fe8503407b760aca299dab113f1ba87b7d40d"
+Last-Modified: Mon, 28 Dec 2026 20:02:53 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEBA:1BFBE2:8343FC:D1AA26:6B35E3CD
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1819
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3181
+X-Xss-Protection: 0
+
+{"sha":"75beaee5af20d348cfd2ff1450280574b82d82bc","node_id":"C_kwDOSrzs_doAKDc1YmVhZWU1YWYyMGQzNDhjZmQyZmYxNDUwMjgwNTc0YjgyZDgyYmM","commit":{"author":{"name":"SuperInstance","email":"superinstance-agent@example.com","date":"2026-12-28T20:02:53Z"},"committer":{"name":"SuperInstance","email":"superinstance-agent@example.com","date":"2026-12-28T20:02:53Z"},"message":"chore: crates.io metadata + proving-ground note","tree":{"sha":"67a275756b9884b60d98cf5fe0f2b6e88a05ddf5","url":"https://api.github.com/repos/SuperInstance/forge-conservation/git/trees/67a275756b9884b60d98cf5fe0f2b6e88a05ddf5"},"url":"https://api.github.com/repos/SuperInstance/forge-conservation/git/commits/75beaee5af20d348cfd2ff1450280574b82d82bc","comment_count":0,"verification":{"verified":false,"reason":"unsigned","signature":null,"payload":null,"verified_at":null}},"url":"https://api.github.com/repos/SuperInstance/forge-conservation/commits/75beaee5af20d348cfd2ff1450280574b82d82bc","html_url":"https://github.com/SuperInstance/forge-conservation/commit/75beaee5af20d348cfd2ff1450280574b82d82bc","comments_url":"https://api.github.com/repos/SuperInstance/forge-conservation/commits/75beaee5af20d348cfd2ff1450280574b82d82bc/comments","author":null,"committer":null,"parents":[{"sha":"571c9fed829f0a1d1d8c02363db9891ec7dd44dc","url":"https://api.github.com/repos/SuperInstance/forge-conservation/commits/571c9fed829f0a1d1d8c02363db9891ec7dd44dc","html_url":"https://github.com/SuperInstance/forge-conservation/commit/571c9fed829f0a1d1d8c02363db9891ec7dd44dc"}],"stats":{"total":14,"additions":14,"deletions":0},"files":[{"sha":"3f508623099a839336e809c9b83169df93b362c3","filename":"Cargo.toml","status":"modified","additions":6,"deletions":0,"changes":6,"blob_url":"https://github.com/SuperInstance/forge-conservation/blob/75beaee5af20d348cfd2ff1450280574b82d82bc/Cargo.toml","raw_url":"https://github.com/SuperInstance/forge-conservation/raw/75beaee5af20d348cfd2ff1450280574b82d82bc/Cargo.toml","contents_url":"https://api.github.com/repos/SuperInstance/forge-conservation/contents/Cargo.toml?ref=75beaee5af20d348cfd2ff1450280574b82d82bc","patch":"@@ -5,6 +5,12 @@ edition = \"2021\"\n description = \"Conservation ratio tracking for tile transforms — SuperInstance spectral conservation theorems applied to tile pipelines\"\n license = \"MIT\"\n \n+repository = \"https://github.com/SuperInstance/forge-conservation\"\n+homepage = \"https://github.com/SuperInstance/forge-conservation\"\n+documentation = \"https://docs.rs/forge-conservation\"\n+readme = \"README.md\"\n+keywords = [\"forge\", \"conservation\", \"mathematics\", \"rust\"]\n+categories = [\"mathematics\", \"science\"]\n [dependencies]\n serde = { version = \"1\", features = [\"derive\"] }\n serde_json = \"1\""},{"sha":"c5a0180d1990135bbbff6b1b90f1a0ce8aa4c637","filename":"README.md","status":"modified","additions":8,"deletions":0,"changes":8,"blob_url":"https://github.com/SuperInstance/forge-conservation/blob/75beaee5af20d348cfd2ff1450280574b82d82bc/README.md","raw_url":"https://github.com/SuperInstance/forge-conservation/raw/75beaee5af20d348cfd2ff1450280574b82d82bc/README.md","contents_url":"https://api.github.com/repos/SuperInstance/forge-conservation/contents/README.md?ref=75beaee5af20d348cfd2ff1450280574b82d82bc","patch":"@@ -70,3 +70,11 @@ forge-conservation = \"0.1\"\n ## License\n \n MIT\n+\n+## Proving ground\n+\n+Measured on the ProArt proving ground, 2026-12-28:\n+\n+- cargo test on ProArt (CARGO_BUILD_JOBS=2): 21 passed, 0 failed.\n+- cargo clippy --all-targets: rc=0, 0 warning lines.\n+- no example/bench in repo; test counts above are the measured record."}]}

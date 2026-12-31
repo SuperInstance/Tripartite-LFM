@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1458
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:24:50 GMT
+Etag: "db4d2622f593d1754cec577af63550f2f28d741c"
+Last-Modified: Sun, 12 Jul 2026 05:09:44 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: C80C:1FAB5A:88C3B5:D71682:6B35E722
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3695
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1305
+X-Xss-Protection: 0
+
+{"name":"Cargo.toml","path":"Cargo.toml","sha":"db4d2622f593d1754cec577af63550f2f28d741c","size":404,"url":"https://api.github.com/repos/SuperInstance/si-conservation-python/contents/Cargo.toml?ref=main","html_url":"https://github.com/SuperInstance/si-conservation-python/blob/main/Cargo.toml","git_url":"https://api.github.com/repos/SuperInstance/si-conservation-python/git/blobs/db4d2622f593d1754cec577af63550f2f28d741c","download_url":"https://raw.githubusercontent.com/SuperInstance/si-conservation-python/main/Cargo.toml","type":"file","content":"W3BhY2thZ2VdCm5hbWUgPSAic2ktY29uc2VydmF0aW9uLXB5dGhvbiIKdmVy\nc2lvbiA9ICIwLjEuMCIKZWRpdGlvbiA9ICIyMDIxIgpkZXNjcmlwdGlvbiA9\nICJQeXRob24gYmluZGluZ3MgZm9yIFN1cGVySW5zdGFuY2UgY29uc2VydmF0\naW9uIGxhdyDigJQgZ2FtbWEgKyBldGEgPSB0b3RhbF9idWRnZXQgdmlhIFB5\nTzMiCmxpY2Vuc2UgPSAiTUlUIgpyZXBvc2l0b3J5ID0gImh0dHBzOi8vZ2l0\naHViLmNvbS9TdXBlckluc3RhbmNlL3NpLWNvbnNlcnZhdGlvbi1weXRob24i\nCgpbbGliXQpuYW1lID0gInNpX2NvbnNlcnZhdGlvbiIKY3JhdGUtdHlwZSA9\nIFsiY2R5bGliIl0KCltkZXBlbmRlbmNpZXNdCnB5bzMgPSB7IHZlcnNpb24g\nPSAiMC4yMiIsIGZlYXR1cmVzID0gWyJleHRlbnNpb24tbW9kdWxlIl0gfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/si-conservation-python/contents/Cargo.toml?ref=main","git":"https://api.github.com/repos/SuperInstance/si-conservation-python/git/blobs/db4d2622f593d1754cec577af63550f2f28d741c","html":"https://github.com/SuperInstance/si-conservation-python/blob/main/Cargo.toml"}}

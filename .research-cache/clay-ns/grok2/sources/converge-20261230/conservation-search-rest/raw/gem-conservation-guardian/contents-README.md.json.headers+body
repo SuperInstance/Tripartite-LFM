@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3483
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:26:59 GMT
+Etag: "940a6ee3e54702a898456082b4bbbe408c68d66e"
+Last-Modified: Sun, 12 Jul 2026 04:20:31 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEE3:125A4A:82E8C4:D1E2A2:6B35E7A3
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3579
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1421
+X-Xss-Protection: 0
+
+{"name":"README.md","path":"README.md","sha":"940a6ee3e54702a898456082b4bbbe408c68d66e","size":1861,"url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/contents/README.md?ref=main","html_url":"https://github.com/SuperInstance/gem-conservation-guardian/blob/main/README.md","git_url":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/git/blobs/940a6ee3e54702a898456082b4bbbe408c68d66e","download_url":"https://raw.githubusercontent.com/SuperInstance/gem-conservation-guardian/main/README.md","type":"file","content":"IyBDb25zZXJ2YXRpb24gR3VhcmRpYW4KClVuaXZlcnNhbCAqKkJ1ZGdldCDi\nhpIgUHJvZmlsZSDihpIgRGV0ZWN0IOKGkiBSZXBvcnQqKiBwYXR0ZXJuIGZv\nciByZXNvdXJjZSBjb25zZXJ2YXRpb24gaW4gYW55IFJ1YnkgcHJvamVjdC4K\nCiMjIEluc3RhbGxhdGlvbgoKYGBgYmFzaApnZW0gaW5zdGFsbCBjb25zZXJ2\nYXRpb24tZ3VhcmRpYW4KYGBgCgojIyBVc2FnZQoKYGBgcnVieQpyZXF1aXJl\nICJjb25zZXJ2YXRpb25fZ3VhcmRpYW4iCgojIERlZmluZSBhIGJ1ZGdldApi\ndWRnZXQgPSBDb25zZXJ2YXRpb25HdWFyZGlhbjo6QnVkZ2V0Lm5ldygKICBu\nYW1lOiAic2VydmVyX3Jlc291cmNlcyIsCiAgbGltaXRzOiB7IG1lbW9yeV9t\nYjogNTEyLCBjcHVfcGVyY2VudDogODAgfQopCgojIFByb2ZpbGUgdXNhZ2UK\ncHJvZmlsZXIgPSBDb25zZXJ2YXRpb25HdWFyZGlhbjo6UHJvZmlsZXIubmV3\nKGJ1ZGdldCkKcHJvZmlsZXIuaW5nZXN0KFsKICB7IGNhdGVnb3J5OiA6bWVt\nb3J5X21iLCB2YWx1ZTogMjAwLCBsYWJlbDogIndvcmtlcl8xIiB9LAogIHsg\nY2F0ZWdvcnk6IDptZW1vcnlfbWIsIHZhbHVlOiA2MDAsIGxhYmVsOiAid29y\na2VyXzIiIH0sCiAgeyBjYXRlZ29yeTogOmNwdV9wZXJjZW50LCB2YWx1ZTog\nNDUsIGxhYmVsOiAid29ya2VyXzEiIH0sCiAgeyBjYXRlZ29yeTogOmNwdV9w\nZXJjZW50LCB2YWx1ZTogOTUsIGxhYmVsOiAid29ya2VyXzIiIH0KXSkKCiMg\nRGV0ZWN0IHdhc3RlCmRldGVjdG9yID0gQ29uc2VydmF0aW9uR3VhcmRpYW46\nOkRldGVjdG9yLm5ldyhidWRnZXQsIHByb2ZpbGVyKQpmaW5kaW5ncyA9IGRl\ndGVjdG9yLmRldGVjdAoKIyBHZW5lcmF0ZSByZXBvcnQKcmVwb3J0ID0gQ29u\nc2VydmF0aW9uR3VhcmRpYW46OlJlcG9ydC5uZXcoYnVkZ2V0LCBwcm9maWxl\nciwgZmluZGluZ3MpCnB1dHMgcmVwb3J0CgojIE9yIHVzZSB0aGUgY29udmVu\naWVuY2UgbWV0aG9kCnJlcG9ydCA9IENvbnNlcnZhdGlvbkd1YXJkaWFuLmFu\nYWx5emUoYnVkZ2V0OiBidWRnZXQsIHNhbXBsZXM6IHNhbXBsZXMpCmBgYAoK\nIyMgQVBJCgojIyMgQnVkZ2V0CgpEZWZpbmVzIHJlc291cmNlIGxpbWl0cyBi\neSBjYXRlZ29yeS4KCmBgYHJ1YnkKYnVkZ2V0ID0gQ29uc2VydmF0aW9uR3Vh\ncmRpYW46OkJ1ZGdldC5uZXcobmFtZTogImxpbWl0cyIsIGxpbWl0czogeyBt\nZW1vcnk6IDUxMiB9KQpidWRnZXQuZXhjZWVkZWQ/KDptZW1vcnksIDYwMCkg\nICMgPT4gdHJ1ZQpidWRnZXQubGltaXRfZm9yKDptZW1vcnkpICAgICAgICMg\nPT4gNTEyCmBgYAoKIyMjIFByb2ZpbGVyCgpUcmFja3MgdXNhZ2Ugc2FtcGxl\ncyBwZXIgY2F0ZWdvcnkuCgpgYGBydWJ5CnByb2ZpbGVyLmluZ2VzdCh7IGNh\ndGVnb3J5OiA6bWVtb3J5LCB2YWx1ZTogMjAwLCBsYWJlbDogInByb2Nlc3Mi\nIH0pCnByb2ZpbGVyLnN0YXRzX2Zvcig6bWVtb3J5KSAgIyA9PiB7IGNvdW50\nOiwgbWluOiwgbWF4Oiwgc3VtOiwgYXZnOiB9CmBgYAoKIyMjIERldGVjdG9y\nCgpGaW5kcyBvdmVyLWJ1ZGdldCBhbmQgYW5vbWFsb3VzIHVzYWdlLgoKYGBg\ncnVieQpkZXRlY3Rvci5kZXRlY3QgICMgPT4gW3sgdHlwZTogOm92ZXJfYnVk\nZ2V0LCBzZXZlcml0eTogOmhpZ2gsIC4uLiB9XQpgYGAKCiMjIyBSZXBvcnQK\nCkh1bWFuLXJlYWRhYmxlIGFuZCBtYWNoaW5lLXBhcnNlYWJsZSBvdXRwdXQu\nCgpgYGBydWJ5CnJlcG9ydC50b19oICAgICAgIyA9PiBIYXNoIHdpdGggYnVk\nZ2V0LCBzdGF0cywgZmluZGluZ3MsIHN1bW1hcnkKcmVwb3J0LnRvX3MgICAg\nICAjID0+IGZvcm1hdHRlZCB0ZXh0CnJlcG9ydC5zdW1tYXJ5ICAgIyA9PiB7\nIHRvdGFsX3NhbXBsZXM6LCB0b3RhbF9maW5kaW5nczosIC4uLiB9CmBgYAoK\nIyMgTGljZW5zZQoKTUlUCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/contents/README.md?ref=main","git":"https://api.github.com/repos/SuperInstance/gem-conservation-guardian/git/blobs/940a6ee3e54702a898456082b4bbbe408c68d66e","html":"https://github.com/SuperInstance/gem-conservation-guardian/blob/main/README.md"}}

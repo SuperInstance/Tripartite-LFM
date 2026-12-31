@@ -1,0 +1,41 @@
+{
+  "name": "conservation-thesis",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "master",
+  "pushed_at": "2026-07-12T03:53:28Z",
+  "language": null,
+  "stars": 0,
+  "description": "The Conservation Thesis v2 \u2014 Fork Fleet Edition",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/conservation-thesis",
+  "head_http": "200",
+  "head_sha": "c9b6100ea9b48e5ff87f6dc04a8c0145b99d2eda",
+  "head_date": "2026-07-12T03:53:26Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "c9b6100ea9b48e5ff87f6dc04a8c0145b99d2eda",
+  "blob_count": 7,
+  "paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "AGENT.md",
+    "CONSERVATION_THESIS_V2.md",
+    "LICENSE",
+    "README.md",
+    "memory/JOURNAL.md"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 2,
+  "source_selected": [
+    ".github/workflows/ci.yml",
+    "CONSERVATION_THESIS_V2.md"
+  ],
+  "source_http": {
+    ".github/workflows/ci.yml": "200",
+    "CONSERVATION_THESIS_V2.md": "200"
+  }
+}

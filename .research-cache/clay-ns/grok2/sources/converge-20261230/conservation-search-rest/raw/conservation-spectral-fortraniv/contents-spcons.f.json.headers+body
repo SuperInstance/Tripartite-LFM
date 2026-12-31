@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2293
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:18:17 GMT
+Etag: "a3bfac7252133089570e2fb15e96aaf63f942bbc"
+Last-Modified: Sun, 12 Jul 2026 03:52:41 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D982:7D02D:8382C7:D2449A:6B35E598
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1446
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3554
+X-Xss-Protection: 0
+
+{"name":"spcons.f","path":"spcons.f","sha":"a3bfac7252133089570e2fb15e96aaf63f942bbc","size":974,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/contents/spcons.f?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-fortraniv/blob/main/spcons.f","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/git/blobs/a3bfac7252133089570e2fb15e96aaf63f942bbc","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-fortraniv/main/spcons.f","type":"file","content":"QyAgICAgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09\nPT09PT09PT09PT09PT09PT09PT09PT09PQpDICAgICBDT05TRVJWQVRJT04g\nU1BFQ1RSQUwgU0RLIC0gRk9SVFJBTiBJVgpDICAgICBDT05TRVJWQVRJT04g\nUkFUSU8gQ09NUFVUQVRJT04KQyAgICAgPT09PT09PT09PT09PT09PT09PT09\nPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQpD\nCiAgICAgIFNVQlJPVVRJTkUgU1BDT05TKEVWRUNTLEFUVFIsTixJRVZFQyxS\nQVRJTykKICAgICAgRElNRU5TSU9OIEVWRUNTKDUwLDUwKSwgQVRUUig1MCkK\nICAgICAgRElNRU5TSU9OIFBST0ooNTApLCBHUkFEKDUwKQpDCiAgICAgIElG\nIChOKSAxMCwxMCwyMAogICAxMCBSQVRJTyA9IC0xLjAKICAgICAgR09UTyAx\nMDAKQwogICAyMCBDT05USU5VRQpDCiAgICAgIERPIDMwIEk9MSxOCiAgICAg\nIFBST0ooSSkgPSBBVFRSKEkpICogRVZFQ1MoSSxJRVZFQykKICAgMzAgQ09O\nVElOVUUKQwogICAgICBJRiAoTi0yKSA0MCw1MCw1MAogICA0MCBSQVRJTyA9\nIDAuMAogICAgICBHT1RPIDEwMApDCiAgIDUwIE5NMSA9IE4gLSAxCiAgICAg\nIERPIDYwIEk9MSxOTTEKICAgICAgSVAxID0gSSArIDEKICAgICAgR1JBRChJ\nKSA9IFBST0ooSVAxKSAtIFBST0ooSSkKICAgNjAgQ09OVElOVUUKQwogICAg\nICBTVU0gPSAwLjAKICAgICAgRE8gNzAgST0xLE5NMQogICAgICBTVU0gPSBT\nVU0gKyBHUkFEKEkpCiAgIDcwIENPTlRJTlVFCiAgICAgIEZOTTEgPSBOTTEK\nICAgICAgR01FQU4gPSBTVU0gLyBGTk0xCkMKICAgICAgVkFSID0gMC4wCiAg\nICAgIERPIDgwIEk9MSxOTTEKICAgICAgRCA9IEdSQUQoSSkgLSBHTUVBTgog\nICAgICBWQVIgPSBWQVIgKyBEKkQKICAgODAgQ09OVElOVUUKICAgICAgVkFS\nID0gVkFSIC8gRk5NMQpDCiAgICAgIFJBVElPID0gVkFSCkMKICAxMDAgQ09O\nVElOVUUKICAgICAgUkVUVVJOCiAgICAgIEVORAo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/contents/spcons.f?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-fortraniv/git/blobs/a3bfac7252133089570e2fb15e96aaf63f942bbc","html":"https://github.com/SuperInstance/conservation-spectral-fortraniv/blob/main/spcons.f"}}

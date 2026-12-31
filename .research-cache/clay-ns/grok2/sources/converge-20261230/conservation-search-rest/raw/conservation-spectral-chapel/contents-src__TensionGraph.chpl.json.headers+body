@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 3774
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:21:52 GMT
+Etag: "fbe77afee5c8e5975d515119abf789bedf171aa3"
+Last-Modified: Sun, 12 Jul 2026 03:02:07 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E109:29E2F3:87D314:D66B8E:6B35E670
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1298
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3702
+X-Xss-Protection: 0
+
+{"name":"TensionGraph.chpl","path":"src/TensionGraph.chpl","sha":"fbe77afee5c8e5975d515119abf789bedf171aa3","size":2000,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/contents/src/TensionGraph.chpl?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-chapel/blob/main/src/TensionGraph.chpl","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/git/blobs/fbe77afee5c8e5975d515119abf789bedf171aa3","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-chapel/main/src/TensionGraph.chpl","type":"file","content":"LyogVGVuc2lvbkdyYXBoLmNocGwg4oCUIEdyYXBoIGRhdGEgc3RydWN0dXJl\nIHVzaW5nIENoYXBlbCBkb21haW5zIGFuZCBhcnJheXMKICoKICogVXNlcyBh\nIGRlbnNlIGFkamFjZW5jeSBtYXRyaXggYmFja2VkIGJ5IENoYXBlbCdzIGRv\nbWFpbi1iYXNlZCBhcnJheXMuCiAqIFN1cHBvcnRzIGVkZ2UtbGlzdCBjb25z\ndHJ1Y3Rpb24gYW5kIHBhcmFsbGVsIGFkamFjZW5jeSBxdWVyaWVzLgogKi8K\nCm1vZHVsZSBUZW5zaW9uR3JhcGggewoKICAvKiBBIHNpbmdsZSBlZGdlIGlu\nIHRoZSBncmFwaCAqLwogIHJlY29yZCBFZGdlIHsKICAgIHZhciBmcm9tOiBp\nbnQ7CiAgICB2YXIgdG86IGludDsKICAgIHZhciB3ZWlnaHQ6IHJlYWw7CiAg\nfQoKICAvKiBBIGdyYXBoIHdpdGggbiB2ZXJ0aWNlcyBhbmQgZGVuc2UgYWRq\nYWNlbmN5IHN0b3JhZ2UuCiAgICoKICAgKiBUaGUgYWRqYWNlbmN5IG1hdHJp\neCBhZGpNYXRyaXhbaSxqXSBob2xkcyB0aGUgZWRnZSB3ZWlnaHQgKDAgaWYg\nbm8gZWRnZSkuCiAgICogdmVydGV4QXR0cnNbaV0gaG9sZHMgdGhlIHNjYWxh\nciBhdHRyaWJ1dGUgZm9yIHZlcnRleCBpLgogICAqLwogIHJlY29yZCBUZW5z\naW9uR3JhcGggewogICAgdmFyIG46IGludDsKICAgIHZhciBkaXJlY3RlZDog\nYm9vbDsKICAgIHZhciB2ZXJ0ZXhBdHRyczogWzAuLiNuXSByZWFsOwogICAg\ndmFyIGFkak1hdHJpeDogWzAuLiNuLCAwLi4jbl0gcmVhbDsKICAgIHZhciBf\nbkVkZ2VzOiBpbnQ7CgogICAgcHJvYyBpbml0KG46IGludCwgZGlyZWN0ZWQ6\nIGJvb2wgPSBmYWxzZSkgewogICAgICB0aGlzLm4gPSBuOwogICAgICB0aGlz\nLmRpcmVjdGVkID0gZGlyZWN0ZWQ7CiAgICAgIC8vIENoYXBlbCB6ZXJvLWlu\naXRpYWxpemVzIGFycmF5cwogICAgfQoKICAgIC8qIEFkZCBhIHZlcnRleCBh\ndHRyaWJ1dGUgKi8KICAgIHByb2MgYWRkVmVydGV4KGlkOiBpbnQsIGF0dHI6\nIHJlYWwpIHsKICAgICAgaWYgaWQgPCAwIHx8IGlkID49IG4gdGhlbgogICAg\nICAgIGhhbHQoIlRlbnNpb25HcmFwaC5hZGRWZXJ0ZXg6IGluZGV4IG91dCBv\nZiBib3VuZHMiKTsKICAgICAgdmVydGV4QXR0cnNbaWRdID0gYXR0cjsKICAg\nIH0KCiAgICAvKiBBZGQgYW4gZWRnZSB3aXRoIHdlaWdodCAqLwogICAgcHJv\nYyBhZGRFZGdlKGZyb206IGludCwgdG86IGludCwgd2VpZ2h0OiByZWFsKSB7\nCiAgICAgIGlmIGZyb20gPCAwIHx8IGZyb20gPj0gbiB8fCB0byA8IDAgfHwg\ndG8gPj0gbiB0aGVuCiAgICAgICAgaGFsdCgiVGVuc2lvbkdyYXBoLmFkZEVk\nZ2U6IGluZGV4IG91dCBvZiBib3VuZHMiKTsKICAgICAgYWRqTWF0cml4W2Zy\nb20sIHRvXSArPSB3ZWlnaHQ7CiAgICAgIGlmICFkaXJlY3RlZCB0aGVuCiAg\nICAgICAgYWRqTWF0cml4W3RvLCBmcm9tXSArPSB3ZWlnaHQ7CiAgICAgIF9u\nRWRnZXMgKz0gMTsKICAgIH0KCiAgICAvKiBOdW1iZXIgb2YgZWRnZXMgKHVu\nZGlyZWN0ZWQgY291bnRlZCBvbmNlIHBlciBhZGRFZGdlIGNhbGwpICovCiAg\nICBwcm9jIG51bUVkZ2VzKCk6IGludCB7CiAgICAgIHJldHVybiBfbkVkZ2Vz\nOwogICAgfQoKICAgIC8qIERlZ3JlZSBvZiB2ZXJ0ZXggaSAqLwogICAgcHJv\nYyBkZWdyZWUoaTogaW50KTogcmVhbCB7CiAgICAgIHJldHVybiArIHJlZHVj\nZSBhZGpNYXRyaXhbaSwgLi5dOwogICAgfQoKICAgIC8qIFBhcmFsbGVsIGRl\nZ3JlZSBjb21wdXRhdGlvbiBmb3IgYWxsIHZlcnRpY2VzICovCiAgICBwcm9j\nIGFsbERlZ3JlZXMoKTogW10gcmVhbCB7CiAgICAgIHZhciBkZWc6IFswLi4j\nbl0gcmVhbDsKICAgICAgZm9yYWxsIGkgaW4gMC4uI24gZG8KICAgICAgICBk\nZWdbaV0gPSArIHJlZHVjZSBhZGpNYXRyaXhbaSwgLi5dOwogICAgICByZXR1\ncm4gZGVnOwogICAgfQogIH0KCiAgLyogRmFjdG9yeSBwcm9jICovCiAgcHJv\nYyBjcmVhdGVHcmFwaChuOiBpbnQsIGRpcmVjdGVkOiBib29sID0gZmFsc2Up\nOiBUZW5zaW9uR3JhcGggewogICAgcmV0dXJuIG5ldyBUZW5zaW9uR3JhcGgo\nbiwgZGlyZWN0ZWQpOwogIH0KfQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/contents/src/TensionGraph.chpl?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-chapel/git/blobs/fbe77afee5c8e5975d515119abf789bedf171aa3","html":"https://github.com/SuperInstance/conservation-spectral-chapel/blob/main/src/TensionGraph.chpl"}}

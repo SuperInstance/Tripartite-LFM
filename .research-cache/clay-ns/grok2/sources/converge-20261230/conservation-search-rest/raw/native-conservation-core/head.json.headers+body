@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:20:55 GMT
+Etag: W/"232180c347024312ce28444810d5a77edab1d97dd5341e7f99a7dfd113ff9506"
+Last-Modified: Sun, 12 Jul 2026 04:50:39 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DEDB:21BC1B:8603E3:D4838C:6B35E636
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 1333
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 3667
+X-Xss-Protection: 0
+
+{"sha":"b77b4628a627096dc3d96e921242e2ba5db4951b","node_id":"C_kwDOS6GoHtoAKGI3N2I0NjI4YTYyNzA5NmRjM2Q5NmU5MjEyNDJlMmJhNWRiNDk1MWI","commit":{"author":{"name":"SuperInstance DocBot","email":"docbot@superinstance.ai","date":"2026-07-12T04:50:39Z"},"committer":{"name":"SuperInstance DocBot","email":"docbot@superinstance.ai","date":"2026-07-12T04:50:39Z"},"message":"Add MIT license","tree":{"sha":"9effb012b4f27b10b9ab249e066d906f3f7d7c45","url":"https://api.github.com/repos/SuperInstance/native-conservation-core/git/trees/9effb012b4f27b10b9ab249e066d906f3f7d7c45"},"url":"https://api.github.com/repos/SuperInstance/native-conservation-core/git/commits/b77b4628a627096dc3d96e921242e2ba5db4951b","comment_count":0,"verification":{"verified":false,"reason":"no_user","signature":"-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCgAdFiEETKHZjurjWkWCWHAdsKgci/5SdyQFAmpTHR8ACgkQsKgci/5S\ndyTrfA/+M6nCRKN02x8NbPas0btnxXApYxpwT1irs0nv5ivae1zkMoLRaeef+Y1K\n8rh2MjLFlzRLa7XVlmVpmFUE85dgmYO5xVgeMms04kp/XzgaslUBuLQL4BwuElh1\nXH3IDvhQpvyseuPsJC6NTD5MXUIP8VOeIPR9CGsi5VjEhTxyiHABWjtHNy/gNDm3\nzMKyIlpBDXyy4F3eAOKqMoyuoMfrUULK1g4gbfIh+l1PaHb5M9+6v19JhhM9bTAa\n69/wlPM9zTP7l5fyKV2gTH4RRLymi26TvQ7gC6y6KAwIwMuW76I/KcUNFj88qnV3\ndY0liNAu/IIZiKeeDXzXgMaR/psitguhEpzgbfbRCPJsv/Xn9Qr3QxASEAjMvMhn\n8KukNYh44Wa5+J3s9qvChvX4BXrU9pRpEEP2QbWhCnkuKTdjHsl0oYHvcs4Nn87J\nrr/0XO4Fdn4ezRtISdkBToLcIcEAWpq/lDnQNX43ib3siQyXad7cVIBYAxT50bOR\nnDI9ONKK/Sbil2uxDAm1r5BvKHJwhq8vM0/wTp5XebEcaymMxMk9ET9Ak+cNleT2\nXIpXMfJpaGeUWdn+i57qILSEl3fmPE6EwhiN0+pUhP2XXRiQinRWdpxEERyjJlUB\new4Gae3ragFeYH3L06tUXhmYIgvtjO4HE5scPe/jW+FncAlc8Pw=\n=6c5o\n-----END PGP SIGNATURE-----","payload":"tree 9effb012b4f27b10b9ab249e066d906f3f7d7c45\nparent a3a91c96a0f6ee9bdac720aa7f33d8ed1a26b3bb\nauthor SuperInstance DocBot <docbot@superinstance.ai> 1783831839 +0000\ncommitter SuperInstance DocBot <docbot@superinstance.ai> 1783831839 +0000\n\nAdd MIT license\n","verified_at":null}},"url":"https://api.github.com/repos/SuperInstance/native-conservation-core/commits/b77b4628a627096dc3d96e921242e2ba5db4951b","html_url":"https://github.com/SuperInstance/native-conservation-core/commit/b77b4628a627096dc3d96e921242e2ba5db4951b","comments_url":"https://api.github.com/repos/SuperInstance/native-conservation-core/commits/b77b4628a627096dc3d96e921242e2ba5db4951b/comments","author":null,"committer":null,"parents":[{"sha":"a3a91c96a0f6ee9bdac720aa7f33d8ed1a26b3bb","url":"https://api.github.com/repos/SuperInstance/native-conservation-core/commits/a3a91c96a0f6ee9bdac720aa7f33d8ed1a26b3bb","html_url":"https://github.com/SuperInstance/native-conservation-core/commit/a3a91c96a0f6ee9bdac720aa7f33d8ed1a26b3bb"}],"stats":{"total":21,"additions":21,"deletions":0},"files":[{"sha":"462c428082497fafbdd22761b459b1f0fc8175c8","filename":"LICENSE","status":"added","additions":21,"deletions":0,"changes":21,"blob_url":"https://github.com/SuperInstance/native-conservation-core/blob/b77b4628a627096dc3d96e921242e2ba5db4951b/LICENSE","raw_url":"https://github.com/SuperInstance/native-conservation-core/raw/b77b4628a627096dc3d96e921242e2ba5db4951b/LICENSE","contents_url":"https://api.github.com/repos/SuperInstance/native-conservation-core/contents/LICENSE?ref=b77b4628a627096dc3d96e921242e2ba5db4951b","patch":"@@ -0,0 +1,21 @@\n+MIT License\n+\n+Copyright (c) 2025 SuperInstance\n+\n+Permission is hereby granted, free of charge, to any person obtaining a copy\n+of this software and associated documentation files (the \"Software\"), to deal\n+in the Software without restriction, including without limitation the rights\n+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n+copies of the Software, and to permit persons to whom the Software is\n+furnished to do so, subject to the following conditions:\n+\n+The above copyright notice and this permission notice shall be included in all\n+copies or substantial portions of the Software.\n+\n+THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n+SOFTWARE."}]}

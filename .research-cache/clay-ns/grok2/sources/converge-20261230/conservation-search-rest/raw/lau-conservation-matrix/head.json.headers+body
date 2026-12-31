@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:28:53 GMT
+Etag: W/"9e93366d532fbdf219872990db6e88a98c39c76a0c8d3a6b3846281fba0acff3"
+Last-Modified: Mon, 28 Dec 2026 09:52:14 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DE9D:9BAB2:8A6A48:D9519F:6B35E815
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4847
+X-Ratelimit-Reset: 1798698165
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 153
+X-Xss-Protection: 0
+
+{"sha":"323386630ac5e37038a03fe671edf128fb59ea56","node_id":"C_kwDOSs29s9oAKDMyMzM4NjYzMGFjNWUzNzAzOGEwM2ZlNjcxZWRmMTI4ZmI1OWVhNTY","commit":{"author":{"name":"SuperInstance","email":"superinstance-agent@example.com","date":"2026-12-28T09:52:14Z"},"committer":{"name":"SuperInstance","email":"superinstance-agent@example.com","date":"2026-12-28T09:52:14Z"},"message":"chore: crates.io metadata + proving-ground note","tree":{"sha":"92b4c6e7dd28822839634fe105ddff5d16e2b3bb","url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/git/trees/92b4c6e7dd28822839634fe105ddff5d16e2b3bb"},"url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/git/commits/323386630ac5e37038a03fe671edf128fb59ea56","comment_count":0,"verification":{"verified":false,"reason":"unsigned","signature":null,"payload":null,"verified_at":null}},"url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/commits/323386630ac5e37038a03fe671edf128fb59ea56","html_url":"https://github.com/SuperInstance/lau-conservation-matrix/commit/323386630ac5e37038a03fe671edf128fb59ea56","comments_url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/commits/323386630ac5e37038a03fe671edf128fb59ea56/comments","author":null,"committer":null,"parents":[{"sha":"8276ab934e34b6ee31b71c4d5e3e1d86f808004f","url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/commits/8276ab934e34b6ee31b71c4d5e3e1d86f808004f","html_url":"https://github.com/SuperInstance/lau-conservation-matrix/commit/8276ab934e34b6ee31b71c4d5e3e1d86f808004f"}],"stats":{"total":13,"additions":13,"deletions":0},"files":[{"sha":"1a645313b7a5093fc1d548e76456eb0ef462c9be","filename":"Cargo.toml","status":"modified","additions":5,"deletions":0,"changes":5,"blob_url":"https://github.com/SuperInstance/lau-conservation-matrix/blob/323386630ac5e37038a03fe671edf128fb59ea56/Cargo.toml","raw_url":"https://github.com/SuperInstance/lau-conservation-matrix/raw/323386630ac5e37038a03fe671edf128fb59ea56/Cargo.toml","contents_url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/contents/Cargo.toml?ref=323386630ac5e37038a03fe671edf128fb59ea56","patch":"@@ -6,6 +6,11 @@ description = \"Conservation matrix — doubly stochastic transition matrices, Bi\n license = \"MIT\"\n repository = \"https://github.com/SuperInstance/lau-conservation-matrix\"\n \n+homepage = \"https://github.com/SuperInstance/lau-conservation-matrix\"\n+documentation = \"https://docs.rs/lau-conservation-matrix\"\n+readme = \"README.md\"\n+keywords = [\"lau\", \"conservation\", \"matrix\", \"mathematics\", \"rust\"]\n+categories = [\"mathematics\", \"science\"]\n [dependencies]\n serde = { version = \"1\", features = [\"derive\"] }\n "},{"sha":"630dc555a2a109733b7bd75ab567b6f86063cdc9","filename":"README.md","status":"modified","additions":8,"deletions":0,"changes":8,"blob_url":"https://github.com/SuperInstance/lau-conservation-matrix/blob/323386630ac5e37038a03fe671edf128fb59ea56/README.md","raw_url":"https://github.com/SuperInstance/lau-conservation-matrix/raw/323386630ac5e37038a03fe671edf128fb59ea56/README.md","contents_url":"https://api.github.com/repos/SuperInstance/lau-conservation-matrix/contents/README.md?ref=323386630ac5e37038a03fe671edf128fb59ea56","patch":"@@ -321,3 +321,11 @@ Run with `cargo test`.\n ## License\n \n MIT\n+\n+## Proving ground\n+\n+Measured on the ProArt proving ground, 2026-12-28:\n+\n+- cargo test on ProArt (CARGO_BUILD_JOBS=2): 66 passed, 0 failed.\n+- cargo clippy --all-targets: rc=0, 5 warning lines.\n+- no example/bench in repo; test counts above are the measured record."}]}

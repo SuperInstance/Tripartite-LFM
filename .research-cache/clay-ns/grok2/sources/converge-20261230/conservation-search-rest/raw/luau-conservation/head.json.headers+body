@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:03:50 GMT
+Etag: W/"9dd5c8318cb177de2e63a6bbd0a2c75f89d5b06046a3aa367a3f2d88efc6588e"
+Last-Modified: Mon, 08 Jun 2026 10:47:11 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: DED7:20549B:837D50:D158E5:6B35E235
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 2124
+X-Ratelimit-Reset: 1798694559
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 2876
+X-Xss-Protection: 0
+
+{"sha":"0af15f14b6cfc1c25911f57e2f3403a9f1a747d3","node_id":"C_kwDOSuD5JNoAKDBhZjE1ZjE0YjZjZmMxYzI1OTExZjU3ZTJmMzQwM2E5ZjFhNzQ3ZDM","commit":{"author":{"name":"Casey Digennaro","email":"193104091+SuperInstance@users.noreply.github.com","date":"2026-06-08T10:47:11Z"},"committer":{"name":"Casey Digennaro","email":"193104091+SuperInstance@users.noreply.github.com","date":"2026-06-08T10:47:11Z"},"message":"ci: add CI workflow","tree":{"sha":"626f2efb9a4c3d13c0dd940d5d80f3b74af8392d","url":"https://api.github.com/repos/SuperInstance/luau-conservation/git/trees/626f2efb9a4c3d13c0dd940d5d80f3b74af8392d"},"url":"https://api.github.com/repos/SuperInstance/luau-conservation/git/commits/0af15f14b6cfc1c25911f57e2f3403a9f1a747d3","comment_count":0,"verification":{"verified":false,"reason":"unsigned","signature":null,"payload":null,"verified_at":null}},"url":"https://api.github.com/repos/SuperInstance/luau-conservation/commits/0af15f14b6cfc1c25911f57e2f3403a9f1a747d3","html_url":"https://github.com/SuperInstance/luau-conservation/commit/0af15f14b6cfc1c25911f57e2f3403a9f1a747d3","comments_url":"https://api.github.com/repos/SuperInstance/luau-conservation/commits/0af15f14b6cfc1c25911f57e2f3403a9f1a747d3/comments","author":{"login":"SuperInstance","id":193104091,"node_id":"U_kgDOC4KI2w","avatar_url":"https://avatars.githubusercontent.com/u/193104091?v=4","gravatar_id":"","url":"https://api.github.com/users/SuperInstance","html_url":"https://github.com/SuperInstance","followers_url":"https://api.github.com/users/SuperInstance/followers","following_url":"https://api.github.com/users/SuperInstance/following{/other_user}","gists_url":"https://api.github.com/users/SuperInstance/gists{/gist_id}","starred_url":"https://api.github.com/users/SuperInstance/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/SuperInstance/subscriptions","organizations_url":"https://api.github.com/users/SuperInstance/orgs","repos_url":"https://api.github.com/users/SuperInstance/repos","events_url":"https://api.github.com/users/SuperInstance/events{/privacy}","received_events_url":"https://api.github.com/users/SuperInstance/received_events","type":"User","user_view_type":"public","site_admin":false},"committer":{"login":"SuperInstance","id":193104091,"node_id":"U_kgDOC4KI2w","avatar_url":"https://avatars.githubusercontent.com/u/193104091?v=4","gravatar_id":"","url":"https://api.github.com/users/SuperInstance","html_url":"https://github.com/SuperInstance","followers_url":"https://api.github.com/users/SuperInstance/followers","following_url":"https://api.github.com/users/SuperInstance/following{/other_user}","gists_url":"https://api.github.com/users/SuperInstance/gists{/gist_id}","starred_url":"https://api.github.com/users/SuperInstance/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/SuperInstance/subscriptions","organizations_url":"https://api.github.com/users/SuperInstance/orgs","repos_url":"https://api.github.com/users/SuperInstance/repos","events_url":"https://api.github.com/users/SuperInstance/events{/privacy}","received_events_url":"https://api.github.com/users/SuperInstance/received_events","type":"User","user_view_type":"public","site_admin":false},"parents":[{"sha":"91a8164250780c32fbc471043f7d2576a399a763","url":"https://api.github.com/repos/SuperInstance/luau-conservation/commits/91a8164250780c32fbc471043f7d2576a399a763","html_url":"https://github.com/SuperInstance/luau-conservation/commit/91a8164250780c32fbc471043f7d2576a399a763"}],"stats":{"total":12,"additions":12,"deletions":0},"files":[{"sha":"d5b710515023ad95489aafc17a09843e1690657c","filename":".github/workflows/ci.yml","status":"added","additions":12,"deletions":0,"changes":12,"blob_url":"https://github.com/SuperInstance/luau-conservation/blob/0af15f14b6cfc1c25911f57e2f3403a9f1a747d3/.github%2Fworkflows%2Fci.yml","raw_url":"https://github.com/SuperInstance/luau-conservation/raw/0af15f14b6cfc1c25911f57e2f3403a9f1a747d3/.github%2Fworkflows%2Fci.yml","contents_url":"https://api.github.com/repos/SuperInstance/luau-conservation/contents/.github%2Fworkflows%2Fci.yml?ref=0af15f14b6cfc1c25911f57e2f3403a9f1a747d3","patch":"@@ -0,0 +1,12 @@\n+name: CI\n+on:\n+  push:\n+    branches: [ main, master ]\n+  pull_request:\n+    branches: [ main, master ]\n+jobs:\n+  test:\n+    runs-on: ubuntu-latest\n+    steps:\n+      - uses: actions/checkout@v4\n+      - run: echo \"No CI configured — customize per project requirements\""}]}

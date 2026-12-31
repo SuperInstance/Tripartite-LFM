@@ -1,0 +1,52 @@
+{
+  "name": "luau-conservation",
+  "already": false,
+  "meta_http": "200",
+  "default_branch": "main",
+  "pushed_at": "2026-06-08T10:47:11Z",
+  "language": "Luau",
+  "stars": 0,
+  "description": "Conservation law checking for Roblox \u2014 Noether's theorem, playable",
+  "private": false,
+  "html_url": "https://github.com/SuperInstance/luau-conservation",
+  "head_http": "200",
+  "head_sha": "0af15f14b6cfc1c25911f57e2f3403a9f1a747d3",
+  "head_date": "2026-06-08T10:47:11Z",
+  "tree_http": "200",
+  "tree_truncated": false,
+  "tree_sha": "0af15f14b6cfc1c25911f57e2f3403a9f1a747d3",
+  "blob_count": 10,
+  "first_party_paths": [
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    "AGENT.md",
+    "LICENSE",
+    "README.md",
+    "default.project.json",
+    "src/Conservation.luau",
+    "tests/run-tests.luau",
+    "wally.toml"
+  ],
+  "results_http": "404",
+  "cargo_http": "404",
+  "pyproject_http": "404",
+  "readme_http": "200",
+  "source_candidates": 4,
+  "source_selected": [
+    "src/Conservation.luau",
+    ".github/workflows/ci.yml",
+    "tests/run-tests.luau",
+    "wally.toml",
+    "default.project.json"
+  ],
+  "source_http": {
+    "src/Conservation.luau": "200",
+    ".github/workflows/ci.yml": "200",
+    "tests/run-tests.luau": "200",
+    "wally.toml": "200",
+    "default.project.json": "200"
+  },
+  "fill_http": {
+    "default.project.json": "200"
+  }
+}

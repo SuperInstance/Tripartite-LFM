@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 2567
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:23:48 GMT
+Etag: "476170a9afa3212a297bf1e47ee7b10004ae0d19"
+Last-Modified: Sun, 12 Jul 2026 03:52:48 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: E10E:27D064:88E60B:D7B7D5:6B35E6E4
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3758
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1242
+X-Xss-Protection: 0
+
+{"name":"debug.lisp","path":"debug.lisp","sha":"476170a9afa3212a297bf1e47ee7b10004ae0d19","size":1187,"url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/contents/debug.lisp?ref=main","html_url":"https://github.com/SuperInstance/conservation-spectral-lisp/blob/main/debug.lisp","git_url":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/476170a9afa3212a297bf1e47ee7b10004ae0d19","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-spectral-lisp/main/debug.lisp","type":"file","content":"KGxvYWQgIm1hdHJpeC5saXNwIikKKGxvYWQgInN5bWJvbGljLmxpc3AiKQoo\nbG9hZCAiY29uc2VydmF0aW9uLmxpc3AiKQoKKGRlZnBhY2thZ2UgOmN0ICg6\ndXNlIDpjbCkKICAoOnNoYWRvd2luZy1pbXBvcnQtZnJvbSA6Y29uc2VydmF0\naW9uLXNwZWN0cmFsIAogICAgOm1ha2UtZ3JhcGggOmdyYXBoLWFkZC1lZGdl\nIDpidWlsZC1sYXBsYWNpYW4gCiAgICA6Z3JhcGgtZWRnZXMgOmdyYXBoLXZl\ncnRpY2VzIDpncmFwaC1uCiAgICA6dmVydGV4LWF0dHJpYnV0ZSA6ZWRnZS1m\ncm9tIDplZGdlLXRvIDplZGdlLXdlaWdodAogICAgOnZlcnRleCA6ZWRnZSkK\nICAoOnNoYWRvd2luZy1pbXBvcnQtZnJvbSA6Y29uc2VydmF0aW9uLW1hdHJp\neCAKICAgIDptYWtlLW1hdHJpeCA6bWF0cml4LXJlZiA6bWF0cml4LXNldCA6\nbWFrZS12ZWMKICAgIDptYXRyaXgtdmVjdG9yLW11bHRpcGx5IDp2ZWN0b3It\nZG90KSkKCihpbi1wYWNrYWdlIDpjdCkKCihmb3JtYXQgdCAiQ3JlYXRpbmcg\nZ3JhcGh+JSIpCihsZXQgKChnIChjb25zZXJ2YXRpb24tc3BlY3RyYWw6bWFr\nZS1ncmFwaCAzKSkpCiAgKGZvcm1hdCB0ICJHcmFwaCBjcmVhdGVkOiB+YX4l\nIiBnKQogIChjb25zZXJ2YXRpb24tc3BlY3RyYWw6Z3JhcGgtYWRkLWVkZ2Ug\nZyAwIDEgOndlaWdodCAxLjBkMCkKICAoZm9ybWF0IHQgIkFkZGVkIGVkZ2V+\nJSIpCiAgKGNvbnNlcnZhdGlvbi1zcGVjdHJhbDpncmFwaC1hZGQtZWRnZSBn\nIDEgMiA6d2VpZ2h0IDEuMGQwKQogIChjb25zZXJ2YXRpb24tc3BlY3RyYWw6\nZ3JhcGgtYWRkLWVkZ2UgZyAwIDIgOndlaWdodCAxLjBkMCkKICAoZm9ybWF0\nIHQgIkVkZ2VzOiB+YX4lIiAoY29uc2VydmF0aW9uLXNwZWN0cmFsOmdyYXBo\nLWVkZ2VzIGcpKQogIChmb3JtYXQgdCAiQnVpbGRpbmcgTGFwbGFjaWFufiUi\nKQogIChsZXQgKChMIChjb25zZXJ2YXRpb24tc3BlY3RyYWw6YnVpbGQtbGFw\nbGFjaWFuIGcpKSkKICAgIChmb3JtYXQgdCAiTFswXVswXSA9IH5mfiUiIChj\nb25zZXJ2YXRpb24tbWF0cml4Om1hdHJpeC1yZWYgTCAwIDApKQogICAgKGZv\ncm1hdCB0ICJMWzBdWzFdID0gfmZ+JSIgKGNvbnNlcnZhdGlvbi1tYXRyaXg6\nbWF0cml4LXJlZiBMIDAgMSkpCiAgICAoZm9ybWF0IHQgIkxbMV1bMV0gPSB+\nZn4lIiAoY29uc2VydmF0aW9uLW1hdHJpeDptYXRyaXgtcmVmIEwgMSAxKSkp\nKQoKKHNiLWV4dDpleGl0KQo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/contents/debug.lisp?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-spectral-lisp/git/blobs/476170a9afa3212a297bf1e47ee7b10004ae0d19","html":"https://github.com/SuperInstance/conservation-spectral-lisp/blob/main/debug.lisp"}}

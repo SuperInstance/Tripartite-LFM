@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:32:35 GMT
+Etag: W/"37f2d3cf7ff4d7a29c04960a196f9e1bbb5562859e9c479ba08ecd4f235623de"
+Last-Modified: Sun, 12 Jul 2026 04:00:18 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FEDF:2D2B22:8711FD:D65708:6B35E8F3
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3377
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1623
+X-Xss-Protection: 0
+
+{"sha":"9cc85dee394052c5e4c49abfa5ef0b478edc0461","url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/trees/9cc85dee394052c5e4c49abfa5ef0b478edc0461","tree":[{"path":".github","mode":"040000","type":"tree","sha":"5d2f15234a008968a4a84bb07dc181d8aaa40534","url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/trees/5d2f15234a008968a4a84bb07dc181d8aaa40534"},{"path":".github/workflows","mode":"040000","type":"tree","sha":"fc53fa0c9edfd861b24e0b6bf180811a74537bd8","url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/trees/fc53fa0c9edfd861b24e0b6bf180811a74537bd8"},{"path":".github/workflows/ci.yml","mode":"100644","type":"blob","sha":"4953e5e70df4bcef1ced248c2d26d0c190dbafd3","size":319,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/4953e5e70df4bcef1ced248c2d26d0c190dbafd3"},{"path":".gitignore","mode":"100644","type":"blob","sha":"2f7896d1d1365eafb0da03d9fe456fac81408487","size":8,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/2f7896d1d1365eafb0da03d9fe456fac81408487"},{"path":"AGENT.md","mode":"100644","type":"blob","sha":"d8cc76eea27465ea742abed27352eb236f82a236","size":632,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/d8cc76eea27465ea742abed27352eb236f82a236"},{"path":"Cargo.lock","mode":"100644","type":"blob","sha":"40f15dfcbd9a7a0119b486a30e0ef7be8d4514de","size":167,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/40f15dfcbd9a7a0119b486a30e0ef7be8d4514de"},{"path":"Cargo.toml","mode":"100644","type":"blob","sha":"0851987210541fa07c39a7c83eb63a6f1213dd4b","size":570,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/0851987210541fa07c39a7c83eb63a6f1213dd4b"},{"path":"INTEGRATION.md","mode":"100644","type":"blob","sha":"613c830dd4b2910182aa073050b3127e650f17ec","size":6522,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/613c830dd4b2910182aa073050b3127e650f17ec"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"README.md","mode":"100644","type":"blob","sha":"7a69f0d89d5d74e1d7eeca2f2ea4c3f40228a5cc","size":13750,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/7a69f0d89d5d74e1d7eeca2f2ea4c3f40228a5cc"},{"path":"memory","mode":"040000","type":"tree","sha":"bf38391a47d448ff88bc0176cd32f6d7f863c08c","url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/trees/bf38391a47d448ff88bc0176cd32f6d7f863c08c"},{"path":"memory/JOURNAL.md","mode":"100644","type":"blob","sha":"16ae63f9a97c2516420123f97ba9824ce98c91d9","size":306,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/16ae63f9a97c2516420123f97ba9824ce98c91d9"},{"path":"src","mode":"040000","type":"tree","sha":"018d04c698a57496c382d1d2b76e6ad58e500c14","url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/trees/018d04c698a57496c382d1d2b76e6ad58e500c14"},{"path":"src/hodge_decomposition.rs","mode":"100644","type":"blob","sha":"ba7d4cf3d510ec60209dda26c72611b06c2d34b6","size":10609,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/ba7d4cf3d510ec60209dda26c72611b06c2d34b6"},{"path":"src/lib.rs","mode":"100644","type":"blob","sha":"7bc506a9c9281be0cc4379b0e3e6ff7640dc51c3","size":29,"url":"https://api.github.com/repos/SuperInstance/entropy-conservation-rs/git/blobs/7bc506a9c9281be0cc4379b0e3e6ff7640dc51c3"}],"truncated":false}

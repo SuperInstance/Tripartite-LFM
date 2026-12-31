@@ -1,0 +1,31 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Length: 1302
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 05:25:43 GMT
+Etag: "cea950794ea1dd3285639a83cf71557e8640a98b"
+Last-Modified: Mon, 13 Jul 2026 05:10:01 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP, Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: repo
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: FED8:306BF4:83BB06:D28C71:6B35E757
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 3655
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 1345
+X-Xss-Protection: 0
+
+{"name":"lib.rs","path":"src/lib.rs","sha":"cea950794ea1dd3285639a83cf71557e8640a98b","size":293,"url":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/contents/src/lib.rs?ref=main","html_url":"https://github.com/SuperInstance/conservation-rhythm-rs/blob/main/src/lib.rs","git_url":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/git/blobs/cea950794ea1dd3285639a83cf71557e8640a98b","download_url":"https://raw.githubusercontent.com/SuperInstance/conservation-rhythm-rs/main/src/lib.rs","type":"file","content":"Ly8hIENvbnNlcnZhdGlvbiBsYXdzIGZvciByaHl0aG1pYyBlbmVyZ3kgaW4g\nZW5zZW1ibGVzLgovLyEKLy8hIE1vZGVscyB0aGUgaW52YXJpYW50IM6zICsg\nSCA9IEMgd2hlcmUgzrMgaXMga2luZXRpYyByaHl0aG1pYyBlbmVyZ3ksCi8v\nISBIIGlzIGhhcm1vbmljIHBvdGVudGlhbCBlbmVyZ3ksIGFuZCBDIGlzIHRo\nZSBjb25zZXJ2ZWQgdG90YWwuCgpwdWIgbW9kIGJ1ZGdldDsKcHViIG1vZCBj\nb25zZXJ2YXRpb247CnB1YiBtb2QgZW5lcmd5OwpwdWIgbW9kIGVxdWlsaWJy\naXVtOwpwdWIgbW9kIHRyYW5zZmVyOwo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/contents/src/lib.rs?ref=main","git":"https://api.github.com/repos/SuperInstance/conservation-rhythm-rs/git/blobs/cea950794ea1dd3285639a83cf71557e8640a98b","html":"https://github.com/SuperInstance/conservation-rhythm-rs/blob/main/src/lib.rs"}}

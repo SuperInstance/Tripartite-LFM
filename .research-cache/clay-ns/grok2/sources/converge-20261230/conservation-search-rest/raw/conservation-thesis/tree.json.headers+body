@@ -1,0 +1,30 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Cache-Control: private, max-age=60, s-maxage=60
+Content-Security-Policy: default-src 'none'
+Content-Type: application/json; charset=utf-8
+Date: Thu, 31 Dec 2026 04:59:20 GMT
+Etag: W/"9d22758ad883cf728de606b19abfe4e5112c95de49dd04658d4cbe5da980eff2"
+Last-Modified: Sun, 12 Jul 2026 03:53:32 GMT
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Server: github.com
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+X-Accepted-Oauth-Scopes: 
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-Github-Api-Version-Selected: 2022-11-28
+X-Github-Edge-Region: westus2
+X-Github-Media-Type: github.v3; format=json
+X-Github-Request-Id: D5B9:27CCC6:81A45B:CF4643:6B35E127
+X-Oauth-Client-Id: 178c6fc778ccc68e1d6a
+X-Oauth-Scopes: gist, read:org, repo, workflow
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4958
+X-Ratelimit-Reset: 1798696684
+X-Ratelimit-Resource: core
+X-Ratelimit-Used: 42
+X-Xss-Protection: 0
+
+{"sha":"c9b6100ea9b48e5ff87f6dc04a8c0145b99d2eda","url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/trees/c9b6100ea9b48e5ff87f6dc04a8c0145b99d2eda","tree":[{"path":".github","mode":"040000","type":"tree","sha":"1b2747c501e799cd94da19c96fde19758795b567","url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/trees/1b2747c501e799cd94da19c96fde19758795b567"},{"path":".github/workflows","mode":"040000","type":"tree","sha":"5135e46a66c1f0aab56d7412027c1681ab63d4f7","url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/trees/5135e46a66c1f0aab56d7412027c1681ab63d4f7"},{"path":".github/workflows/ci.yml","mode":"100644","type":"blob","sha":"d5b710515023ad95489aafc17a09843e1690657c","size":261,"url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/blobs/d5b710515023ad95489aafc17a09843e1690657c"},{"path":".gitignore","mode":"100644","type":"blob","sha":"369382c12d7464ca1f9d67e81d9919e15eae1c55","size":21,"url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/blobs/369382c12d7464ca1f9d67e81d9919e15eae1c55"},{"path":"AGENT.md","mode":"100644","type":"blob","sha":"6397458a402f5dbddca9e5aed41d46e89fad6b2b","size":629,"url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/blobs/6397458a402f5dbddca9e5aed41d46e89fad6b2b"},{"path":"CONSERVATION_THESIS_V2.md","mode":"100644","type":"blob","sha":"f687f2ace15bdfae288c4f677dfe297ea19f016d","size":25311,"url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/blobs/f687f2ace15bdfae288c4f677dfe297ea19f016d"},{"path":"LICENSE","mode":"100644","type":"blob","sha":"462c428082497fafbdd22761b459b1f0fc8175c8","size":1070,"url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/blobs/462c428082497fafbdd22761b459b1f0fc8175c8"},{"path":"README.md","mode":"100644","type":"blob","sha":"a2ea9daecd394fc6a0017e37f3d612cbaa35ecc9","size":1658,"url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/blobs/a2ea9daecd394fc6a0017e37f3d612cbaa35ecc9"},{"path":"memory","mode":"040000","type":"tree","sha":"677395cdb8b733450781e60252f9c63d06388ea6","url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/trees/677395cdb8b733450781e60252f9c63d06388ea6"},{"path":"memory/JOURNAL.md","mode":"100644","type":"blob","sha":"92b78721b2cf7d718cfbb682d51e6c154ab9183b","size":310,"url":"https://api.github.com/repos/SuperInstance/conservation-thesis/git/blobs/92b78721b2cf7d718cfbb682d51e6c154ab9183b"}],"truncated":false}
