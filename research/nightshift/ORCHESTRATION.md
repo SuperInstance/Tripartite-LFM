@@ -28,6 +28,15 @@ sweep underway: ternary-electromagnetism fixed+pushed (c5deae4, ternary sources 
 f64 fields); grok2 drafting C-grade fixes; MiniMax docs worker on B-grade. Grok
 branches reviewed: their PUBLICATIONS.md edits STALE (revert relay 0.1.1) — excluded.
 
+UPDATE ~19:55 AKST: policy-chain 0.1.0 PUBLISHED to crates.io (65 tests, kill fires,
+ledger 297af49) — recovered from Alibaba billing death via MiniMax finish. **GitHub
+repo creation PENDING secondary rate-limit** (grok's parallel API calls keep the burst
+limit hot; core quota has 2325 left, reset 05:22Z). RETRY SuperInstance/policy-chain
+repo+CI+topics on cooldown (tarball cached at /home/proart/repofix2/policy-chain-0.1.0).
+budget-meter dispatched (MiniMax, bg_6982f557). ternary-electromagnetism README fixed
+(c5deae4). v1-spec delivered+verified. README sweep: grok2 drafting C-grade (queued
+behind its 8 family audits), MiniMax docs worker on B-grade.
+
 PURPOSE: survives context compaction. This file + git log + runner (258 tasks) + docs/PUBLICATIONS.md + research/nightshift/*.md = complete restore point. READ ME FIRST after compaction, then research/nightshift/ROADMAP-ROUNDS.md (forward rounds + model routing) and .research-cache/plans/MODEL-POLICY.md.
 
 ## FLEET TRUTH (API-swept today)
