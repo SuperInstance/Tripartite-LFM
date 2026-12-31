@@ -1,0 +1,70 @@
+# lau-math-opencl
+
+Hardware-agnostic GPU math layer using OpenCL 1.2.
+
+## Components
+
+- **lau_cl_platform** — Platform/device enumeration, context & command queue creation, program build
+- **lau_cl_matrix** — Tiled 16×16 matrix multiply kernel, Jacobi eigenvalue iteration
+- **lau_cl_laplacian** — CSR Laplacian construction from graph edges, power iteration for spectral analysis
+- **lau_cl_fleet** — Batched agent update kernel (1000 agents), steering behaviors
+
+## Build
+
+```bash
+make
+```
+
+Requires OpenCL ICD loader (`libopencl.so` / `-lOpenCL`). Headers are bundled under `inc/CL`.
+
+## Test
+
+```bash
+make run
+```
+
+43+ tests covering all modules. Falls back to CPU device if no GPU is available.
+
+## API
+
+### Platform
+
+```c
+lau_cl_env env;
+lau_cl_init(&env);           // Prefer GPU, fallback CPU
+lau_cl_print_info(&env);     // Print device info
+lau_cl_cleanup(&env);        // Release all resources
+```
+
+### Matrix Multiply
+
+```c
+float C[M*N];
+lau_cl_matmul(&env, A, B, C, M, N, K);  // C = A(M×K) × B(K×N)
+```
+
+### Jacobi Eigenvalues
+
+```c
+float eigenvalues[N];
+int iters = lau_cl_jacobi_eigen(&env, A, N, eigenvalues, 200, 1e-6f);
+```
+
+### CSR Laplacian & Power Iteration
+
+```c
+int row_ptr[n+1], col_idx[nnz*2]; float vals[nnz*2];
+lau_cl_csr_laplacian(&env, src, dst, edges, n, row_ptr, col_idx, vals);
+float lambda = lau_cl_power_iteration(&env, row_ptr, col_idx, vals, n, total_nnz, 200, 1e-6f);
+```
+
+### Fleet
+
+```c
+lau_agent agents[1000];
+lau_cl_fleet_update(&env, agents, 1000, dt, damping);
+```
+
+## License
+
+MIT

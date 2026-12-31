@@ -1,0 +1,585 @@
+{
+  "live": [
+    "continuum-runtime",
+    "beam-quilt",
+    "quilt-engine",
+    "quilt-engine-ports",
+    "chrono-tensor",
+    "chrono-flight",
+    "tells"
+  ],
+  "dead": [],
+  "other": [],
+  "host_stopped": {
+    "api.github.com": false,
+    "raw.githubusercontent.com": false,
+    "crates.io": false
+  },
+  "search": {
+    "continuum": {
+      "query": "user:SuperInstance continuum",
+      "status": "200",
+      "url": "https://api.github.com/search/repositories?q=user:SuperInstance%20continuum&per_page=100",
+      "total_count": 3,
+      "incomplete_results": false,
+      "hit_names": [
+        "SuperInstance/continuum-runtime",
+        "SuperInstance/lau-solid-mechanics",
+        "SuperInstance/lau-tensor-analysis"
+      ]
+    },
+    "dyadic": {
+      "query": "user:SuperInstance dyadic",
+      "status": "200",
+      "url": "https://api.github.com/search/repositories?q=user:SuperInstance%20dyadic&per_page=100",
+      "total_count": 2,
+      "incomplete_results": false,
+      "hit_names": [
+        "SuperInstance/dyadic-exact",
+        "SuperInstance/continued-fractions"
+      ]
+    },
+    "opencl": {
+      "query": "user:SuperInstance opencl",
+      "status": "200",
+      "url": "https://api.github.com/search/repositories?q=user:SuperInstance%20opencl&per_page=100",
+      "total_count": 4,
+      "incomplete_results": false,
+      "hit_names": [
+        "SuperInstance/tile-opencl",
+        "SuperInstance/conservation-spectral-opencl",
+        "SuperInstance/lau-math-opencl",
+        "SuperInstance/grand-pattern-opencl"
+      ]
+    }
+  },
+  "opened": {
+    "continuum-runtime": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/continuum-runtime/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "e3c96daa69aa94990f393ebc58bf31b6d90a97dc",
+        "entry_count": 39,
+        "blob_count": 30,
+        "impl_candidates": 15,
+        "impl_opened_cap": 12,
+        "tree_small": false
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/engine/compiler.rs",
+          "status": "200",
+          "safe": "src__engine__compiler.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/engine/loop.rs",
+          "status": "200",
+          "safe": "src__engine__loop.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/engine/mod.rs",
+          "status": "200",
+          "safe": "src__engine__mod.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/engine/playback.rs",
+          "status": "200",
+          "safe": "src__engine__playback.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/main.rs",
+          "status": "200",
+          "safe": "src__main.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/core/manifold.rs",
+          "status": "200",
+          "safe": "src__core__manifold.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/core/mod.rs",
+          "status": "200",
+          "safe": "src__core__mod.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/nodes/mod.rs",
+          "status": "200",
+          "safe": "src__nodes__mod.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/nodes/patch.rs",
+          "status": "200",
+          "safe": "src__nodes__patch.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/nodes/sovereign.rs",
+          "status": "200",
+          "safe": "src__nodes__sovereign.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/seams/envelope.rs",
+          "status": "200",
+          "safe": "src__seams__envelope.rs"
+        }
+      ]
+    },
+    "beam-quilt": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/beam-quilt/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "15618a28dd7ebeaf5da067bf4c444eb1c2ae4d1f",
+        "entry_count": 53,
+        "blob_count": 46,
+        "impl_candidates": 1,
+        "impl_opened_cap": 1,
+        "tree_small": true
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "tools/check_docs.py",
+          "status": "200",
+          "safe": "tools__check_docs.py"
+        },
+        {
+          "kind": "extra",
+          "path": "SPEC.md",
+          "status": "200",
+          "safe": "SPEC.md"
+        }
+      ]
+    },
+    "quilt-engine": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/quilt-engine/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "6f3e5d59b7adc70ef2156f5f4f3d5a6217fded6c",
+        "entry_count": 53,
+        "blob_count": 42,
+        "impl_candidates": 17,
+        "impl_opened_cap": 12,
+        "tree_small": false
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "pyproject.toml",
+          "status": "200",
+          "safe": "pyproject.toml"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/__init__.py",
+          "status": "200",
+          "safe": "quilt_engine____init__.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/core/__init__.py",
+          "status": "200",
+          "safe": "quilt_engine__core____init__.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/core/contract.py",
+          "status": "200",
+          "safe": "quilt_engine__core__contract.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/core/envelope.py",
+          "status": "200",
+          "safe": "quilt_engine__core__envelope.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/core/payload.py",
+          "status": "200",
+          "safe": "quilt_engine__core__payload.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/core/state.py",
+          "status": "200",
+          "safe": "quilt_engine__core__state.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/core/versioning.py",
+          "status": "200",
+          "safe": "quilt_engine__core__versioning.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/distill/__init__.py",
+          "status": "200",
+          "safe": "quilt_engine__distill____init__.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/engine/__init__.py",
+          "status": "200",
+          "safe": "quilt_engine__engine____init__.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/patches/__init__.py",
+          "status": "200",
+          "safe": "quilt_engine__patches____init__.py"
+        },
+        {
+          "kind": "impl",
+          "path": "quilt_engine/patches/manifest.py",
+          "status": "200",
+          "safe": "quilt_engine__patches__manifest.py"
+        }
+      ]
+    },
+    "quilt-engine-ports": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/quilt-engine-ports/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "29cde3da72e4b1d9230d358743350681fa1d8cca",
+        "entry_count": 33,
+        "blob_count": 23,
+        "impl_candidates": 4,
+        "impl_opened_cap": 4,
+        "tree_small": true
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "godot/scripts/quilt_engine.gd",
+          "status": "200",
+          "safe": "godot__scripts__quilt_engine.gd"
+        },
+        {
+          "kind": "impl",
+          "path": "godot/scripts/cutting_edge_cells.gd",
+          "status": "200",
+          "safe": "godot__scripts__cutting_edge_cells.gd"
+        },
+        {
+          "kind": "impl",
+          "path": "godot/scripts/jev_receipts.gd",
+          "status": "200",
+          "safe": "godot__scripts__jev_receipts.gd"
+        },
+        {
+          "kind": "impl",
+          "path": "godot/scripts/world_cell.gd",
+          "status": "200",
+          "safe": "godot__scripts__world_cell.gd"
+        }
+      ]
+    },
+    "chrono-tensor": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/chrono-tensor/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "e1b96c70164c0429bee03f70e2e06ff4613a1549",
+        "entry_count": 13,
+        "blob_count": 11,
+        "impl_candidates": 0,
+        "impl_opened_cap": 0,
+        "tree_small": true
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "extra",
+          "path": "SPEC.md",
+          "status": "200",
+          "safe": "SPEC.md"
+        }
+      ]
+    },
+    "chrono-flight": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/chrono-flight/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "0090e2d8fbc38e0494eb2af4de929676b427a801",
+        "entry_count": 53,
+        "blob_count": 39,
+        "impl_candidates": 6,
+        "impl_opened_cap": 6,
+        "tree_small": true
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/importer/quilt_engine.py",
+          "status": "200",
+          "safe": "src__importer__quilt_engine.py"
+        },
+        {
+          "kind": "impl",
+          "path": "src/importer/__init__.py",
+          "status": "200",
+          "safe": "src__importer____init__.py"
+        },
+        {
+          "kind": "impl",
+          "path": "src/importer/audit.py",
+          "status": "200",
+          "safe": "src__importer__audit.py"
+        },
+        {
+          "kind": "impl",
+          "path": "src/importer/recording.py",
+          "status": "200",
+          "safe": "src__importer__recording.py"
+        },
+        {
+          "kind": "impl",
+          "path": "src/importer/timeline.py",
+          "status": "200",
+          "safe": "src__importer__timeline.py"
+        },
+        {
+          "kind": "impl",
+          "path": "examples/quilt_timeline.py",
+          "status": "200",
+          "safe": "examples__quilt_timeline.py"
+        }
+      ]
+    },
+    "tells": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/tells/git/trees/main?recursive=1",
+        "truncated": false,
+        "sha": "5016376402e93c2adfca0e135dde1f3596ba31df",
+        "entry_count": 29,
+        "blob_count": 26,
+        "impl_candidates": 12,
+        "impl_opened_cap": 12,
+        "tree_small": true
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/compass.py",
+          "status": "200",
+          "safe": "sim__compass.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/crypto.py",
+          "status": "200",
+          "safe": "sim__crypto.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/fleet.py",
+          "status": "200",
+          "safe": "sim__fleet.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/node.py",
+          "status": "200",
+          "safe": "sim__node.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/radio.py",
+          "status": "200",
+          "safe": "sim__radio.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/run_sim.py",
+          "status": "200",
+          "safe": "sim__run_sim.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/sweep.py",
+          "status": "200",
+          "safe": "sim__sweep.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/test_compass.py",
+          "status": "200",
+          "safe": "sim__test_compass.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/test_fleet.py",
+          "status": "200",
+          "safe": "sim__test_fleet.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/test_node.py",
+          "status": "200",
+          "safe": "sim__test_node.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/test_world_radio.py",
+          "status": "200",
+          "safe": "sim__test_world_radio.py"
+        },
+        {
+          "kind": "impl",
+          "path": "sim/world.py",
+          "status": "200",
+          "safe": "sim__world.py"
+        }
+      ]
+    }
+  },
+  "repo_meta_keys": {
+    "continuum-runtime": {
+      "full_name": "SuperInstance/continuum-runtime",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "Scaffolding from the beam-quilt sorting pass (see repo README)",
+      "pushed_at": "2026-12-24T22:48:08Z",
+      "fork": false,
+      "archived": false,
+      "size": 78,
+      "stargazers_count": 0
+    },
+    "beam-quilt": {
+      "full_name": "SuperInstance/beam-quilt",
+      "default_branch": "main",
+      "language": "Python",
+      "description": "State, transmission, algorithm \u2014 a patchwork architecture for distributed, self-coordinating intelligence",
+      "pushed_at": "2026-12-24T08:36:35Z",
+      "fork": false,
+      "archived": false,
+      "size": 601,
+      "stargazers_count": 0
+    },
+    "quilt-engine": {
+      "full_name": "SuperInstance/quilt-engine",
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Scaffolding from the beam-quilt sorting pass (see repo README)",
+      "pushed_at": "2026-12-24T08:36:32Z",
+      "fork": false,
+      "archived": false,
+      "size": 223,
+      "stargazers_count": 0
+    },
+    "quilt-engine-ports": {
+      "full_name": "SuperInstance/quilt-engine-ports",
+      "default_branch": "master",
+      "language": "GDScript",
+      "description": "The quilt 5+1 opcodes (BIND/LINK/EFFECT/VIEW/TICK + FORGET) mapped to Godot, Unity, and Unreal \u2014 cells as nodes, TICK as the frame, sheets as JSON, one MHS seam. Godot reference scaffold runs; Unity/Unreal specified to conformance.",
+      "pushed_at": "2026-09-21T15:47:06Z",
+      "fork": false,
+      "archived": false,
+      "size": 122,
+      "stargazers_count": 0
+    },
+    "chrono-tensor": {
+      "full_name": "SuperInstance/chrono-tensor",
+      "default_branch": "main",
+      "language": null,
+      "description": null,
+      "pushed_at": "2026-12-24T22:48:14Z",
+      "fork": false,
+      "archived": false,
+      "size": 91,
+      "stargazers_count": 0
+    },
+    "chrono-flight": {
+      "full_name": "SuperInstance/chrono-flight",
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Scaffolding from the beam-quilt sorting pass (see repo README)",
+      "pushed_at": "2026-12-24T22:48:11Z",
+      "fork": false,
+      "archived": false,
+      "size": 76,
+      "stargazers_count": 0
+    },
+    "tells": {
+      "full_name": "SuperInstance/tells",
+      "default_branch": "main",
+      "language": "Python",
+      "description": null,
+      "pushed_at": "2026-12-25T02:33:12Z",
+      "fork": false,
+      "archived": false,
+      "size": 293,
+      "stargazers_count": 0
+    }
+  }
+}

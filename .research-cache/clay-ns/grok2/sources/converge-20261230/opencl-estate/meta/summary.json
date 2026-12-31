@@ -1,0 +1,538 @@
+{
+  "live": [
+    "tile-opencl",
+    "conservation-spectral-opencl",
+    "lau-math-opencl",
+    "grand-pattern-opencl"
+  ],
+  "dead": [],
+  "other": [],
+  "host_stopped": {
+    "api.github.com": false,
+    "raw.githubusercontent.com": false,
+    "crates.io": false
+  },
+  "head_sha": {
+    "tile-opencl": {
+      "status": "200",
+      "sha": "d74199bfa315c6c6175540a3baa72d89553ec30d",
+      "branch": "master"
+    },
+    "conservation-spectral-opencl": {
+      "status": "200",
+      "sha": "6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6",
+      "branch": "main"
+    },
+    "lau-math-opencl": {
+      "status": "200",
+      "sha": "4b0c411be417300f41e4f4558f5d5a1016e83c09",
+      "branch": "master"
+    },
+    "grand-pattern-opencl": {
+      "status": "200",
+      "sha": "f6dd36e0856a45846466e2fd4b5d361e0409ed15",
+      "branch": "main"
+    }
+  },
+  "opened": {
+    "tile-opencl": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/tile-opencl/git/trees/master?recursive=1",
+        "head_sha": "d74199bfa315c6c6175540a3baa72d89553ec30d",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "d74199bfa315c6c6175540a3baa72d89553ec30d",
+        "entry_count": 16,
+        "blob_count": 12,
+        "impl_candidates": 6,
+        "impl_opened_cap": 6,
+        "tree_large": false,
+        "manifests": [
+          "Makefile"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/README.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "Makefile",
+          "status": "200",
+          "safe": "Makefile",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/Makefile"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernel_embed.cl",
+          "status": "200",
+          "safe": "src__kernel_embed.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/src/kernel_embed.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernel_evolve.cl",
+          "status": "200",
+          "safe": "src__kernel_evolve.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/src/kernel_evolve.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernel_hash.cl",
+          "status": "200",
+          "safe": "src__kernel_hash.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/src/kernel_hash.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernel_search.cl",
+          "status": "200",
+          "safe": "src__kernel_search.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/src/kernel_search.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/tile_opencl.c",
+          "status": "200",
+          "safe": "src__tile_opencl.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/src/tile_opencl.c"
+        },
+        {
+          "kind": "impl",
+          "path": "include/tile_opencl.h",
+          "status": "200",
+          "safe": "include__tile_opencl.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/tile-opencl/d74199bfa315c6c6175540a3baa72d89553ec30d/include/tile_opencl.h"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        ".gitignore",
+        "LICENSE",
+        "docs/FUTURE-INTEGRATION.md",
+        "tests/test_opencl.c"
+      ]
+    },
+    "conservation-spectral-opencl": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/conservation-spectral-opencl/git/trees/main?recursive=1",
+        "head_sha": "6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6",
+        "entry_count": 16,
+        "blob_count": 13,
+        "impl_candidates": 9,
+        "impl_opened_cap": 9,
+        "tree_large": false,
+        "manifests": [
+          "Makefile"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/README.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "Makefile",
+          "status": "200",
+          "safe": "Makefile",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/Makefile"
+        },
+        {
+          "kind": "impl",
+          "path": "kernels/laplacian.cl",
+          "status": "200",
+          "safe": "kernels__laplacian.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/kernels/laplacian.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "kernels/anomaly.cl",
+          "status": "200",
+          "safe": "kernels__anomaly.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/kernels/anomaly.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "kernels/conservation.cl",
+          "status": "200",
+          "safe": "kernels__conservation.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/kernels/conservation.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "kernels/fiedler.cl",
+          "status": "200",
+          "safe": "kernels__fiedler.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/kernels/fiedler.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "kernels/power_iteration.cl",
+          "status": "200",
+          "safe": "kernels__power_iteration.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/kernels/power_iteration.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/conservation_spectral_cl.c",
+          "status": "200",
+          "safe": "src__conservation_spectral_cl.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/src/conservation_spectral_cl.c"
+        },
+        {
+          "kind": "impl",
+          "path": "src/test_chord.c",
+          "status": "200",
+          "safe": "src__test_chord.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/src/test_chord.c"
+        },
+        {
+          "kind": "impl",
+          "path": "include/conservation_spectral.h",
+          "status": "200",
+          "safe": "include__conservation_spectral.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/include/conservation_spectral.h"
+        },
+        {
+          "kind": "impl",
+          "path": "include/conservation_spectral_cl.h",
+          "status": "200",
+          "safe": "include__conservation_spectral_cl.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/conservation-spectral-opencl/6e0f4f40b4174c27e447c6ba8f970f1a5e6b7de6/include/conservation_spectral_cl.h"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        ".gitignore",
+        "LICENSE"
+      ]
+    },
+    "lau-math-opencl": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/lau-math-opencl/git/trees/master?recursive=1",
+        "head_sha": "4b0c411be417300f41e4f4558f5d5a1016e83c09",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "4b0c411be417300f41e4f4558f5d5a1016e83c09",
+        "entry_count": 21,
+        "blob_count": 16,
+        "impl_candidates": 9,
+        "impl_opened_cap": 9,
+        "tree_large": false,
+        "manifests": [
+          "Makefile"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/README.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "Makefile",
+          "status": "200",
+          "safe": "Makefile",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/Makefile"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_laplacian.c",
+          "status": "200",
+          "safe": "lau_cl_laplacian.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_laplacian.c"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_laplacian.h",
+          "status": "200",
+          "safe": "lau_cl_laplacian.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_laplacian.h"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_matrix.c",
+          "status": "200",
+          "safe": "lau_cl_matrix.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_matrix.c"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_matrix.h",
+          "status": "200",
+          "safe": "lau_cl_matrix.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_matrix.h"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_fleet.c",
+          "status": "200",
+          "safe": "lau_cl_fleet.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_fleet.c"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_fleet.h",
+          "status": "200",
+          "safe": "lau_cl_fleet.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_fleet.h"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_platform.c",
+          "status": "200",
+          "safe": "lau_cl_platform.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_platform.c"
+        },
+        {
+          "kind": "impl",
+          "path": "lau_cl_platform.h",
+          "status": "200",
+          "safe": "lau_cl_platform.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/lau_cl_platform.h"
+        },
+        {
+          "kind": "impl",
+          "path": "test_main.c",
+          "status": "200",
+          "safe": "test_main.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/lau-math-opencl/4b0c411be417300f41e4f4558f5d5a1016e83c09/test_main.c"
+        }
+      ],
+      "unopened_impl": [],
+      "unopened_blobs": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "AGENT.md",
+        "LICENSE",
+        "memory/JOURNAL.md"
+      ]
+    },
+    "grand-pattern-opencl": {
+      "tree": {
+        "status": "200",
+        "branch": "main",
+        "url": "https://api.github.com/repos/SuperInstance/grand-pattern-opencl/git/trees/main?recursive=1",
+        "head_sha": "f6dd36e0856a45846466e2fd4b5d361e0409ed15",
+        "commit_status": "200",
+        "truncated": false,
+        "sha": "f6dd36e0856a45846466e2fd4b5d361e0409ed15",
+        "entry_count": 38,
+        "blob_count": 31,
+        "impl_candidates": 22,
+        "impl_opened_cap": 12,
+        "tree_large": true,
+        "manifests": [
+          "CMakeLists.txt",
+          "Makefile"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/README.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "CMakeLists.txt",
+          "status": "200",
+          "safe": "CMakeLists.txt",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/CMakeLists.txt"
+        },
+        {
+          "kind": "manifest",
+          "path": "Makefile",
+          "status": "200",
+          "safe": "Makefile",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/Makefile"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/conservation.cl",
+          "status": "200",
+          "safe": "src__kernels__conservation.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/conservation.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/fleet_ops.cl",
+          "status": "200",
+          "safe": "src__kernels__fleet_ops.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/fleet_ops.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/graph_ops.cl",
+          "status": "200",
+          "safe": "src__kernels__graph_ops.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/graph_ops.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/jepa_predict.cl",
+          "status": "200",
+          "safe": "src__kernels__jepa_predict.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/jepa_predict.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/kernels.cl",
+          "status": "200",
+          "safe": "src__kernels__kernels.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/kernels.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/murmur_gossip.cl",
+          "status": "200",
+          "safe": "src__kernels__murmur_gossip.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/murmur_gossip.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/signal_route.cl",
+          "status": "200",
+          "safe": "src__kernels__signal_route.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/signal_route.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/tick_process.cl",
+          "status": "200",
+          "safe": "src__kernels__tick_process.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/tick_process.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/kernels/vibe_diffusion.cl",
+          "status": "200",
+          "safe": "src__kernels__vibe_diffusion.cl",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/kernels/vibe_diffusion.cl"
+        },
+        {
+          "kind": "impl",
+          "path": "src/host/opencl_context.c",
+          "status": "200",
+          "safe": "src__host__opencl_context.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/host/opencl_context.c"
+        },
+        {
+          "kind": "impl",
+          "path": "src/host/opencl_context.h",
+          "status": "200",
+          "safe": "src__host__opencl_context.h",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/host/opencl_context.h"
+        },
+        {
+          "kind": "impl",
+          "path": "src/host/opencl_host.c",
+          "status": "200",
+          "safe": "src__host__opencl_host.c",
+          "url": "https://raw.githubusercontent.com/SuperInstance/grand-pattern-opencl/f6dd36e0856a45846466e2fd4b5d361e0409ed15/src/host/opencl_host.c"
+        }
+      ],
+      "unopened_impl": [
+        "src/host/opencl_host.h",
+        "src/host/main.c",
+        "src/host/test_balance.c",
+        "src/host/test_batch_predict.c",
+        "src/host/test_correlation.c",
+        "src/host/test_cosine.c",
+        "src/host/test_decay.c",
+        "src/host/test_e2e.c",
+        "src/host/test_merge.c",
+        "src/host/test_vibe.c"
+      ],
+      "unopened_blobs": [
+        ".github/workflows/ci.yml",
+        ".license",
+        "AGENT.md",
+        "LICENSE",
+        "memory/JOURNAL.md",
+        "src/host/main.c",
+        "src/host/opencl_host.h",
+        "src/host/test_balance.c",
+        "src/host/test_batch_predict.c",
+        "src/host/test_correlation.c",
+        "src/host/test_cosine.c",
+        "src/host/test_decay.c",
+        "src/host/test_e2e.c",
+        "src/host/test_merge.c",
+        "src/host/test_vibe.c",
+        "tests/test_harness.c"
+      ]
+    }
+  },
+  "listing_count": 5600,
+  "opencl_substring_count": 4,
+  "repo_meta_keys": {
+    "tile-opencl": {
+      "full_name": "SuperInstance/tile-opencl",
+      "default_branch": "master",
+      "language": "C",
+      "description": "Portable OpenCL 1.2 GPU compute kernels for tile field operations \u2014 BLAKE2b hash, embeddings, similarity search, score evolution",
+      "pushed_at": "2026-06-13T20:49:20Z",
+      "fork": false,
+      "archived": false,
+      "size": 26,
+      "stargazers_count": 0
+    },
+    "conservation-spectral-opencl": {
+      "full_name": "SuperInstance/conservation-spectral-opencl",
+      "default_branch": "main",
+      "language": "C",
+      "description": "Conservation Spectral SDK \u2014 OpenCL implementation for portable GPU-accelerated spectral graph analysis",
+      "pushed_at": "2026-07-12T03:52:56Z",
+      "fork": false,
+      "archived": false,
+      "size": 26,
+      "stargazers_count": 1
+    },
+    "lau-math-opencl": {
+      "full_name": "SuperInstance/lau-math-opencl",
+      "default_branch": "master",
+      "language": "C",
+      "description": "Hardware-agnostic GPU math layer using OpenCL 1.2 \u2014 matrix ops, Laplacian, spectral analysis, batched agent updates",
+      "pushed_at": "2026-07-12T04:38:05Z",
+      "fork": false,
+      "archived": false,
+      "size": 321,
+      "stargazers_count": 0
+    },
+    "grand-pattern-opencl": {
+      "full_name": "SuperInstance/grand-pattern-opencl",
+      "default_branch": "main",
+      "language": "C",
+      "description": "Grand Pattern Fibonacci Dual-Direction Architecture \u2014 OpenCL Implementation",
+      "pushed_at": "2026-06-08T10:57:05Z",
+      "fork": false,
+      "archived": false,
+      "size": 33,
+      "stargazers_count": 1
+    }
+  },
+  "continuum_search_rerun": false
+}

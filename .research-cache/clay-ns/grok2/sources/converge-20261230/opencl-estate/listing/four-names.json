@@ -1,0 +1,89 @@
+{
+  "listing_path": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/lattice-estate-remain/repo-list/all-names.json",
+  "listing_count": 5600,
+  "names": [
+    {
+      "name": "tile-opencl",
+      "full_name": "SuperInstance/tile-opencl",
+      "pushed_at": "2026-06-13T20:49:20Z",
+      "language": "C",
+      "description": "Portable OpenCL 1.2 GPU compute kernels for tile field operations \u2014 BLAKE2b hash, embeddings, similarity search, score evolution",
+      "default_branch": "master",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "conservation-spectral-opencl",
+      "full_name": "SuperInstance/conservation-spectral-opencl",
+      "pushed_at": "2026-07-12T03:52:56Z",
+      "language": "C",
+      "description": "Conservation Spectral SDK \u2014 OpenCL implementation for portable GPU-accelerated spectral graph analysis",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lau-math-opencl",
+      "full_name": "SuperInstance/lau-math-opencl",
+      "pushed_at": "2026-07-12T04:38:05Z",
+      "language": "C",
+      "description": "Hardware-agnostic GPU math layer using OpenCL 1.2 \u2014 matrix ops, Laplacian, spectral analysis, batched agent updates",
+      "default_branch": "master",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grand-pattern-opencl",
+      "full_name": "SuperInstance/grand-pattern-opencl",
+      "pushed_at": "2026-06-08T10:57:05Z",
+      "language": "C",
+      "description": "Grand Pattern Fibonacci Dual-Direction Architecture \u2014 OpenCL Implementation",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "opencl_substring_matches": [
+    {
+      "name": "conservation-spectral-opencl",
+      "full_name": "SuperInstance/conservation-spectral-opencl",
+      "pushed_at": "2026-07-12T03:52:56Z",
+      "language": "C",
+      "description": "Conservation Spectral SDK \u2014 OpenCL implementation for portable GPU-accelerated spectral graph analysis",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grand-pattern-opencl",
+      "full_name": "SuperInstance/grand-pattern-opencl",
+      "pushed_at": "2026-06-08T10:57:05Z",
+      "language": "C",
+      "description": "Grand Pattern Fibonacci Dual-Direction Architecture \u2014 OpenCL Implementation",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lau-math-opencl",
+      "full_name": "SuperInstance/lau-math-opencl",
+      "pushed_at": "2026-07-12T04:38:05Z",
+      "language": "C",
+      "description": "Hardware-agnostic GPU math layer using OpenCL 1.2 \u2014 matrix ops, Laplacian, spectral analysis, batched agent updates",
+      "default_branch": "master",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tile-opencl",
+      "full_name": "SuperInstance/tile-opencl",
+      "pushed_at": "2026-06-13T20:49:20Z",
+      "language": "C",
+      "description": "Portable OpenCL 1.2 GPU compute kernels for tile field operations \u2014 BLAKE2b hash, embeddings, similarity search, score evolution",
+      "default_branch": "master",
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "opencl_substring_count": 4
+}

@@ -1,0 +1,76 @@
+{
+  "listing_path": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/lattice-estate-remain/repo-list/all-names.json",
+  "listing_count": 5600,
+  "names": [
+    {
+      "name": "continuum-runtime",
+      "full_name": "SuperInstance/continuum-runtime",
+      "pushed_at": "2026-12-24T22:48:08Z",
+      "language": "Rust",
+      "description": "Scaffolding from the beam-quilt sorting pass (see repo README)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "beam-quilt",
+      "full_name": "SuperInstance/beam-quilt",
+      "pushed_at": "2026-12-24T08:36:35Z",
+      "language": "Python",
+      "description": "State, transmission, algorithm \u2014 a patchwork architecture for distributed, self-coordinating intelligence",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "quilt-engine",
+      "full_name": "SuperInstance/quilt-engine",
+      "pushed_at": "2026-12-24T08:36:32Z",
+      "language": "Python",
+      "description": "Scaffolding from the beam-quilt sorting pass (see repo README)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "quilt-engine-ports",
+      "full_name": "SuperInstance/quilt-engine-ports",
+      "pushed_at": "2026-09-21T15:47:06Z",
+      "language": "GDScript",
+      "description": "The quilt 5+1 opcodes (BIND/LINK/EFFECT/VIEW/TICK + FORGET) mapped to Godot, Unity, and Unreal \u2014 cells as nodes, TICK as the frame, sheets as JSON, one MHS seam. Godot reference scaffold runs; Unity/Unreal specified to conformance.",
+      "default_branch": "master",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chrono-tensor",
+      "full_name": "SuperInstance/chrono-tensor",
+      "pushed_at": "2026-12-24T22:48:14Z",
+      "language": null,
+      "description": null,
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chrono-flight",
+      "full_name": "SuperInstance/chrono-flight",
+      "pushed_at": "2026-12-24T22:48:11Z",
+      "language": "Python",
+      "description": "Scaffolding from the beam-quilt sorting pass (see repo README)",
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tells",
+      "full_name": "SuperInstance/tells",
+      "pushed_at": "2026-12-25T02:33:12Z",
+      "language": "Python",
+      "description": null,
+      "default_branch": "main",
+      "archived": false,
+      "fork": false
+    }
+  ]
+}

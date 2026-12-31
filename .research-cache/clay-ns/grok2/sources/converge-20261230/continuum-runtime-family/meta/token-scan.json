@@ -1,0 +1,161 @@
+{
+  "opened_raw_bodies": 56,
+  "hits": {
+    "navier": {
+      "count": 0,
+      "rows": []
+    },
+    "stokes": {
+      "count": 0,
+      "rows": []
+    },
+    "leray": {
+      "count": 0,
+      "rows": []
+    },
+    "incompressible": {
+      "count": 0,
+      "rows": []
+    },
+    "continuum": {
+      "count": 24,
+      "rows": [
+        {
+          "file": "raw/chrono-flight/README.md.body",
+          "line": 45,
+          "text": "importer for `continuum-runtime`, whose stream has its own record shape."
+        },
+        {
+          "file": "raw/chrono-flight/README.md.body",
+          "line": 71,
+          "text": "| **Emitters** whose runs get recorded (`quilt-engine` today) | `quilt-engine`, `continuum-runtime` |"
+        },
+        {
+          "file": "raw/chrono-tensor/README.md.body",
+          "line": 18,
+          "text": "- **Not an ontology.** It makes no claim about what intelligence is or how nodes should think. Earlier drafts wrapped the format in a \"continuum\" metaphysics; that material stays in `docs/ideation/` a"
+        },
+        {
+          "file": "raw/chrono-tensor/README.md.body",
+          "line": 19,
+          "text": "- **Not a runtime.** It does not execute agents, schedule work, or route messages. The runtime is a separate repo (`continuum-runtime`)."
+        },
+        {
+          "file": "raw/chrono-tensor/README.md.body",
+          "line": 28,
+          "text": "| The runtime that executes on the stream | `continuum-runtime` repo |"
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 1,
+          "text": "# continuum-runtime"
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 15,
+          "text": "git clone https://github.com/SuperInstance/continuum-runtime.git"
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 16,
+          "text": "cd continuum-runtime"
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 48,
+          "text": "speculative stretch of the source conversations (the \"continuum\""
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 65,
+          "text": "| **This repo** \u2014 process execution, trigger scheduling, persistence of patch state and logs on top of those three | `continuum-runtime` |"
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 101,
+          "text": "`continuum-runtime` scaffold \u2014 one of three rival scaffolds in that file;"
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 102,
+          "text": "the Python `continuum-manifold`/`phase-quilt` variant was not used),"
+        },
+        {
+          "file": "raw/continuum-runtime/README.md.body",
+          "line": 104,
+          "text": "`gemini22.md` (continuum execution lifecycle). Those files are raw"
+        },
+        {
+          "file": "raw/continuum-runtime/src__lib.rs.body",
+          "line": 1,
+          "text": "//! continuum-runtime \u2014 slice 1: the stream core."
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 1,
+          "text": "//! continuum-runtime CLI."
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 16,
+          "text": "use continuum_runtime::engine::r#loop::{self as engine_loop, LoopConfig};"
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 17,
+          "text": "use continuum_runtime::engine::playback;"
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 18,
+          "text": "use continuum_runtime::nodes::patch;"
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 41,
+          "text": "eprintln!(\"continuum-runtime: {message}\");"
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 50,
+          "text": "continuum-runtime run --run-dir DIR --input FILE --manifest-dir DIR [--step-delay-ms N] [--delivery-timeout-ms N]\\n  \\"
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 51,
+          "text": "continuum-runtime patch --id ID --run-dir DIR [--step-delay-ms N]\\n  \\"
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 52,
+          "text": "continuum-runtime verify --run-dir DIR [--input FILE]\\n  \\"
+        },
+        {
+          "file": "raw/continuum-runtime/src__main.rs.body",
+          "line": 53,
+          "text": "continuum-runtime playback --a DIR --b DIR\""
+        },
+        {
+          "file": "raw/quilt-engine/README.md.body",
+          "line": 35,
+          "text": "- **continuum-runtime** \u2014 process supervision / runtime concerns (out of scope here)."
+        }
+      ]
+    },
+    "residual": {
+      "count": 2,
+      "rows": [
+        {
+          "file": "raw/tells/sim__compass.py.body",
+          "line": 16,
+          "text": "epoch; the residual along-track error v*offset is the honest floor of"
+        },
+        {
+          "file": "raw/tells/sim__compass.py.body",
+          "line": 671,
+          "text": "# for the white model's second-order gaps (measured residual"
+        }
+      ]
+    }
+  }
+}
