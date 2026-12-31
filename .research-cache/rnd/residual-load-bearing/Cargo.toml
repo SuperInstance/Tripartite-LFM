@@ -1,0 +1,16 @@
+[package]
+name = "residual-load-bearing"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+publish = false
+description = "Load-bearing residual: balance and doubt versus the raw decision."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+dianoia = "0.2.0"
+honest-core = "0.1.2"
+plato-room-core = "0.1"
+receipt-ledger = "0.1.0"
+
+[workspace]
