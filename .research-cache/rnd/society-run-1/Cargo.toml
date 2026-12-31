@@ -1,0 +1,18 @@
+[package]
+name = "society-run-1"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Bounded first society run: dianoia minds, rooms favorite graph, niche-lineage density fold."
+
+[[bin]]
+name = "society"
+path = "src/main.rs"
+
+[dependencies]
+dianoia-core = "=0.2.0"
+dianoia-worlds = { version = "=0.2.0", default-features = false }
+niche-lineage = { path = "vendor/niche-lineage" }
+plato-room-core = "=0.1.0"
+
+[workspace]
