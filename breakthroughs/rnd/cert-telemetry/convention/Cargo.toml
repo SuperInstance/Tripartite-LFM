@@ -1,0 +1,16 @@
+[package]
+name = "cert-telemetry"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Cert-row convention: typed telemetry and certificate rows, canonical JSON, SHA-256 seal, and an integrity verifier."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/cert-telemetry"
+readme = "README.md"
+publish = false
+
+[dependencies]
+
+[lib]
+name = "cert_telemetry"
+path = "src/lib.rs"
