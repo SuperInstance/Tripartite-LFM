@@ -5,7 +5,7 @@ laptop. Nothing here needs a GPU, an API key, network access beyond `cargo`/`pip
 published packages, or any of our hardware. If a command below disagrees with a published number,
 that is a bug in this file or in us, and we want to hear about it.
 
-## Rust crates (46 published; all MIT OR Apache-2.0)
+## Rust crates (live list in docs/PUBLICATIONS.md; all MIT OR Apache-2.0)
 
 Each crate's own test suite *is* the claim-check. From any empty directory:
 
@@ -15,9 +15,18 @@ for c in bvh-canon pose-band-cert motion-replay-cert camel camel-exact camel-cam
          determinism-harness weight-lattice manifest-audit-verifier weight-audit-kit \
          interval-core exact-units continued-fractions bare-lattice deadband-link \
          deterministic-transcendental lexer-conformance-corpus plato-room-core ternary-engine-q32; do
-  cargo new --lib check-$c -q && cd check-$c && cargo add $c -q && cargo test -q && cd ..
+  v=$(curl -s "https://crates.io/api/v1/crates/$c" | python3 -c 'import json,sys;print(json.load(sys.stdin)["crate"]["newest_version"])')
+  curl -sL "https://static.crates.io/crates/$c/$c-$v.crate" | tar xz
+  (cd "$c-$v" && cargo test --release 2>&1 | grep -E 'test result' | tail -8)
 done
 ```
+
+*A correction from 2026-12-30:* an earlier version of this file used
+`cargo new + cargo add + cargo test`. That loop does NOT run the dependency's
+tests — it runs the new wrapper's single `it_works` and passes no matter what.
+It was a buildability check masquerading as a claim-check, and a reader caught
+it. The tarball procedure above is the real handle: the published `.crate`
+file ships its own `tests/`, and those suites are the claims.
 
 Key suites and what each one proves (expected pass counts are pinned in each repo's CI):
 
