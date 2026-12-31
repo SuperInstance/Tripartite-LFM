@@ -1,0 +1,288 @@
+{
+  "claim": "SEPARATES",
+  "identity": {
+    "matched": {
+      "A": "2e1e7ef6364d41ed",
+      "B": "29cf0db077ab70c5",
+      "C": "2a04dd563b714fab",
+      "D": "b0db84d9f91a1ec8"
+    },
+    "mismatches": [],
+    "ok": true
+  },
+  "live": {
+    "by_picker": {
+      "A": {
+        "classes": {
+          "referential": 68,
+          "unscoped": 28
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 68,
+        "second_slot": 48,
+        "share": 0.7083333333333334,
+        "v1_scoped": 68,
+        "verify_failures": 0
+      },
+      "B": {
+        "classes": {
+          "referential": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 96,
+        "second_slot": 48,
+        "share": 1.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "C": {
+        "classes": {
+          "referential": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 96,
+        "second_slot": 48,
+        "share": 1.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "D": {
+        "classes": {
+          "address-coincidence": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 0,
+        "second_slot": 48,
+        "share": 0.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "E": {
+        "classes": {
+          "address-coincidence": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 0,
+        "second_slot": 49,
+        "share": 0.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      },
+      "F": {
+        "classes": {
+          "address-coincidence": 96
+        },
+        "den": 96,
+        "parse_failures": 0,
+        "ref_v2": 0,
+        "second_slot": 47,
+        "share": 0.0,
+        "v1_scoped": 96,
+        "verify_failures": 0
+      }
+    },
+    "dist_ok": true,
+    "eligible_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "eligible_pairs": 48,
+    "excluded_pairs": 0,
+    "foreign": {
+      "classes": {
+        "address-coincidence": 288
+      },
+      "den": 288,
+      "parse_failures": 0,
+      "ref_v2": 0,
+      "second_slot": 144,
+      "share": 0.0,
+      "v1_scoped": 288,
+      "verify_failures": 0
+    },
+    "frozen": {
+      "classes": {
+        "generic": 210
+      },
+      "den": 210,
+      "parse_failures": 0,
+      "ref_v2": 0,
+      "second_slot": 98,
+      "share": 0.0,
+      "v1_scoped": 0,
+      "verify_failures": 0
+    },
+    "frozen_eligible_pairs": 35,
+    "frozen_excluded_pairs": 13,
+    "i_foreign": true,
+    "i_same": true,
+    "prereg_sha256": "1660c7fcb3300524e1ff20ba6ef1644986f4bff16205614d2cabea29887c4683",
+    "same": {
+      "classes": {
+        "referential": 260,
+        "unscoped": 28
+      },
+      "den": 288,
+      "parse_failures": 0,
+      "ref_v2": 260,
+      "second_slot": 144,
+      "share": 0.9027777777777778,
+      "v1_scoped": 260,
+      "verify_failures": 0
+    },
+    "scheduled_dev_picks": 576,
+    "scheduled_frozen_picks": 288,
+    "scheduled_pairs": 48,
+    "self_den": 192,
+    "self_eligible": {
+      "classes": {
+        "referential": 164,
+        "unscoped": 28
+      },
+      "den": 192,
+      "parse_failures": 0,
+      "ref_v2": 164,
+      "second_slot": 96,
+      "share": 0.8541666666666666,
+      "v1_scoped": 164,
+      "verify_failures": 0
+    },
+    "self_picks": 128,
+    "separates": true
+  },
+  "pick_check": {
+    "author_mismatch": 0,
+    "n": 144,
+    "ok": true,
+    "reason_mismatch": 0,
+    "slot_mismatch": 0
+  },
+  "prereg_sha256": "1660c7fcb3300524e1ff20ba6ef1644986f4bff16205614d2cabea29887c4683",
+  "recorded": {
+    "i_foreign": true,
+    "i_same_act1": true,
+    "i_same_all": true,
+    "matrix": {
+      "dev_act1": {
+        "classes": {
+          "referential": 24
+        },
+        "den": 24,
+        "ref_v2": 24,
+        "share": 1.0,
+        "v1_scoped": 24
+      },
+      "dev_all": {
+        "classes": {
+          "address-coincidence": 4,
+          "referential": 44
+        },
+        "den": 48,
+        "ref_v2": 44,
+        "share": 0.9166666666666666,
+        "v1_scoped": 38
+      },
+      "foreign_act1": {
+        "classes": {
+          "address-coincidence": 24
+        },
+        "den": 24,
+        "ref_v2": 0,
+        "share": 0.0,
+        "v1_scoped": 24
+      },
+      "foreign_act2": {
+        "classes": {
+          "referential": 24
+        },
+        "den": 24,
+        "ref_v2": 24,
+        "share": 1.0,
+        "v1_scoped": 12
+      },
+      "foreign_all": {
+        "classes": {
+          "address-coincidence": 24,
+          "referential": 24
+        },
+        "den": 48,
+        "ref_v2": 24,
+        "share": 0.5,
+        "v1_scoped": 36
+      },
+      "frozen_act1": {
+        "classes": {
+          "generic": 24
+        },
+        "den": 24,
+        "ref_v2": 0,
+        "share": 0.0,
+        "v1_scoped": 0
+      },
+      "frozen_all": {
+        "classes": {
+          "generic": 48
+        },
+        "den": 48,
+        "ref_v2": 0,
+        "share": 0.0,
+        "v1_scoped": 0
+      }
+    },
+    "prereg_sha256": "1660c7fcb3300524e1ff20ba6ef1644986f4bff16205614d2cabea29887c4683",
+    "separates": true
+  },
+  "recorded_rows_sha256": "aca3f2201312c42e3f5fe04a4cf115bd4ccb27c811808466c41163ed0ea83336",
+  "separates_both": true
+}

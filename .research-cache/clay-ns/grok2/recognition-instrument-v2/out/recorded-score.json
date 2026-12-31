@@ -1,0 +1,74 @@
+{
+  "i_foreign": true,
+  "i_same_act1": true,
+  "i_same_all": true,
+  "matrix": {
+    "dev_act1": {
+      "classes": {
+        "referential": 24
+      },
+      "den": 24,
+      "ref_v2": 24,
+      "share": 1.0,
+      "v1_scoped": 24
+    },
+    "dev_all": {
+      "classes": {
+        "address-coincidence": 4,
+        "referential": 44
+      },
+      "den": 48,
+      "ref_v2": 44,
+      "share": 0.9166666666666666,
+      "v1_scoped": 38
+    },
+    "foreign_act1": {
+      "classes": {
+        "address-coincidence": 24
+      },
+      "den": 24,
+      "ref_v2": 0,
+      "share": 0.0,
+      "v1_scoped": 24
+    },
+    "foreign_act2": {
+      "classes": {
+        "referential": 24
+      },
+      "den": 24,
+      "ref_v2": 24,
+      "share": 1.0,
+      "v1_scoped": 12
+    },
+    "foreign_all": {
+      "classes": {
+        "address-coincidence": 24,
+        "referential": 24
+      },
+      "den": 48,
+      "ref_v2": 24,
+      "share": 0.5,
+      "v1_scoped": 36
+    },
+    "frozen_act1": {
+      "classes": {
+        "generic": 24
+      },
+      "den": 24,
+      "ref_v2": 0,
+      "share": 0.0,
+      "v1_scoped": 0
+    },
+    "frozen_all": {
+      "classes": {
+        "generic": 48
+      },
+      "den": 48,
+      "ref_v2": 0,
+      "share": 0.0,
+      "v1_scoped": 0
+    }
+  },
+  "prereg_sha256": "1660c7fcb3300524e1ff20ba6ef1644986f4bff16205614d2cabea29887c4683",
+  "separates": true
+}

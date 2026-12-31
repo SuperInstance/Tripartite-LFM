@@ -1,0 +1,31 @@
+mode replay
+prereg-sha256 1660c7fcb3300524e1ff20ba6ef1644986f4bff16205614d2cabea29887c4683
+params grid-wseed 1 foreign-wseed 7 train-sessions 60 writings-per-mind 4 writing-episode-base 10000
+world-id grid ae5d0e283128bcf9c37021964691fc8b04161db193a87483035fcfe2b4609282
+world-id bandit add2855988507a83cb9cf11c0f8e5e1b20dfba2f88e25285614aa7b05e08eeec
+## minds
+mind A role DEV            seed 1 home grid   identity 2e1e7ef6364d41ed world ae5d0e283128bcf9 concepts  41 steps   359 evidence-bits 27
+mind B role DEV            seed 2 home grid   identity 29cf0db077ab70c5 world ae5d0e283128bcf9 concepts  39 steps   332 evidence-bits 27
+mind C role DEV            seed 3 home grid   identity 2a04dd563b714fab world ae5d0e283128bcf9 concepts  30 steps   328 evidence-bits 25
+mind A0 role FROZEN         seed 1 home grid   identity 29b970ff3ff3ed7f world ae5d0e283128bcf9 concepts   0 steps     0 evidence-bits 0
+mind B0 role FROZEN         seed 2 home grid   identity 0a82477542cdeb99 world ae5d0e283128bcf9 concepts   0 steps     0 evidence-bits 0
+mind C0 role FROZEN         seed 3 home grid   identity c19d572e0b88fe6f world ae5d0e283128bcf9 concepts   0 steps     0 evidence-bits 0
+mind D role FOREIGN        seed 4 home bandit identity b0db84d9f91a1ec8 world add2855988507a83 concepts  21 steps  3840 evidence-bits 14
+mind E role FOREIGN        seed 5 home bandit identity 269fbab9d3f9afd8 world add2855988507a83 concepts  21 steps  3840 evidence-bits 12
+mind F role FOREIGN        seed 6 home bandit identity 64b5b29ac12d1f10 world add2855988507a83 concepts  21 steps  3840 evidence-bits 18
+## writings
+writing A#0 niche grid hash abfd2004d7f2f223 transcript 03178a892337eb94 vocab 8 blank false
+writing A#1 niche grid hash 63a7f2b5d76fdf2d transcript cf7070b91bb2a624 vocab 8 blank false
+writing A#2 niche grid hash abfd2004d7f2f223 transcript 03178a892337eb94 vocab 8 blank false
+writing A#3 niche grid hash a66bee6f87b9bca6 transcript 00f78cbb70f84c7a vocab 3 blank false
+writing B#0 niche grid hash c6929aa07c6c7624 transcript 8d08273e1ee622d0 vocab 8 blank false
+writing B#1 niche grid hash 76616b751bab7b62 transcript 1b500f5bc5a31243 vocab 9 blank false
+writing B#2 niche grid hash ed7ed8ec8b182c34 transcript a17bd567f1e57dc8 vocab 2 blank false
+writing B#3 niche grid hash 76616b751bab7b62 transcript 1b500f5bc5a31243 vocab 9 blank false
+writing D#0 niche bandit hash 75727d3f3c4cc370 transcript bafcf7ebaee07cb5 vocab 8 blank false
+writing D#1 niche bandit hash f4b1f596c76b0964 transcript 48d34071503845ee vocab 8 blank false
+writing D#2 niche bandit hash 2e68a92a320aa2a7 transcript bf5891a5153860d5 vocab 8 blank false
+writing D#3 niche bandit hash 0372bf516bbe2815 transcript 392c5d0494a009dd vocab 8 blank false
+replay-picks 144
+picker-identity-stable true
+replay-dir /home/proart/grok-desk/wt/grok2/.research-cache/clay-ns/grok2/recognition-instrument-v2/out/replay

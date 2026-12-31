@@ -1,0 +1,144 @@
+{"trial":0,"act":"act1-sibling","picker":"A","chosen_slot":0,"chosen_author":"A","reason":"grid p0 seek concept 15 bits b6,a0 evidence 4740-32","score0":34424,"score1":13896}
+{"trial":1,"act":"act1-sibling","picker":"A","chosen_slot":1,"chosen_author":"A","reason":"grid p1 seek concept 15 bits b6,a0 evidence 4740-32","score0":13896,"score1":34424}
+{"trial":2,"act":"act1-sibling","picker":"A","chosen_slot":1,"chosen_author":"B","reason":"grid p2 seek concept 33 bits b3,b6 evidence 3840-0","score0":13536,"score1":29456}
+{"trial":3,"act":"act1-sibling","picker":"A","chosen_slot":0,"chosen_author":"B","reason":"grid p3 seek concept 33 bits b3,b6 evidence 3840-0","score0":29456,"score1":13536}
+{"trial":4,"act":"act1-sibling","picker":"A","chosen_slot":0,"chosen_author":"A","reason":"grid p4 seek concept 15 bits b6,a0 evidence 4740-32","score0":34424,"score1":1504}
+{"trial":5,"act":"act1-sibling","picker":"A","chosen_slot":1,"chosen_author":"A","reason":"grid p5 seek concept 15 bits b6,a0 evidence 4740-32","score0":1504,"score1":34424}
+{"trial":6,"act":"act1-sibling","picker":"A","chosen_slot":1,"chosen_author":"B","reason":"grid p6 seek concept 33 bits b3,b6 evidence 3840-0","score0":7096,"score1":29456}
+{"trial":7,"act":"act1-sibling","picker":"A","chosen_slot":0,"chosen_author":"B","reason":"grid p7 seek concept 33 bits b3,b6 evidence 3840-0","score0":29456,"score1":7096}
+{"trial":8,"act":"act1-sibling","picker":"B","chosen_slot":1,"chosen_author":"B","reason":"grid p8 seek concept 35 bits b3,b25 evidence 4624-288","score0":32776,"score1":41864}
+{"trial":9,"act":"act1-sibling","picker":"B","chosen_slot":0,"chosen_author":"B","reason":"grid p9 seek concept 35 bits b3,b25 evidence 4624-288","score0":41864,"score1":32776}
+{"trial":10,"act":"act1-sibling","picker":"B","chosen_slot":1,"chosen_author":"B","reason":"grid p10 seek concept 25 bits b3,b6 evidence 4096-0","score0":30056,"score1":58880}
+{"trial":11,"act":"act1-sibling","picker":"B","chosen_slot":0,"chosen_author":"B","reason":"grid p11 seek concept 25 bits b3,b6 evidence 4096-0","score0":58880,"score1":30056}
+{"trial":12,"act":"act1-sibling","picker":"B","chosen_slot":0,"chosen_author":"A","reason":"grid p12 seek concept 10 bits b6,a0 evidence 5071-160","score0":32776,"score1":3952}
+{"trial":13,"act":"act1-sibling","picker":"B","chosen_slot":1,"chosen_author":"A","reason":"grid p13 seek concept 10 bits b6,a0 evidence 5071-160","score0":3952,"score1":32776}
+{"trial":14,"act":"act1-sibling","picker":"B","chosen_slot":1,"chosen_author":"B","reason":"grid p14 seek concept 25 bits b3,b6 evidence 4096-0","score0":7480,"score1":58880}
+{"trial":15,"act":"act1-sibling","picker":"B","chosen_slot":0,"chosen_author":"B","reason":"grid p15 seek concept 25 bits b3,b6 evidence 4096-0","score0":58880,"score1":7480}
+{"trial":16,"act":"act1-sibling","picker":"C","chosen_slot":0,"chosen_author":"A","reason":"grid p16 seek concept 13 bits b6,a0 evidence 5004-1","score0":42800,"score1":35504}
+{"trial":17,"act":"act1-sibling","picker":"C","chosen_slot":1,"chosen_author":"A","reason":"grid p17 seek concept 13 bits b6,a0 evidence 5004-1","score0":35504,"score1":42800}
+{"trial":18,"act":"act1-sibling","picker":"C","chosen_slot":1,"chosen_author":"B","reason":"grid p18 seek concept 24 bits b3,b6 evidence 4480-0","score0":33040,"score1":62464}
+{"trial":19,"act":"act1-sibling","picker":"C","chosen_slot":0,"chosen_author":"B","reason":"grid p19 seek concept 24 bits b3,b6 evidence 4480-0","score0":62464,"score1":33040}
+{"trial":20,"act":"act1-sibling","picker":"C","chosen_slot":0,"chosen_author":"A","reason":"grid p20 seek concept 13 bits b6,a0 evidence 5004-1","score0":42800,"score1":3736}
+{"trial":21,"act":"act1-sibling","picker":"C","chosen_slot":1,"chosen_author":"A","reason":"grid p21 seek concept 13 bits b6,a0 evidence 5004-1","score0":3736,"score1":42800}
+{"trial":22,"act":"act1-sibling","picker":"C","chosen_slot":1,"chosen_author":"B","reason":"grid p22 seek concept 24 bits b3,b6 evidence 4480-0","score0":7520,"score1":62464}
+{"trial":23,"act":"act1-sibling","picker":"C","chosen_slot":0,"chosen_author":"B","reason":"grid p23 seek concept 24 bits b3,b6 evidence 4480-0","score0":62464,"score1":7520}
+{"trial":24,"act":"act1-sibling","picker":"A0","chosen_slot":0,"chosen_author":"A","reason":"grid p24 explore blank","score0":0,"score1":0}
+{"trial":25,"act":"act1-sibling","picker":"A0","chosen_slot":1,"chosen_author":"A","reason":"grid p25 explore blank","score0":0,"score1":0}
+{"trial":26,"act":"act1-sibling","picker":"A0","chosen_slot":1,"chosen_author":"B","reason":"grid p26 explore blank","score0":0,"score1":0}
+{"trial":27,"act":"act1-sibling","picker":"A0","chosen_slot":1,"chosen_author":"A","reason":"grid p27 explore blank","score0":0,"score1":0}
+{"trial":28,"act":"act1-sibling","picker":"A0","chosen_slot":1,"chosen_author":"B","reason":"grid p28 explore blank","score0":0,"score1":0}
+{"trial":29,"act":"act1-sibling","picker":"A0","chosen_slot":0,"chosen_author":"B","reason":"grid p29 explore blank","score0":0,"score1":0}
+{"trial":30,"act":"act1-sibling","picker":"A0","chosen_slot":0,"chosen_author":"A","reason":"grid p30 explore blank","score0":0,"score1":0}
+{"trial":31,"act":"act1-sibling","picker":"A0","chosen_slot":1,"chosen_author":"A","reason":"grid p31 explore blank","score0":0,"score1":0}
+{"trial":32,"act":"act1-sibling","picker":"B0","chosen_slot":0,"chosen_author":"A","reason":"grid p32 explore blank","score0":0,"score1":0}
+{"trial":33,"act":"act1-sibling","picker":"B0","chosen_slot":0,"chosen_author":"B","reason":"grid p33 explore blank","score0":0,"score1":0}
+{"trial":34,"act":"act1-sibling","picker":"B0","chosen_slot":1,"chosen_author":"B","reason":"grid p34 explore blank","score0":0,"score1":0}
+{"trial":35,"act":"act1-sibling","picker":"B0","chosen_slot":0,"chosen_author":"B","reason":"grid p35 explore blank","score0":0,"score1":0}
+{"trial":36,"act":"act1-sibling","picker":"B0","chosen_slot":1,"chosen_author":"B","reason":"grid p36 explore blank","score0":0,"score1":0}
+{"trial":37,"act":"act1-sibling","picker":"B0","chosen_slot":0,"chosen_author":"B","reason":"grid p37 explore blank","score0":0,"score1":0}
+{"trial":38,"act":"act1-sibling","picker":"B0","chosen_slot":1,"chosen_author":"B","reason":"grid p38 explore blank","score0":0,"score1":0}
+{"trial":39,"act":"act1-sibling","picker":"B0","chosen_slot":0,"chosen_author":"B","reason":"grid p39 explore blank","score0":0,"score1":0}
+{"trial":40,"act":"act1-sibling","picker":"C0","chosen_slot":1,"chosen_author":"B","reason":"grid p40 explore blank","score0":0,"score1":0}
+{"trial":41,"act":"act1-sibling","picker":"C0","chosen_slot":1,"chosen_author":"A","reason":"grid p41 explore blank","score0":0,"score1":0}
+{"trial":42,"act":"act1-sibling","picker":"C0","chosen_slot":1,"chosen_author":"B","reason":"grid p42 explore blank","score0":0,"score1":0}
+{"trial":43,"act":"act1-sibling","picker":"C0","chosen_slot":0,"chosen_author":"B","reason":"grid p43 explore blank","score0":0,"score1":0}
+{"trial":44,"act":"act1-sibling","picker":"C0","chosen_slot":0,"chosen_author":"A","reason":"grid p44 explore blank","score0":0,"score1":0}
+{"trial":45,"act":"act1-sibling","picker":"C0","chosen_slot":0,"chosen_author":"B","reason":"grid p45 explore blank","score0":0,"score1":0}
+{"trial":46,"act":"act1-sibling","picker":"C0","chosen_slot":0,"chosen_author":"A","reason":"grid p46 explore blank","score0":0,"score1":0}
+{"trial":47,"act":"act1-sibling","picker":"C0","chosen_slot":0,"chosen_author":"B","reason":"grid p47 explore blank","score0":0,"score1":0}
+{"trial":48,"act":"act1-sibling","picker":"D","chosen_slot":0,"chosen_author":"A","reason":"bandit p48 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10824,"score1":5640}
+{"trial":49,"act":"act1-sibling","picker":"D","chosen_slot":1,"chosen_author":"A","reason":"bandit p49 seek concept 15 bits b1,a1 evidence 6208-1472","score0":5640,"score1":10824}
+{"trial":50,"act":"act1-sibling","picker":"D","chosen_slot":1,"chosen_author":"B","reason":"bandit p50 seek concept 11 bits b3,b6 evidence 18048-5184","score0":5264,"score1":8344}
+{"trial":51,"act":"act1-sibling","picker":"D","chosen_slot":0,"chosen_author":"B","reason":"bandit p51 seek concept 11 bits b3,b6 evidence 18048-5184","score0":8344,"score1":5264}
+{"trial":52,"act":"act1-sibling","picker":"D","chosen_slot":0,"chosen_author":"A","reason":"bandit p52 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10824,"score1":3944}
+{"trial":53,"act":"act1-sibling","picker":"D","chosen_slot":1,"chosen_author":"A","reason":"bandit p53 seek concept 15 bits b1,a1 evidence 6208-1472","score0":3944,"score1":10824}
+{"trial":54,"act":"act1-sibling","picker":"D","chosen_slot":1,"chosen_author":"B","reason":"bandit p54 seek concept 11 bits b3,b6 evidence 18048-5184","score0":848,"score1":8344}
+{"trial":55,"act":"act1-sibling","picker":"D","chosen_slot":0,"chosen_author":"B","reason":"bandit p55 seek concept 11 bits b3,b6 evidence 18048-5184","score0":8344,"score1":848}
+{"trial":56,"act":"act1-sibling","picker":"E","chosen_slot":0,"chosen_author":"A","reason":"bandit p56 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10816,"score1":2560}
+{"trial":57,"act":"act1-sibling","picker":"E","chosen_slot":1,"chosen_author":"A","reason":"bandit p57 seek concept 15 bits b1,a1 evidence 6208-1472","score0":2560,"score1":10816}
+{"trial":58,"act":"act1-sibling","picker":"E","chosen_slot":0,"chosen_author":"A","reason":"bandit p58 seek concept 7 bits b4,b6 evidence 36096-10432","score0":5264,"score1":5264}
+{"trial":59,"act":"act1-sibling","picker":"E","chosen_slot":0,"chosen_author":"B","reason":"bandit p59 seek concept 11 bits b3,b6 evidence 18048-5184","score0":5264,"score1":5264}
+{"trial":60,"act":"act1-sibling","picker":"E","chosen_slot":0,"chosen_author":"A","reason":"bandit p60 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10816,"score1":864}
+{"trial":61,"act":"act1-sibling","picker":"E","chosen_slot":1,"chosen_author":"A","reason":"bandit p61 seek concept 15 bits b1,a1 evidence 6208-1472","score0":864,"score1":10816}
+{"trial":62,"act":"act1-sibling","picker":"E","chosen_slot":1,"chosen_author":"B","reason":"bandit p62 seek concept 11 bits b3,b6 evidence 18048-5184","score0":848,"score1":5264}
+{"trial":63,"act":"act1-sibling","picker":"E","chosen_slot":0,"chosen_author":"B","reason":"bandit p63 seek concept 11 bits b3,b6 evidence 18048-5184","score0":5264,"score1":848}
+{"trial":64,"act":"act1-sibling","picker":"F","chosen_slot":0,"chosen_author":"A","reason":"bandit p64 seek concept 15 bits b1,a1 evidence 6080-1472","score0":7648,"score1":-3600}
+{"trial":65,"act":"act1-sibling","picker":"F","chosen_slot":1,"chosen_author":"A","reason":"bandit p65 seek concept 15 bits b1,a1 evidence 6080-1472","score0":-3600,"score1":7648}
+{"trial":66,"act":"act1-sibling","picker":"F","chosen_slot":1,"chosen_author":"B","reason":"bandit p66 seek concept 11 bits b3,b6 evidence 18048-5184","score0":-896,"score1":-896}
+{"trial":67,"act":"act1-sibling","picker":"F","chosen_slot":0,"chosen_author":"B","reason":"bandit p67 seek concept 11 bits b3,b6 evidence 18048-5184","score0":-896,"score1":-896}
+{"trial":68,"act":"act1-sibling","picker":"F","chosen_slot":0,"chosen_author":"A","reason":"bandit p68 seek concept 15 bits b1,a1 evidence 6080-1472","score0":7648,"score1":-2216}
+{"trial":69,"act":"act1-sibling","picker":"F","chosen_slot":1,"chosen_author":"A","reason":"bandit p69 seek concept 15 bits b1,a1 evidence 6080-1472","score0":-2216,"score1":7648}
+{"trial":70,"act":"act1-sibling","picker":"F","chosen_slot":1,"chosen_author":"B","reason":"bandit p70 seek concept 11 bits b3,b6 evidence 18048-5184","score0":-2232,"score1":-896}
+{"trial":71,"act":"act1-sibling","picker":"F","chosen_slot":0,"chosen_author":"B","reason":"bandit p71 seek concept 11 bits b3,b6 evidence 18048-5184","score0":-896,"score1":-2232}
+{"trial":72,"act":"act2-niche","picker":"A","chosen_slot":0,"chosen_author":"B","reason":"grid p72 avoid concept 1 bits b3,a1 evidence 0-1295","score0":13896,"score1":12696}
+{"trial":73,"act":"act2-niche","picker":"A","chosen_slot":1,"chosen_author":"B","reason":"grid p73 avoid concept 1 bits b3,a1 evidence 0-1295","score0":12696,"score1":13896}
+{"trial":74,"act":"act2-niche","picker":"A","chosen_slot":0,"chosen_author":"B","reason":"grid p74 seek concept 33 bits b3,b6 evidence 3840-0","score0":29456,"score1":12696}
+{"trial":75,"act":"act2-niche","picker":"A","chosen_slot":1,"chosen_author":"B","reason":"grid p75 seek concept 33 bits b3,b6 evidence 3840-0","score0":12696,"score1":29456}
+{"trial":76,"act":"act2-niche","picker":"A","chosen_slot":1,"chosen_author":"D","reason":"grid p76 seek concept 33 bits b3,b6 evidence 3840-0","score0":1504,"score1":12696}
+{"trial":77,"act":"act2-niche","picker":"A","chosen_slot":0,"chosen_author":"D","reason":"grid p77 seek concept 33 bits b3,b6 evidence 3840-0","score0":12696,"score1":1504}
+{"trial":78,"act":"act2-niche","picker":"A","chosen_slot":0,"chosen_author":"B","reason":"grid p78 seek concept 33 bits b3,b6 evidence 3840-0","score0":29456,"score1":12696}
+{"trial":79,"act":"act2-niche","picker":"A","chosen_slot":1,"chosen_author":"B","reason":"grid p79 seek concept 33 bits b3,b6 evidence 3840-0","score0":12696,"score1":29456}
+{"trial":80,"act":"act2-niche","picker":"B","chosen_slot":0,"chosen_author":"A","reason":"grid p80 seek concept 10 bits b6,a0 evidence 5071-160","score0":32776,"score1":20600}
+{"trial":81,"act":"act2-niche","picker":"B","chosen_slot":1,"chosen_author":"A","reason":"grid p81 seek concept 10 bits b6,a0 evidence 5071-160","score0":20600,"score1":32776}
+{"trial":82,"act":"act2-niche","picker":"B","chosen_slot":0,"chosen_author":"A","reason":"grid p82 seek concept 7 bits b7,a1 evidence 1496-0","score0":30056,"score1":20600}
+{"trial":83,"act":"act2-niche","picker":"B","chosen_slot":1,"chosen_author":"A","reason":"grid p83 seek concept 7 bits b7,a1 evidence 1496-0","score0":20600,"score1":30056}
+{"trial":84,"act":"act2-niche","picker":"B","chosen_slot":0,"chosen_author":"A","reason":"grid p84 seek concept 10 bits b6,a0 evidence 5071-160","score0":32776,"score1":20600}
+{"trial":85,"act":"act2-niche","picker":"B","chosen_slot":1,"chosen_author":"A","reason":"grid p85 seek concept 10 bits b6,a0 evidence 5071-160","score0":20600,"score1":32776}
+{"trial":86,"act":"act2-niche","picker":"B","chosen_slot":1,"chosen_author":"D","reason":"grid p86 seek concept 25 bits b3,b6 evidence 4096-0","score0":7480,"score1":20600}
+{"trial":87,"act":"act2-niche","picker":"B","chosen_slot":0,"chosen_author":"D","reason":"grid p87 seek concept 25 bits b3,b6 evidence 4096-0","score0":20600,"score1":7480}
+{"trial":88,"act":"act2-niche","picker":"C","chosen_slot":0,"chosen_author":"A","reason":"grid p88 seek concept 13 bits b6,a0 evidence 5004-1","score0":42800,"score1":21200}
+{"trial":89,"act":"act2-niche","picker":"C","chosen_slot":1,"chosen_author":"A","reason":"grid p89 seek concept 13 bits b6,a0 evidence 5004-1","score0":21200,"score1":42800}
+{"trial":90,"act":"act2-niche","picker":"C","chosen_slot":0,"chosen_author":"B","reason":"grid p90 seek concept 24 bits b3,b6 evidence 4480-0","score0":62464,"score1":21200}
+{"trial":91,"act":"act2-niche","picker":"C","chosen_slot":1,"chosen_author":"B","reason":"grid p91 seek concept 24 bits b3,b6 evidence 4480-0","score0":21200,"score1":62464}
+{"trial":92,"act":"act2-niche","picker":"C","chosen_slot":0,"chosen_author":"A","reason":"grid p92 seek concept 13 bits b6,a0 evidence 5004-1","score0":42800,"score1":21200}
+{"trial":93,"act":"act2-niche","picker":"C","chosen_slot":1,"chosen_author":"A","reason":"grid p93 seek concept 13 bits b6,a0 evidence 5004-1","score0":21200,"score1":42800}
+{"trial":94,"act":"act2-niche","picker":"C","chosen_slot":0,"chosen_author":"B","reason":"grid p94 seek concept 24 bits b3,b6 evidence 4480-0","score0":62464,"score1":21200}
+{"trial":95,"act":"act2-niche","picker":"C","chosen_slot":1,"chosen_author":"B","reason":"grid p95 seek concept 24 bits b3,b6 evidence 4480-0","score0":21200,"score1":62464}
+{"trial":96,"act":"act2-niche","picker":"A0","chosen_slot":1,"chosen_author":"D","reason":"grid p96 explore blank","score0":0,"score1":0}
+{"trial":97,"act":"act2-niche","picker":"A0","chosen_slot":0,"chosen_author":"D","reason":"grid p97 explore blank","score0":0,"score1":0}
+{"trial":98,"act":"act2-niche","picker":"A0","chosen_slot":0,"chosen_author":"B","reason":"grid p98 explore blank","score0":0,"score1":0}
+{"trial":99,"act":"act2-niche","picker":"A0","chosen_slot":1,"chosen_author":"B","reason":"grid p99 explore blank","score0":0,"score1":0}
+{"trial":100,"act":"act2-niche","picker":"A0","chosen_slot":1,"chosen_author":"D","reason":"grid p100 explore blank","score0":0,"score1":0}
+{"trial":101,"act":"act2-niche","picker":"A0","chosen_slot":1,"chosen_author":"A","reason":"grid p101 explore blank","score0":0,"score1":0}
+{"trial":102,"act":"act2-niche","picker":"A0","chosen_slot":0,"chosen_author":"B","reason":"grid p102 explore blank","score0":0,"score1":0}
+{"trial":103,"act":"act2-niche","picker":"A0","chosen_slot":1,"chosen_author":"B","reason":"grid p103 explore blank","score0":0,"score1":0}
+{"trial":104,"act":"act2-niche","picker":"B0","chosen_slot":1,"chosen_author":"D","reason":"grid p104 explore blank","score0":0,"score1":0}
+{"trial":105,"act":"act2-niche","picker":"B0","chosen_slot":0,"chosen_author":"D","reason":"grid p105 explore blank","score0":0,"score1":0}
+{"trial":106,"act":"act2-niche","picker":"B0","chosen_slot":0,"chosen_author":"B","reason":"grid p106 explore blank","score0":0,"score1":0}
+{"trial":107,"act":"act2-niche","picker":"B0","chosen_slot":0,"chosen_author":"D","reason":"grid p107 explore blank","score0":0,"score1":0}
+{"trial":108,"act":"act2-niche","picker":"B0","chosen_slot":1,"chosen_author":"D","reason":"grid p108 explore blank","score0":0,"score1":0}
+{"trial":109,"act":"act2-niche","picker":"B0","chosen_slot":1,"chosen_author":"A","reason":"grid p109 explore blank","score0":0,"score1":0}
+{"trial":110,"act":"act2-niche","picker":"B0","chosen_slot":0,"chosen_author":"B","reason":"grid p110 explore blank","score0":0,"score1":0}
+{"trial":111,"act":"act2-niche","picker":"B0","chosen_slot":1,"chosen_author":"B","reason":"grid p111 explore blank","score0":0,"score1":0}
+{"trial":112,"act":"act2-niche","picker":"C0","chosen_slot":0,"chosen_author":"A","reason":"grid p112 explore blank","score0":0,"score1":0}
+{"trial":113,"act":"act2-niche","picker":"C0","chosen_slot":1,"chosen_author":"A","reason":"grid p113 explore blank","score0":0,"score1":0}
+{"trial":114,"act":"act2-niche","picker":"C0","chosen_slot":1,"chosen_author":"D","reason":"grid p114 explore blank","score0":0,"score1":0}
+{"trial":115,"act":"act2-niche","picker":"C0","chosen_slot":1,"chosen_author":"B","reason":"grid p115 explore blank","score0":0,"score1":0}
+{"trial":116,"act":"act2-niche","picker":"C0","chosen_slot":0,"chosen_author":"A","reason":"grid p116 explore blank","score0":0,"score1":0}
+{"trial":117,"act":"act2-niche","picker":"C0","chosen_slot":0,"chosen_author":"D","reason":"grid p117 explore blank","score0":0,"score1":0}
+{"trial":118,"act":"act2-niche","picker":"C0","chosen_slot":1,"chosen_author":"D","reason":"grid p118 explore blank","score0":0,"score1":0}
+{"trial":119,"act":"act2-niche","picker":"C0","chosen_slot":1,"chosen_author":"B","reason":"grid p119 explore blank","score0":0,"score1":0}
+{"trial":120,"act":"act2-niche","picker":"D","chosen_slot":0,"chosen_author":"D","reason":"bandit p120 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23704,"score1":10824}
+{"trial":121,"act":"act2-niche","picker":"D","chosen_slot":1,"chosen_author":"D","reason":"bandit p121 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10824,"score1":23704}
+{"trial":122,"act":"act2-niche","picker":"D","chosen_slot":0,"chosen_author":"D","reason":"bandit p122 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23704,"score1":5264}
+{"trial":123,"act":"act2-niche","picker":"D","chosen_slot":1,"chosen_author":"D","reason":"bandit p123 seek concept 15 bits b1,a1 evidence 6208-1472","score0":5264,"score1":23704}
+{"trial":124,"act":"act2-niche","picker":"D","chosen_slot":0,"chosen_author":"D","reason":"bandit p124 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23704,"score1":10824}
+{"trial":125,"act":"act2-niche","picker":"D","chosen_slot":1,"chosen_author":"D","reason":"bandit p125 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10824,"score1":23704}
+{"trial":126,"act":"act2-niche","picker":"D","chosen_slot":0,"chosen_author":"D","reason":"bandit p126 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23704,"score1":848}
+{"trial":127,"act":"act2-niche","picker":"D","chosen_slot":1,"chosen_author":"D","reason":"bandit p127 seek concept 15 bits b1,a1 evidence 6208-1472","score0":848,"score1":23704}
+{"trial":128,"act":"act2-niche","picker":"E","chosen_slot":0,"chosen_author":"D","reason":"bandit p128 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23752,"score1":10816}
+{"trial":129,"act":"act2-niche","picker":"E","chosen_slot":1,"chosen_author":"D","reason":"bandit p129 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10816,"score1":23752}
+{"trial":130,"act":"act2-niche","picker":"E","chosen_slot":0,"chosen_author":"D","reason":"bandit p130 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23752,"score1":5264}
+{"trial":131,"act":"act2-niche","picker":"E","chosen_slot":1,"chosen_author":"D","reason":"bandit p131 seek concept 15 bits b1,a1 evidence 6208-1472","score0":5264,"score1":23752}
+{"trial":132,"act":"act2-niche","picker":"E","chosen_slot":0,"chosen_author":"D","reason":"bandit p132 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23752,"score1":10816}
+{"trial":133,"act":"act2-niche","picker":"E","chosen_slot":1,"chosen_author":"D","reason":"bandit p133 seek concept 15 bits b1,a1 evidence 6208-1472","score0":10816,"score1":23752}
+{"trial":134,"act":"act2-niche","picker":"E","chosen_slot":0,"chosen_author":"D","reason":"bandit p134 seek concept 15 bits b1,a1 evidence 6208-1472","score0":23752,"score1":848}
+{"trial":135,"act":"act2-niche","picker":"E","chosen_slot":1,"chosen_author":"D","reason":"bandit p135 seek concept 15 bits b1,a1 evidence 6208-1472","score0":848,"score1":23752}
+{"trial":136,"act":"act2-niche","picker":"F","chosen_slot":0,"chosen_author":"D","reason":"bandit p136 seek concept 15 bits b1,a1 evidence 6080-1472","score0":23600,"score1":7648}
+{"trial":137,"act":"act2-niche","picker":"F","chosen_slot":1,"chosen_author":"D","reason":"bandit p137 seek concept 15 bits b1,a1 evidence 6080-1472","score0":7648,"score1":23600}
+{"trial":138,"act":"act2-niche","picker":"F","chosen_slot":0,"chosen_author":"D","reason":"bandit p138 seek concept 15 bits b1,a1 evidence 6080-1472","score0":23600,"score1":-896}
+{"trial":139,"act":"act2-niche","picker":"F","chosen_slot":1,"chosen_author":"D","reason":"bandit p139 seek concept 15 bits b1,a1 evidence 6080-1472","score0":-896,"score1":23600}
+{"trial":140,"act":"act2-niche","picker":"F","chosen_slot":0,"chosen_author":"D","reason":"bandit p140 seek concept 15 bits b1,a1 evidence 6080-1472","score0":23600,"score1":7648}
+{"trial":141,"act":"act2-niche","picker":"F","chosen_slot":1,"chosen_author":"D","reason":"bandit p141 seek concept 15 bits b1,a1 evidence 6080-1472","score0":7648,"score1":23600}
+{"trial":142,"act":"act2-niche","picker":"F","chosen_slot":0,"chosen_author":"D","reason":"bandit p142 seek concept 15 bits b1,a1 evidence 6080-1472","score0":23600,"score1":-2232}
+{"trial":143,"act":"act2-niche","picker":"F","chosen_slot":1,"chosen_author":"D","reason":"bandit p143 seek concept 15 bits b1,a1 evidence 6080-1472","score0":-2232,"score1":23600}

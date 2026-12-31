@@ -1,0 +1,191 @@
+{
+  "by_picker": {
+    "A": {
+      "classes": {
+        "referential": 68,
+        "unscoped": 28
+      },
+      "den": 96,
+      "parse_failures": 0,
+      "ref_v2": 68,
+      "second_slot": 48,
+      "share": 0.7083333333333334,
+      "v1_scoped": 68,
+      "verify_failures": 0
+    },
+    "B": {
+      "classes": {
+        "referential": 96
+      },
+      "den": 96,
+      "parse_failures": 0,
+      "ref_v2": 96,
+      "second_slot": 48,
+      "share": 1.0,
+      "v1_scoped": 96,
+      "verify_failures": 0
+    },
+    "C": {
+      "classes": {
+        "referential": 96
+      },
+      "den": 96,
+      "parse_failures": 0,
+      "ref_v2": 96,
+      "second_slot": 48,
+      "share": 1.0,
+      "v1_scoped": 96,
+      "verify_failures": 0
+    },
+    "D": {
+      "classes": {
+        "address-coincidence": 96
+      },
+      "den": 96,
+      "parse_failures": 0,
+      "ref_v2": 0,
+      "second_slot": 48,
+      "share": 0.0,
+      "v1_scoped": 96,
+      "verify_failures": 0
+    },
+    "E": {
+      "classes": {
+        "address-coincidence": 96
+      },
+      "den": 96,
+      "parse_failures": 0,
+      "ref_v2": 0,
+      "second_slot": 49,
+      "share": 0.0,
+      "v1_scoped": 96,
+      "verify_failures": 0
+    },
+    "F": {
+      "classes": {
+        "address-coincidence": 96
+      },
+      "den": 96,
+      "parse_failures": 0,
+      "ref_v2": 0,
+      "second_slot": 47,
+      "share": 0.0,
+      "v1_scoped": 96,
+      "verify_failures": 0
+    }
+  },
+  "dist_ok": true,
+  "eligible_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "eligible_pairs": 48,
+  "excluded_pairs": 0,
+  "foreign": {
+    "classes": {
+      "address-coincidence": 288
+    },
+    "den": 288,
+    "parse_failures": 0,
+    "ref_v2": 0,
+    "second_slot": 144,
+    "share": 0.0,
+    "v1_scoped": 288,
+    "verify_failures": 0
+  },
+  "frozen": {
+    "classes": {
+      "generic": 210
+    },
+    "den": 210,
+    "parse_failures": 0,
+    "ref_v2": 0,
+    "second_slot": 98,
+    "share": 0.0,
+    "v1_scoped": 0,
+    "verify_failures": 0
+  },
+  "frozen_eligible_pairs": 35,
+  "frozen_excluded_pairs": 13,
+  "i_foreign": true,
+  "i_same": true,
+  "prereg_sha256": "1660c7fcb3300524e1ff20ba6ef1644986f4bff16205614d2cabea29887c4683",
+  "same": {
+    "classes": {
+      "referential": 260,
+      "unscoped": 28
+    },
+    "den": 288,
+    "parse_failures": 0,
+    "ref_v2": 260,
+    "second_slot": 144,
+    "share": 0.9027777777777778,
+    "v1_scoped": 260,
+    "verify_failures": 0
+  },
+  "scheduled_dev_picks": 576,
+  "scheduled_frozen_picks": 288,
+  "scheduled_pairs": 48,
+  "self_den": 192,
+  "self_eligible": {
+    "classes": {
+      "referential": 164,
+      "unscoped": 28
+    },
+    "den": 192,
+    "parse_failures": 0,
+    "ref_v2": 164,
+    "second_slot": 96,
+    "share": 0.8541666666666666,
+    "v1_scoped": 164,
+    "verify_failures": 0
+  },
+  "self_picks": 128,
+  "separates": true
+}
