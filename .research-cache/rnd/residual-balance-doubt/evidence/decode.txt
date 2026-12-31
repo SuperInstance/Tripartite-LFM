@@ -1,0 +1,8 @@
+bytes 56320
+sha256 bc9dea201bb9ace99bf3bf95b46748320bf86c5ac8acb58c17a66da9475bd8b1
+rows 1280
+verdict_rederived_from_two_numbers_mismatch 0/1280
+row 0 session 0 step 0 action 4 balance 0 doubt 7 verdict 3 open 1 mass 0 grid_tie 1 raw_tie 1 noul 500
+row 1 session 0 step 1 action 0 balance 0 doubt 6 verdict 3 open 2 mass 128 grid_tie 1 raw_tie 1 noul 500
+row 2 session 0 step 2 action 0 balance 192 doubt 0 verdict 1 open 0 mass 192 grid_tie 0 raw_tie 0 noul 999
+row 1279 session 19 step 63 action 0 balance 233 doubt 0 verdict 1 open 0 mass 666688 grid_tie 0 raw_tie 0 noul 999
