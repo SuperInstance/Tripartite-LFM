@@ -6,8 +6,21 @@ rust-version = "1.70"
 publish = false
 license = "MIT OR Apache-2.0"
 description = "Lean-source trust auditor: file-set walker, machine-readable inventory (JSON), proof-graph-lite uses edges, MAV2-manifestable output, and a byte-stable re-verify CLI contract. Audit aggregator; zero claims about mathematical correctness."
+repository = "https://github.com/SuperInstance/ns-lean-bridge"
+readme = "README.md"
 keywords = ["lean", "audit", "formal-methods", "trust", "navier-stokes"]
 categories = ["development-tools", "command-line-utilities"]
+exclude = [
+    "target/",
+    "target-msrv/",
+    "audit-output/",
+    "fixtures/fetched/",
+    "fixtures/repo.tar.gz",
+    "fixtures/tarball-resp.bin",
+    "fixtures/scratch/",
+    "fixtures/scratch-tmp/",
+    ".heritage-refs/",
+]
 
 [lib]
 name = "ns_lean_bridge"
@@ -17,7 +30,7 @@ path = "src/lib.rs"
 name = "ns-lean-bridge"
 path = "src/main.rs"
 
-# Zero third-party dependencies, like the heritage crates
+# Zero third-party runtime dependencies, like the heritage crates
 # (lean-trust-scan 0.1.6, claim-surface 0.1.6, manifest-audit-verifier 0.1.1).
 [dependencies]
 

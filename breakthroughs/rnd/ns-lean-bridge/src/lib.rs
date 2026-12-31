@@ -33,6 +33,22 @@
 //! - MSRV target 1.70 (edition 2021, no let-chains, no let-else);
 //! - deterministic output: no timestamps in inventory.json (the manifest
 //!   carries `generated_ms`), sorted file lists, fixed field order.
+//!
+//! ## Example
+//!
+//! Lexical scan of one Lean snippet. A `sorry` finding is a source fact,
+//! not a verdict on the surrounding mathematics.
+//!
+//! ```rust
+//! use ns_lean_bridge::scan::scan_file;
+//!
+//! let scan = scan_file("theorem challenge : True := by sorry\n");
+//! assert_eq!(scan.decls.len(), 1);
+//! assert_eq!(scan.decls[0].fqn.as_deref(), Some("challenge"));
+//! assert_eq!(scan.findings.len(), 1);
+//! assert_eq!(scan.findings[0].kind, "sorry");
+//! assert_eq!(scan.findings[0].line, 1);
+//! ```
 
 #![forbid(unsafe_code)]
 #![warn(missing_docs)]

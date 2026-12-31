@@ -1,4 +1,5 @@
 /target
+/target-msrv
 audit-output/
 
 # Fetched target corpus + fetch intermediates (regenerable; provenance in fixtures/*.md|tsv)
