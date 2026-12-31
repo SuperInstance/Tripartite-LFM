@@ -1,0 +1,12 @@
+{
+  "prereg_sha256": "2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5",
+  "instrument_verdict": "NOT-ACCEPTED",
+  "i_corpus": true,
+  "i_ident": true,
+  "i_own": true,
+  "i_gates": true,
+  "i_foreign": false,
+  "track_d_claim": "NotSupported",
+  "track_l_claim": "InsufficientEvidence",
+  "n6_run": false
+}

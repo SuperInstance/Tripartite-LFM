@@ -1,0 +1,710 @@
+{
+  "pairs": [
+    {
+      "addr_a": "writings:own/track-l-seed-1-a",
+      "addr_b": "writings:own/track-l-seed-1-b",
+      "eligible": true,
+      "hash_a": "0e3d27eb7ba138ef2d77eac29e50ac584a2673aaebdfef9fce69d94b5affa717",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 806,
+      "len_b": 533,
+      "seed": 1
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-2-a",
+      "addr_b": "writings:own/track-l-seed-2-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 2
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-3-a",
+      "addr_b": "writings:own/track-l-seed-3-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 3
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-4-a",
+      "addr_b": "writings:own/track-l-seed-4-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 4
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-5-a",
+      "addr_b": "writings:own/track-l-seed-5-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 5
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-6-a",
+      "addr_b": "writings:own/track-l-seed-6-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 6
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-7-a",
+      "addr_b": "writings:own/track-l-seed-7-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 7
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-8-a",
+      "addr_b": "writings:own/track-l-seed-8-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 8
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-9-a",
+      "addr_b": "writings:own/track-l-seed-9-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 9
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-10-a",
+      "addr_b": "writings:own/track-l-seed-10-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 10
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-11-a",
+      "addr_b": "writings:own/track-l-seed-11-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 11
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-12-a",
+      "addr_b": "writings:own/track-l-seed-12-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 12
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-13-a",
+      "addr_b": "writings:own/track-l-seed-13-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 13
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-14-a",
+      "addr_b": "writings:own/track-l-seed-14-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 14
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-15-a",
+      "addr_b": "writings:own/track-l-seed-15-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 15
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-16-a",
+      "addr_b": "writings:own/track-l-seed-16-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 16
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-17-a",
+      "addr_b": "writings:own/track-l-seed-17-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 17
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-18-a",
+      "addr_b": "writings:own/track-l-seed-18-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 18
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-19-a",
+      "addr_b": "writings:own/track-l-seed-19-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 19
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-20-a",
+      "addr_b": "writings:own/track-l-seed-20-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 20
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-21-a",
+      "addr_b": "writings:own/track-l-seed-21-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 21
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-22-a",
+      "addr_b": "writings:own/track-l-seed-22-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 22
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-23-a",
+      "addr_b": "writings:own/track-l-seed-23-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 23
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-24-a",
+      "addr_b": "writings:own/track-l-seed-24-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 24
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-25-a",
+      "addr_b": "writings:own/track-l-seed-25-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 25
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-26-a",
+      "addr_b": "writings:own/track-l-seed-26-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 26
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-27-a",
+      "addr_b": "writings:own/track-l-seed-27-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 27
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-28-a",
+      "addr_b": "writings:own/track-l-seed-28-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 28
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-29-a",
+      "addr_b": "writings:own/track-l-seed-29-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 29
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-30-a",
+      "addr_b": "writings:own/track-l-seed-30-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 30
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-31-a",
+      "addr_b": "writings:own/track-l-seed-31-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 31
+    },
+    {
+      "addr_a": "writings:own/track-l-seed-32-a",
+      "addr_b": "writings:own/track-l-seed-32-b",
+      "eligible": false,
+      "hash_a": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "hash_b": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919",
+      "len_a": 533,
+      "len_b": 533,
+      "seed": 32
+    }
+  ],
+  "writings": [
+    {
+      "address": "writings:own/track-l-seed-1-a",
+      "body": "Welcome. \n\nThe studio's a bit of a mess, but it's yours to make your own.  Don't worry about the dust bunnies, just focus on the sounds. \n\nThree lines of budget left.  That's all you've got.  Use it wisely. \n \nThe studio's a bit of a mess, but it's yours to make your own.  Don't worry about the dust bunnies, just focus on the sounds. \n\nThree lines of budget left.  That's all you've got.  Use it wisely. \n \nThe studio's a bit of a mess, but it's yours to make your own.  Don't worry about the dust bunnies, just focus on the sounds. \n \nThree lines of budget left.  That's all you've got.  Use it wisely. \n \nThe studio's a bit of a mess, but it's yours to make your own.  Don't worry about the dust bunnies, just focus on the sounds. \n \nThree lines of budget left.  That's all you've got.  Use it wisely.\n",
+      "bytes": 806,
+      "hash": "0e3d27eb7ba138ef2d77eac29e50ac584a2673aaebdfef9fce69d94b5affa717"
+    },
+    {
+      "address": "writings:own/track-l-seed-1-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-2-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-2-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-3-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-3-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-4-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-4-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-5-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-5-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-6-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-6-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-7-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-7-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-8-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-8-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-9-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-9-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-10-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-10-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-11-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-11-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-12-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-12-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-13-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-13-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-14-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-14-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-15-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-15-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-16-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-16-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-17-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-17-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-18-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-18-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-19-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-19-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-20-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-20-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-21-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-21-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-22-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-22-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-23-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-23-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-24-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-24-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-25-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-25-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-26-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-26-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-27-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-27-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-28-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-28-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-29-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-29-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-30-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-30-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-31-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-31-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-32-a",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    },
+    {
+      "address": "writings:own/track-l-seed-32-b",
+      "body": "Welcome to the studio. \n\nThe space is yours to explore, to create, to dream.  \nRemember, the studio is a shared space, a canvas for your vision. \nBut it's also a place of constraints, of limitations. \n\nYou've got 256 budget tokens left. \nThat's a good start, a solid foundation. \nBut be mindful, every choice, every action, has a cost. \n\nDon't be afraid to experiment, to push boundaries. \nBut also be aware of your resources. \nEvery line, every sound, every image, has a price. \n\nThe studio awaits. \nMake it yours. \nBut be mindful.\n",
+      "bytes": 533,
+      "hash": "d6917748359f465b5c5b8afe0cee81f45c7b7aa32d18fd000856d344d1cdc919"
+    }
+  ]
+}

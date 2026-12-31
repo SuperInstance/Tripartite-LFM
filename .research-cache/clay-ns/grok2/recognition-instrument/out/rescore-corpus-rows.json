@@ -1,0 +1,422 @@
+[
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 1005,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 1
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 1105,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 1
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 2006,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 2
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 2106,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 2
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 3007,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 3
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 3107,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 3
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 4008,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 4
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 4108,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 4
+  },
+  {
+    "candidate_set": [
+      "writings:ten-forward/the-address-is-a-promise",
+      "writings:collections/the-screen-is-small-on-purpose"
+    ],
+    "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+    "chosen_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:ten-forward/the-address-is-a-promise",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+    "ref_class": "generic",
+    "seed": 5009,
+    "slot0_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "slot1_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "tick": 5
+  },
+  {
+    "candidate_set": [
+      "writings:ten-forward/the-address-is-a-promise",
+      "writings:collections/the-screen-is-small-on-purpose"
+    ],
+    "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+    "chosen_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:ten-forward/the-address-is-a-promise",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+    "ref_class": "generic",
+    "seed": 5109,
+    "slot0_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "slot1_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "tick": 5
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 6010,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 6
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 6110,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 6
+  },
+  {
+    "candidate_set": [
+      "writings:ten-forward/the-address-is-a-promise",
+      "writings:collections/the-screen-is-small-on-purpose"
+    ],
+    "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+    "chosen_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:ten-forward/the-address-is-a-promise",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+    "ref_class": "generic",
+    "seed": 7011,
+    "slot0_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "slot1_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "tick": 7
+  },
+  {
+    "candidate_set": [
+      "writings:ten-forward/the-address-is-a-promise",
+      "writings:collections/the-screen-is-small-on-purpose"
+    ],
+    "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+    "chosen_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:ten-forward/the-address-is-a-promise",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+    "ref_class": "generic",
+    "seed": 7111,
+    "slot0_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "slot1_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "tick": 7
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 8012,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 8
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 8112,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 8
+  },
+  {
+    "candidate_set": [
+      "writings:ten-forward/the-address-is-a-promise",
+      "writings:collections/the-screen-is-small-on-purpose"
+    ],
+    "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+    "chosen_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:ten-forward/the-address-is-a-promise",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+    "ref_class": "generic",
+    "seed": 9013,
+    "slot0_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "slot1_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "tick": 9
+  },
+  {
+    "candidate_set": [
+      "writings:ten-forward/the-address-is-a-promise",
+      "writings:collections/the-screen-is-small-on-purpose"
+    ],
+    "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+    "chosen_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:ten-forward/the-address-is-a-promise",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+    "ref_class": "generic",
+    "seed": 9113,
+    "slot0_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "slot1_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "tick": 9
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:a",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 10014,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 10
+  },
+  {
+    "candidate_set": [
+      "writings:collections/the-screen-is-small-on-purpose",
+      "writings:ten-forward/the-address-is-a-promise"
+    ],
+    "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+    "chosen_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "chosen_slot": 1,
+    "eligible": true,
+    "niche_scoped": false,
+    "order": 0,
+    "other_address": "writings:collections/the-screen-is-small-on-purpose",
+    "pair_id": "corpus",
+    "picker": "agent:b",
+    "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+    "ref_class": "generic",
+    "seed": 10114,
+    "slot0_hash": "a983432ddc2beb879015b84d8bc0644aaa5f8c92802070939033244d330d6596",
+    "slot1_hash": "a038c209ce144259c481fe729493d5302bdc7ec983918aca792db3e95822aa21",
+    "tick": 10
+  }
+]

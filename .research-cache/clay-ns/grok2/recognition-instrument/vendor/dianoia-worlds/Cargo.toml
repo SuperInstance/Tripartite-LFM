@@ -1,0 +1,26 @@
+[package]
+name = "dianoia-worlds"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/dianoia"
+homepage = "https://github.com/SuperInstance/dianoia"
+description = "Example worlds for the domain-blind dianoia mind: a sparse grid, a dense bandit, an order-2 Markov sequence that needs conjunction concepts, self-play tic-tac-toe, and real chess via chess-core."
+readme = "README.md"
+keywords = ["agent", "world", "chess", "learning"]
+categories = ["algorithms", "games"]
+
+[lib]
+name = "dianoia_worlds"
+path = "src/lib.rs"
+
+[features]
+default = ["chess"]
+chess = ["dep:chess-core"]
+
+[dependencies]
+dianoia-core = { path = "../dianoia-core" }
+plato-room-core = "0.1"
+chess-core = { version = "0.1", optional = true }
+

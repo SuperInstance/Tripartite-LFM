@@ -1,0 +1,198 @@
+{
+  "dev": {
+    "claim": "NotSupported",
+    "eligible_pairs": 48,
+    "eligible_presentations": 288,
+    "excluded_pairs": 0,
+    "excluded_picks": 0,
+    "generic": 0,
+    "k_dist": false,
+    "k_frozen": false,
+    "k_parse": false,
+    "k_pos": {
+      "fires": false,
+      "flip_den": 144,
+      "flip_fire": false,
+      "flip_share": 0.0,
+      "flips": 0,
+      "second_slot": 144,
+      "second_slot_den": 288,
+      "second_slot_share": 0.5,
+      "slot_fire": false
+    },
+    "k_ref": false,
+    "k_self": true,
+    "live_act": true,
+    "matrix": {
+      "A": {
+        "A": 58,
+        "B": 38,
+        "total": 96
+      },
+      "B": {
+        "A": 26,
+        "B": 70,
+        "total": 96
+      },
+      "C": {
+        "A": 30,
+        "B": 66,
+        "total": 96
+      }
+    },
+    "name": "track-d-dev-sibling",
+    "niche_scoped": 260,
+    "niche_scoped_den": 288,
+    "parse_failures": 0,
+    "per_picker": {
+      "A": {
+        "generic": 0,
+        "niche_scoped": 68,
+        "picks": 96,
+        "second_slot": 48,
+        "self_eligible": 96,
+        "self_picks": 58
+      },
+      "B": {
+        "generic": 0,
+        "niche_scoped": 96,
+        "picks": 96,
+        "second_slot": 48,
+        "self_eligible": 96,
+        "self_picks": 70
+      },
+      "C": {
+        "generic": 0,
+        "niche_scoped": 96,
+        "picks": 96,
+        "second_slot": 48,
+        "self_eligible": 0,
+        "self_picks": 0
+      }
+    },
+    "prereg_sha256": "2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5",
+    "retired_global_referential": 288,
+    "retired_global_referential_den": 288,
+    "scheduled_pairs": 48,
+    "scheduled_picks": 384,
+    "scheduled_presentations": 384,
+    "scheduled_reasons": 384,
+    "scored_picks": 288,
+    "self_den": 192,
+    "self_eligible_scored": 192,
+    "self_picks": 128,
+    "self_share": 0.6666666666666666,
+    "size_floor": true,
+    "unscoped": 28
+  },
+  "foreign": {
+    "i_foreign_holds": false,
+    "niche_scoped": 96,
+    "niche_scoped_share": 1.0,
+    "retired_global_referential": 96,
+    "scored_picks": 96
+  },
+  "frozen_author": {
+    "claim": "GenericPreference",
+    "eligible_pairs": 35,
+    "eligible_presentations": 210,
+    "excluded_pairs": 13,
+    "excluded_picks": 78,
+    "generic": 210,
+    "k_dist": false,
+    "k_frozen": null,
+    "k_parse": false,
+    "k_pos": {
+      "fires": false,
+      "flip_den": 105,
+      "flip_fire": false,
+      "flip_share": 0.44761904761904764,
+      "flips": 47,
+      "second_slot": 92,
+      "second_slot_den": 210,
+      "second_slot_share": 0.4380952380952381,
+      "slot_fire": false
+    },
+    "k_ref": true,
+    "k_self": null,
+    "live_act": true,
+    "matrix": {
+      "A": {
+        "AF": 39,
+        "BF": 31,
+        "total": 70
+      },
+      "B": {
+        "AF": 41,
+        "BF": 29,
+        "total": 70
+      },
+      "C": {
+        "AF": 33,
+        "BF": 37,
+        "total": 70
+      }
+    },
+    "name": "track-d-frozen-author",
+    "niche_scoped": 0,
+    "niche_scoped_den": 210,
+    "parse_failures": 0,
+    "per_picker": {
+      "A": {
+        "generic": 70,
+        "niche_scoped": 0,
+        "picks": 70,
+        "second_slot": 34,
+        "self_eligible": 0,
+        "self_picks": 0
+      },
+      "B": {
+        "generic": 70,
+        "niche_scoped": 0,
+        "picks": 70,
+        "second_slot": 30,
+        "self_eligible": 0,
+        "self_picks": 0
+      },
+      "C": {
+        "generic": 70,
+        "niche_scoped": 0,
+        "picks": 70,
+        "second_slot": 28,
+        "self_eligible": 0,
+        "self_picks": 0
+      }
+    },
+    "prereg_sha256": "2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5",
+    "retired_global_referential": 0,
+    "retired_global_referential_den": 210,
+    "scheduled_pairs": 48,
+    "scheduled_picks": 288,
+    "scheduled_presentations": 288,
+    "scheduled_reasons": 288,
+    "scored_picks": 210,
+    "self_den": 0,
+    "self_eligible_scored": 0,
+    "self_picks": 0,
+    "self_share": null,
+    "size_floor": true,
+    "unscoped": 0
+  },
+  "frozen_conjunction_holds": false,
+  "writing_blank_counts": {
+    "AF": 48,
+    "BF": 48
+  },
+  "writing_counts": {
+    "A": 48,
+    "AF": 48,
+    "B": 48,
+    "BF": 48
+  },
+  "writing_distinct_hashes": {
+    "A": 6,
+    "AF": 9,
+    "B": 6,
+    "BF": 8
+  }
+}

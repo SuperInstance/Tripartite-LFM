@@ -1,0 +1,27 @@
+prereg-sha256 2db01c1471c9d6862a556074ba97b12daee235f4effd4241b1996fa8720c3de5
+params grid-wseed 1 foreign-wseed 7 train-sessions 60 scheduled-pairs 48 writing-episode-base 10000
+## minds
+mind A role DEV            seed 1 home grid   identity 2e1e7ef6364d41ed concepts  41 steps   359 evidence-bits 27
+mind B role DEV            seed 2 home grid   identity 29cf0db077ab70c5 concepts  39 steps   332 evidence-bits 27
+mind C role DEV            seed 3 home grid   identity 2a04dd563b714fab concepts  30 steps   328 evidence-bits 25
+mind D role FOREIGN        seed 4 home bandit identity b0db84d9f91a1ec8 concepts  21 steps  3840 evidence-bits 14
+mind AF role FROZEN-AUTHOR  seed 11 home grid   identity 1148b92f40221cab concepts   0 steps     0 evidence-bits 0
+mind BF role FROZEN-AUTHOR  seed 12 home grid   identity 22a7e8dcb193b536 concepts   0 steps     0 evidence-bits 0
+## writings
+writing A#0 hash abfd2004d7f2f223 reasons 6 vocab 8 blank false parse-failures 0
+writing A#1 hash 63a7f2b5d76fdf2d reasons 24 vocab 8 blank false parse-failures 0
+writing A#47 hash abfd2004d7f2f223 reasons 6 vocab 8 blank false parse-failures 0
+writing B#0 hash c6929aa07c6c7624 reasons 5 vocab 8 blank false parse-failures 0
+writing B#1 hash 76616b751bab7b62 reasons 6 vocab 9 blank false parse-failures 0
+writing B#47 hash 76616b751bab7b62 reasons 6 vocab 9 blank false parse-failures 0
+writing AF#0 hash a276d46575d72980 reasons 24 vocab 0 blank true parse-failures 0
+writing AF#1 hash a276d46575d72980 reasons 24 vocab 0 blank true parse-failures 0
+writing AF#47 hash b6cffa1442b48581 reasons 23 vocab 0 blank true parse-failures 0
+writing BF#0 hash a276d46575d72980 reasons 24 vocab 0 blank true parse-failures 0
+writing BF#1 hash a276d46575d72980 reasons 24 vocab 0 blank true parse-failures 0
+writing BF#47 hash aa862a35163bb24e reasons 3 vocab 0 blank true parse-failures 0
+reasons-total 2224 parse-failures 0
+dev-sibling-picks 384
+frozen-author-picks 288
+picker-identity-stable true
+rows ../out/track-d/rows.jsonl

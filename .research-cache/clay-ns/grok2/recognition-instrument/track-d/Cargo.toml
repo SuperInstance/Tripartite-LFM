@@ -1,0 +1,16 @@
+[package]
+name = "recognition-instrument-track-d"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "track-d"
+path = "src/main.rs"
+
+[dependencies]
+dianoia-core = { path = "../vendor/dianoia-core" }
+dianoia-worlds = { path = "../vendor/dianoia-worlds", default-features = false }
+plato-room-core = "0.1"
+
+[workspace]
