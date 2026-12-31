@@ -1,0 +1,17 @@
+HTTP/2 404 
+access-control-allow-origin: *
+content-type: application/json
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=OZZ1kTlw5hdTPmcRcwgI4IyTY%2FXJw7Dj8VS8Z8Erulw%3D\u0026sid=af571f24-03ee-46d1-9f90-ab9030c2c74c\u0026ts=1798697802"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=OZZ1kTlw5hdTPmcRcwgI4IyTY%2FXJw7Dj8VS8Z8Erulw%3D&sid=af571f24-03ee-46d1-9f90-ab9030c2c74c&ts=1798697802"
+server: Heroku
+via: 1.1 heroku-router, 1.1 varnish
+accept-ranges: bytes
+date: Thu, 31 Dec 2026 06:16:42 GMT
+x-served-by: cache-bfi-kbfi7400078-BFI
+x-cache: MISS
+x-cache-hits: 0
+vary: accept-encoding
+strict-transport-security: max-age=31536000; includeSubDomains
+content-length: 63
+

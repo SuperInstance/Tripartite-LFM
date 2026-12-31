@@ -1,0 +1,12 @@
+.gcconfig
+.github/workflows/ci.yml
+.gitignore
+AGENTS.md
+CONTRIBUTING.md
+CROSS-POLLINATION.md
+Cargo.toml
+LICENSE
+PLUG_AND_PLAY.md
+README.md
+src/lib.rs
+tests/readme_example.rs

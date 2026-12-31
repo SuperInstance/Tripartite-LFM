@@ -1,0 +1,9 @@
+[package]
+name = "symplectic-opt"
+version = "0.1.3"
+edition = "2021"
+description = "Symplectic matrices, separable Hamiltonian integrators, conservation tracking and natural gradient"
+license = "MIT"
+keywords = ["symplectic", "hamiltonian", "optimization", "conservation", "geometry"]
+categories = ["mathematics", "science"]
+repository = "https://github.com/SuperInstance/symplectic-opt"

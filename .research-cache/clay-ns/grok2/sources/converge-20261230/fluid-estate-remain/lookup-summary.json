@@ -1,0 +1,141 @@
+{
+  "started": "2026-12-31T06:21:09Z",
+  "lookups": {
+    "cfd": {
+      "status": 404,
+      "bytes": 118
+    },
+    "fluid": {
+      "status": 404,
+      "bytes": 118
+    },
+    "fluids": {
+      "status": 404,
+      "bytes": 118
+    },
+    "navier": {
+      "status": 404,
+      "bytes": 118
+    },
+    "stokes": {
+      "status": 404,
+      "bytes": 118
+    },
+    "lbm-rs": {
+      "status": 404,
+      "bytes": 118
+    },
+    "sph": {
+      "status": 404,
+      "bytes": 118
+    },
+    "sph-rs": {
+      "status": 404,
+      "bytes": 118
+    },
+    "shallow-water": {
+      "status": 404,
+      "bytes": 118
+    },
+    "vorticity": {
+      "status": 404,
+      "bytes": 118
+    },
+    "turbulence": {
+      "status": 404,
+      "bytes": 118
+    },
+    "rans": {
+      "status": 404,
+      "bytes": 118
+    },
+    "les": {
+      "status": 404,
+      "bytes": 118
+    },
+    "openfoam": {
+      "status": 404,
+      "bytes": 118
+    },
+    "openfoam-rs": {
+      "status": 404,
+      "bytes": 118
+    },
+    "icoFoam": {
+      "status": 404,
+      "bytes": 118
+    },
+    "simpleFoam": {
+      "status": 404,
+      "bytes": 118
+    },
+    "pisoFoam": {
+      "status": 404,
+      "bytes": 118
+    },
+    "GeoFlood": {
+      "status": 200,
+      "bytes": 17119,
+      "full_name": "SuperInstance/GeoFlood",
+      "default_branch": "master",
+      "language": null,
+      "fork": true,
+      "pushed_at": "2024-10-03T13:08:13Z",
+      "description": "The code GeoFlood is a new distributed parallel adaptive computational model for overland flows based on shallow water equations on mapped logically Cartesian adaptive meshes. The model is written in C, C++, CUDA, and Fortran and uses the ForestClaw library.",
+      "size": 54969
+    }
+  },
+  "searches": {
+    "user:SuperInstance cfd": {
+      "status": 200,
+      "q": "user:SuperInstance cfd",
+      "bytes": 5437,
+      "total_count": 1,
+      "incomplete_results": false,
+      "names": [
+        "SuperInstance/cfd-rs"
+      ]
+    },
+    "user:SuperInstance sph": {
+      "status": 200,
+      "q": "user:SuperInstance sph",
+      "bytes": 55,
+      "total_count": 0,
+      "incomplete_results": false,
+      "names": []
+    },
+    "user:SuperInstance lbm": {
+      "status": 200,
+      "q": "user:SuperInstance lbm",
+      "bytes": 55,
+      "total_count": 0,
+      "incomplete_results": false,
+      "names": []
+    },
+    "user:SuperInstance openfoam": {
+      "status": 200,
+      "q": "user:SuperInstance openfoam",
+      "bytes": 55,
+      "total_count": 0,
+      "incomplete_results": false,
+      "names": []
+    },
+    "user:SuperInstance turbulence": {
+      "status": 200,
+      "q": "user:SuperInstance turbulence",
+      "bytes": 55,
+      "total_count": 0,
+      "incomplete_results": false,
+      "names": []
+    },
+    "user:SuperInstance shallow": {
+      "status": 200,
+      "q": "user:SuperInstance shallow",
+      "bytes": 55,
+      "total_count": 0,
+      "incomplete_results": false,
+      "names": []
+    }
+  },
+  "ended": "2026-12-31T06:21:54Z"
+}

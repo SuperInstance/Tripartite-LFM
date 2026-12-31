@@ -1,0 +1,19 @@
+HTTP/2 200 
+x-amz-request-id: JYHEZQ910JSE4EBR
+x-amz-id-2: yQG3xjxAVwPOaepli73lApsedu2PYUE4b5W6MtT7DdauI5eTpNjK8KNFmMTCJUfHTaRKcAc4XLiK/NeG0UgOky9ZdbhhrBLU
+x-cache-hits: 18
+accept-ranges: bytes
+date: Wed, 30 Dec 2026 16:29:25 GMT
+server: AmazonS3
+last-modified: Wed, 30 Dec 2026 16:29:15 GMT
+etag: "82e29962ede7d1362edcb5deeba2c124"
+x-amz-replication-status: PENDING
+x-amz-version-id: 1Auv2uWy0E7U5brMBVTAJ7AWy0n4x7R7
+cache-control: public,max-age=31536000,immutable
+content-type: application/gzip
+x-amz-server-side-encryption: AES256
+age: 49998
+x-cache: HIT
+x-served-by: cache-bfi-kbfi7400065-BFI
+content-length: 61160
+

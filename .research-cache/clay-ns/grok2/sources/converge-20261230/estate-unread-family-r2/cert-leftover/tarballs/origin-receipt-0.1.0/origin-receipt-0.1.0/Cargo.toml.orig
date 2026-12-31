@@ -1,0 +1,20 @@
+[package]
+name = "origin-receipt"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = true
+description = "Honestly-timestamped action and justification receipts: origin/ownership/justification/surprise receipts on a hash chain; detects post-hoc rationalization presented as pre-rational."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/origin-receipt"
+homepage = "https://crates.io/crates/origin-receipt"
+documentation = "https://docs.rs/origin-receipt"
+keywords = ["audit-log", "hash-chain", "tamper-evident", "reproducibility", "verdict"]
+categories = ["cryptography", "algorithms"]
+
+[dependencies]
+receipt-ledger = "0.1.0"
+honest-core = "0.1.2"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]

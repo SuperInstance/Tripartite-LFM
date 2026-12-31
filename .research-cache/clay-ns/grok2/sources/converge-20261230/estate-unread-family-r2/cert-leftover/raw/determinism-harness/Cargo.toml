@@ -1,0 +1,23 @@
+
+
+[package]
+name = "determinism-harness"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+description = "Replay harness for event-driven systems: a canonical event log, per-step state fingerprints, and first-divergence comparison between two replays."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["replay", "determinism", "reproducibility", "fingerprint", "testing"]
+categories = ["development-tools::testing", "no-std"]
+documentation = "https://docs.rs/determinism-harness"
+repository = "https://github.com/SuperInstance/determinism-harness"
+homepage = "https://crates.io/crates/determinism-harness"
+
+[features]
+default = ["std", "chain"]
+std = []
+chain = []
+test-util = []
+
+[dependencies]

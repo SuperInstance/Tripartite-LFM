@@ -1,0 +1,5633 @@
+{
+  "live": {
+    "gpu-ternary-engine": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 4536
+        },
+        {
+          "kind": "raw",
+          "path": "pyproject.toml",
+          "status": 200,
+          "bytes": 1023
+        },
+        {
+          "kind": "raw",
+          "path": "src/gpu_ternary_engine/__init__.py",
+          "status": 200,
+          "bytes": 624
+        },
+        {
+          "kind": "raw",
+          "path": "src/gpu_ternary_engine/ecology.py",
+          "status": 200,
+          "bytes": 4975
+        },
+        {
+          "kind": "raw",
+          "path": "src/gpu_ternary_engine/gpu_ternary.py",
+          "status": 200,
+          "bytes": 7212
+        },
+        {
+          "kind": "raw",
+          "path": "src/gpu_ternary_engine/scaling.py",
+          "status": 200,
+          "bytes": 2844
+        },
+        {
+          "kind": "raw",
+          "path": "src/gpu_ternary_engine/strategy_species.py",
+          "status": 200,
+          "bytes": 3601
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_engine.py",
+          "status": 200,
+          "bytes": 5828
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Python",
+      "pushed_at": "2026-06-10T08:56:53Z",
+      "description": "GPU-accelerated backend for ternary agent simulation",
+      "size": 32,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 20,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "pyproject.toml",
+        "src/gpu_ternary_engine/__init__.py",
+        "src/gpu_ternary_engine/ecology.py",
+        "src/gpu_ternary_engine/gpu_ternary.py",
+        "src/gpu_ternary_engine/scaling.py",
+        "src/gpu_ternary_engine/strategy_species.py",
+        "tests/test_engine.py"
+      ]
+    },
+    "lau-symplectic-geometry": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 14663
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 751
+        },
+        {
+          "kind": "raw",
+          "path": "src/cotangent.rs",
+          "status": 200,
+          "bytes": 5682
+        },
+        {
+          "kind": "raw",
+          "path": "src/darboux.rs",
+          "status": 200,
+          "bytes": 6431
+        },
+        {
+          "kind": "raw",
+          "path": "src/hamiltonian.rs",
+          "status": 200,
+          "bytes": 7073
+        },
+        {
+          "kind": "raw",
+          "path": "src/integrators.rs",
+          "status": 200,
+          "bytes": 12106
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 1383
+        },
+        {
+          "kind": "raw",
+          "path": "src/liouville.rs",
+          "status": 200,
+          "bytes": 5091
+        },
+        {
+          "kind": "raw",
+          "path": "src/poincare.rs",
+          "status": 200,
+          "bytes": 9305
+        },
+        {
+          "kind": "raw",
+          "path": "src/poisson.rs",
+          "status": 200,
+          "bytes": 8332
+        },
+        {
+          "kind": "raw",
+          "path": "src/symplectic_form.rs",
+          "status": 200,
+          "bytes": 6333
+        },
+        {
+          "kind": "raw",
+          "path": "src/symplectic_matrix.rs",
+          "status": 200,
+          "bytes": 6944
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "Rust",
+      "pushed_at": "2026-12-29T04:28:05Z",
+      "description": null,
+      "size": 35,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 18,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/cotangent.rs",
+        "src/darboux.rs",
+        "src/hamiltonian.rs",
+        "src/integrators.rs",
+        "src/lib.rs",
+        "src/liouville.rs",
+        "src/poincare.rs",
+        "src/poisson.rs",
+        "src/symplectic_form.rs",
+        "src/symplectic_matrix.rs"
+      ]
+    },
+    "symplectic-geometry": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 11107
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 410
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 25162
+        },
+        {
+          "kind": "raw",
+          "path": "src/main.rs",
+          "status": 200,
+          "bytes": 69
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Rust",
+      "pushed_at": "2026-12-27T05:20:55Z",
+      "description": "Symplectic geometry, Hamiltonian systems, and symplectic integrators \u2014 pure Rust, zero dependencies",
+      "size": 28,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 7,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/lib.rs",
+        "src/main.rs"
+      ]
+    },
+    "ternary-hamiltonian": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 9742
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 235
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 31646
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "Rust",
+      "pushed_at": "2026-07-13T05:09:19Z",
+      "description": "Hamiltonian mechanics on ternary phase space: symplectic integration, energy conservation, Poisson brackets in {-1,0,+1}",
+      "size": 6441,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 12,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/lib.rs"
+      ]
+    },
+    "splat-room": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 5436
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_abstain.py",
+          "status": 200,
+          "bytes": 20481
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_effective_n.py",
+          "status": 200,
+          "bytes": 19136
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_failure.py",
+          "status": 200,
+          "bytes": 21431
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_geometry_null.py",
+          "status": 200,
+          "bytes": 20147
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_grid.py",
+          "status": 200,
+          "bytes": 43576
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_holdout_scorecard.py",
+          "status": 200,
+          "bytes": 17215
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_transfer.py",
+          "status": 200,
+          "bytes": 35275
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/glyph_truncated_null.py",
+          "status": 200,
+          "bytes": 26255
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Python",
+      "pushed_at": "2026-10-22T17:42:30Z",
+      "description": "ASCII-guided 3D Gaussian splatting for rapid room learning - ASCII/edge structure as the middle layer, audio mapping as depth sense",
+      "size": 38260,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 494,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "experiments/glyph_abstain.py",
+        "experiments/glyph_effective_n.py",
+        "experiments/glyph_failure.py",
+        "experiments/glyph_geometry_null.py",
+        "experiments/glyph_grid.py",
+        "experiments/glyph_holdout_scorecard.py",
+        "experiments/glyph_transfer.py",
+        "experiments/glyph_truncated_null.py"
+      ]
+    },
+    "quilt-gpu-lab": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 3324
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/board_disjoint_cv/block.py",
+          "status": 200,
+          "bytes": 9675
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/d13d_correlation_keys/block.py",
+          "status": 200,
+          "bytes": 15049
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/envelope_guard/block.py",
+          "status": 200,
+          "bytes": 17938
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/est_freeze_interface/block.py",
+          "status": 200,
+          "bytes": 21808
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/exact_minimax_labels/block.py",
+          "status": 200,
+          "bytes": 17089
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/format_first_gate/block.py",
+          "status": 200,
+          "bytes": 25392
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/g7_watt_wrapper/block.py",
+          "status": 200,
+          "bytes": 30885
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/ie3_dedicated_trunks/block.py",
+          "status": 200,
+          "bytes": 12381
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/look_again/block.py",
+          "status": 200,
+          "bytes": 21335
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/parity_harness/block.py",
+          "status": 200,
+          "bytes": 20087
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/pinch_fallback/block.py",
+          "status": 200,
+          "bytes": 25150
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/port_harness/block.py",
+          "status": 200,
+          "bytes": 15979
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/provider_seam/block.py",
+          "status": 200,
+          "bytes": 16591
+        },
+        {
+          "kind": "raw",
+          "path": "blocks/ternary_transition_kernel/block.py",
+          "status": 200,
+          "bytes": 24731
+        },
+        {
+          "kind": "raw",
+          "path": "cudaclaws/claw-00/selftest.py",
+          "status": 200,
+          "bytes": 13928
+        },
+        {
+          "kind": "raw",
+          "path": "cudaclaws/claw-01/correlate_cuda.py",
+          "status": 200,
+          "bytes": 6520
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ag1_aggregation_rules.py",
+          "status": 200,
+          "bytes": 12380
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/autoclaw-exp0830-run1/prepare.py",
+          "status": 200,
+          "bytes": 15043
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/autoclaw-exp0830-run1/train.py",
+          "status": 200,
+          "bytes": 26620
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/av1_glyph_atlas.py",
+          "status": 200,
+          "bytes": 3474
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/av1_train.py",
+          "status": 200,
+          "bytes": 21095
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1_distill.py",
+          "status": 200,
+          "bytes": 23363
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1b_kink.py",
+          "status": 200,
+          "bytes": 30367
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1b_kink_head.py",
+          "status": 200,
+          "bytes": 34568
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1c_value_fidelity.py",
+          "status": 200,
+          "bytes": 33461
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1d_capacity_floor.py",
+          "status": 200,
+          "bytes": 28863
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1e_linear_head_floor.py",
+          "status": 200,
+          "bytes": 30543
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1f_crossing_ramp_interface.py",
+          "status": 200,
+          "bytes": 34951
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1g_epochs_vs_ramp_loss.py",
+          "status": 200,
+          "bytes": 31384
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/b1h_coda.py",
+          "status": 200,
+          "bytes": 37405
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c1_cosmos_boots.py",
+          "status": 200,
+          "bytes": 6735
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c1_playtest_pong.py",
+          "status": 200,
+          "bytes": 17712
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c1b_adjudicate.py",
+          "status": 200,
+          "bytes": 5233
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c1b_book.py",
+          "status": 200,
+          "bytes": 5467
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c1b_finalize.py",
+          "status": 200,
+          "bytes": 16266
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c2_probe_skip_tower.py",
+          "status": 200,
+          "bytes": 7991
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c2_probe_vision_path.py",
+          "status": 200,
+          "bytes": 6292
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c2_world_smoke.py",
+          "status": 200,
+          "bytes": 6558
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c2_world_smoke_v3.py",
+          "status": 200,
+          "bytes": 8096
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c3_make_data.py",
+          "status": 200,
+          "bytes": 21112
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c3_probe.py",
+          "status": 200,
+          "bytes": 18167
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c3b_make_clips.py",
+          "status": 200,
+          "bytes": 9882
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c3b_real_anchoring.py",
+          "status": 200,
+          "bytes": 24539
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c4_action_probe.py",
+          "status": 200,
+          "bytes": 6196
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/c5_paired_action.py",
+          "status": 200,
+          "bytes": 12541
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cc1_comfortable_collapse.py",
+          "status": 200,
+          "bytes": 8688
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cc1b_torch_seed_recert.py",
+          "status": 200,
+          "bytes": 4986
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cg1_canon_gate_local.py",
+          "status": 200,
+          "bytes": 9280
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cg1b_elicitation.py",
+          "status": 200,
+          "bytes": 7297
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cm1_relay.py",
+          "status": 200,
+          "bytes": 10701
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cm1_relay_r2.py",
+          "status": 200,
+          "bytes": 7240
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cm1_relay_r3.py",
+          "status": 200,
+          "bytes": 7677
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cm1_relay_r4.py",
+          "status": 200,
+          "bytes": 10717
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cm1_relay_r5.py",
+          "status": 200,
+          "bytes": 13189
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cm1_relay_r6.py",
+          "status": 200,
+          "bytes": 15743
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/common.py",
+          "status": 200,
+          "bytes": 3429
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/comp0_federation.py",
+          "status": 200,
+          "bytes": 14825
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/comp1_federation2.py",
+          "status": 200,
+          "bytes": 24796
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/comp2_arms.py",
+          "status": 200,
+          "bytes": 43862
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/comp2_corpus_gate.py",
+          "status": 200,
+          "bytes": 26671
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/comp2_itemlocal.py",
+          "status": 200,
+          "bytes": 24548
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cudaclaw_spool.py",
+          "status": 200,
+          "bytes": 5074
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/curl1_mesh.py",
+          "status": 200,
+          "bytes": 15460
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cx_cheap0.py",
+          "status": 200,
+          "bytes": 18151
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cx_cheap1.py",
+          "status": 200,
+          "bytes": 30451
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/cx_cheap2.py",
+          "status": 200,
+          "bytes": 21148
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d10_cell_kernel.py",
+          "status": 200,
+          "bytes": 5968
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d11_don_contract.py",
+          "status": 200,
+          "bytes": 5839
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d11_don_contract_hard.py",
+          "status": 200,
+          "bytes": 5842
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d11_don_contract_noisy.py",
+          "status": 200,
+          "bytes": 5844
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d11b_stream_don_validation.py",
+          "status": 200,
+          "bytes": 4801
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12_substrate_falsification.py",
+          "status": 200,
+          "bytes": 7559
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12aa2_keff_p07_bisect.py",
+          "status": 200,
+          "bytes": 3121
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12aa_saturating_kfit_p07.py",
+          "status": 200,
+          "bytes": 4869
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ab_keff_p055.py",
+          "status": 200,
+          "bytes": 5777
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ac_saturating_kfit_certify.py",
+          "status": 200,
+          "bytes": 5871
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ad_keff_p05_heldout.py",
+          "status": 200,
+          "bytes": 4280
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ae_keff_p05_extended.py",
+          "status": 200,
+          "bytes": 4087
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12af_keff_p0525_probe.py",
+          "status": 200,
+          "bytes": 4114
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ag_keff_w16_dip_robustness.py",
+          "status": 200,
+          "bytes": 4133
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ah_empirical_null_dip.py",
+          "status": 200,
+          "bytes": 5477
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ai_empirical_null_full_coverage.py",
+          "status": 200,
+          "bytes": 5584
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12aj_null_dependence.py",
+          "status": 200,
+          "bytes": 7058
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12ak_dependent_null_model.py",
+          "status": 200,
+          "bytes": 3837
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12al_variance_inflation.py",
+          "status": 200,
+          "bytes": 5580
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12am_constant_c.py",
+          "status": 200,
+          "bytes": 4492
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12e_correlation_key_delta.py",
+          "status": 200,
+          "bytes": 5875
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12f_t_floor_sweep.py",
+          "status": 200,
+          "bytes": 5350
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12g_cell_count_scaling.py",
+          "status": 200,
+          "bytes": 3808
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12h_t_floor_surface.py",
+          "status": 200,
+          "bytes": 5225
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12i_width_scaling.py",
+          "status": 200,
+          "bytes": 5273
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12j_gpu_width.py",
+          "status": 200,
+          "bytes": 6299
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12j_gpu_width_lucineer.py",
+          "status": 200,
+          "bytes": 7832
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12k_entangled_register.py",
+          "status": 200,
+          "bytes": 5823
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12l_noise_floor.py",
+          "status": 200,
+          "bytes": 4505
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12m_decorrelation_exponent.py",
+          "status": 200,
+          "bytes": 7477
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12n_bound_oos_validation.py",
+          "status": 200,
+          "bytes": 5413
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12o_law_p_generalization.py",
+          "status": 200,
+          "bytes": 6076
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12p_cp_fit.py",
+          "status": 200,
+          "bytes": 6023
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12q_cp_near_degenerate.py",
+          "status": 200,
+          "bytes": 5326
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12r_corrected_constant_surface.py",
+          "status": 200,
+          "bytes": 5035
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12s_joint_alpha_refit.py",
+          "status": 200,
+          "bytes": 4687
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12t_draws10_alpha_eps.py",
+          "status": 200,
+          "bytes": 4542
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12u1_calibrated_null_variance.py",
+          "status": 200,
+          "bytes": 4384
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12u2_n64_heldout.py",
+          "status": 200,
+          "bytes": 3991
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12u3_p07_heldout.py",
+          "status": 200,
+          "bytes": 4280
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12u4_p04_heldout.py",
+          "status": 200,
+          "bytes": 3856
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12u5_k_refit.py",
+          "status": 200,
+          "bytes": 2459
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12u_family.py",
+          "status": 200,
+          "bytes": 10123
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12u_orderstats_model.py",
+          "status": 200,
+          "bytes": 3348
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12upp_calibrated.py",
+          "status": 200,
+          "bytes": 12374
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12v_keff_p045.py",
+          "status": 200,
+          "bytes": 4149
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12w_keff_seff_collapse.py",
+          "status": 200,
+          "bytes": 3742
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12x_generator_corr_audit.py",
+          "status": 200,
+          "bytes": 3555
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12y_keff_p035.py",
+          "status": 200,
+          "bytes": 3938
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d12z_keff_p07_finegrid.py",
+          "status": 200,
+          "bytes": 4041
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d13_relational_growing.py",
+          "status": 200,
+          "bytes": 4411
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d13b_relational_confidence.py",
+          "status": 200,
+          "bytes": 3923
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d13c_relational_reinforce.py",
+          "status": 200,
+          "bytes": 3296
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d13d_shared_key.py",
+          "status": 200,
+          "bytes": 3614
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d14_qthe_timbre_proof.py",
+          "status": 200,
+          "bytes": 6428
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d15_read_channel.py",
+          "status": 200,
+          "bytes": 24976
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d15b_read_channel_v2.py",
+          "status": 200,
+          "bytes": 34329
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d15c_tone_generalization.py",
+          "status": 200,
+          "bytes": 40144
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d16_embedder_readable.py",
+          "status": 200,
+          "bytes": 3857
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d17_compiler_scale.py",
+          "status": 200,
+          "bytes": 4067
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d18_correlation_scaling.py",
+          "status": 200,
+          "bytes": 11375
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d19_transitional_jepa.py",
+          "status": 200,
+          "bytes": 3178
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d1_look_again_scale.py",
+          "status": 200,
+          "bytes": 18882
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d1b_lookagain_sweep.py",
+          "status": 200,
+          "bytes": 26898
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d20_transitional_ablate.py",
+          "status": 200,
+          "bytes": 3887
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d21_perception_ledger.py",
+          "status": 200,
+          "bytes": 13737
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d22_ternary_forgiveness.py",
+          "status": 200,
+          "bytes": 3209
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d23_marginal_hidden_angle.py",
+          "status": 200,
+          "bytes": 4361
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d23b_relational_hidden_angle.py",
+          "status": 200,
+          "bytes": 6545
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d23c_sigma_t_sweep.py",
+          "status": 200,
+          "bytes": 6262
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d2_ternary_kernel.py",
+          "status": 200,
+          "bytes": 9278
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d3_statevector_ceiling.py",
+          "status": 200,
+          "bytes": 8311
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d4_canon_lora.py",
+          "status": 200,
+          "bytes": 28685
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d5_probe_foundry.py",
+          "status": 200,
+          "bytes": 5947
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d6_fun_scorer.py",
+          "status": 200,
+          "bytes": 15697
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/d7_quant_drift.py",
+          "status": 200,
+          "bytes": 15128
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/decide1.py",
+          "status": 200,
+          "bytes": 9643
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/decide1b.py",
+          "status": 200,
+          "bytes": 3479
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/decide1c.py",
+          "status": 200,
+          "bytes": 2738
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/decide1d.py",
+          "status": 200,
+          "bytes": 2286
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/del1_deletion_audit.py",
+          "status": 200,
+          "bytes": 4920
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/determ1_lattice_snap.py",
+          "status": 200,
+          "bytes": 5537
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e10_invariance_race.py",
+          "status": 200,
+          "bytes": 5813
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e11_debounce_kill.py",
+          "status": 200,
+          "bytes": 5116
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e12_room_dial_reader.py",
+          "status": 200,
+          "bytes": 36633
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e13_nonlinear_dial_reader.py",
+          "status": 200,
+          "bytes": 63083
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e13b_nonlinear_reader.py",
+          "status": 200,
+          "bytes": 42418
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e15_encoder_swap_dial_read.py",
+          "status": 200,
+          "bytes": 34826
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e16_field_edge.py",
+          "status": 200,
+          "bytes": 73211
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e18_sauna_plunge_contrast.py",
+          "status": 200,
+          "bytes": 60542
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e1_real_glyph_contrast.py",
+          "status": 200,
+          "bytes": 3940
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e24_dial_momentum.py",
+          "status": 200,
+          "bytes": 49389
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e25_fold_phase_transition.py",
+          "status": 200,
+          "bytes": 59858
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e26_layerwise_probe.py",
+          "status": 200,
+          "bytes": 58998
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e27_hidden_angle.py",
+          "status": 200,
+          "bytes": 20458
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e28_hybrid_reader.py",
+          "status": 200,
+          "bytes": 58630
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e2_flow_beat_vs_pool.py",
+          "status": 200,
+          "bytes": 4826
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e2b_flow_beat_revision.py",
+          "status": 200,
+          "bytes": 4161
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e3_cast_heldout.py",
+          "status": 200,
+          "bytes": 3879
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e4_next_room_transformer.py",
+          "status": 200,
+          "bytes": 4815
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e4b_next_room_revision.py",
+          "status": 200,
+          "bytes": 13513
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e6_harness_selftest.py",
+          "status": 200,
+          "bytes": 3473
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e7_vjepa2_in_cells.py",
+          "status": 200,
+          "bytes": 4517
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e8_encoder_swap_leaderboard.py",
+          "status": 200,
+          "bytes": 8279
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/e9_ijepa_stills.py",
+          "status": 200,
+          "bytes": 7834
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/elephant_model.py",
+          "status": 200,
+          "bytes": 5411
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/f1_df_admission.py",
+          "status": 200,
+          "bytes": 5364
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/fd1_frontier_distillation.py",
+          "status": 200,
+          "bytes": 8071
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ft_grab_swap_repair.py",
+          "status": 200,
+          "bytes": 7228
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/g1_battery_build.py",
+          "status": 200,
+          "bytes": 8957
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/g1_run.py",
+          "status": 200,
+          "bytes": 6961
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/g1c_key_audit.py",
+          "status": 200,
+          "bytes": 6202
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/g1c_verdict_routing.py",
+          "status": 200,
+          "bytes": 15820
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/h1_judgment_holonomy.py",
+          "status": 200,
+          "bytes": 8798
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ib1a_fly_rule.py",
+          "status": 200,
+          "bytes": 7530
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ib1b_variable_delay.py",
+          "status": 200,
+          "bytes": 14925
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ie1_reichardt.py",
+          "status": 200,
+          "bytes": 15211
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ie2_blob_reader.py",
+          "status": 200,
+          "bytes": 6170
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ie3_specialist_trunks.py",
+          "status": 200,
+          "bytes": 22704
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/instrument_ramp_law.py",
+          "status": 200,
+          "bytes": 4693
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ionq2_rung2_battery.py",
+          "status": 200,
+          "bytes": 3109
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ising2_criticality.py",
+          "status": 200,
+          "bytes": 6516
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ising_criticality.py",
+          "status": 200,
+          "bytes": 5431
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/laneb_tmux_quilt_spec.py",
+          "status": 200,
+          "bytes": 4233
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/mortar2_decompose.py",
+          "status": 200,
+          "bytes": 5048
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/mortar_test.py",
+          "status": 200,
+          "bytes": 4641
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/mq1_growth.py",
+          "status": 200,
+          "bytes": 10556
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/mq1_shadow.py",
+          "status": 200,
+          "bytes": 6565
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/oracle1.py",
+          "status": 200,
+          "bytes": 6855
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/pidfire_common.py",
+          "status": 200,
+          "bytes": 13471
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/pidfire_pid.py",
+          "status": 200,
+          "bytes": 9030
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/pidfire_sweep.py",
+          "status": 200,
+          "bytes": 4803
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/probe_baseline_remeasure.py",
+          "status": 200,
+          "bytes": 12186
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/probe_canon_rotation.py",
+          "status": 200,
+          "bytes": 7716
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/probe_dispatch_skip.py",
+          "status": 200,
+          "bytes": 10156
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/probe_distinct_board.py",
+          "status": 200,
+          "bytes": 11259
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/probe_ledger_hash.py",
+          "status": 200,
+          "bytes": 9153
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/probe_second_reader.py",
+          "status": 200,
+          "bytes": 11528
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/probe_store_of_record.py",
+          "status": 200,
+          "bytes": 10325
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/prop1_eproc_property.py",
+          "status": 200,
+          "bytes": 3889
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px0_h3_refire.py",
+          "status": 200,
+          "bytes": 1321
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px0_ideation_round1.py",
+          "status": 200,
+          "bytes": 5765
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px1_tree_ceiling.py",
+          "status": 200,
+          "bytes": 7550
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px1b_threat_locality.py",
+          "status": 200,
+          "bytes": 8210
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px2_cells.py",
+          "status": 200,
+          "bytes": 14317
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px2_gardener.py",
+          "status": 200,
+          "bytes": 33348
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px2_smoke.py",
+          "status": 200,
+          "bytes": 5255
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px3_distill.py",
+          "status": 200,
+          "bytes": 17597
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px5_disagreement_map.py",
+          "status": 200,
+          "bytes": 7937
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px5_permtest.py",
+          "status": 200,
+          "bytes": 8258
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/px6_router.py",
+          "status": 200,
+          "bytes": 6733
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qc_jev_control.py",
+          "status": 200,
+          "bytes": 2819
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg1_exact_census.py",
+          "status": 200,
+          "bytes": 6630
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg1_residual.py",
+          "status": 200,
+          "bytes": 11727
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg1c_swap_convention.py",
+          "status": 200,
+          "bytes": 9345
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg1d_successor.py",
+          "status": 200,
+          "bytes": 4806
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg2_fire.py",
+          "status": 200,
+          "bytes": 3227
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg2_scale_lane.py",
+          "status": 200,
+          "bytes": 7684
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg3_trap_anatomy.py",
+          "status": 200,
+          "bytes": 7451
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg6_variance_rescue.py",
+          "status": 200,
+          "bytes": 6688
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg7_gen_asymmetry.py",
+          "status": 200,
+          "bytes": 6710
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qg7b_rerun_correlation.py",
+          "status": 200,
+          "bytes": 8980
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo10_projection_ladder.py",
+          "status": 200,
+          "bytes": 7600
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo3_horizon.py",
+          "status": 200,
+          "bytes": 6980
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo5_birth_probe.py",
+          "status": 200,
+          "bytes": 1802
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6_kill_evidence.py",
+          "status": 200,
+          "bytes": 4286
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6b_forget_cell.py",
+          "status": 200,
+          "bytes": 4182
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6c_forget_cell.py",
+          "status": 200,
+          "bytes": 4036
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6h_evidence_horizon.py",
+          "status": 200,
+          "bytes": 4780
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6n_noise_gap.py",
+          "status": 200,
+          "bytes": 4883
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6p_percell_transfer.py",
+          "status": 200,
+          "bytes": 3114
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6s_good_to_bad.py",
+          "status": 200,
+          "bytes": 3331
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo6t_transient_stress.py",
+          "status": 200,
+          "bytes": 9136
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/qo9_lane_vs_stream.py",
+          "status": 200,
+          "bytes": 7098
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/rest_em_loop.py",
+          "status": 200,
+          "bytes": 57569
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ring_cx0.py",
+          "status": 200,
+          "bytes": 13848
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ring_cx1.py",
+          "status": 200,
+          "bytes": 19033
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/ring_cx2.py",
+          "status": 200,
+          "bytes": 16742
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/rt1_route_marginal.py",
+          "status": 200,
+          "bytes": 7280
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/s6a_delta_direction.py",
+          "status": 200,
+          "bytes": 9187
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/s6b_memory_tokens.py",
+          "status": 200,
+          "bytes": 9737
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/skill_library.py",
+          "status": 200,
+          "bytes": 25813
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/st1_audit_op_leakage.py",
+          "status": 200,
+          "bytes": 4472
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/st1_quilt_cell_v0.py",
+          "status": 200,
+          "bytes": 16227
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/st3_calibrated_noul.py",
+          "status": 200,
+          "bytes": 14427
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/t5_dial_controller.py",
+          "status": 200,
+          "bytes": 16991
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/t5b_tau_sweep.py",
+          "status": 200,
+          "bytes": 17234
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/tc1_tile_codec.py",
+          "status": 200,
+          "bytes": 7059
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/tc2_tile_codec_retrieval.py",
+          "status": 200,
+          "bytes": 4578
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/tc3_codec_frontier.py",
+          "status": 200,
+          "bytes": 4169
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/tc4_prefix.py",
+          "status": 200,
+          "bytes": 7475
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/tc5_rooms.py",
+          "status": 200,
+          "bytes": 2964
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/tc6_two_face.py",
+          "status": 200,
+          "bytes": 3694
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/turbquant.py",
+          "status": 200,
+          "bytes": 9467
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/viz_frontier.py",
+          "status": 200,
+          "bytes": 3302
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/viz_mq1_cg1.py",
+          "status": 200,
+          "bytes": 9043
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/viz_tc.py",
+          "status": 200,
+          "bytes": 3355
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/vnan1_failopen_redteam.py",
+          "status": 200,
+          "bytes": 7035
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/w5a_reobserve_vs_trace.py",
+          "status": 200,
+          "bytes": 5675
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/w5b2_antirank_primacy.py",
+          "status": 200,
+          "bytes": 5373
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/w5b_lifetime_precision.py",
+          "status": 200,
+          "bytes": 13768
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/x1_reverse_probe.py",
+          "status": 200,
+          "bytes": 46211
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/x2_renderer_transfer.py",
+          "status": 200,
+          "bytes": 46620
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/x3_stats_battery.py",
+          "status": 200,
+          "bytes": 31327
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/x6_extrapolation.py",
+          "status": 200,
+          "bytes": 37239
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/x9_presence_depth.py",
+          "status": 200,
+          "bytes": 29586
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_a2_transfer_grid.py",
+          "status": 200,
+          "bytes": 32820
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_a_instrument_transfer.py",
+          "status": 200,
+          "bytes": 23995
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_a_supplementary.py",
+          "status": 200,
+          "bytes": 6536
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/gen_corpus.py",
+          "status": 200,
+          "bytes": 4421
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/hooks/qthe_receipt_gate.py",
+          "status": 200,
+          "bytes": 5644
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/m4_avalanche.py",
+          "status": 200,
+          "bytes": 1749
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/m5_gpu_tick.py",
+          "status": 200,
+          "bytes": 2823
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/m5_gpu_ticks_all.py",
+          "status": 200,
+          "bytes": 916
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/m5_run.py",
+          "status": 200,
+          "bytes": 3720
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/qthe_receipt.py",
+          "status": 200,
+          "bytes": 3300
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_b_hook/run_all.py",
+          "status": 200,
+          "bytes": 10512
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_c_envelope.py",
+          "status": 200,
+          "bytes": 34426
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xp_c_providers.py",
+          "status": 200,
+          "bytes": 9812
+        },
+        {
+          "kind": "raw",
+          "path": "experiments/xq0_substrate_consolidation.py",
+          "status": 200,
+          "bytes": 11683
+        },
+        {
+          "kind": "raw",
+          "path": "guard.py",
+          "status": 200,
+          "bytes": 17161
+        },
+        {
+          "kind": "raw",
+          "path": "lanes/pie_minimax_closure.py",
+          "status": 200,
+          "bytes": 7363
+        },
+        {
+          "kind": "raw",
+          "path": "lanes/pie_minimax_closure_cv5.py",
+          "status": 200,
+          "bytes": 2419
+        },
+        {
+          "kind": "raw",
+          "path": "papers/patchwork-experts/run_panel.py",
+          "status": 200,
+          "bytes": 3536
+        },
+        {
+          "kind": "raw",
+          "path": "proposals/propose.py",
+          "status": 200,
+          "bytes": 18613
+        },
+        {
+          "kind": "raw",
+          "path": "proposals/runs/fw2_impl_battery.py",
+          "status": 200,
+          "bytes": 3401
+        },
+        {
+          "kind": "raw",
+          "path": "results/a1_pie/a1_pie_closure.py",
+          "status": 200,
+          "bytes": 21420
+        },
+        {
+          "kind": "raw",
+          "path": "results/a2_ga4444/a2_ga4444.py",
+          "status": 200,
+          "bytes": 17534
+        },
+        {
+          "kind": "raw",
+          "path": "results/a2_ga4444/run_a2.py",
+          "status": 200,
+          "bytes": 4991
+        },
+        {
+          "kind": "raw",
+          "path": "results/a2b_dblthreat/a2b_dblthreat.py",
+          "status": 200,
+          "bytes": 20632
+        },
+        {
+          "kind": "raw",
+          "path": "results/a2b_dblthreat/analyze_geom.py",
+          "status": 200,
+          "bytes": 4534
+        },
+        {
+          "kind": "raw",
+          "path": "results/a2b_dblthreat/analyze_opp.py",
+          "status": 200,
+          "bytes": 2364
+        },
+        {
+          "kind": "raw",
+          "path": "results/a2b_dblthreat/analyze_recon3.py",
+          "status": 200,
+          "bytes": 4007
+        },
+        {
+          "kind": "raw",
+          "path": "results/a5_parity/a5_parity_repro.py",
+          "status": 200,
+          "bytes": 7508
+        },
+        {
+          "kind": "raw",
+          "path": "results/comp2_itemlocal/pilots/c2il_fuse_probe.py",
+          "status": 200,
+          "bytes": 5726
+        },
+        {
+          "kind": "raw",
+          "path": "results/d2_v1/scripts/d2_v1_analysis.py",
+          "status": 200,
+          "bytes": 10965
+        },
+        {
+          "kind": "raw",
+          "path": "results/d2_v1/scripts/d2_v1_common.py",
+          "status": 200,
+          "bytes": 4226
+        },
+        {
+          "kind": "raw",
+          "path": "results/d2_v1/scripts/d2_v1_guard.py",
+          "status": 200,
+          "bytes": 2979
+        },
+        {
+          "kind": "raw",
+          "path": "results/d2_v1/scripts/d2_v1_twins.py",
+          "status": 200,
+          "bytes": 6880
+        },
+        {
+          "kind": "raw",
+          "path": "results/est_freeze/analysis2.py",
+          "status": 200,
+          "bytes": 6361
+        },
+        {
+          "kind": "raw",
+          "path": "results/est_freeze/crossval.py",
+          "status": 200,
+          "bytes": 11306
+        },
+        {
+          "kind": "raw",
+          "path": "results/est_freeze/estimators.py",
+          "status": 200,
+          "bytes": 6622
+        },
+        {
+          "kind": "raw",
+          "path": "results/grader_blindspots/support/build_blindspot_map.py",
+          "status": 200,
+          "bytes": 5478
+        },
+        {
+          "kind": "raw",
+          "path": "results/grader_blindspots/support/repro_blindspots.py",
+          "status": 200,
+          "bytes": 5379
+        },
+        {
+          "kind": "raw",
+          "path": "results/grader_blindspots/support/verify_repair.py",
+          "status": 200,
+          "bytes": 2386
+        },
+        {
+          "kind": "raw",
+          "path": "results/h1_worldgran/h1_worldgran.py",
+          "status": 200,
+          "bytes": 9709
+        },
+        {
+          "kind": "raw",
+          "path": "results/h1b_vision/h1b_vision.py",
+          "status": 200,
+          "bytes": 19518
+        },
+        {
+          "kind": "raw",
+          "path": "results/h5_repair/h5_repair.py",
+          "status": 200,
+          "bytes": 18339
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/experiments/positive_control.py",
+          "status": 200,
+          "bytes": 8580
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/experiments/projection_doctrine.py",
+          "status": 200,
+          "bytes": 14516
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/experiments/synergy.py",
+          "status": 200,
+          "bytes": 9081
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/root/lanes.py",
+          "status": 200,
+          "bytes": 12245
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/root/resolver.py",
+          "status": 200,
+          "bytes": 79920
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/root/resolver_selftest.py",
+          "status": 200,
+          "bytes": 5111
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/root/test_resolver.py",
+          "status": 200,
+          "bytes": 4794
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/root/triage.py",
+          "status": 200,
+          "bytes": 11456
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/sim/collapse_sim.py",
+          "status": 200,
+          "bytes": 2724
+        },
+        {
+          "kind": "raw",
+          "path": "results/qg1d/src-snapshots/sim/tileset_sim.py",
+          "status": 200,
+          "bytes": 11171
+        },
+        {
+          "kind": "raw",
+          "path": "results/ring_cx0/repro/fly_cx.py",
+          "status": 200,
+          "bytes": 7517
+        },
+        {
+          "kind": "raw",
+          "path": "runner.py",
+          "status": 200,
+          "bytes": 5997
+        },
+        {
+          "kind": "raw",
+          "path": "sawyerd/sawyerd.py",
+          "status": 200,
+          "bytes": 16693
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/c2il_fuse_probe.py",
+          "status": 200,
+          "bytes": 5726
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/comp2_baseline.py",
+          "status": 200,
+          "bytes": 1261
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/comp2_bench.py",
+          "status": 200,
+          "bytes": 1466
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/comp2_centroid_probe.py",
+          "status": 200,
+          "bytes": 2320
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/comp2_router_probe.py",
+          "status": 200,
+          "bytes": 1362
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/comp2_verify_r1.py",
+          "status": 200,
+          "bytes": 4737
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/dogfood/extract_sections.py",
+          "status": 200,
+          "bytes": 966
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/dogfood/luau2/extract.py",
+          "status": 200,
+          "bytes": 1283
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/dogfood/stats/verify_cp.py",
+          "status": 200,
+          "bytes": 515
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/dogfood/workers/grounded_sweep.py",
+          "status": 200,
+          "bytes": 2691
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/face-dials/face_dials_v0.py",
+          "status": 200,
+          "bytes": 3993
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/face-dials/face_dials_v1.py",
+          "status": 200,
+          "bytes": 4248
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/face-dials/face_dials_v2.py",
+          "status": 200,
+          "bytes": 4598
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/face-dials/face_dials_v3.py",
+          "status": 200,
+          "bytes": 4410
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/g7_live_validation.py",
+          "status": 200,
+          "bytes": 3413
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/gpp/fixture_gate.py",
+          "status": 200,
+          "bytes": 147
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/gpp/fixture_gate_dead.py",
+          "status": 200,
+          "bytes": 147
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/grader_blindspots/build_blindspot_map.py",
+          "status": 200,
+          "bytes": 5478
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/grader_blindspots/repro_blindspots.py",
+          "status": 200,
+          "bytes": 5379
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/grader_blindspots/verify_repair.py",
+          "status": 200,
+          "bytes": 2386
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/hw_eproc_gate.py",
+          "status": 200,
+          "bytes": 209
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/lfm230/lfm230_exp.py",
+          "status": 200,
+          "bytes": 1631
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/lfm230/lfm230_exp2.py",
+          "status": 200,
+          "bytes": 1659
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/gate_loop.py",
+          "status": 200,
+          "bytes": 7767
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/gate_v1.py",
+          "status": 200,
+          "bytes": 3056
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/gate_v2.py",
+          "status": 200,
+          "bytes": 7586
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/gate_v3.py",
+          "status": 200,
+          "bytes": 12398
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/gate_v3_finish.py",
+          "status": 200,
+          "bytes": 9251
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/identity_loop.py",
+          "status": 200,
+          "bytes": 2885
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/playground/server.py",
+          "status": 200,
+          "bytes": 38535
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/playground/server_v1.py",
+          "status": 200,
+          "bytes": 13526
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/sd_smoke.py",
+          "status": 200,
+          "bytes": 1180
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/v4a_judges.py",
+          "status": 200,
+          "bytes": 3732
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/v4b_generate.py",
+          "status": 200,
+          "bytes": 6058
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/v4c_score.py",
+          "status": 200,
+          "bytes": 10847
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/v5a_board.py",
+          "status": 200,
+          "bytes": 5680
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/v5b_gate_semantics.py",
+          "status": 200,
+          "bytes": 4237
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/nn-image-play/v5c_crop_dino.py",
+          "status": 200,
+          "bytes": 13684
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/open_terminal/ideation/ideate.py",
+          "status": 200,
+          "bytes": 8721
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/pidfire_timing_probe.py",
+          "status": 200,
+          "bytes": 1336
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/pinch0/cf_embed.py",
+          "status": 200,
+          "bytes": 7422
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/pinch0/distill.py",
+          "status": 200,
+          "bytes": 12860
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/pinch0/graphql_roots.py",
+          "status": 200,
+          "bytes": 2029
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/pinch0/score.py",
+          "status": 200,
+          "bytes": 4928
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/skill-campaign/push_skills.py",
+          "status": 200,
+          "bytes": 1536
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/somrg/pilot_v0.py",
+          "status": 200,
+          "bytes": 4970
+        },
+        {
+          "kind": "raw",
+          "path": "scratch/vnan1_fixture_gate.py",
+          "status": 200,
+          "bytes": 393
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_al1_digest_dialect.py",
+          "status": 200,
+          "bytes": 2700
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_canary.py",
+          "status": 200,
+          "bytes": 2504
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_degrade_gate.py",
+          "status": 200,
+          "bytes": 1561
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_pidfire.py",
+          "status": 200,
+          "bytes": 8115
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_receipts.py",
+          "status": 200,
+          "bytes": 6981
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_runner.py",
+          "status": 200,
+          "bytes": 1506
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_seal_guard.py",
+          "status": 200,
+          "bytes": 6240
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_sig1_prereg_seal.py",
+          "status": 200,
+          "bytes": 2340
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_vendor_strip_census.py",
+          "status": 200,
+          "bytes": 2359
+        },
+        {
+          "kind": "raw",
+          "path": "tests/test_verdict_gate.py",
+          "status": 200,
+          "bytes": 6758
+        },
+        {
+          "kind": "raw",
+          "path": "tools/__init__.py",
+          "status": 200,
+          "bytes": 0
+        },
+        {
+          "kind": "raw",
+          "path": "tools/angle_width_gate.py",
+          "status": 200,
+          "bytes": 9414
+        },
+        {
+          "kind": "raw",
+          "path": "tools/auc_sep.py",
+          "status": 200,
+          "bytes": 7958
+        },
+        {
+          "kind": "raw",
+          "path": "tools/binom_gate.py",
+          "status": 200,
+          "bytes": 8432
+        },
+        {
+          "kind": "raw",
+          "path": "tools/calib_gate.py",
+          "status": 200,
+          "bytes": 7260
+        },
+        {
+          "kind": "raw",
+          "path": "tools/canary.py",
+          "status": 200,
+          "bytes": 3778
+        },
+        {
+          "kind": "raw",
+          "path": "tools/chain_guard.py",
+          "status": 200,
+          "bytes": 9644
+        },
+        {
+          "kind": "raw",
+          "path": "tools/checkpoint_guard.py",
+          "status": 200,
+          "bytes": 6476
+        },
+        {
+          "kind": "raw",
+          "path": "tools/chip_probe.py",
+          "status": 200,
+          "bytes": 2394
+        },
+        {
+          "kind": "raw",
+          "path": "tools/chip_route.py",
+          "status": 200,
+          "bytes": 2554
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ci_gate.py",
+          "status": 200,
+          "bytes": 4869
+        },
+        {
+          "kind": "raw",
+          "path": "tools/collapse_gate.py",
+          "status": 200,
+          "bytes": 8948
+        },
+        {
+          "kind": "raw",
+          "path": "tools/commit_cite_check.py",
+          "status": 200,
+          "bytes": 12063
+        },
+        {
+          "kind": "raw",
+          "path": "tools/const_census.py",
+          "status": 200,
+          "bytes": 4738
+        },
+        {
+          "kind": "raw",
+          "path": "tools/contam_gate.py",
+          "status": 200,
+          "bytes": 8408
+        },
+        {
+          "kind": "raw",
+          "path": "tools/control_ladder.py",
+          "status": 200,
+          "bytes": 6052
+        },
+        {
+          "kind": "raw",
+          "path": "tools/corpus_filter.py",
+          "status": 200,
+          "bytes": 6065
+        },
+        {
+          "kind": "raw",
+          "path": "tools/corr_exponent.py",
+          "status": 200,
+          "bytes": 9433
+        },
+        {
+          "kind": "raw",
+          "path": "tools/corr_floor_probe.py",
+          "status": 200,
+          "bytes": 6405
+        },
+        {
+          "kind": "raw",
+          "path": "tools/correlate.py",
+          "status": 200,
+          "bytes": 6543
+        },
+        {
+          "kind": "raw",
+          "path": "tools/death_watch.py",
+          "status": 200,
+          "bytes": 9762
+        },
+        {
+          "kind": "raw",
+          "path": "tools/decision_cell.py",
+          "status": 200,
+          "bytes": 8087
+        },
+        {
+          "kind": "raw",
+          "path": "tools/decoy_census.py",
+          "status": 200,
+          "bytes": 9127
+        },
+        {
+          "kind": "raw",
+          "path": "tools/deepinfra_call.py",
+          "status": 200,
+          "bytes": 4633
+        },
+        {
+          "kind": "raw",
+          "path": "tools/deepinfra_ideate.py",
+          "status": 200,
+          "bytes": 3709
+        },
+        {
+          "kind": "raw",
+          "path": "tools/degeneracy_probe.py",
+          "status": 200,
+          "bytes": 5728
+        },
+        {
+          "kind": "raw",
+          "path": "tools/degrade_gate.py",
+          "status": 200,
+          "bytes": 8572
+        },
+        {
+          "kind": "raw",
+          "path": "tools/det_witness.py",
+          "status": 200,
+          "bytes": 5824
+        },
+        {
+          "kind": "raw",
+          "path": "tools/dial-lib/collect_measure.py",
+          "status": 200,
+          "bytes": 7323
+        },
+        {
+          "kind": "raw",
+          "path": "tools/dial-lib/dial_ruler.py",
+          "status": 200,
+          "bytes": 31521
+        },
+        {
+          "kind": "raw",
+          "path": "tools/dial-lib/midi_to_trace.py",
+          "status": 200,
+          "bytes": 5811
+        },
+        {
+          "kind": "raw",
+          "path": "tools/empnull_floor.py",
+          "status": 200,
+          "bytes": 12054
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ensemble_corr_census.py",
+          "status": 200,
+          "bytes": 9510
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ep1_seal_census.py",
+          "status": 200,
+          "bytes": 4540
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ep1b_seal_census.py",
+          "status": 200,
+          "bytes": 7485
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ep1c_pointer_census.py",
+          "status": 200,
+          "bytes": 8384
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ep1d_pointer_census.py",
+          "status": 200,
+          "bytes": 10306
+        },
+        {
+          "kind": "raw",
+          "path": "tools/eproc.py",
+          "status": 200,
+          "bytes": 3928
+        },
+        {
+          "kind": "raw",
+          "path": "tools/exclu_pool.py",
+          "status": 200,
+          "bytes": 14095
+        },
+        {
+          "kind": "raw",
+          "path": "tools/exit_gate_witness.py",
+          "status": 200,
+          "bytes": 7923
+        },
+        {
+          "kind": "raw",
+          "path": "tools/failopen_redteam.py",
+          "status": 200,
+          "bytes": 8663
+        },
+        {
+          "kind": "raw",
+          "path": "tools/farm_queue_flip.py",
+          "status": 200,
+          "bytes": 6661
+        },
+        {
+          "kind": "raw",
+          "path": "tools/floor_law_fit.py",
+          "status": 200,
+          "bytes": 6787
+        },
+        {
+          "kind": "raw",
+          "path": "tools/floor_scan.py",
+          "status": 200,
+          "bytes": 10427
+        },
+        {
+          "kind": "raw",
+          "path": "tools/forget_cell.py",
+          "status": 200,
+          "bytes": 4331
+        },
+        {
+          "kind": "raw",
+          "path": "tools/fresh_clone_witness.py",
+          "status": 200,
+          "bytes": 8256
+        },
+        {
+          "kind": "raw",
+          "path": "tools/gate_power_probe.py",
+          "status": 200,
+          "bytes": 10304
+        },
+        {
+          "kind": "raw",
+          "path": "tools/gate_property_probe.py",
+          "status": 200,
+          "bytes": 12637
+        },
+        {
+          "kind": "raw",
+          "path": "tools/gate_reads.py",
+          "status": 200,
+          "bytes": 9716
+        },
+        {
+          "kind": "raw",
+          "path": "tools/gen_audit.py",
+          "status": 200,
+          "bytes": 6021
+        },
+        {
+          "kind": "raw",
+          "path": "tools/git_anchor_check.py",
+          "status": 200,
+          "bytes": 11141
+        },
+        {
+          "kind": "raw",
+          "path": "tools/gloss1_loss_liveness.py",
+          "status": 200,
+          "bytes": 7082
+        },
+        {
+          "kind": "raw",
+          "path": "tools/gpu_ramp_receipt.py",
+          "status": 200,
+          "bytes": 7323
+        },
+        {
+          "kind": "raw",
+          "path": "tools/hash_audit_rota.py",
+          "status": 200,
+          "bytes": 3211
+        },
+        {
+          "kind": "raw",
+          "path": "tools/hash_dut.py",
+          "status": 200,
+          "bytes": 18220
+        },
+        {
+          "kind": "raw",
+          "path": "tools/holdout_gate.py",
+          "status": 200,
+          "bytes": 10117
+        },
+        {
+          "kind": "raw",
+          "path": "tools/horizon_witness.py",
+          "status": 200,
+          "bytes": 8725
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ideation_banter.py",
+          "status": 200,
+          "bytes": 7276
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ideation_banter_gpu.py",
+          "status": 200,
+          "bytes": 6548
+        },
+        {
+          "kind": "raw",
+          "path": "tools/json_gate.py",
+          "status": 200,
+          "bytes": 8637
+        },
+        {
+          "kind": "raw",
+          "path": "tools/judge_chunk.py",
+          "status": 200,
+          "bytes": 11423
+        },
+        {
+          "kind": "raw",
+          "path": "tools/k_curve_gate.py",
+          "status": 200,
+          "bytes": 10742
+        },
+        {
+          "kind": "raw",
+          "path": "tools/latency_flat.py",
+          "status": 200,
+          "bytes": 6597
+        },
+        {
+          "kind": "raw",
+          "path": "tools/law_floor_check.py",
+          "status": 200,
+          "bytes": 10935
+        },
+        {
+          "kind": "raw",
+          "path": "tools/law_ks_gate.py",
+          "status": 200,
+          "bytes": 8079
+        },
+        {
+          "kind": "raw",
+          "path": "tools/lit_sweep.py",
+          "status": 200,
+          "bytes": 11698
+        },
+        {
+          "kind": "raw",
+          "path": "tools/local_jev_bench.py",
+          "status": 200,
+          "bytes": 6683
+        },
+        {
+          "kind": "raw",
+          "path": "tools/match_presence.py",
+          "status": 200,
+          "bytes": 8821
+        },
+        {
+          "kind": "raw",
+          "path": "tools/merkle_seal_chain.py",
+          "status": 200,
+          "bytes": 16554
+        },
+        {
+          "kind": "raw",
+          "path": "tools/mut_adequacy.py",
+          "status": 200,
+          "bytes": 16577
+        },
+        {
+          "kind": "raw",
+          "path": "tools/nullvar_calib.py",
+          "status": 200,
+          "bytes": 14149
+        },
+        {
+          "kind": "raw",
+          "path": "tools/onboard.py",
+          "status": 200,
+          "bytes": 9324
+        },
+        {
+          "kind": "raw",
+          "path": "tools/orderstats_floor.py",
+          "status": 200,
+          "bytes": 8862
+        },
+        {
+          "kind": "raw",
+          "path": "tools/param_audit.py",
+          "status": 200,
+          "bytes": 11071
+        },
+        {
+          "kind": "raw",
+          "path": "tools/param_liveness.py",
+          "status": 200,
+          "bytes": 11263
+        },
+        {
+          "kind": "raw",
+          "path": "tools/path1_schedule_census.py",
+          "status": 200,
+          "bytes": 8709
+        },
+        {
+          "kind": "raw",
+          "path": "tools/path1b_steerability.py",
+          "status": 200,
+          "bytes": 6306
+        },
+        {
+          "kind": "raw",
+          "path": "tools/path1c_horizon.py",
+          "status": 200,
+          "bytes": 7367
+        },
+        {
+          "kind": "raw",
+          "path": "tools/perm_ci.py",
+          "status": 200,
+          "bytes": 7742
+        },
+        {
+          "kind": "raw",
+          "path": "tools/pert_audit.py",
+          "status": 200,
+          "bytes": 13130
+        },
+        {
+          "kind": "raw",
+          "path": "tools/power_fit.py",
+          "status": 200,
+          "bytes": 7606
+        },
+        {
+          "kind": "raw",
+          "path": "tools/pr_sweep.py",
+          "status": 200,
+          "bytes": 7521
+        },
+        {
+          "kind": "raw",
+          "path": "tools/prereg_seal.py",
+          "status": 200,
+          "bytes": 2569
+        },
+        {
+          "kind": "raw",
+          "path": "tools/prereg_stamp.py",
+          "status": 200,
+          "bytes": 9524
+        },
+        {
+          "kind": "raw",
+          "path": "tools/proj_lattice.py",
+          "status": 200,
+          "bytes": 11320
+        },
+        {
+          "kind": "raw",
+          "path": "tools/qcell_sim.py",
+          "status": 200,
+          "bytes": 8235
+        },
+        {
+          "kind": "raw",
+          "path": "tools/qmerge_census.py",
+          "status": 200,
+          "bytes": 5681
+        },
+        {
+          "kind": "raw",
+          "path": "tools/ratio_calib_gate.py",
+          "status": 200,
+          "bytes": 8939
+        },
+        {
+          "kind": "raw",
+          "path": "tools/receipt_manifest.py",
+          "status": 200,
+          "bytes": 7696
+        },
+        {
+          "kind": "raw",
+          "path": "tools/regime_rob.py",
+          "status": 200,
+          "bytes": 7482
+        },
+        {
+          "kind": "raw",
+          "path": "tools/reloc_gate.py",
+          "status": 200,
+          "bytes": 6102
+        },
+        {
+          "kind": "raw",
+          "path": "tools/reporter_default_audit.py",
+          "status": 200,
+          "bytes": 4668
+        },
+        {
+          "kind": "raw",
+          "path": "tools/rho_hazard_gate.py",
+          "status": 200,
+          "bytes": 9222
+        },
+        {
+          "kind": "raw",
+          "path": "tools/rota_census.py",
+          "status": 200,
+          "bytes": 2719
+        },
+        {
+          "kind": "raw",
+          "path": "tools/rota_epoch.py",
+          "status": 200,
+          "bytes": 14435
+        },
+        {
+          "kind": "raw",
+          "path": "tools/saturating_fit.py",
+          "status": 200,
+          "bytes": 10251
+        },
+        {
+          "kind": "raw",
+          "path": "tools/saturating_kfit.py",
+          "status": 200,
+          "bytes": 5396
+        },
+        {
+          "kind": "raw",
+          "path": "tools/shadow_census.py",
+          "status": 200,
+          "bytes": 2978
+        },
+        {
+          "kind": "raw",
+          "path": "tools/skill_store.py",
+          "status": 200,
+          "bytes": 24955
+        },
+        {
+          "kind": "raw",
+          "path": "tools/snap_gate.py",
+          "status": 200,
+          "bytes": 8953
+        },
+        {
+          "kind": "raw",
+          "path": "tools/soc_probe.py",
+          "status": 200,
+          "bytes": 9462
+        },
+        {
+          "kind": "raw",
+          "path": "tools/spec_sha.py",
+          "status": 200,
+          "bytes": 2672
+        },
+        {
+          "kind": "raw",
+          "path": "tools/sym_verify.py",
+          "status": 200,
+          "bytes": 7729
+        },
+        {
+          "kind": "raw",
+          "path": "tools/systemone_proxy.py",
+          "status": 200,
+          "bytes": 4344
+        },
+        {
+          "kind": "raw",
+          "path": "tools/target_bisect.py",
+          "status": 200,
+          "bytes": 8064
+        },
+        {
+          "kind": "raw",
+          "path": "tools/test_append_witness.py",
+          "status": 200,
+          "bytes": 8361
+        },
+        {
+          "kind": "raw",
+          "path": "tools/test_skill_semantic.py",
+          "status": 200,
+          "bytes": 12123
+        },
+        {
+          "kind": "raw",
+          "path": "tools/thresh1_trace_divergence.py",
+          "status": 200,
+          "bytes": 6154
+        },
+        {
+          "kind": "raw",
+          "path": "tools/thresh2_granularity_ladder.py",
+          "status": 200,
+          "bytes": 7630
+        },
+        {
+          "kind": "raw",
+          "path": "tools/tie_census.py",
+          "status": 200,
+          "bytes": 7198
+        },
+        {
+          "kind": "raw",
+          "path": "tools/tol_pin.py",
+          "status": 200,
+          "bytes": 8131
+        },
+        {
+          "kind": "raw",
+          "path": "tools/trace_id.py",
+          "status": 200,
+          "bytes": 9443
+        },
+        {
+          "kind": "raw",
+          "path": "tools/transition_kernel.py",
+          "status": 200,
+          "bytes": 4812
+        },
+        {
+          "kind": "raw",
+          "path": "tools/typesafe_batch.py",
+          "status": 200,
+          "bytes": 5776
+        },
+        {
+          "kind": "raw",
+          "path": "tools/vendor_strip_census.py",
+          "status": 200,
+          "bytes": 5401
+        },
+        {
+          "kind": "raw",
+          "path": "tools/verdict_cite_check.py",
+          "status": 200,
+          "bytes": 10881
+        },
+        {
+          "kind": "raw",
+          "path": "tools/verdict_gate.py",
+          "status": 200,
+          "bytes": 7142
+        },
+        {
+          "kind": "raw",
+          "path": "tools/verdict_index.py",
+          "status": 200,
+          "bytes": 10955
+        },
+        {
+          "kind": "raw",
+          "path": "tools/verdict_repro.py",
+          "status": 200,
+          "bytes": 6212
+        },
+        {
+          "kind": "raw",
+          "path": "tools/vexit_check.py",
+          "status": 200,
+          "bytes": 10098
+        },
+        {
+          "kind": "raw",
+          "path": "tools/worstcase_calib.py",
+          "status": 200,
+          "bytes": 12681
+        },
+        {
+          "kind": "raw",
+          "path": "tools/wt_floor.py",
+          "status": 200,
+          "bytes": 8659
+        },
+        {
+          "kind": "raw",
+          "path": "tools/xpb_receipt_hook.py",
+          "status": 200,
+          "bytes": 12104
+        },
+        {
+          "kind": "raw",
+          "path": "train_smoke_autoclaw.py",
+          "status": 200,
+          "bytes": 27185
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_free/prepare.py",
+          "status": 200,
+          "bytes": 15043
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_free/smoke_delta_free.py",
+          "status": 200,
+          "bytes": 3021
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_free/train.py",
+          "status": 200,
+          "bytes": 28537
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_increment/prepare.py",
+          "status": 200,
+          "bytes": 15043
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_increment/smoke_delta.py",
+          "status": 200,
+          "bytes": 2268
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_increment/train.py",
+          "status": 200,
+          "bytes": 28711
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_seed1337/baseline/prepare.py",
+          "status": 200,
+          "bytes": 15043
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_seed1337/baseline/train.py",
+          "status": 200,
+          "bytes": 26624
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_seed1337/free_delta/prepare.py",
+          "status": 200,
+          "bytes": 15043
+        },
+        {
+          "kind": "raw",
+          "path": "training/delta_seed1337/free_delta/train.py",
+          "status": 200,
+          "bytes": 28541
+        },
+        {
+          "kind": "raw",
+          "path": "training/g1_patch.py",
+          "status": 200,
+          "bytes": 18929
+        },
+        {
+          "kind": "raw",
+          "path": "training/glyph_g1/g1_dataset.py",
+          "status": 200,
+          "bytes": 4998
+        },
+        {
+          "kind": "raw",
+          "path": "training/glyph_g1/train.py",
+          "status": 200,
+          "bytes": 39388
+        },
+        {
+          "kind": "raw",
+          "path": "training/keel_k1/k1_cache.py",
+          "status": 200,
+          "bytes": 6557
+        },
+        {
+          "kind": "raw",
+          "path": "training/keel_k1/k1_run.py",
+          "status": 200,
+          "bytes": 6126
+        },
+        {
+          "kind": "raw",
+          "path": "training/keel_k1/k3_boundary.py",
+          "status": 200,
+          "bytes": 4499
+        },
+        {
+          "kind": "raw",
+          "path": "training/keel_k1/k3b_boundary_replicates.py",
+          "status": 200,
+          "bytes": 4851
+        },
+        {
+          "kind": "raw",
+          "path": "training/keel_k1/k3c_diagnose.py",
+          "status": 200,
+          "bytes": 5860
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Python",
+      "pushed_at": "2026-12-24T18:39:43Z",
+      "description": null,
+      "size": 412908,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 4383,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "blocks/board_disjoint_cv/block.py",
+        "blocks/d13d_correlation_keys/block.py",
+        "blocks/envelope_guard/block.py",
+        "blocks/est_freeze_interface/block.py",
+        "blocks/exact_minimax_labels/block.py",
+        "blocks/format_first_gate/block.py",
+        "blocks/g7_watt_wrapper/block.py",
+        "blocks/ie3_dedicated_trunks/block.py",
+        "blocks/look_again/block.py",
+        "blocks/parity_harness/block.py",
+        "blocks/pinch_fallback/block.py",
+        "blocks/port_harness/block.py",
+        "blocks/provider_seam/block.py",
+        "blocks/ternary_transition_kernel/block.py",
+        "cudaclaws/claw-00/selftest.py",
+        "cudaclaws/claw-01/correlate_cuda.py",
+        "experiments/ag1_aggregation_rules.py",
+        "experiments/autoclaw-exp0830-run1/prepare.py",
+        "experiments/autoclaw-exp0830-run1/train.py",
+        "experiments/av1_glyph_atlas.py",
+        "experiments/av1_train.py",
+        "experiments/b1_distill.py",
+        "experiments/b1b_kink.py",
+        "experiments/b1b_kink_head.py",
+        "experiments/b1c_value_fidelity.py",
+        "experiments/b1d_capacity_floor.py",
+        "experiments/b1e_linear_head_floor.py",
+        "experiments/b1f_crossing_ramp_interface.py",
+        "experiments/b1g_epochs_vs_ramp_loss.py",
+        "experiments/b1h_coda.py",
+        "experiments/c1_cosmos_boots.py",
+        "experiments/c1_playtest_pong.py",
+        "experiments/c1b_adjudicate.py",
+        "experiments/c1b_book.py",
+        "experiments/c1b_finalize.py",
+        "experiments/c2_probe_skip_tower.py",
+        "experiments/c2_probe_vision_path.py",
+        "experiments/c2_world_smoke.py",
+        "experiments/c2_world_smoke_v3.py",
+        "experiments/c3_make_data.py",
+        "experiments/c3_probe.py",
+        "experiments/c3b_make_clips.py",
+        "experiments/c3b_real_anchoring.py",
+        "experiments/c4_action_probe.py",
+        "experiments/c5_paired_action.py",
+        "experiments/cc1_comfortable_collapse.py",
+        "experiments/cc1b_torch_seed_recert.py",
+        "experiments/cg1_canon_gate_local.py",
+        "experiments/cg1b_elicitation.py",
+        "experiments/cm1_relay.py",
+        "experiments/cm1_relay_r2.py",
+        "experiments/cm1_relay_r3.py",
+        "experiments/cm1_relay_r4.py",
+        "experiments/cm1_relay_r5.py",
+        "experiments/cm1_relay_r6.py",
+        "experiments/common.py",
+        "experiments/comp0_federation.py",
+        "experiments/comp1_federation2.py",
+        "experiments/comp2_arms.py",
+        "experiments/comp2_corpus_gate.py",
+        "experiments/comp2_itemlocal.py",
+        "experiments/cudaclaw_spool.py",
+        "experiments/curl1_mesh.py",
+        "experiments/cx_cheap0.py",
+        "experiments/cx_cheap1.py",
+        "experiments/cx_cheap2.py",
+        "experiments/d10_cell_kernel.py",
+        "experiments/d11_don_contract.py",
+        "experiments/d11_don_contract_hard.py",
+        "experiments/d11_don_contract_noisy.py",
+        "experiments/d11b_stream_don_validation.py",
+        "experiments/d12_substrate_falsification.py",
+        "experiments/d12aa2_keff_p07_bisect.py",
+        "experiments/d12aa_saturating_kfit_p07.py",
+        "experiments/d12ab_keff_p055.py",
+        "experiments/d12ac_saturating_kfit_certify.py",
+        "experiments/d12ad_keff_p05_heldout.py",
+        "experiments/d12ae_keff_p05_extended.py",
+        "experiments/d12af_keff_p0525_probe.py",
+        "experiments/d12ag_keff_w16_dip_robustness.py",
+        "experiments/d12ah_empirical_null_dip.py",
+        "experiments/d12ai_empirical_null_full_coverage.py",
+        "experiments/d12aj_null_dependence.py",
+        "experiments/d12ak_dependent_null_model.py",
+        "experiments/d12al_variance_inflation.py",
+        "experiments/d12am_constant_c.py",
+        "experiments/d12e_correlation_key_delta.py",
+        "experiments/d12f_t_floor_sweep.py",
+        "experiments/d12g_cell_count_scaling.py",
+        "experiments/d12h_t_floor_surface.py",
+        "experiments/d12i_width_scaling.py",
+        "experiments/d12j_gpu_width.py",
+        "experiments/d12j_gpu_width_lucineer.py",
+        "experiments/d12k_entangled_register.py",
+        "experiments/d12l_noise_floor.py",
+        "experiments/d12m_decorrelation_exponent.py",
+        "experiments/d12n_bound_oos_validation.py",
+        "experiments/d12o_law_p_generalization.py",
+        "experiments/d12p_cp_fit.py",
+        "experiments/d12q_cp_near_degenerate.py",
+        "experiments/d12r_corrected_constant_surface.py",
+        "experiments/d12s_joint_alpha_refit.py",
+        "experiments/d12t_draws10_alpha_eps.py",
+        "experiments/d12u1_calibrated_null_variance.py",
+        "experiments/d12u2_n64_heldout.py",
+        "experiments/d12u3_p07_heldout.py",
+        "experiments/d12u4_p04_heldout.py",
+        "experiments/d12u5_k_refit.py",
+        "experiments/d12u_family.py",
+        "experiments/d12u_orderstats_model.py",
+        "experiments/d12upp_calibrated.py",
+        "experiments/d12v_keff_p045.py",
+        "experiments/d12w_keff_seff_collapse.py",
+        "experiments/d12x_generator_corr_audit.py",
+        "experiments/d12y_keff_p035.py",
+        "experiments/d12z_keff_p07_finegrid.py",
+        "experiments/d13_relational_growing.py",
+        "experiments/d13b_relational_confidence.py",
+        "experiments/d13c_relational_reinforce.py",
+        "experiments/d13d_shared_key.py",
+        "experiments/d14_qthe_timbre_proof.py",
+        "experiments/d15_read_channel.py",
+        "experiments/d15b_read_channel_v2.py",
+        "experiments/d15c_tone_generalization.py",
+        "experiments/d16_embedder_readable.py",
+        "experiments/d17_compiler_scale.py",
+        "experiments/d18_correlation_scaling.py",
+        "experiments/d19_transitional_jepa.py",
+        "experiments/d1_look_again_scale.py",
+        "experiments/d1b_lookagain_sweep.py",
+        "experiments/d20_transitional_ablate.py",
+        "experiments/d21_perception_ledger.py",
+        "experiments/d22_ternary_forgiveness.py",
+        "experiments/d23_marginal_hidden_angle.py",
+        "experiments/d23b_relational_hidden_angle.py",
+        "experiments/d23c_sigma_t_sweep.py",
+        "experiments/d2_ternary_kernel.py",
+        "experiments/d3_statevector_ceiling.py",
+        "experiments/d4_canon_lora.py",
+        "experiments/d5_probe_foundry.py",
+        "experiments/d6_fun_scorer.py",
+        "experiments/d7_quant_drift.py",
+        "experiments/decide1.py",
+        "experiments/decide1b.py",
+        "experiments/decide1c.py",
+        "experiments/decide1d.py",
+        "experiments/del1_deletion_audit.py",
+        "experiments/determ1_lattice_snap.py",
+        "experiments/e10_invariance_race.py",
+        "experiments/e11_debounce_kill.py",
+        "experiments/e12_room_dial_reader.py",
+        "experiments/e13_nonlinear_dial_reader.py",
+        "experiments/e13b_nonlinear_reader.py",
+        "experiments/e15_encoder_swap_dial_read.py",
+        "experiments/e16_field_edge.py",
+        "experiments/e18_sauna_plunge_contrast.py",
+        "experiments/e1_real_glyph_contrast.py",
+        "experiments/e24_dial_momentum.py",
+        "experiments/e25_fold_phase_transition.py",
+        "experiments/e26_layerwise_probe.py",
+        "experiments/e27_hidden_angle.py",
+        "experiments/e28_hybrid_reader.py",
+        "experiments/e2_flow_beat_vs_pool.py",
+        "experiments/e2b_flow_beat_revision.py",
+        "experiments/e3_cast_heldout.py",
+        "experiments/e4_next_room_transformer.py",
+        "experiments/e4b_next_room_revision.py",
+        "experiments/e6_harness_selftest.py",
+        "experiments/e7_vjepa2_in_cells.py",
+        "experiments/e8_encoder_swap_leaderboard.py",
+        "experiments/e9_ijepa_stills.py",
+        "experiments/elephant_model.py",
+        "experiments/f1_df_admission.py",
+        "experiments/fd1_frontier_distillation.py",
+        "experiments/ft_grab_swap_repair.py",
+        "experiments/g1_battery_build.py",
+        "experiments/g1_run.py",
+        "experiments/g1c_key_audit.py",
+        "experiments/g1c_verdict_routing.py",
+        "experiments/h1_judgment_holonomy.py",
+        "experiments/ib1a_fly_rule.py",
+        "experiments/ib1b_variable_delay.py",
+        "experiments/ie1_reichardt.py",
+        "experiments/ie2_blob_reader.py",
+        "experiments/ie3_specialist_trunks.py",
+        "experiments/instrument_ramp_law.py",
+        "experiments/ionq2_rung2_battery.py",
+        "experiments/ising2_criticality.py",
+        "experiments/ising_criticality.py",
+        "experiments/laneb_tmux_quilt_spec.py",
+        "experiments/mortar2_decompose.py",
+        "experiments/mortar_test.py",
+        "experiments/mq1_growth.py",
+        "experiments/mq1_shadow.py",
+        "experiments/oracle1.py",
+        "experiments/pidfire_common.py",
+        "experiments/pidfire_pid.py",
+        "experiments/pidfire_sweep.py",
+        "experiments/probe_baseline_remeasure.py",
+        "experiments/probe_canon_rotation.py",
+        "experiments/probe_dispatch_skip.py",
+        "experiments/probe_distinct_board.py",
+        "experiments/probe_ledger_hash.py",
+        "experiments/probe_second_reader.py",
+        "experiments/probe_store_of_record.py",
+        "experiments/prop1_eproc_property.py",
+        "experiments/px0_h3_refire.py",
+        "experiments/px0_ideation_round1.py",
+        "experiments/px1_tree_ceiling.py",
+        "experiments/px1b_threat_locality.py",
+        "experiments/px2_cells.py",
+        "experiments/px2_gardener.py",
+        "experiments/px2_smoke.py",
+        "experiments/px3_distill.py",
+        "experiments/px5_disagreement_map.py",
+        "experiments/px5_permtest.py",
+        "experiments/px6_router.py",
+        "experiments/qc_jev_control.py",
+        "experiments/qg1_exact_census.py",
+        "experiments/qg1_residual.py",
+        "experiments/qg1c_swap_convention.py",
+        "experiments/qg1d_successor.py",
+        "experiments/qg2_fire.py",
+        "experiments/qg2_scale_lane.py",
+        "experiments/qg3_trap_anatomy.py",
+        "experiments/qg6_variance_rescue.py",
+        "experiments/qg7_gen_asymmetry.py",
+        "experiments/qg7b_rerun_correlation.py",
+        "experiments/qo10_projection_ladder.py",
+        "experiments/qo3_horizon.py",
+        "experiments/qo5_birth_probe.py",
+        "experiments/qo6_kill_evidence.py",
+        "experiments/qo6b_forget_cell.py",
+        "experiments/qo6c_forget_cell.py",
+        "experiments/qo6h_evidence_horizon.py",
+        "experiments/qo6n_noise_gap.py",
+        "experiments/qo6p_percell_transfer.py",
+        "experiments/qo6s_good_to_bad.py",
+        "experiments/qo6t_transient_stress.py",
+        "experiments/qo9_lane_vs_stream.py",
+        "experiments/rest_em_loop.py",
+        "experiments/ring_cx0.py",
+        "experiments/ring_cx1.py",
+        "experiments/ring_cx2.py",
+        "experiments/rt1_route_marginal.py",
+        "experiments/s6a_delta_direction.py",
+        "experiments/s6b_memory_tokens.py",
+        "experiments/skill_library.py",
+        "experiments/st1_audit_op_leakage.py",
+        "experiments/st1_quilt_cell_v0.py",
+        "experiments/st3_calibrated_noul.py",
+        "experiments/t5_dial_controller.py",
+        "experiments/t5b_tau_sweep.py",
+        "experiments/tc1_tile_codec.py",
+        "experiments/tc2_tile_codec_retrieval.py",
+        "experiments/tc3_codec_frontier.py",
+        "experiments/tc4_prefix.py",
+        "experiments/tc5_rooms.py",
+        "experiments/tc6_two_face.py",
+        "experiments/turbquant.py",
+        "experiments/viz_frontier.py",
+        "experiments/viz_mq1_cg1.py",
+        "experiments/viz_tc.py",
+        "experiments/vnan1_failopen_redteam.py",
+        "experiments/w5a_reobserve_vs_trace.py",
+        "experiments/w5b2_antirank_primacy.py",
+        "experiments/w5b_lifetime_precision.py",
+        "experiments/x1_reverse_probe.py",
+        "experiments/x2_renderer_transfer.py",
+        "experiments/x3_stats_battery.py",
+        "experiments/x6_extrapolation.py",
+        "experiments/x9_presence_depth.py",
+        "experiments/xp_a2_transfer_grid.py",
+        "experiments/xp_a_instrument_transfer.py",
+        "experiments/xp_a_supplementary.py",
+        "experiments/xp_b_hook/gen_corpus.py",
+        "experiments/xp_b_hook/hooks/qthe_receipt_gate.py",
+        "experiments/xp_b_hook/m4_avalanche.py",
+        "experiments/xp_b_hook/m5_gpu_tick.py",
+        "experiments/xp_b_hook/m5_gpu_ticks_all.py",
+        "experiments/xp_b_hook/m5_run.py",
+        "experiments/xp_b_hook/qthe_receipt.py",
+        "experiments/xp_b_hook/run_all.py",
+        "experiments/xp_c_envelope.py",
+        "experiments/xp_c_providers.py",
+        "experiments/xq0_substrate_consolidation.py",
+        "guard.py",
+        "lanes/pie_minimax_closure.py",
+        "lanes/pie_minimax_closure_cv5.py",
+        "papers/patchwork-experts/run_panel.py",
+        "proposals/propose.py",
+        "proposals/runs/fw2_impl_battery.py",
+        "results/a1_pie/a1_pie_closure.py",
+        "results/a2_ga4444/a2_ga4444.py",
+        "results/a2_ga4444/run_a2.py",
+        "results/a2b_dblthreat/a2b_dblthreat.py",
+        "results/a2b_dblthreat/analyze_geom.py",
+        "results/a2b_dblthreat/analyze_opp.py",
+        "results/a2b_dblthreat/analyze_recon3.py",
+        "results/a5_parity/a5_parity_repro.py",
+        "results/comp2_itemlocal/pilots/c2il_fuse_probe.py",
+        "results/d2_v1/scripts/d2_v1_analysis.py",
+        "results/d2_v1/scripts/d2_v1_common.py",
+        "results/d2_v1/scripts/d2_v1_guard.py",
+        "results/d2_v1/scripts/d2_v1_twins.py",
+        "results/est_freeze/analysis2.py",
+        "results/est_freeze/crossval.py",
+        "results/est_freeze/estimators.py",
+        "results/grader_blindspots/support/build_blindspot_map.py",
+        "results/grader_blindspots/support/repro_blindspots.py",
+        "results/grader_blindspots/support/verify_repair.py",
+        "results/h1_worldgran/h1_worldgran.py",
+        "results/h1b_vision/h1b_vision.py",
+        "results/h5_repair/h5_repair.py",
+        "results/qg1d/src-snapshots/experiments/positive_control.py",
+        "results/qg1d/src-snapshots/experiments/projection_doctrine.py",
+        "results/qg1d/src-snapshots/experiments/synergy.py",
+        "results/qg1d/src-snapshots/root/lanes.py",
+        "results/qg1d/src-snapshots/root/resolver.py",
+        "results/qg1d/src-snapshots/root/resolver_selftest.py",
+        "results/qg1d/src-snapshots/root/test_resolver.py",
+        "results/qg1d/src-snapshots/root/triage.py",
+        "results/qg1d/src-snapshots/sim/collapse_sim.py",
+        "results/qg1d/src-snapshots/sim/tileset_sim.py",
+        "results/ring_cx0/repro/fly_cx.py",
+        "runner.py",
+        "sawyerd/sawyerd.py",
+        "scratch/c2il_fuse_probe.py",
+        "scratch/comp2_baseline.py",
+        "scratch/comp2_bench.py",
+        "scratch/comp2_centroid_probe.py",
+        "scratch/comp2_router_probe.py",
+        "scratch/comp2_verify_r1.py",
+        "scratch/dogfood/extract_sections.py",
+        "scratch/dogfood/luau2/extract.py",
+        "scratch/dogfood/stats/verify_cp.py",
+        "scratch/dogfood/workers/grounded_sweep.py",
+        "scratch/face-dials/face_dials_v0.py",
+        "scratch/face-dials/face_dials_v1.py",
+        "scratch/face-dials/face_dials_v2.py",
+        "scratch/face-dials/face_dials_v3.py",
+        "scratch/g7_live_validation.py",
+        "scratch/gpp/fixture_gate.py",
+        "scratch/gpp/fixture_gate_dead.py",
+        "scratch/grader_blindspots/build_blindspot_map.py",
+        "scratch/grader_blindspots/repro_blindspots.py",
+        "scratch/grader_blindspots/verify_repair.py",
+        "scratch/hw_eproc_gate.py",
+        "scratch/lfm230/lfm230_exp.py",
+        "scratch/lfm230/lfm230_exp2.py",
+        "scratch/nn-image-play/gate_loop.py",
+        "scratch/nn-image-play/gate_v1.py",
+        "scratch/nn-image-play/gate_v2.py",
+        "scratch/nn-image-play/gate_v3.py",
+        "scratch/nn-image-play/gate_v3_finish.py",
+        "scratch/nn-image-play/identity_loop.py",
+        "scratch/nn-image-play/playground/server.py",
+        "scratch/nn-image-play/playground/server_v1.py",
+        "scratch/nn-image-play/sd_smoke.py",
+        "scratch/nn-image-play/v4a_judges.py",
+        "scratch/nn-image-play/v4b_generate.py",
+        "scratch/nn-image-play/v4c_score.py",
+        "scratch/nn-image-play/v5a_board.py",
+        "scratch/nn-image-play/v5b_gate_semantics.py",
+        "scratch/nn-image-play/v5c_crop_dino.py",
+        "scratch/open_terminal/ideation/ideate.py",
+        "scratch/pidfire_timing_probe.py",
+        "scratch/pinch0/cf_embed.py",
+        "scratch/pinch0/distill.py",
+        "scratch/pinch0/graphql_roots.py",
+        "scratch/pinch0/score.py",
+        "scratch/skill-campaign/push_skills.py",
+        "scratch/somrg/pilot_v0.py",
+        "scratch/vnan1_fixture_gate.py",
+        "tests/test_al1_digest_dialect.py",
+        "tests/test_canary.py",
+        "tests/test_degrade_gate.py",
+        "tests/test_pidfire.py",
+        "tests/test_receipts.py",
+        "tests/test_runner.py",
+        "tests/test_seal_guard.py",
+        "tests/test_sig1_prereg_seal.py",
+        "tests/test_vendor_strip_census.py",
+        "tests/test_verdict_gate.py",
+        "tools/__init__.py",
+        "tools/angle_width_gate.py",
+        "tools/auc_sep.py",
+        "tools/binom_gate.py",
+        "tools/calib_gate.py",
+        "tools/canary.py",
+        "tools/chain_guard.py",
+        "tools/checkpoint_guard.py",
+        "tools/chip_probe.py",
+        "tools/chip_route.py",
+        "tools/ci_gate.py",
+        "tools/collapse_gate.py",
+        "tools/commit_cite_check.py",
+        "tools/const_census.py",
+        "tools/contam_gate.py",
+        "tools/control_ladder.py",
+        "tools/corpus_filter.py",
+        "tools/corr_exponent.py",
+        "tools/corr_floor_probe.py",
+        "tools/correlate.py",
+        "tools/death_watch.py",
+        "tools/decision_cell.py",
+        "tools/decoy_census.py",
+        "tools/deepinfra_call.py",
+        "tools/deepinfra_ideate.py",
+        "tools/degeneracy_probe.py",
+        "tools/degrade_gate.py",
+        "tools/det_witness.py",
+        "tools/dial-lib/collect_measure.py",
+        "tools/dial-lib/dial_ruler.py",
+        "tools/dial-lib/midi_to_trace.py",
+        "tools/empnull_floor.py",
+        "tools/ensemble_corr_census.py",
+        "tools/ep1_seal_census.py",
+        "tools/ep1b_seal_census.py",
+        "tools/ep1c_pointer_census.py",
+        "tools/ep1d_pointer_census.py",
+        "tools/eproc.py",
+        "tools/exclu_pool.py",
+        "tools/exit_gate_witness.py",
+        "tools/failopen_redteam.py",
+        "tools/farm_queue_flip.py",
+        "tools/floor_law_fit.py",
+        "tools/floor_scan.py",
+        "tools/forget_cell.py",
+        "tools/fresh_clone_witness.py",
+        "tools/gate_power_probe.py",
+        "tools/gate_property_probe.py",
+        "tools/gate_reads.py",
+        "tools/gen_audit.py",
+        "tools/git_anchor_check.py",
+        "tools/gloss1_loss_liveness.py",
+        "tools/gpu_ramp_receipt.py",
+        "tools/hash_audit_rota.py",
+        "tools/hash_dut.py",
+        "tools/holdout_gate.py",
+        "tools/horizon_witness.py",
+        "tools/ideation_banter.py",
+        "tools/ideation_banter_gpu.py",
+        "tools/json_gate.py",
+        "tools/judge_chunk.py",
+        "tools/k_curve_gate.py",
+        "tools/latency_flat.py",
+        "tools/law_floor_check.py",
+        "tools/law_ks_gate.py",
+        "tools/lit_sweep.py",
+        "tools/local_jev_bench.py",
+        "tools/match_presence.py",
+        "tools/merkle_seal_chain.py",
+        "tools/mut_adequacy.py",
+        "tools/nullvar_calib.py",
+        "tools/onboard.py",
+        "tools/orderstats_floor.py",
+        "tools/param_audit.py",
+        "tools/param_liveness.py",
+        "tools/path1_schedule_census.py",
+        "tools/path1b_steerability.py",
+        "tools/path1c_horizon.py",
+        "tools/perm_ci.py",
+        "tools/pert_audit.py",
+        "tools/power_fit.py",
+        "tools/pr_sweep.py",
+        "tools/prereg_seal.py",
+        "tools/prereg_stamp.py",
+        "tools/proj_lattice.py",
+        "tools/qcell_sim.py",
+        "tools/qmerge_census.py",
+        "tools/ratio_calib_gate.py",
+        "tools/receipt_manifest.py",
+        "tools/regime_rob.py",
+        "tools/reloc_gate.py",
+        "tools/reporter_default_audit.py",
+        "tools/rho_hazard_gate.py",
+        "tools/rota_census.py",
+        "tools/rota_epoch.py",
+        "tools/saturating_fit.py",
+        "tools/saturating_kfit.py",
+        "tools/shadow_census.py",
+        "tools/skill_store.py",
+        "tools/snap_gate.py",
+        "tools/soc_probe.py",
+        "tools/spec_sha.py",
+        "tools/sym_verify.py",
+        "tools/systemone_proxy.py",
+        "tools/target_bisect.py",
+        "tools/test_append_witness.py",
+        "tools/test_skill_semantic.py",
+        "tools/thresh1_trace_divergence.py",
+        "tools/thresh2_granularity_ladder.py",
+        "tools/tie_census.py",
+        "tools/tol_pin.py",
+        "tools/trace_id.py",
+        "tools/transition_kernel.py",
+        "tools/typesafe_batch.py",
+        "tools/vendor_strip_census.py",
+        "tools/verdict_cite_check.py",
+        "tools/verdict_gate.py",
+        "tools/verdict_index.py",
+        "tools/verdict_repro.py",
+        "tools/vexit_check.py",
+        "tools/worstcase_calib.py",
+        "tools/wt_floor.py",
+        "tools/xpb_receipt_hook.py",
+        "train_smoke_autoclaw.py",
+        "training/delta_free/prepare.py",
+        "training/delta_free/smoke_delta_free.py",
+        "training/delta_free/train.py",
+        "training/delta_increment/prepare.py",
+        "training/delta_increment/smoke_delta.py",
+        "training/delta_increment/train.py",
+        "training/delta_seed1337/baseline/prepare.py",
+        "training/delta_seed1337/baseline/train.py",
+        "training/delta_seed1337/free_delta/prepare.py",
+        "training/delta_seed1337/free_delta/train.py",
+        "training/g1_patch.py",
+        "training/glyph_g1/g1_dataset.py",
+        "training/glyph_g1/train.py",
+        "training/keel_k1/k1_cache.py",
+        "training/keel_k1/k1_run.py",
+        "training/keel_k1/k3_boundary.py",
+        "training/keel_k1/k3b_boundary_replicates.py",
+        "training/keel_k1/k3c_diagnose.py"
+      ]
+    },
+    "quilt-gpu-lab-witness": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 2254
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": null,
+      "pushed_at": "2026-12-21T22:09:30Z",
+      "description": "WITNESS. 2026-10-03: I deleted play/quilt-gpu-lab (702MB) after my own precondition check printed STOP. The commit WAS reachable on the remote, so nothing was lost - but a precondition that prints STOP must be OBEYED, not reported. The failure is recorded here so the pattern is findable.",
+      "size": 3,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 2,
+      "has_named_rs_cu_py": false,
+      "wanted": [
+        "README.md"
+      ]
+    },
+    "gpu-kernels": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        },
+        {
+          "kind": "raw-master",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        },
+        {
+          "kind": "raw",
+          "path": "bench_production_v2.cu",
+          "status": 200,
+          "bytes": 15446
+        },
+        {
+          "kind": "raw",
+          "path": "exp50_long_duration_stability.cu",
+          "status": 200,
+          "bytes": 6871
+        },
+        {
+          "kind": "raw",
+          "path": "exp52_temporal_constraints.cu",
+          "status": 200,
+          "bytes": 14614
+        },
+        {
+          "kind": "raw",
+          "path": "exp53_streaming_incremental.cu",
+          "status": 200,
+          "bytes": 9076
+        },
+        {
+          "kind": "raw",
+          "path": "exp54_multivariate_cross_sensor.cu",
+          "status": 200,
+          "bytes": 10603
+        },
+        {
+          "kind": "raw",
+          "path": "flux_production_v2.cu",
+          "status": 200,
+          "bytes": 11418
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Cuda",
+      "pushed_at": "2026-07-12T04:21:13Z",
+      "description": "Preserved workspace artifact",
+      "size": 22,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 9,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "bench_production_v2.cu",
+        "exp50_long_duration_stability.cu",
+        "exp52_temporal_constraints.cu",
+        "exp53_streaming_incremental.cu",
+        "exp54_multivariate_cross_sensor.cu",
+        "flux_production_v2.cu"
+      ]
+    },
+    "gpu-accelerator": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 5149
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 918
+        },
+        {
+          "kind": "raw",
+          "path": "src/dpx.rs",
+          "status": 200,
+          "bytes": 9568
+        },
+        {
+          "kind": "raw",
+          "path": "src/engine.rs",
+          "status": 200,
+          "bytes": 14709
+        },
+        {
+          "kind": "raw",
+          "path": "src/error.rs",
+          "status": 200,
+          "bytes": 2527
+        },
+        {
+          "kind": "raw",
+          "path": "src/graph.rs",
+          "status": 200,
+          "bytes": 8892
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 2102
+        },
+        {
+          "kind": "raw",
+          "path": "src/memory.rs",
+          "status": 200,
+          "bytes": 6687
+        },
+        {
+          "kind": "raw",
+          "path": "src/types.rs",
+          "status": 200,
+          "bytes": 3567
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "Rust",
+      "pushed_at": "2026-04-14T10:15:24Z",
+      "description": "GPU acceleration layer for WebGPU and compute shaders - browser-based high-performance computing",
+      "size": 61,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 25,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/dpx.rs",
+        "src/engine.rs",
+        "src/error.rs",
+        "src/graph.rs",
+        "src/lib.rs",
+        "src/memory.rs",
+        "src/types.rs"
+      ]
+    },
+    "async-gpu-dispatch": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 6010
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 347
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 7929
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "Rust",
+      "pushed_at": "2026-06-13T21:09:01Z",
+      "description": "Experiment: async GPU kernel dispatch modeled on open-parallel's tokio-style runtime. Tests how futures, channels, and task scheduling compose with GPU command queues.",
+      "size": 16,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 10,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/lib.rs"
+      ]
+    },
+    "constraint-gpu-kernels": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 6723
+        },
+        {
+          "kind": "raw",
+          "path": "bench/bench_all.cu",
+          "status": 200,
+          "bytes": 5325
+        },
+        {
+          "kind": "raw",
+          "path": "bench/bench_check.cu",
+          "status": 200,
+          "bytes": 3327
+        },
+        {
+          "kind": "raw",
+          "path": "bench/bench_drift.cu",
+          "status": 200,
+          "bytes": 2035
+        },
+        {
+          "kind": "raw",
+          "path": "bench/bench_norm.cu",
+          "status": 200,
+          "bytes": 4082
+        },
+        {
+          "kind": "raw",
+          "path": "examples/narrows_gpu.cu",
+          "status": 200,
+          "bytes": 5539
+        },
+        {
+          "kind": "raw",
+          "path": "examples/quickstart.cu",
+          "status": 200,
+          "bytes": 2607
+        },
+        {
+          "kind": "raw",
+          "path": "src/check_kernel.cu",
+          "status": 200,
+          "bytes": 3265
+        },
+        {
+          "kind": "raw",
+          "path": "src/drift_kernel.cu",
+          "status": 200,
+          "bytes": 3912
+        },
+        {
+          "kind": "raw",
+          "path": "src/eisenstein_kernel.cu",
+          "status": 200,
+          "bytes": 3870
+        },
+        {
+          "kind": "raw",
+          "path": "src/histogram_kernel.cu",
+          "status": 200,
+          "bytes": 1708
+        },
+        {
+          "kind": "raw",
+          "path": "src/norm_kernel.cu",
+          "status": 200,
+          "bytes": 3618
+        },
+        {
+          "kind": "raw",
+          "path": "src/reduce_kernel.cu",
+          "status": 200,
+          "bytes": 3118
+        },
+        {
+          "kind": "raw",
+          "path": "src/util.cu",
+          "status": 200,
+          "bytes": 1050
+        },
+        {
+          "kind": "raw",
+          "path": "test/test_all.cu",
+          "status": 200,
+          "bytes": 9828
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Cuda",
+      "pushed_at": "2026-05-09T23:14:23Z",
+      "description": "Production CUDA kernels for constraint theory \u2014 341B constr/s on RTX 4050",
+      "size": 18,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 19,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "bench/bench_all.cu",
+        "bench/bench_check.cu",
+        "bench/bench_drift.cu",
+        "bench/bench_norm.cu",
+        "examples/narrows_gpu.cu",
+        "examples/quickstart.cu",
+        "src/check_kernel.cu",
+        "src/drift_kernel.cu",
+        "src/eisenstein_kernel.cu",
+        "src/histogram_kernel.cu",
+        "src/norm_kernel.cu",
+        "src/reduce_kernel.cu",
+        "src/util.cu",
+        "test/test_all.cu"
+      ]
+    },
+    "metal-profile": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 271
+        },
+        {
+          "kind": "raw",
+          "path": "src/worker.ts",
+          "status": 200,
+          "bytes": 7923
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "TypeScript",
+      "pushed_at": "2026-04-13T17:56:15Z",
+      "description": "Hardware capability profiling and benchmarking for bare metal vessels",
+      "size": 3,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 5,
+      "has_named_rs_cu_py": false,
+      "wanted": [
+        "README.md",
+        "src/worker.ts"
+      ]
+    },
+    "metal-sentinel": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 256
+        },
+        {
+          "kind": "raw",
+          "path": "src/worker.ts",
+          "status": 200,
+          "bytes": 13032
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "TypeScript",
+      "pushed_at": "2026-04-13T17:56:15Z",
+      "description": "Hardware health monitoring and predictive maintenance",
+      "size": 4,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 5,
+      "has_named_rs_cu_py": false,
+      "wanted": [
+        "README.md",
+        "src/worker.ts"
+      ]
+    },
+    "flux-isa-thor": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        },
+        {
+          "kind": "raw-master",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": null,
+      "pushed_at": "2026-07-12T04:15:53Z",
+      "description": "Preserved workspace artifact",
+      "size": 1,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 2,
+      "has_named_rs_cu_py": false,
+      "wanted": [
+        "README.md"
+      ]
+    },
+    "bc-thor": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README",
+          "status": 200,
+          "bytes": 2259
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/amalgamate.py",
+          "status": 200,
+          "bytes": 7224
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/__init__.py",
+          "status": 200,
+          "bytes": 250
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/antglob.py",
+          "status": 200,
+          "bytes": 7907
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/batchbuild.py",
+          "status": 200,
+          "bytes": 11483
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/fixeol.py",
+          "status": 200,
+          "bytes": 2218
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/licenseupdater.py",
+          "status": 200,
+          "bytes": 3962
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/tarball.py",
+          "status": 200,
+          "bytes": 2234
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/doxybuild.py",
+          "status": 200,
+          "bytes": 7411
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/cleantests.py",
+          "status": 200,
+          "bytes": 490
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/generate_expected.py",
+          "status": 200,
+          "bytes": 576
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/pyjsontestrunner.py",
+          "status": 200,
+          "bytes": 2353
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/runjsontests.py",
+          "status": 200,
+          "bytes": 8262
+        },
+        {
+          "kind": "raw",
+          "path": "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/rununittests.py",
+          "status": 200,
+          "bytes": 2922
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": null,
+      "pushed_at": "2026-10-20T17:01:23Z",
+      "description": "Bridge Command ship simulator",
+      "size": 574535,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 4317,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/amalgamate.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/__init__.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/antglob.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/batchbuild.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/fixeol.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/licenseupdater.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/devtools/tarball.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/doxybuild.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/cleantests.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/generate_expected.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/pyjsontestrunner.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/runjsontests.py",
+        "src/libs/OpenXR/OpenXR-SDK-main/src/external/jsoncpp/test/rununittests.py"
+      ]
+    },
+    "context-lattice": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 989
+        },
+        {
+          "kind": "raw",
+          "path": "src/worker.ts",
+          "status": 200,
+          "bytes": 6935
+        },
+        {
+          "kind": "raw",
+          "path": "AGENT.md",
+          "status": 200,
+          "bytes": 620
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "TypeScript",
+      "pushed_at": "2026-06-08T11:05:42Z",
+      "description": "Multi-dimensional context organization across fleet",
+      "size": 7,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 8,
+      "has_named_rs_cu_py": false,
+      "wanted": [
+        "README.md",
+        "src/worker.ts",
+        "AGENT.md"
+      ]
+    },
+    "lau-symplectic-agent": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 10217
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 434
+        },
+        {
+          "kind": "raw",
+          "path": "src/decision.rs",
+          "status": 200,
+          "bytes": 11042
+        },
+        {
+          "kind": "raw",
+          "path": "src/hamiltonian.rs",
+          "status": 200,
+          "bytes": 10726
+        },
+        {
+          "kind": "raw",
+          "path": "src/integrator.rs",
+          "status": 200,
+          "bytes": 12639
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 845
+        },
+        {
+          "kind": "raw",
+          "path": "src/liouville.rs",
+          "status": 200,
+          "bytes": 10319
+        },
+        {
+          "kind": "raw",
+          "path": "src/phase_space.rs",
+          "status": 200,
+          "bytes": 9163
+        },
+        {
+          "kind": "raw",
+          "path": "src/poisson.rs",
+          "status": 200,
+          "bytes": 12069
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Rust",
+      "pushed_at": "2026-07-12T04:44:40Z",
+      "description": "lau-symplectic-agent",
+      "size": 26,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 15,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/decision.rs",
+        "src/hamiltonian.rs",
+        "src/integrator.rs",
+        "src/lib.rs",
+        "src/liouville.rs",
+        "src/phase_space.rs",
+        "src/poisson.rs"
+      ]
+    },
+    "lau-symplectic-topology": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 5944
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 633
+        },
+        {
+          "kind": "raw",
+          "path": "src/agent_phase.rs",
+          "status": 200,
+          "bytes": 9324
+        },
+        {
+          "kind": "raw",
+          "path": "src/arnold.rs",
+          "status": 200,
+          "bytes": 7715
+        },
+        {
+          "kind": "raw",
+          "path": "src/capacity.rs",
+          "status": 200,
+          "bytes": 9221
+        },
+        {
+          "kind": "raw",
+          "path": "src/embedding.rs",
+          "status": 200,
+          "bytes": 7506
+        },
+        {
+          "kind": "raw",
+          "path": "src/floer.rs",
+          "status": 200,
+          "bytes": 10581
+        },
+        {
+          "kind": "raw",
+          "path": "src/lagrangian.rs",
+          "status": 200,
+          "bytes": 9608
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 437
+        },
+        {
+          "kind": "raw",
+          "path": "src/moment_map.rs",
+          "status": 200,
+          "bytes": 7935
+        },
+        {
+          "kind": "raw",
+          "path": "src/reduction.rs",
+          "status": 200,
+          "bytes": 5563
+        },
+        {
+          "kind": "raw",
+          "path": "src/symplectic_form.rs",
+          "status": 200,
+          "bytes": 7417
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "Rust",
+      "pushed_at": "2026-12-27T17:17:30Z",
+      "description": "Symplectic topology: capacities, Lagrangian submanifolds, moment maps, Floer homology, and symplectic reduction",
+      "size": 70,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 19,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/agent_phase.rs",
+        "src/arnold.rs",
+        "src/capacity.rs",
+        "src/embedding.rs",
+        "src/floer.rs",
+        "src/lagrangian.rs",
+        "src/lib.rs",
+        "src/moment_map.rs",
+        "src/reduction.rs",
+        "src/symplectic_form.rs"
+      ]
+    },
+    "symplectic-opt": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 2036
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 388
+        },
+        {
+          "kind": "raw",
+          "path": "src/conservation.rs",
+          "status": 200,
+          "bytes": 4609
+        },
+        {
+          "kind": "raw",
+          "path": "src/hamiltonian.rs",
+          "status": 200,
+          "bytes": 6745
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 1082
+        },
+        {
+          "kind": "raw",
+          "path": "src/natural_gradient.rs",
+          "status": 200,
+          "bytes": 8691
+        },
+        {
+          "kind": "raw",
+          "path": "src/symplectic.rs",
+          "status": 200,
+          "bytes": 6487
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Rust",
+      "pushed_at": "2026-12-27T15:23:36Z",
+      "description": "Symplectic optimization \u2014 Hamiltonian integrators, conservation laws, natural gradient descent on Riemannian manifolds",
+      "size": 6260,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 20,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/conservation.rs",
+        "src/hamiltonian.rs",
+        "src/lib.rs",
+        "src/natural_gradient.rs",
+        "src/symplectic.rs"
+      ]
+    },
+    "symplectic-opt-rs": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 18662
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 196
+        },
+        {
+          "kind": "raw",
+          "path": "src/conservation.rs",
+          "status": 200,
+          "bytes": 4508
+        },
+        {
+          "kind": "raw",
+          "path": "src/hamiltonian.rs",
+          "status": 200,
+          "bytes": 4625
+        },
+        {
+          "kind": "raw",
+          "path": "src/integrator.rs",
+          "status": 200,
+          "bytes": 5741
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 1362
+        },
+        {
+          "kind": "raw",
+          "path": "src/natural_gradient.rs",
+          "status": 200,
+          "bytes": 4445
+        },
+        {
+          "kind": "raw",
+          "path": "src/optimizer.rs",
+          "status": 200,
+          "bytes": 3543
+        },
+        {
+          "kind": "raw",
+          "path": "src/symplectic.rs",
+          "status": 200,
+          "bytes": 4189
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Rust",
+      "pushed_at": "2026-07-12T04:44:32Z",
+      "description": null,
+      "size": 25,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 16,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "src/conservation.rs",
+        "src/hamiltonian.rs",
+        "src/integrator.rs",
+        "src/lib.rs",
+        "src/natural_gradient.rs",
+        "src/optimizer.rs",
+        "src/symplectic.rs"
+      ]
+    },
+    "gpu-experiments": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        },
+        {
+          "kind": "raw-master",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        },
+        {
+          "kind": "raw",
+          "path": "exp01_warp_shuffle.cu",
+          "status": 200,
+          "bytes": 5262
+        },
+        {
+          "kind": "raw",
+          "path": "exp02_shared_memory_bank.cu",
+          "status": 200,
+          "bytes": 5309
+        },
+        {
+          "kind": "raw",
+          "path": "exp03_tensor_cores.cu",
+          "status": 200,
+          "bytes": 5943
+        },
+        {
+          "kind": "raw",
+          "path": "exp04_bandwidth_bottleneck.cu",
+          "status": 200,
+          "bytes": 5248
+        },
+        {
+          "kind": "raw",
+          "path": "exp05_memory_layouts.cu",
+          "status": 200,
+          "bytes": 7352
+        },
+        {
+          "kind": "raw",
+          "path": "exp06_multipass_strategies.cu",
+          "status": 200,
+          "bytes": 7037
+        },
+        {
+          "kind": "raw",
+          "path": "exp07_vram_scaling.cu",
+          "status": 200,
+          "bytes": 7345
+        },
+        {
+          "kind": "raw",
+          "path": "exp08_fp16_precision.cu",
+          "status": 200,
+          "bytes": 8574
+        },
+        {
+          "kind": "raw",
+          "path": "exp09_quantization.cu",
+          "status": 200,
+          "bytes": 8738
+        },
+        {
+          "kind": "raw",
+          "path": "exp10_int8_differential.cu",
+          "status": 200,
+          "bytes": 4417
+        },
+        {
+          "kind": "raw",
+          "path": "exp11_int8_warp256.cu",
+          "status": 200,
+          "bytes": 6478
+        },
+        {
+          "kind": "raw",
+          "path": "exp12_atomic_aggregation.cu",
+          "status": 200,
+          "bytes": 6701
+        },
+        {
+          "kind": "raw",
+          "path": "exp13_streaming_monitoring.cu",
+          "status": 200,
+          "bytes": 5254
+        },
+        {
+          "kind": "raw",
+          "path": "exp14_async_pipeline.cu",
+          "status": 200,
+          "bytes": 7943
+        },
+        {
+          "kind": "raw",
+          "path": "exp15_multistream_domains.cu",
+          "status": 200,
+          "bytes": 5583
+        },
+        {
+          "kind": "raw",
+          "path": "exp16_edge_cases.cu",
+          "status": 200,
+          "bytes": 4696
+        },
+        {
+          "kind": "raw",
+          "path": "exp17_power_efficiency.cu",
+          "status": 200,
+          "bytes": 5202
+        },
+        {
+          "kind": "raw",
+          "path": "exp18_mixed_constraints.cu",
+          "status": 200,
+          "bytes": 6517
+        },
+        {
+          "kind": "raw",
+          "path": "exp19_adaptive_ordering.cu",
+          "status": 200,
+          "bytes": 6312
+        },
+        {
+          "kind": "raw",
+          "path": "exp20_production_kernel.cu",
+          "status": 200,
+          "bytes": 7699
+        },
+        {
+          "kind": "raw",
+          "path": "exp22_power_measurement.cu",
+          "status": 200,
+          "bytes": 5023
+        },
+        {
+          "kind": "raw",
+          "path": "exp23_sparse_constraints.cu",
+          "status": 200,
+          "bytes": 7822
+        },
+        {
+          "kind": "raw",
+          "path": "exp24_timeseries_simulation.cu",
+          "status": 200,
+          "bytes": 5261
+        },
+        {
+          "kind": "raw",
+          "path": "exp25_warmstart_latency.cu",
+          "status": 200,
+          "bytes": 4057
+        },
+        {
+          "kind": "raw",
+          "path": "exp26_error_localization.cu",
+          "status": 200,
+          "bytes": 7747
+        },
+        {
+          "kind": "raw",
+          "path": "exp27_multi_sensor_batch.cu",
+          "status": 200,
+          "bytes": 7512
+        },
+        {
+          "kind": "raw",
+          "path": "exp28_hotswap_bounds.cu",
+          "status": 200,
+          "bytes": 5702
+        },
+        {
+          "kind": "raw",
+          "path": "exp29_pinned_memory.cu",
+          "status": 200,
+          "bytes": 5809
+        },
+        {
+          "kind": "raw",
+          "path": "exp30_incremental_update.cu",
+          "status": 200,
+          "bytes": 6844
+        },
+        {
+          "kind": "raw",
+          "path": "exp31_saturation_semantics.cu",
+          "status": 200,
+          "bytes": 8947
+        },
+        {
+          "kind": "raw",
+          "path": "exp32_production_validation.cu",
+          "status": 200,
+          "bytes": 7556
+        },
+        {
+          "kind": "raw",
+          "path": "exp33_cuda_graphs_production.cu",
+          "status": 200,
+          "bytes": 8910
+        },
+        {
+          "kind": "raw",
+          "path": "exp34_reduction_strategy.cu",
+          "status": 200,
+          "bytes": 7276
+        },
+        {
+          "kind": "raw",
+          "path": "exp35_multi_gpu_partitioning.cu",
+          "status": 200,
+          "bytes": 6017
+        },
+        {
+          "kind": "raw",
+          "path": "exp36_const_memory.cu",
+          "status": 200,
+          "bytes": 7567
+        },
+        {
+          "kind": "raw",
+          "path": "exp37_occupancy_sweep.cu",
+          "status": 200,
+          "bytes": 2952
+        },
+        {
+          "kind": "raw",
+          "path": "exp38_aviation_constraints.cu",
+          "status": 200,
+          "bytes": 5541
+        },
+        {
+          "kind": "raw",
+          "path": "exp39_nuclear_constraints.cu",
+          "status": 200,
+          "bytes": 7113
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Cuda",
+      "pushed_at": "2026-07-12T04:21:06Z",
+      "description": "Preserved workspace artifact",
+      "size": 4053,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 81,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "exp01_warp_shuffle.cu",
+        "exp02_shared_memory_bank.cu",
+        "exp03_tensor_cores.cu",
+        "exp04_bandwidth_bottleneck.cu",
+        "exp05_memory_layouts.cu",
+        "exp06_multipass_strategies.cu",
+        "exp07_vram_scaling.cu",
+        "exp08_fp16_precision.cu",
+        "exp09_quantization.cu",
+        "exp10_int8_differential.cu",
+        "exp11_int8_warp256.cu",
+        "exp12_atomic_aggregation.cu",
+        "exp13_streaming_monitoring.cu",
+        "exp14_async_pipeline.cu",
+        "exp15_multistream_domains.cu",
+        "exp16_edge_cases.cu",
+        "exp17_power_efficiency.cu",
+        "exp18_mixed_constraints.cu",
+        "exp19_adaptive_ordering.cu",
+        "exp20_production_kernel.cu",
+        "exp22_power_measurement.cu",
+        "exp23_sparse_constraints.cu",
+        "exp24_timeseries_simulation.cu",
+        "exp25_warmstart_latency.cu",
+        "exp26_error_localization.cu",
+        "exp27_multi_sensor_batch.cu",
+        "exp28_hotswap_bounds.cu",
+        "exp29_pinned_memory.cu",
+        "exp30_incremental_update.cu",
+        "exp31_saturation_semantics.cu",
+        "exp32_production_validation.cu",
+        "exp33_cuda_graphs_production.cu",
+        "exp34_reduction_strategy.cu",
+        "exp35_multi_gpu_partitioning.cu",
+        "exp36_const_memory.cu",
+        "exp37_occupancy_sweep.cu",
+        "exp38_aviation_constraints.cu",
+        "exp39_nuclear_constraints.cu"
+      ]
+    },
+    "plato-gpu": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        },
+        {
+          "kind": "raw-master",
+          "path": "README.md",
+          "status": 404,
+          "bytes": 14
+        },
+        {
+          "kind": "raw",
+          "path": "plato-gpu.cu",
+          "status": 200,
+          "bytes": 17265
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "main",
+      "language": "Cuda",
+      "pushed_at": "2026-07-12T04:57:56Z",
+      "description": "\ud83d\udda5\ufe0f PLATO GPU compute bridge",
+      "size": 6,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 3,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "plato-gpu.cu"
+      ]
+    },
+    "flux-gpu": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 3787
+        },
+        {
+          "kind": "raw",
+          "path": "batch_check_kernel.cu",
+          "status": 200,
+          "bytes": 7555
+        },
+        {
+          "kind": "raw",
+          "path": "bfs_kernel.cu",
+          "status": 200,
+          "bytes": 5360
+        },
+        {
+          "kind": "raw",
+          "path": "exact_check_kernel.cu",
+          "status": 200,
+          "bytes": 5999
+        },
+        {
+          "kind": "raw",
+          "path": "hyperbolic_kernel.cu",
+          "status": 200,
+          "bytes": 6994
+        },
+        {
+          "kind": "raw",
+          "path": "sediment_kernel.cu",
+          "status": 200,
+          "bytes": 6676
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "Cuda",
+      "pushed_at": "2026-07-12T04:14:58Z",
+      "description": "CUDA micro-experiments for constraint engine \u2014 24.9B checks/sec on RTX 4050. Sediment, BFS, hyperbolic on GPU.",
+      "size": 84,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 15,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "batch_check_kernel.cu",
+        "bfs_kernel.cu",
+        "exact_check_kernel.cu",
+        "hyperbolic_kernel.cu",
+        "sediment_kernel.cu"
+      ]
+    },
+    "flux-vm-gpu": {
+      "fetches": [
+        {
+          "kind": "repo",
+          "status": 200
+        },
+        {
+          "kind": "tree",
+          "status": 200
+        },
+        {
+          "kind": "raw",
+          "path": "README.md",
+          "status": 200,
+          "bytes": 1246
+        },
+        {
+          "kind": "raw",
+          "path": "Cargo.toml",
+          "status": 200,
+          "bytes": 238
+        },
+        {
+          "kind": "raw",
+          "path": "cuda/eisenstein.cuh",
+          "status": 200,
+          "bytes": 4110
+        },
+        {
+          "kind": "raw",
+          "path": "src/batch.rs",
+          "status": 200,
+          "bytes": 5326
+        },
+        {
+          "kind": "raw",
+          "path": "src/lib.rs",
+          "status": 200,
+          "bytes": 351
+        },
+        {
+          "kind": "raw",
+          "path": "src/opcodes.rs",
+          "status": 200,
+          "bytes": 2769
+        },
+        {
+          "kind": "raw",
+          "path": "src/vm.rs",
+          "status": 200,
+          "bytes": 12999
+        }
+      ],
+      "repo_status": 200,
+      "default_branch": "master",
+      "language": "Rust",
+      "pushed_at": "2026-07-12T04:16:59Z",
+      "description": "GPU-batch FLUX constraint VM \u2014 evaluate thousands of constraint programs in parallel on CUDA",
+      "size": 11,
+      "tree_status": 200,
+      "truncated": false,
+      "blob_count": 10,
+      "has_named_rs_cu_py": true,
+      "wanted": [
+        "README.md",
+        "Cargo.toml",
+        "cuda/eisenstein.cuh",
+        "src/batch.rs",
+        "src/lib.rs",
+        "src/opcodes.rs",
+        "src/vm.rs"
+      ]
+    }
+  },
+  "dead": {
+    "navier-stokes": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/navier-stokes"
+    },
+    "lattice-boltzmann-rs": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/lattice-boltzmann-rs"
+    },
+    "lbm": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/lbm"
+    },
+    "d3q19": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/d3q19"
+    },
+    "d3q27": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/d3q27"
+    },
+    "ternary-q32": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/ternary-q32"
+    },
+    "gpu-nbody": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/gpu-nbody"
+    },
+    "nbody-cuda": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/nbody-cuda"
+    },
+    "leapfrog-integrator": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/leapfrog-integrator"
+    },
+    "yoshida-integrator": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/yoshida-integrator"
+    },
+    "ising-model": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/ising-model"
+    },
+    "potts-model": {
+      "status": 404,
+      "url": "https://api.github.com/repos/SuperInstance/potts-model"
+    }
+  },
+  "started": "2026-12-31T05:48:02Z",
+  "ended": "2026-12-31T06:12:43Z"
+}

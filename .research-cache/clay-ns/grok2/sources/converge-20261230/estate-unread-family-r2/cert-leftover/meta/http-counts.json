@@ -1,0 +1,17 @@
+{
+  "crates.io": {
+    "404": 4,
+    "200": 15
+  },
+  "github.com": {
+    "404": 4,
+    "200": 15
+  },
+  "static.crates.io": {
+    "200": 15
+  },
+  "raw.githubusercontent.com": {
+    "200": 57,
+    "404": 54
+  }
+}

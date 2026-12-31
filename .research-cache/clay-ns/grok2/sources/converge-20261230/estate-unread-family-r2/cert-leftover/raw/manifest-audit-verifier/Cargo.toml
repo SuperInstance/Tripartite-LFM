@@ -1,0 +1,38 @@
+[package]
+name = "manifest-audit-verifier"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+description = "Prove an audit pipeline consumed exactly the crate outputs it claims: line-based MAV1/MAV2 consumption manifests, SHA-256 artifact and tree-digest verification, registry-snapshot version agreement, and cross-crate edge consistency."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["manifest", "audit", "sha256", "provenance", "supply-chain"]
+categories = ["no-std", "cryptography", "command-line-utilities"]
+# Keep the builder's off-duty note out of the published package.
+exclude = ["off-duty.md"]
+documentation = "https://docs.rs/manifest-audit-verifier"
+repository = "https://github.com/SuperInstance/manifest-audit-verifier"
+homepage = "https://crates.io/crates/manifest-audit-verifier"
+
+[features]
+default = ["std"]
+std = []
+
+[lib]
+name = "manifest_audit_verifier"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mav-verify"
+path = "src/main.rs"
+required-features = ["std"]
+
+[dependencies]
+# Zero external dependencies: the MAV1 parser, the SHA-256 implementation and
+# the version-range algebra are all in-crate.
+
+[dev-dependencies]
+# Zero external dependencies.
+
+[profile.release]
+overflow-checks = true

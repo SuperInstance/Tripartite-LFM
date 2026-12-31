@@ -1,0 +1,26 @@
+HTTP/2 200 
+cache-control: max-age=300
+content-security-policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+content-type: text/plain; charset=utf-8
+etag: "09fb6f739e13066e142053959fee373103f578eab9974c65358ca8e688a39140"
+strict-transport-security: max-age=31536000
+x-content-type-options: nosniff
+x-frame-options: deny
+x-xss-protection: 1; mode=block
+x-github-request-id: F19A:250D60:508E2:150A45:6B35F535
+x-github-edge-region: westus2
+accept-ranges: bytes
+date: Thu, 31 Dec 2026 06:24:54 GMT
+via: 1.1 varnish
+x-served-by: cache-bfi-kbfi7400099-BFI
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1798698294.040412,VS0,VE115
+vary: Authorization,Accept-Encoding
+access-control-allow-origin: *
+cross-origin-resource-policy: cross-origin
+x-fastly-request-id: 52ca53678cc6edd73ad76170d0214809486454bd
+expires: Thu, 31 Dec 2026 06:29:54 GMT
+source-age: 0
+content-length: 4044
+

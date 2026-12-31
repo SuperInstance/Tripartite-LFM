@@ -1,0 +1,16 @@
+.github/workflows/ci.yml
+.gitignore
+AGENT.md
+Cargo.toml
+INTEGRATION.md
+LICENSE
+README.md
+memory/JOURNAL.md
+src/conservation.rs
+src/hamiltonian.rs
+src/integrator.rs
+src/lib.rs
+src/natural_gradient.rs
+src/optimizer.rs
+src/symplectic.rs
+tests/integration_tests.rs

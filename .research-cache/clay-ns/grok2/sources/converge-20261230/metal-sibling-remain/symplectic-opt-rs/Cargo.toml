@@ -1,0 +1,9 @@
+[package]
+name = "symplectic-opt"
+version = "0.1.0"
+edition = "2021"
+description = "Symplectic geometry for optimization and Hamiltonian systems"
+license = "MIT"
+
+[dependencies]
+nalgebra = "0.33"

@@ -1,0 +1,8 @@
+.github/workflows/ci.yml
+.gitignore
+AGENT.md
+LICENSE
+README.md
+memory/JOURNAL.md
+src/worker.ts
+wrangler.toml

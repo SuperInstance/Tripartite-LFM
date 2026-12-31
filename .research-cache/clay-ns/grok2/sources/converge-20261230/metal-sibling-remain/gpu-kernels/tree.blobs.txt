@@ -1,0 +1,9 @@
+.gitignore
+LICENSE
+bench_production_v2.cu
+exp50_long_duration_stability.cu
+exp52_temporal_constraints.cu
+exp53_streaming_incremental.cu
+exp54_multivariate_cross_sensor.cu
+flux_embedded.h
+flux_production_v2.cu
