@@ -246,3 +246,11 @@ Access window: 2026-12-31T04:26:08Z–04:34:01Z. Parent spot-check at 04:35Z: `l
 | lau-stochastic-processes | 0.1.1 | f64 stochastic simulators |
 
 `phi-lattice` moved from the earlier inventory’s 0.6.3 to 0.6.4. Search returned 20 of 60 `user:SuperInstance lattice` hits; the other 40 were not fetched. The note’s verdict: no leftover lattice crate fetched in that pass certifies a continuum operator.
+
+### Conservation r2 fold `[verified-by-fetch]` from `audit-conservation-spectral-r2.md`
+
+Access window: 2026-12-31T04:25:44Z–04:34:02Z. `audit-conservation-spectral.md` was left unchanged. All eight named lookups returned HTTP 200. Parent re-read of the landed live-audit HEAD JSON matched the eight SHAs in that note, including `conservation-spectral-core` `28c326a18e31e568f849ebcfe4e9fcaa96fe1b14` and `mixing-certificates` `10c4358ab2f465410cd7528f25618fab11162c00`. crates.io spot-check this parent pass: `conservation-spectral-topology-rs` 404 and package `conservation-spectral-topology` 0.1.0; `conservation-sheaf-flow-rs` 404 and package `conservation-sheaf-flow` 0.2.3; `mixing-certificates` 0.1.1; `conservation-spectral-core` 0.2.1. Landed `mixing-certificates` `src/lib.rs:313-317` returns `Result<MixingCertificate, CannotCertify>`. Search returned 20 of 204 `user:SuperInstance conservation` hits. The note’s verdict: none of the fetched conservation crates certifies a continuum conservation law or a Navier–Stokes residual. Tests were not re-run.
+
+### Hodge r2 fold `[verified-by-fetch]` from `audit-hodge-r2.md`
+
+Access window: 2026-12-31T04:25:32Z–04:35:06Z. `audit-hodge.md` was left unchanged. All 10 named lookups returned HTTP 200. Landed live-audit `hodge-exact` HEAD is `73bc0f3cbae1a527d526435bfcbd77c83c3f7140`. Landed `src/lib.rs:1-6` and `:219-232` match the note: exact rational split, `verify` checks reconstruction and pairwise orthogonality with no epsilon. `spectral-gap` `src/lib.rs:1-14` remains a graph-Laplacian Ritz residual enclosure. The note fetched 43 extra search hits and queried crates.io on neither named nor extra rows. The note’s verdict: no fetched Hodge crate certifies a continuum operator or a Navier–Stokes residual. A later parent GitHub re-fetch of the named Hodge repos hit HTTP 403 rate limit after the conservation lookups; those 403s are not treated as 404s. Tests were not re-run.
