@@ -1,0 +1,642 @@
+// ── Trit ──────────────────────────────────────────────────────────────────────
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, serde::Serialize, serde::Deserialize)]
+#[repr(i8)]
+pub enum Trit {
+    Neg = -1,
+    Zero = 0,
+    Pos = 1,
+}
+
+impl Trit {
+    pub fn from_i8(v: i8) -> Option<Self> {
+        match v {
+            -1 => Some(Trit::Neg),
+            0 => Some(Trit::Zero),
+            1 => Some(Trit::Pos),
+            _ => None,
+        }
+    }
+
+    pub fn to_i8(self) -> i8 {
+        self as i8
+    }
+
+    pub fn majority(a: Trit, b: Trit, c: Trit) -> Trit {
+        let s = a.to_i8() as i16 + b.to_i8() as i16 + c.to_i8() as i16;
+        if s > 0 { Trit::Pos } else if s < 0 { Trit::Neg } else { Trit::Zero }
+    }
+}
+
+impl From<i8> for Trit {
+    fn from(v: i8) -> Self {
+        Trit::from_i8(v).expect("Trit value must be -1, 0, or 1")
+    }
+}
+
+impl From<Trit> for i8 {
+    fn from(t: Trit) -> Self {
+        t.to_i8()
+    }
+}
+
+// ── WaveletLevel ─────────────────────────────────────────────────────────────
+
+#[derive(Clone, Debug, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+pub struct WaveletLevel {
+    pub coarse: Vec<Trit>,
+    /// Detail residuals as raw i8 values (range -2..=2).
+    /// original[i] = coarse[i/3].to_i8() + detail[i]  (exact, no mod needed).
+    pub detail: Vec<i8>,
+    /// Conservation constant: sum of all input trits at this level.
+    /// Satisfies: coarse_sum * 3 + detail_sum == conservation.
+    pub conservation: i32,
+}
+
+// ── TernaryWavelet ───────────────────────────────────────────────────────────
+
+#[derive(Clone, Debug, serde::Serialize, serde::Deserialize)]
+pub struct TernaryWavelet {
+    pub levels: Vec<WaveletLevel>,
+    pub residual: Vec<Trit>,
+    pub original_len: usize,
+}
+
+// ── Fidelity ─────────────────────────────────────────────────────────────────
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+pub struct Fidelity {
+    pub p: usize,
+    pub q: usize,
+}
+
+impl Fidelity {
+    pub fn full(total_levels: usize) -> Self {
+        Fidelity { p: total_levels, q: total_levels }
+    }
+
+    pub fn coarsest() -> Self {
+        Fidelity { p: 1, q: 1 }
+    }
+
+    pub fn retains_detail_at(&self, level_index: usize) -> bool {
+        let finest_dropped = self.q.saturating_sub(self.p);
+        level_index >= finest_dropped
+    }
+}
+
+// ── ConservationProof / Violation ────────────────────────────────────────────
+
+#[derive(Clone, Debug, PartialEq, serde::Serialize, serde::Deserialize)]
+pub struct ConservationProof {
+    pub constant: i32,
+    pub level_checks: Vec<(usize, i32, i32, i32)>,
+}
+
+#[derive(Clone, Debug, PartialEq, thiserror::Error, serde::Serialize, serde::Deserialize)]
+#[error("Conservation violation at level {level}: expected {expected}, got {actual}")]
+pub struct Violation {
+    pub level: usize,
+    pub expected: i32,
+    pub actual: i32,
+}
+
+// ── Error types ──────────────────────────────────────────────────────────────
+
+#[derive(Clone, Debug, PartialEq, thiserror::Error)]
+pub enum CompareError {
+    #[error("Level out of bounds: max_a={max_a}, max_b={max_b}, requested={requested}")]
+    LevelOutOfBounds { max_a: usize, max_b: usize, requested: usize },
+}
+
+#[derive(Clone, Debug, PartialEq, thiserror::Error)]
+pub enum WaveletError {
+    #[error("Empty input")]
+    EmptyInput,
+}
+
+#[derive(Clone, Debug, PartialEq, thiserror::Error)]
+pub enum BottleError {
+    #[error("Truncated: expected {expected} bytes, got {got}")]
+    Truncated { expected: usize, got: usize },
+    #[error("Invalid trit at byte {byte}, bit_pos {bit_pos}")]
+    InvalidTrit { byte: u8, bit_pos: u8 },
+    #[error("Level mismatch: declared {declared}, found {found}")]
+    LevelMismatch { declared: usize, found: usize },
+    #[error("Invalid detail value {value} at index {index}")]
+    InvalidDetailValue { value: i8, index: usize },
+}
+
+// ── Helpers ──────────────────────────────────────────────────────────────────
+
+fn next_power_of_3(n: usize) -> usize {
+    if n == 0 { return 1; }
+    let mut p = 1;
+    while p < n { p *= 3; }
+    p
+}
+
+// ── Decompose ────────────────────────────────────────────────────────────────
+
+pub fn decompose(trits: &[i8], depth: usize) -> TernaryWavelet {
+    assert!(!trits.is_empty(), "cannot decompose empty input");
+
+    let original_len = trits.len();
+    let padded_len = next_power_of_3(original_len);
+
+    let mut signal: Vec<Trit> = trits.iter().map(|&v| Trit::from(v)).collect();
+    signal.resize(padded_len, Trit::Zero);
+
+    let max_depth = if depth == 0 {
+        let mut d = 0;
+        let mut n = padded_len;
+        while n >= 3 { n /= 3; d += 1; }
+        d
+    } else {
+        depth
+    };
+
+    let mut levels = Vec::new();
+
+    for _ in 0..max_depth {
+        if signal.len() < 3 { break; }
+
+        let n = signal.len() / 3;
+        let mut coarse = Vec::with_capacity(n);
+        let mut detail = Vec::with_capacity(signal.len());
+
+        for chunk in signal.chunks_exact(3) {
+            let gamma = Trit::majority(chunk[0], chunk[1], chunk[2]);
+            coarse.push(gamma);
+            for &t in chunk.iter() {
+                detail.push(t.to_i8() - gamma.to_i8());
+            }
+        }
+
+        let input_sum: i32 = signal.iter().map(|t| t.to_i8() as i32).sum();
+
+        levels.push(WaveletLevel {
+            coarse,
+            detail,
+            conservation: input_sum,
+        });
+
+        signal = levels.last().unwrap().coarse.clone();
+    }
+
+    TernaryWavelet {
+        levels,
+        residual: signal,
+        original_len,
+    }
+}
+
+// ── Recompose ────────────────────────────────────────────────────────────────
+
+pub fn recompose(wavelet: &TernaryWavelet, fidelity: Fidelity) -> Vec<i8> {
+    let num_levels = wavelet.levels.len();
+    if num_levels == 0 {
+        return wavelet.residual.iter()
+            .take(wavelet.original_len)
+            .map(|t| t.to_i8())
+            .collect();
+    }
+
+    let mut signal_i8: Vec<i8> = wavelet.residual.iter().map(|t| t.to_i8()).collect();
+
+    // Walk from coarsest level (index num_levels-1) back to finest (index 0)
+    for level_idx in (0..num_levels).rev() {
+        let level = &wavelet.levels[level_idx];
+        let mut expanded = Vec::with_capacity(signal_i8.len() * 3);
+
+        for (i, &gamma) in signal_i8.iter().enumerate() {
+            let base = [gamma; 3];
+            if fidelity.retains_detail_at(level_idx) {
+                let detail_chunk = &level.detail[i * 3..(i + 1) * 3];
+                for j in 0..3 {
+                    expanded.push(base[j] + detail_chunk[j]);
+                }
+            } else {
+                // No detail → just repeat coarse
+                expanded.extend_from_slice(&base);
+            }
+        }
+        signal_i8 = expanded;
+    }
+
+    // Trim to original length
+    signal_i8.truncate(wavelet.original_len);
+    signal_i8
+}
+
+// ── Compare ──────────────────────────────────────────────────────────────────
+
+pub fn compare_at_scale(
+    a: &TernaryWavelet,
+    b: &TernaryWavelet,
+    level: usize,
+) -> Result<Trit, CompareError> {
+    let max_a = a.levels.len();
+    let max_b = b.levels.len();
+
+    if level >= max_a || level >= max_b {
+        return Err(CompareError::LevelOutOfBounds { max_a, max_b, requested: level });
+    }
+
+    let coarse_a = &a.levels[level].coarse;
+    let coarse_b = &b.levels[level].coarse;
+
+    let len = coarse_a.len().max(coarse_b.len());
+    let mut sum_diff: i32 = 0;
+    for i in 0..len {
+        let va = if i < coarse_a.len() { coarse_a[i].to_i8() as i32 } else { 0 };
+        let vb = if i < coarse_b.len() { coarse_b[i].to_i8() as i32 } else { 0 };
+        sum_diff += va - vb;
+    }
+
+    Ok(if sum_diff > 0 { Trit::Pos } else if sum_diff < 0 { Trit::Neg } else { Trit::Zero })
+}
+
+// ── Conservation Audit ───────────────────────────────────────────────────────
+
+pub fn conservation_audit(wavelet: &TernaryWavelet) -> Result<ConservationProof, Violation> {
+    let mut level_checks = Vec::new();
+    let mut constant: Option<i32> = None;
+
+    for (level_idx, level) in wavelet.levels.iter().enumerate() {
+        let coarse_sum: i32 = level.coarse.iter().map(|t| t.to_i8() as i32).sum::<i32>() * 3;
+        let detail_sum: i32 = level.detail.iter().map(|&d| d as i32).sum();
+        let computed = coarse_sum + detail_sum;
+
+        if computed != level.conservation {
+            return Err(Violation {
+                level: level_idx,
+                expected: level.conservation,
+                actual: computed,
+            });
+        }
+
+        if let Some(c) = constant {
+            if c != level.conservation {
+                // Different levels may have different sums (that's fine; we still verify per-level)
+            }
+        }
+        constant = Some(level.conservation);
+
+        level_checks.push((level_idx, coarse_sum, detail_sum, level.conservation));
+    }
+
+    Ok(ConservationProof {
+        constant: constant.unwrap_or(0),
+        level_checks,
+    })
+}
+
+// ── Bottle Serialization ─────────────────────────────────────────────────────
+
+fn pack_trits(trits: &[Trit]) -> Vec<u8> {
+    let mut out = Vec::with_capacity((trits.len() + 3) / 4);
+    for chunk in trits.chunks(4) {
+        let mut byte: u8 = 0;
+        for (i, &t) in chunk.iter().enumerate() {
+            let bits: u8 = match t {
+                Trit::Neg => 0b00,
+                Trit::Zero => 0b01,
+                Trit::Pos => 0b10,
+            };
+            byte |= bits << (i * 2);
+        }
+        out.push(byte);
+    }
+    out
+}
+
+fn unpack_trits(data: &[u8], count: usize) -> Result<Vec<Trit>, BottleError> {
+    let mut trits = Vec::with_capacity(count);
+    for i in 0..count {
+        let byte_idx = i / 4;
+        let bit_pos = ((i % 4) * 2) as u8;
+        if byte_idx >= data.len() {
+            return Err(BottleError::Truncated { expected: byte_idx + 1, got: data.len() });
+        }
+        let bits = (data[byte_idx] >> bit_pos) & 0b11;
+        let trit = match bits {
+            0b00 => Trit::Neg,
+            0b01 => Trit::Zero,
+            0b10 => Trit::Pos,
+            _ => return Err(BottleError::InvalidTrit { byte: data[byte_idx], bit_pos }),
+        };
+        trits.push(trit);
+    }
+    Ok(trits)
+}
+
+/// Encode a usize as a varint (LEB128).
+fn encode_varint(mut val: usize) -> Vec<u8> {
+    let mut out = Vec::new();
+    loop {
+        let mut byte = (val & 0x7F) as u8;
+        val >>= 7;
+        if val > 0 { byte |= 0x80; }
+        out.push(byte);
+        if val == 0 { break; }
+    }
+    out
+}
+
+fn decode_varint(data: &[u8], offset: &mut usize) -> Result<usize, BottleError> {
+    let mut val: usize = 0;
+    let mut shift: usize = 0;
+    loop {
+        if *offset >= data.len() {
+            return Err(BottleError::Truncated { expected: *offset + 1, got: data.len() });
+        }
+        let byte = data[*offset];
+        *offset += 1;
+        val |= ((byte & 0x7F) as usize) << shift;
+        if byte & 0x80 == 0 { break; }
+        shift += 7;
+    }
+    Ok(val)
+}
+
+fn read_i32_le(data: &[u8], offset: &mut usize) -> Result<i32, BottleError> {
+    if *offset + 4 > data.len() {
+        return Err(BottleError::Truncated { expected: *offset + 4, got: data.len() });
+    }
+    let val = i32::from_le_bytes([data[*offset], data[*offset + 1], data[*offset + 2], data[*offset + 3]]);
+    *offset += 4;
+    Ok(val)
+}
+
+pub fn to_bottle(wavelet: &TernaryWavelet) -> Vec<u8> {
+    let mut out = Vec::new();
+    out.extend(encode_varint(wavelet.original_len));
+    out.extend(encode_varint(wavelet.levels.len()));
+    out.extend(encode_varint(wavelet.residual.len()));
+    out.extend(pack_trits(&wavelet.residual));
+
+    for level in &wavelet.levels {
+        out.extend(encode_varint(level.coarse.len()));
+        out.extend(pack_trits(&level.coarse));
+        // Detail stored as raw i8 bytes (values -2..=2)
+        out.extend(encode_varint(level.detail.len()));
+        for &d in &level.detail {
+            // Encode signed: map {-2,-1,0,1,2} → {0,1,2,3,4}
+            out.push((d + 2) as u8);
+        }
+        out.extend(&level.conservation.to_le_bytes());
+    }
+
+    out
+}
+
+pub fn from_bottle(data: &[u8]) -> Result<TernaryWavelet, BottleError> {
+    let mut offset = 0usize;
+
+    let original_len = decode_varint(data, &mut offset)?;
+    let num_levels = decode_varint(data, &mut offset)?;
+    let residual_len = decode_varint(data, &mut offset)?;
+
+    let packed_residual_bytes = (residual_len + 3) / 4;
+    if offset + packed_residual_bytes > data.len() {
+        return Err(BottleError::Truncated { expected: offset + packed_residual_bytes, got: data.len() });
+    }
+    let residual = unpack_trits(&data[offset..offset + packed_residual_bytes], residual_len)?;
+    offset += packed_residual_bytes;
+
+    let mut levels = Vec::with_capacity(num_levels);
+    for _ in 0..num_levels {
+        let coarse_len = decode_varint(data, &mut offset)?;
+        let packed_coarse_bytes = (coarse_len + 3) / 4;
+        if offset + packed_coarse_bytes > data.len() {
+            return Err(BottleError::Truncated { expected: offset + packed_coarse_bytes, got: data.len() });
+        }
+        let coarse = unpack_trits(&data[offset..offset + packed_coarse_bytes], coarse_len)?;
+        offset += packed_coarse_bytes;
+
+        let detail_len = decode_varint(data, &mut offset)?;
+        if offset + detail_len > data.len() {
+            return Err(BottleError::Truncated { expected: offset + detail_len, got: data.len() });
+        }
+        let mut detail = Vec::with_capacity(detail_len);
+        for i in 0..detail_len {
+            let raw = data[offset + i];
+            let val = raw as i8 - 2;
+            if val < -2 || val > 2 {
+                return Err(BottleError::InvalidDetailValue { value: val, index: i });
+            }
+            detail.push(val);
+        }
+        offset += detail_len;
+
+        let conservation = read_i32_le(data, &mut offset)?;
+        levels.push(WaveletLevel { coarse, detail, conservation });
+    }
+
+    Ok(TernaryWavelet { levels, residual, original_len })
+}
+
+// ── Tests ────────────────────────────────────────────────────────────────────
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_decompose_basic() {
+        // [1,1,-1,0,0,0] → padded to 9
+        let input: Vec<i8> = vec![1, 1, -1, 0, 0, 0];
+        let w = decompose(&input, 1);
+        assert_eq!(w.levels.len(), 1);
+        assert_eq!(w.original_len, 6);
+        // Triple (1,1,-1): majority=1, detail=[0,0,-2]
+        // Triple (0,0,0): majority=0, detail=[0,0,0]
+        // Triple (0,0,0) padding: majority=0, detail=[0,0,0]
+        assert_eq!(w.levels[0].coarse.len(), 3);
+        assert_eq!(w.levels[0].detail.len(), 9);
+        assert_eq!(w.levels[0].coarse[0], Trit::Pos);
+        assert_eq!(w.levels[0].detail[0], 0);
+        assert_eq!(w.levels[0].detail[1], 0);
+        assert_eq!(w.levels[0].detail[2], -2);
+    }
+
+    #[test]
+    fn test_roundtrip_full_fidelity() {
+        let input: Vec<i8> = vec![1, -1, 0, 0, 1, -1, -1, 0, 1, 1, 1, 1, -1, -1, 0, 0, 0, 1,
+                                  1, 0, -1, -1, 1, 0, 0, -1, -1];
+        let w = decompose(&input, 0);
+        let reconstructed = recompose(&w, Fidelity::full(w.levels.len()));
+        assert_eq!(reconstructed, input);
+    }
+
+    #[test]
+    fn test_partial_fidelity() {
+        // Use a power-of-3 input (27) so padding doesn't interfere
+        let input: Vec<i8> = vec![1, -1, 0, 0, 1, -1, -1, 0, 1,
+                                  1, 1, 1, -1, -1, 0, 0, 0, 1,
+                                  1, 0, -1, -1, 1, 0, 0, -1, -1];
+        let w = decompose(&input, 3);
+        assert_eq!(w.levels.len(), 3);
+
+        let full = recompose(&w, Fidelity::full(3));
+        assert_eq!(full, input);
+
+        // With p=1, q=3: retain only coarsest detail, drop levels 0 and 1
+        // The finest 2 detail bands are dropped; only level 2's detail is used.
+        let low = recompose(&w, Fidelity { p: 1, q: 3 });
+
+        // With p=2, q=3: drop finest detail only
+        let mid = recompose(&w, Fidelity { p: 2, q: 3 });
+
+        // Verify monotonicity: hamming distance to original should increase
+        // as fidelity decreases
+        let d_full = hamming(&input, &full);
+        let d_mid = hamming(&input, &mid);
+        let d_low = hamming(&input, &low);
+        assert!(d_full <= d_mid);
+        assert!(d_mid <= d_low);
+    }
+
+    fn hamming(a: &[i8], b: &[i8]) -> usize {
+        a.iter().zip(b.iter()).filter(|(x, y)| x != y).count()
+    }
+
+    #[test]
+    fn test_conservation_holds() {
+        let input: Vec<i8> = vec![1, 0, -1, 1, 1, 0, -1, 0, 1, 0, 0, 0, 1, -1, 1, 0, 1, -1,
+                                  -1, -1, 0, 1, 0, 0, 0, -1, 1];
+        let w = decompose(&input, 0);
+        let proof = conservation_audit(&w).unwrap();
+        assert_eq!(proof.level_checks.len(), w.levels.len());
+        for (_, coarse_sum, detail_sum, total) in &proof.level_checks {
+            assert_eq!(coarse_sum + detail_sum, *total);
+        }
+    }
+
+    #[test]
+    fn test_conservation_violation_detected() {
+        let input: Vec<i8> = vec![1, 0, -1, 1, 1, 0, -1, 0, 1];
+        let mut w = decompose(&input, 0);
+        w.levels[0].conservation = 999;
+        let result = conservation_audit(&w);
+        assert!(result.is_err());
+        let v = result.unwrap_err();
+        assert_eq!(v.level, 0);
+        assert_eq!(v.expected, 999);
+    }
+
+    #[test]
+    fn test_compare_at_scale() {
+        // a is overall positive, b is overall negative
+        let a: Vec<i8> = vec![1, 1, 1, 1, 0, 0, 0, 0, 0];
+        let b: Vec<i8> = vec![-1, -1, -1, 0, 0, 0, 0, 0, 0];
+        let wa = decompose(&a, 2);
+        let wb = decompose(&b, 2);
+
+        // Level 0 coarse: a=[1,0,0], b=[-1,0,0] → sum_diff=2 → Pos
+        let result = compare_at_scale(&wa, &wb, 0).unwrap();
+        assert_eq!(result, Trit::Pos);
+
+        // Same input should compare as Zero
+        let wc = decompose(&a, 2);
+        let same = compare_at_scale(&wa, &wc, 0).unwrap();
+        assert_eq!(same, Trit::Zero);
+    }
+
+    #[test]
+    fn test_empty_input() {
+        let result = std::panic::catch_unwind(|| decompose(&[], 0));
+        assert!(result.is_err());
+    }
+
+    #[test]
+    fn test_single_trit() {
+        let w = decompose(&[1], 0);
+        // 1 trit → padded to 1 → no decomposition possible (need 3)
+        assert!(w.levels.is_empty());
+        assert_eq!(w.residual, vec![Trit::Pos]);
+    }
+
+    #[test]
+    fn test_deep_decomposition() {
+        // 27 trits, depth 3 → 3 levels
+        let input: Vec<i8> = vec![1, 0, -1, 1, 1, 0, -1, 0, 1, 0, 0, 0, 1, -1, 1, 0, 1, -1,
+                                  -1, -1, 0, 1, 0, 0, 0, -1, 1];
+        let w = decompose(&input, 3);
+        assert_eq!(w.levels.len(), 3);
+
+        // Verify level sizes
+        assert_eq!(w.levels[0].coarse.len(), 9);
+        assert_eq!(w.levels[1].coarse.len(), 3);
+        assert_eq!(w.levels[2].coarse.len(), 1);
+
+        // Verify conservation at all levels
+        let proof = conservation_audit(&w).unwrap();
+        assert_eq!(proof.level_checks.len(), 3);
+
+        // Round-trip should work
+        let reconstructed = recompose(&w, Fidelity::full(3));
+        assert_eq!(reconstructed, input);
+    }
+
+    #[test]
+    fn test_bottle_round_trip() {
+        let input: Vec<i8> = vec![1, -1, 0, 0, 1, -1, -1, 0, 1, 1, 1, 1,
+                                  -1, -1, 0, 0, 0, 1, 1, 0, -1, -1, 1, 0];
+        let w = decompose(&input, 0);
+        let bytes = to_bottle(&w);
+        let restored = from_bottle(&bytes).unwrap();
+
+        assert_eq!(restored.original_len, w.original_len);
+        assert_eq!(restored.levels.len(), w.levels.len());
+        assert_eq!(restored.residual, w.residual);
+        for (i, (a, b)) in restored.levels.iter().zip(&w.levels).enumerate() {
+            assert_eq!(a.coarse, b.coarse, "coarse mismatch at level {i}");
+            assert_eq!(a.detail, b.detail, "detail mismatch at level {i}");
+        }
+
+        let reconstructed = recompose(&restored, Fidelity::full(restored.levels.len()));
+        assert_eq!(reconstructed, input);
+    }
+
+    #[test]
+    fn test_bottle_rejects_truncated() {
+        let input: Vec<i8> = vec![1, 0, -1, 0, 1, -1, -1, 0, 1];
+        let w = decompose(&input, 0);
+        let mut bytes = to_bottle(&w);
+        bytes.truncate(bytes.len() / 2);
+        let result = from_bottle(&bytes);
+        assert!(matches!(result, Err(BottleError::Truncated { .. })));
+    }
+
+    #[test]
+    fn test_round_trip_padded() {
+        let input: Vec<i8> = vec![1, 0, -1, 1, 1, 0, -1, 0, 1, 0];
+        let w = decompose(&input, 0);
+        let reconstructed = recompose(&w, Fidelity::full(w.levels.len()));
+        assert_eq!(&reconstructed[..10], &input[..]);
+    }
+
+    #[test]
+    fn test_all_zeros() {
+        let input: Vec<i8> = vec![0; 27];
+        let w = decompose(&input, 3);
+        let proof = conservation_audit(&w).unwrap();
+        assert_eq!(proof.constant, 0);
+        for level in &w.levels {
+            assert!(level.coarse.iter().all(|t| *t == Trit::Zero));
+            assert!(level.detail.iter().all(|&d| d == 0));
+        }
+    }
+
+    #[test]
+    fn test_all_positive() {
+        let input: Vec<i8> = vec![1; 9];
+        let w = decompose(&input, 2);
+        for level in &w.levels {
+            assert!(level.coarse.iter().all(|t| *t == Trit::Pos));
+            assert!(level.detail.iter().all(|&d| d == 0));
+        }
+    }
+}

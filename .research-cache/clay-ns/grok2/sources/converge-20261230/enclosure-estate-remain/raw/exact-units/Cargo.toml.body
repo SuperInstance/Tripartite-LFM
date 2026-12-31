@@ -1,0 +1,28 @@
+
+
+[package]
+name = "exact-units"
+version = "0.1.2"
+edition = "2021"
+description = "Exact rational unit conversion and dimensional checks with typed errors. Zero deps, no_std, forbid(unsafe). Factors are exact-by-definition i128 rationals with checked arithmetic; the float path is explicitly approximate."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/exact-units"
+repository = "https://github.com/SuperInstance/exact-units"
+homepage = "https://crates.io/crates/exact-units"
+keywords = ["unit-conversion", "dimensional-analysis", "si-units", "measurement", "units"]
+categories = ["science", "no-std", "mathematics", "no-std::no-alloc"]
+rust-version = "1.79"
+
+[lib]
+name = "exact_units"
+path = "src/lib.rs"
+
+[dependencies]
+# zero external dependencies
+
+[dev-dependencies]
+# zero external dependencies
+
+[profile.release]
+overflow-checks = true

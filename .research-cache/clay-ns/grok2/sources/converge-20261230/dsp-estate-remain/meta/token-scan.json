@@ -1,0 +1,133 @@
+{
+  "navier": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "stokes": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "leray": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "incompressible": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "viscosity": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "continuum": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "certificate": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "enclosure": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "residual": {
+    "line_hits": 19,
+    "files": 2,
+    "rows": [
+      "raw/superinstance-ternary-wavelet/README.md.body:7:Classical wavelet theory operates on real-valued or binary signals. Ternary computation \u2014 where every value is in {-1, 0, +1} \u2014 has no standard multi-resolution analysis. This crat",
+      "raw/superinstance-ternary-wavelet/README.md.body:81:**Core types:** `Trit` (enum: Neg/Zero/Pos), `WaveletLevel` (coarse + detail + conservation), `TernaryWavelet` (levels + residual), `Fidelity` (p/q retention control).",
+      "raw/superinstance-ternary-wavelet/README.md.body:88:- **\u03b7 (eta)**: the detail residuals \u2014 local perturbation information",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:48:/// Detail residuals as raw i8 values (range -2..=2).",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:61:pub residual: Vec<Trit>,",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:189:residual: signal,",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:199:return wavelet.residual.iter()",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:205:let mut signal_i8: Vec<i8> = wavelet.residual.iter().map(|t| t.to_i8()).collect();",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:376:out.extend(encode_varint(wavelet.residual.len()));",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:377:out.extend(pack_trits(&wavelet.residual));",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:399:let residual_len = decode_varint(data, &mut offset)?;",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:401:let packed_residual_bytes = (residual_len + 3) / 4;",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:402:if offset + packed_residual_bytes > data.len() {",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:403:return Err(BottleError::Truncated { expected: offset + packed_residual_bytes, got: data.len() });",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:405:let residual = unpack_trits(&data[offset..offset + packed_residual_bytes], residual_len)?;",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:406:offset += packed_residual_bytes;",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:437:Ok(TernaryWavelet { levels, residual, original_len })",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:558:assert_eq!(w.residual, vec![Trit::Pos]);",
+      "raw/superinstance-ternary-wavelet/src__lib.rs.body:593:assert_eq!(restored.residual, w.residual);"
+    ]
+  },
+  "fourier": {
+    "line_hits": 23,
+    "files": 7,
+    "rows": [
+      "raw/fourier-optics/Cargo.toml.body:2:name = \"fourier-optics\"",
+      "raw/fourier-optics/Cargo.toml.body:4:description = \"Fourier Optics \u2014 Rust implementation with the SuperInstance polyformalism canary wired in.\"",
+      "raw/fourier-optics/Cargo.toml.body:6:repository = \"https://github.com/SuperInstance/fourier-optics\"",
+      "raw/fourier-optics/Cargo.toml.body:9:keywords = [\"fourier-optics\"]",
+      "raw/fourier-optics/Cargo.toml.body:11:homepage = \"https://github.com/SuperInstance/fourier-optics\"",
+      "raw/fourier-optics/Cargo.toml.body:12:documentation = \"https://docs.rs/fourier-optics\"",
+      "raw/fourier-optics/README.md.body:1:# fourier-optics: DFT, Inverse DFT, and Fresnel Diffraction in Rust",
+      "raw/fourier-optics/README.md.body:3:A zero-dependency implementation of the Discrete Fourier Transform, its inverse, Fresnel diffraction propagation, and power spectrum analysis. Designed for scalar diffraction theor",
+      "raw/fourier-optics/README.md.body:7:Fourier optics is the mathematical foundation of modern imaging, holography, optical computing, and electromagnetic wave propagation analysis. The DFT connects the spatial domain (",
+      "raw/fourier-optics/README.md.body:11:### Discrete Fourier Transform (DFT)",
+      "raw/fourier-optics/README.md.body:70:use fourier_optics::{dft, idft, power_spectrum};",
+      "raw/fourier-optics/README.md.body:84:use fourier_optics::fresnel_propagate;",
+      "raw/fourier-optics/README.md.body:106:- Goodman, J. W. (2005). *Introduction to Fourier Optics* (3rd ed.). Roberts & Company.",
+      "raw/fourier-optics/README.md.body:107:- Bracewell, R. N. (2000). *The Fourier Transform and Its Applications* (3rd ed.). McGraw-Hill.",
+      "raw/fourier-optics/src__lib.rs.body:1:/// 1D Discrete Fourier Transform (naive O(n\u00b2))",
+      "raw/fourier-optics/tests__canary.rs.body:3://! `fourier_optics::fnv1a64` is FNV-1a 64, the same digest every other substrate in the",
+      "raw/fourier-optics/tests__canary.rs.body:11:fourier_optics::fnv1a64(\"caf\u00e9 \u0394 \u65e5\u672c\u8a9e\".as_bytes()),",
+      "raw/fourier-optics/tests__canary.rs.body:18:assert!(fourier_optics::canary_holds());",
+      "raw/ternary-signals/Cargo.toml.body:5:description = \"Signal processing for ternary data with Fourier analysis, autocorrelation, spectral density, and frequency detection using integer/fixed-point math\"",
+      "raw/ternary-signals/Cargo.toml.body:9:keywords = [\"ternary\", \"signal\", \"fourier\", \"dsp\", \"no-std\"]",
+      "raw/ternary-signals/README.md.body:11:The challenge: how do you perform Fourier analysis, autocorrelation, and frequency detection on ternary data without floating point? The answer lies in **fixed-point arithmetic**: ",
+      "raw/ternary-signals/src__lib.rs.body:3://! Provides Fourier analysis (ternary DFT), autocorrelation, spectral density,",
+      "raw/ternary-signals/src__lib.rs.body:172:/// Compute the Discrete Fourier Transform of a ternary signal."
+    ]
+  },
+  "fft": {
+    "line_hits": 5,
+    "files": 3,
+    "rows": [
+      "raw/fourier-optics/README.md.body:26:**Complexity**: O(N\u00b2) \u2014 the naive DFT. For production use, replace with FFT (O(N log N)).",
+      "raw/fourier-optics/README.md.body:62:| `dft` | O(N\u00b2) | O(N) | Naive, no FFT |",
+      "raw/fourier-optics/README.md.body:102:This crate is a **\u03b3 (gamma)** module in the \u03b3 + \u03b7 = C framework \u2014 pure mathematical transforms with no side effects, no I/O, and full determinism. It provides the physical modeling",
+      "raw/ternary-signal-flow/Cargo.toml.body:5:description = \"Experiment: ternary signal flow through GPU processing pipeline. Tests quantization, filtering, FFT-like transforms, and reconstruction fidelity with ternary {-1,0,+",
+      "raw/ternary-signals/README.md.body:94:1. **FFT for ternary signals** \u2014 The O(N\u00b2) DFT limits practical signal length. Would a radix-2 or radix-3 FFT adapted for fixed-point arithmetic provide meaningful speedup?"
+    ]
+  },
+  "no_std": {
+    "line_hits": 5,
+    "files": 2,
+    "rows": [
+      "raw/ternary-signals/README.md.body:3:**Fixed-point signal processing for ternary data: DFT, autocorrelation, spectral density, frequency detection, and cross-correlation \u2014 no floating point, no_std compatible.**",
+      "raw/ternary-signals/README.md.body:11:The challenge: how do you perform Fourier analysis, autocorrelation, and frequency detection on ternary data without floating point? The answer lies in **fixed-point arithmetic**: ",
+      "raw/ternary-signals/README.md.body:82:This crate proves that meaningful signal processing is possible on ternary data using only integer arithmetic. The no_std, no-float design makes it deployable on any platform Rust ",
+      "raw/ternary-signals/README.md.body:100:`ternary-signals` is the analysis layer of the ternary fleet. It consumes ternary data from `ternary-walk` (walk trajectory analysis), `ternary-irradiate` (damage signal analysis),",
+      "raw/ternary-signals/src__lib.rs.body:8:#![no_std]"
+    ]
+  },
+  "i128": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "Interval": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  },
+  "Grid3": {
+    "line_hits": 0,
+    "files": 0,
+    "rows": []
+  }
+}

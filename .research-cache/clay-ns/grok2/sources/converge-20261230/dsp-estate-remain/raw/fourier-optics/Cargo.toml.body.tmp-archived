@@ -1,0 +1,15 @@
+[package]
+name = "fourier-optics"
+version = "0.1.0"
+description = "Fourier Optics — Rust implementation with the SuperInstance polyformalism canary wired in."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/fourier-optics"
+edition = "2021"
+
+keywords = ["fourier-optics"]
+
+homepage = "https://github.com/SuperInstance/fourier-optics"
+documentation = "https://docs.rs/fourier-optics"
+readme = "README.md"
+categories = ["mathematics", "science"]
+[dependencies]

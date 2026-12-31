@@ -1,0 +1,999 @@
+{
+  "started": "2026-12-31T06:57:31Z",
+  "repos": {
+    "fir-filter": {
+      "name": "fir-filter",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "fir-filter",
+      "pushed_at": "2026-12-27T15:22:33Z",
+      "fork": false,
+      "archived": false,
+      "size": 20,
+      "stargazers_count": 1,
+      "full_name": "SuperInstance/fir-filter",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/fir-filter/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "d0df990ddbfcbdd5b7db516eac3ba47e3cfbd682",
+        "entry_count": 25,
+        "blob_count": 19,
+        "impl_candidates": 10,
+        "impl_opened_cap": 8,
+        "tree_large": true,
+        "opened_impl": [
+          "src/bandpass.rs",
+          "src/error.rs",
+          "src/highpass.rs",
+          "src/lib.rs",
+          "src/lowpass.rs",
+          "src/sinc.rs",
+          "src/window.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [
+          "tests/response.rs",
+          "examples/contract_example.rs"
+        ],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "CHANGELOG.md",
+          "CONTRACT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "crates_status": "200",
+      "crates_max_version": "0.2.1",
+      "crates_name": "fir-filter",
+      "crates_repository": "https://github.com/SuperInstance/fir-filter",
+      "crates_description": "Finite impulse response filter design: windowed sinc, Hamming/Hann/Blackman windows, lowpass/highpass/bandpass"
+    },
+    "iir-filter": {
+      "name": "iir-filter",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "IIR filter design in pure Rust \u2014 Butterworth, Chebyshev Type I/II, biquad cascade, frequency response analysis",
+      "pushed_at": "2026-07-12T04:26:44Z",
+      "fork": false,
+      "archived": false,
+      "size": 12,
+      "stargazers_count": 1,
+      "full_name": "SuperInstance/iir-filter",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/iir-filter/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "9762b8d1e717d7d870ffad7774a9dffa26cd2a7a",
+        "entry_count": 18,
+        "blob_count": 14,
+        "impl_candidates": 7,
+        "impl_opened_cap": 7,
+        "tree_large": false,
+        "opened_impl": [
+          "src/biquad.rs",
+          "src/butterworth.rs",
+          "src/cascade.rs",
+          "src/chebyshev.rs",
+          "src/lib.rs",
+          "src/response.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "crates_status": "404"
+    },
+    "wavelet-core": {
+      "name": "wavelet-core",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "Wavelet transform core library for SuperInstance signal processing",
+      "pushed_at": "2026-07-12T04:53:44Z",
+      "fork": false,
+      "archived": false,
+      "size": 12,
+      "stargazers_count": 1,
+      "full_name": "SuperInstance/wavelet-core",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/wavelet-core/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "ccca0a3df0c1f097236909b1ef2d4717eb9baad4",
+        "entry_count": 18,
+        "blob_count": 14,
+        "impl_candidates": 7,
+        "impl_opened_cap": 7,
+        "tree_large": false,
+        "opened_impl": [
+          "src/cwt.rs",
+          "src/daubechies.rs",
+          "src/denoise.rs",
+          "src/haar.rs",
+          "src/lib.rs",
+          "src/threshold.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "crates_status": "404"
+    },
+    "fourier-optics": {
+      "name": "fourier-optics",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "A Rust library for Fourier Optics",
+      "pushed_at": "2026-12-27T05:41:49Z",
+      "fork": false,
+      "archived": false,
+      "size": 21,
+      "stargazers_count": 0,
+      "full_name": "SuperInstance/fourier-optics",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/fourier-optics/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "876dae51ab9e00f7d8c14fa6a4ec23e5b06b5f49",
+        "entry_count": 13,
+        "blob_count": 9,
+        "impl_candidates": 3,
+        "impl_opened_cap": 3,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml",
+          "tests/canary.rs"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "Cargo.lock",
+          "LICENSE-APACHE",
+          "LICENSE-MIT"
+        ]
+      },
+      "crates_status": "200",
+      "crates_max_version": "0.1.0",
+      "crates_name": "fourier-optics",
+      "crates_repository": "https://github.com/SuperInstance/fourier-optics",
+      "crates_description": "Fourier Optics \u2014 Rust implementation with the SuperInstance polyformalism canary wired in."
+    },
+    "kalman-filter": {
+      "name": "kalman-filter",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "A Rust library for Kalman Filter",
+      "pushed_at": "2026-12-26T09:49:12Z",
+      "fork": false,
+      "archived": false,
+      "size": 29,
+      "stargazers_count": 1,
+      "full_name": "SuperInstance/kalman-filter",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/kalman-filter/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "371789b60f99e034227048bc8ff26bc8ae013926",
+        "entry_count": 12,
+        "blob_count": 9,
+        "impl_candidates": 3,
+        "impl_opened_cap": 3,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "src/main.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".github/workflows/publish.yml",
+          ".gitignore",
+          "Cargo.lock",
+          "LICENSE"
+        ]
+      },
+      "crates_status": "200",
+      "crates_max_version": "0.1.2",
+      "crates_name": "kalman_filter",
+      "crates_repository": null,
+      "crates_description": "An OpenCV-like kalman filter"
+    },
+    "ternary-signals": {
+      "name": "ternary-signals",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "Ternary signal processing: convolution, filtering, spectral analysis on {-1, 0, +1} signals",
+      "pushed_at": "2026-12-29T15:43:20Z",
+      "fork": false,
+      "archived": false,
+      "size": 29,
+      "stargazers_count": 0,
+      "full_name": "SuperInstance/ternary-signals",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/ternary-signals/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "f1931f9134b67f6afecf47083aa5a6c8b283b141",
+        "entry_count": 20,
+        "blob_count": 15,
+        "impl_candidates": 2,
+        "impl_opened_cap": 2,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "ARCHITECTURE.md",
+          "CONTRIBUTING.md",
+          "Cargo.lock",
+          "GETTING_STARTED.md",
+          "LICENSE",
+          "PLUG_AND_PLAY.md",
+          "docs/FUTURE-INTEGRATION.md",
+          "docs/MIGRATION.md",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "crates_status": "200",
+      "crates_max_version": "0.1.0",
+      "crates_name": "ternary-signals",
+      "crates_repository": "https://github.com/SuperInstance/ternary-signals",
+      "crates_description": "Signal processing for ternary data with Fourier analysis, autocorrelation, spectral density, and frequency detection using integer/fixed-point math"
+    },
+    "ternary-signal-flow": {
+      "name": "ternary-signal-flow",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "Experiment: ternary signal flow through GPU processing pipeline. Tests quantization, filtering, FFT-like transforms, and",
+      "pushed_at": "2026-07-12T04:51:02Z",
+      "fork": false,
+      "archived": false,
+      "size": 15,
+      "stargazers_count": 0,
+      "full_name": "SuperInstance/ternary-signal-flow",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/ternary-signal-flow/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "0dd2a96cac3ec6a5b1708cf6213960dd27b4e131",
+        "entry_count": 12,
+        "blob_count": 9,
+        "impl_candidates": 2,
+        "impl_opened_cap": 2,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "CONTRIBUTING.md",
+          "Cargo.lock",
+          "INSIGHT.md",
+          "LICENSE"
+        ]
+      },
+      "crates_status": "404"
+    },
+    "superinstance-ternary-wavelet": {
+      "name": "superinstance-ternary-wavelet",
+      "repo_status": "200",
+      "default_branch": "master",
+      "language": "Rust",
+      "description": "Multi-scale Haar wavelet decomposition for ternary {-1, 0, +1} signals with fidelity-controlled reconstruction and conservation proofs",
+      "pushed_at": "2026-07-12T04:44:09Z",
+      "fork": false,
+      "archived": false,
+      "size": 18,
+      "stargazers_count": 0,
+      "full_name": "SuperInstance/superinstance-ternary-wavelet",
+      "tree_status": "200",
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/superinstance-ternary-wavelet/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "ccdf47cb66b2305400407b0fa8e5c928e7476f1c",
+        "entry_count": 8,
+        "blob_count": 7,
+        "impl_candidates": 2,
+        "impl_opened_cap": 2,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".gitignore",
+          "Cargo.lock",
+          "LICENSE",
+          "SPEC.md"
+        ]
+      },
+      "crates_status": "404"
+    }
+  },
+  "host_stopped": {
+    "api.github.com": false,
+    "raw.githubusercontent.com": false,
+    "crates.io": false
+  },
+  "opened": {
+    "fir-filter": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/fir-filter/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "d0df990ddbfcbdd5b7db516eac3ba47e3cfbd682",
+        "entry_count": 25,
+        "blob_count": 19,
+        "impl_candidates": 10,
+        "impl_opened_cap": 8,
+        "tree_large": true,
+        "opened_impl": [
+          "src/bandpass.rs",
+          "src/error.rs",
+          "src/highpass.rs",
+          "src/lib.rs",
+          "src/lowpass.rs",
+          "src/sinc.rs",
+          "src/window.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [
+          "tests/response.rs",
+          "examples/contract_example.rs"
+        ],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "CHANGELOG.md",
+          "CONTRACT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/bandpass.rs",
+          "status": "200",
+          "safe": "src__bandpass.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/error.rs",
+          "status": "200",
+          "safe": "src__error.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/highpass.rs",
+          "status": "200",
+          "safe": "src__highpass.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lowpass.rs",
+          "status": "200",
+          "safe": "src__lowpass.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/sinc.rs",
+          "status": "200",
+          "safe": "src__sinc.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/window.rs",
+          "status": "200",
+          "safe": "src__window.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    },
+    "iir-filter": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/iir-filter/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "9762b8d1e717d7d870ffad7774a9dffa26cd2a7a",
+        "entry_count": 18,
+        "blob_count": 14,
+        "impl_candidates": 7,
+        "impl_opened_cap": 7,
+        "tree_large": false,
+        "opened_impl": [
+          "src/biquad.rs",
+          "src/butterworth.rs",
+          "src/cascade.rs",
+          "src/chebyshev.rs",
+          "src/lib.rs",
+          "src/response.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/biquad.rs",
+          "status": "200",
+          "safe": "src__biquad.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/butterworth.rs",
+          "status": "200",
+          "safe": "src__butterworth.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/cascade.rs",
+          "status": "200",
+          "safe": "src__cascade.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/chebyshev.rs",
+          "status": "200",
+          "safe": "src__chebyshev.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/response.rs",
+          "status": "200",
+          "safe": "src__response.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    },
+    "wavelet-core": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/wavelet-core/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "ccca0a3df0c1f097236909b1ef2d4717eb9baad4",
+        "entry_count": 18,
+        "blob_count": 14,
+        "impl_candidates": 7,
+        "impl_opened_cap": 7,
+        "tree_large": false,
+        "opened_impl": [
+          "src/cwt.rs",
+          "src/daubechies.rs",
+          "src/denoise.rs",
+          "src/haar.rs",
+          "src/lib.rs",
+          "src/threshold.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "Cargo.lock",
+          "LICENSE",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/cwt.rs",
+          "status": "200",
+          "safe": "src__cwt.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/daubechies.rs",
+          "status": "200",
+          "safe": "src__daubechies.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/denoise.rs",
+          "status": "200",
+          "safe": "src__denoise.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/haar.rs",
+          "status": "200",
+          "safe": "src__haar.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/threshold.rs",
+          "status": "200",
+          "safe": "src__threshold.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    },
+    "fourier-optics": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/fourier-optics/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "876dae51ab9e00f7d8c14fa6a4ec23e5b06b5f49",
+        "entry_count": 13,
+        "blob_count": 9,
+        "impl_candidates": 3,
+        "impl_opened_cap": 3,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml",
+          "tests/canary.rs"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "Cargo.lock",
+          "LICENSE-APACHE",
+          "LICENSE-MIT"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        },
+        {
+          "kind": "impl",
+          "path": "tests/canary.rs",
+          "status": "200",
+          "safe": "tests__canary.rs"
+        }
+      ]
+    },
+    "kalman-filter": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/kalman-filter/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "371789b60f99e034227048bc8ff26bc8ae013926",
+        "entry_count": 12,
+        "blob_count": 9,
+        "impl_candidates": 3,
+        "impl_opened_cap": 3,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "src/main.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".github/workflows/publish.yml",
+          ".gitignore",
+          "Cargo.lock",
+          "LICENSE"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "src/main.rs",
+          "status": "200",
+          "safe": "src__main.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    },
+    "ternary-signals": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/ternary-signals/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "f1931f9134b67f6afecf47083aa5a6c8b283b141",
+        "entry_count": 20,
+        "blob_count": 15,
+        "impl_candidates": 2,
+        "impl_opened_cap": 2,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "AGENT.md",
+          "ARCHITECTURE.md",
+          "CONTRIBUTING.md",
+          "Cargo.lock",
+          "GETTING_STARTED.md",
+          "LICENSE",
+          "PLUG_AND_PLAY.md",
+          "docs/FUTURE-INTEGRATION.md",
+          "docs/MIGRATION.md",
+          "memory/JOURNAL.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    },
+    "ternary-signal-flow": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/ternary-signal-flow/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "0dd2a96cac3ec6a5b1708cf6213960dd27b4e131",
+        "entry_count": 12,
+        "blob_count": 9,
+        "impl_candidates": 2,
+        "impl_opened_cap": 2,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".github/workflows/ci.yml",
+          ".gitignore",
+          "CONTRIBUTING.md",
+          "Cargo.lock",
+          "INSIGHT.md",
+          "LICENSE"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    },
+    "superinstance-ternary-wavelet": {
+      "tree": {
+        "status": "200",
+        "branch": "master",
+        "url": "https://api.github.com/repos/SuperInstance/superinstance-ternary-wavelet/git/trees/master?recursive=1",
+        "truncated": false,
+        "sha": "ccdf47cb66b2305400407b0fa8e5c928e7476f1c",
+        "entry_count": 8,
+        "blob_count": 7,
+        "impl_candidates": 2,
+        "impl_opened_cap": 2,
+        "tree_large": false,
+        "opened_impl": [
+          "src/lib.rs",
+          "Cargo.toml"
+        ],
+        "unread_impl": [],
+        "unread_other": [
+          ".gitignore",
+          "Cargo.lock",
+          "LICENSE",
+          "SPEC.md"
+        ]
+      },
+      "files": [
+        {
+          "kind": "readme",
+          "path": "README.md",
+          "status": "200",
+          "safe": "README.md"
+        },
+        {
+          "kind": "impl",
+          "path": "src/lib.rs",
+          "status": "200",
+          "safe": "src__lib.rs"
+        },
+        {
+          "kind": "impl",
+          "path": "Cargo.toml",
+          "status": "200",
+          "safe": "Cargo.toml"
+        }
+      ]
+    }
+  },
+  "unread": {
+    "fir-filter": {
+      "unread_impl": [
+        "tests/response.rs",
+        "examples/contract_example.rs"
+      ],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "AGENT.md",
+        "CHANGELOG.md",
+        "CONTRACT.md",
+        "Cargo.lock",
+        "LICENSE",
+        "memory/JOURNAL.md"
+      ],
+      "readme_missing": false
+    },
+    "iir-filter": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "AGENT.md",
+        "Cargo.lock",
+        "LICENSE",
+        "memory/JOURNAL.md"
+      ],
+      "readme_missing": false
+    },
+    "wavelet-core": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "AGENT.md",
+        "Cargo.lock",
+        "LICENSE",
+        "memory/JOURNAL.md"
+      ],
+      "readme_missing": false
+    },
+    "fourier-optics": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "Cargo.lock",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "readme_missing": false
+    },
+    "kalman-filter": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/publish.yml",
+        ".gitignore",
+        "Cargo.lock",
+        "LICENSE"
+      ],
+      "readme_missing": false
+    },
+    "ternary-signals": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "AGENT.md",
+        "ARCHITECTURE.md",
+        "CONTRIBUTING.md",
+        "Cargo.lock",
+        "GETTING_STARTED.md",
+        "LICENSE",
+        "PLUG_AND_PLAY.md",
+        "docs/FUTURE-INTEGRATION.md",
+        "docs/MIGRATION.md",
+        "memory/JOURNAL.md"
+      ],
+      "readme_missing": false
+    },
+    "ternary-signal-flow": {
+      "unread_impl": [],
+      "unread_other": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "CONTRIBUTING.md",
+        "Cargo.lock",
+        "INSIGHT.md",
+        "LICENSE"
+      ],
+      "readme_missing": false
+    },
+    "superinstance-ternary-wavelet": {
+      "unread_impl": [],
+      "unread_other": [
+        ".gitignore",
+        "Cargo.lock",
+        "LICENSE",
+        "SPEC.md"
+      ],
+      "readme_missing": false
+    }
+  },
+  "selected": [
+    "fir-filter",
+    "iir-filter",
+    "wavelet-core",
+    "fourier-optics",
+    "kalman-filter",
+    "ternary-signals",
+    "ternary-signal-flow",
+    "superinstance-ternary-wavelet"
+  ],
+  "impl_cap": 8,
+  "finished": "2026-12-31T06:58:20Z"
+}
