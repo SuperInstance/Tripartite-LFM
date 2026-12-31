@@ -5,7 +5,8 @@ edition = "2021"
 rust-version = "1.70"
 description = "Spike: do honest-core certificate rows survive deadband-link's deadband coalescing without losing the rare first-divergence row?"
 license = "MIT OR Apache-2.0"
-publish = false
+publish = true
+repository = "https://github.com/SuperInstance/cert-telemetry"
 
 [lib]
 name = "cert_telemetry"
