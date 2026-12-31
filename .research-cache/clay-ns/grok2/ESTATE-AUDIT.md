@@ -230,3 +230,19 @@ That note fetched 24 live SuperInstance repos from named lookups plus `hodge` an
 Access window: 2026-12-31T04:26:15Z–04:32:18Z. `audit-metal.md` was left unchanged. Named metal HEADs and crate versions match the prior metal note. No named metal repo added a crate or a GPU kernel since that note. Parent spot-check at 04:33Z: `thor-metal`, `lau-gpu-compute`, `ternary-engine-q32`, and `gguf-mmap` still HTTP 200; `lau-gpu-compute` `src/device.rs` still implements `GpuDevice` for `CpuDevice`; `ternary-engine-q32` Cargo is still 0.2.0; `unoq-lab` and `gridclaw-gpu-cuda` still HTTP 404.
 
 Real CUDA remains in `thor-metal`, `lau-math-cuda`, `conservation-spectral-cuda`, and `cudaclaw`. `quilt-metal` still has no `.metal` files. `gridclaw` GitHub `src/` is still CPU. `RESULTS.md` is present on `ternary-engine-q32` and `bare-lattice`, and 404 on `thor-metal`. No GPU code was run.
+
+### Lattice leftover fold `[verified-by-fetch]` from `audit-lattice-leftover.md`
+
+Access window: 2026-12-31T04:26:08Z–04:34:01Z. Parent spot-check at 04:35Z: `lattice-phase` and `aperiodic-kernel` still HTTP 404; `phi-lattice`, `root-lattices`, `spectral-est`, and `bare-lattice` still HTTP 200; `phi-lattice` Cargo is 0.6.4; `root-lattices` Cargo is 0.1.3.
+
+| repo | version | what the fetched src does |
+|---|---|---|
+| phi-lattice | 0.6.4 | A₄ / Penrose cut-and-project; graph Laplacian; Lanczos Ritz values |
+| spectral-est | 0.2.2 | 1-D f64 PSD |
+| bare-lattice | 0.2.3 | no_std CRDT join cells; RESULTS.md present |
+| weight-lattice | 0.1.1 | product join lattice over tensor digests; RESULTS.md present |
+| gaussian-eisenstein | 0.1.2 | exact ℤ[i] / ℤ[ω] factorization |
+| lau-tensor-analysis | 0.1.0 | f64 Christoffel, Riemann, Ricci from caller-supplied derivatives |
+| lau-stochastic-processes | 0.1.1 | f64 stochastic simulators |
+
+`phi-lattice` moved from the earlier inventory’s 0.6.3 to 0.6.4. Search returned 20 of 60 `user:SuperInstance lattice` hits; the other 40 were not fetched. The note’s verdict: no leftover lattice crate fetched in that pass certifies a continuum operator.
