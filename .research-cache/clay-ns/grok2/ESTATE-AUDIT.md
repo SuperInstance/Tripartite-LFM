@@ -224,3 +224,9 @@ That note fetched 24 live SuperInstance repos from named lookups plus `hodge` an
 | func-analysis | 0.1.0 | 404 | finite-dim FA stand-in |
 
 `hodge-consensus-rs` Cargo package name collides with published `hodge-consensus`; the note says live `src/lib.rs` has no API. `hodge-exact` is the exact-arithmetic member of this family. The note’s cross-cutting sentence: no fetched source in this family is a continuum PDE solver.
+
+### Metal refresh `[verified-by-fetch]` from `audit-metal-r2.md`
+
+Access window: 2026-12-31T04:26:15Z–04:32:18Z. `audit-metal.md` was left unchanged. Named metal HEADs and crate versions match the prior metal note. No named metal repo added a crate or a GPU kernel since that note. Parent spot-check at 04:33Z: `thor-metal`, `lau-gpu-compute`, `ternary-engine-q32`, and `gguf-mmap` still HTTP 200; `lau-gpu-compute` `src/device.rs` still implements `GpuDevice` for `CpuDevice`; `ternary-engine-q32` Cargo is still 0.2.0; `unoq-lab` and `gridclaw-gpu-cuda` still HTTP 404.
+
+Real CUDA remains in `thor-metal`, `lau-math-cuda`, `conservation-spectral-cuda`, and `cudaclaw`. `quilt-metal` still has no `.metal` files. `gridclaw` GitHub `src/` is still CPU. `RESULTS.md` is present on `ternary-engine-q32` and `bare-lattice`, and 404 on `thor-metal`. No GPU code was run.
