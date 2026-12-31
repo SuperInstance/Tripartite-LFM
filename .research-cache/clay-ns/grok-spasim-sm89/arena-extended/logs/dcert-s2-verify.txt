@@ -1,0 +1,11 @@
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena-extended/cert/cert-s2-kat01_smoke.json: OK authenticity=unsigned decision=FAIL strength=uncontrolled
+  NO {"code":"DC100","distinct_digests":2}
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena-extended/cert/cert-s2-ext01_n1.json: OK authenticity=unsigned decision=PASS strength=uncontrolled
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena-extended/cert/cert-s2-ext02_batch4.json: OK authenticity=unsigned decision=FAIL strength=uncontrolled
+  NO {"code":"DC100","distinct_digests":2}
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena-extended/cert/cert-s2-ext03_cluster4.json: OK authenticity=unsigned decision=FAIL strength=uncontrolled
+  NO {"code":"DC100","distinct_digests":2}
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena-extended/cert/cert-s2-ext04_fast4.json: OK authenticity=unsigned decision=FAIL strength=uncontrolled
+  NO {"code":"DC100","distinct_digests":2}
+/home/proart/tmp/wt-spasim-sm89/research/nightshift/spasim-sm89-arena-extended/cert/cert-s2-ext05_nmax.json: OK authenticity=unsigned decision=FAIL strength=uncontrolled
+  NO {"code":"DC100","distinct_digests":2}

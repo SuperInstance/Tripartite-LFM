@@ -1,0 +1,30 @@
+{
+  "claim": {
+    "class": "bitwise",
+    "bound": null
+  },
+  "artefact": {
+    "name": "spasim-sm89-s2-kat01_smoke",
+    "dtype": "bytes",
+    "count": 32,
+    "by_construction": false
+  },
+  "fixture_kind": "measured",
+  "provenance": {
+    "role": "negative control: pinned order versus S2 rewind",
+    "prereg_sha256": "abd96e9336bffac7560170e48394a16fee7955e1fb574d8d33aa623f0866e86d",
+    "caught": "1/1"
+  },
+  "devices": [
+    {
+      "id": "pinned-order",
+      "platform": "RTX 4050 sm_89, pinned spasim-gpu-spec/v1 order; CPU reference matched",
+      "values_file": "s2-kat01_smoke-pinned.digests"
+    },
+    {
+      "id": "s2-rewind",
+      "platform": "RTX 4050 sm_89, stream rewound after init; CPU rewind matched",
+      "values_file": "s2-kat01_smoke-rewind.digests"
+    }
+  ]
+}

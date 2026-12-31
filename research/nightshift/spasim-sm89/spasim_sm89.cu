@@ -921,9 +921,41 @@ static int cmd_hazard(const char *goldens) {
     return (honest_ok && tick1_diverged) ? 0 : 1;
 }
 
+// Host runner for shapes outside the golden file.
+// hazard 0: pinned order. hazard 1: rewind the stream after init.
+static int cmd_run(int argc, char **argv) {
+    if (argc < 7 || argc > 8) {
+        fprintf(stderr, "usage: spasim_sm89 run SEED MODE N U TICKS [hazard]\n");
+        return 2;
+    }
+    uint64_t seed = strtoull(argv[2], NULL, 10);
+    int mode = atoi(argv[3]);
+    int N = atoi(argv[4]);
+    int U = atoi(argv[5]);
+    int ticks = atoi(argv[6]);
+    int hazard = (argc == 8) ? atoi(argv[7]) : 0;
+    if (N < 1 || N > 4096 || U < 1 || U > 64 || ticks < 0 || mode < 0 || mode > 2 ||
+        (hazard != 0 && hazard != 1)) {
+        fprintf(stderr, "run bounds: mode 0..2, N 1..4096, U 1..64, ticks >= 0, hazard 0|1\n");
+        return 2;
+    }
+    warmup();
+    uint8_t finals[64][32];
+    uint8_t tapes[64][32];
+    run_gpu_at(seed, mode, N, U, 0, ticks, hazard, finals, tapes);
+    for (int u = 0; u < U; u++) {
+        char fh[65], th[65];
+        hex32(finals[u], fh);
+        hex32(tapes[u], th);
+        printf("run u%d final=%s tape=%s hazard=%d\n", u, fh, th, hazard);
+    }
+    printf("RESULT ok=1 u=%d hazard=%d\n", U, hazard);
+    return 0;
+}
+
 int main(int argc, char **argv) {
     if (argc < 2) {
-        fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | selftest\n");
+        fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | run SEED MODE N U TICKS [hazard] | selftest\n");
         return 2;
     }
     if (strcmp(argv[1], "selftest") == 0) {
@@ -938,6 +970,9 @@ int main(int argc, char **argv) {
     if (strcmp(argv[1], "hazard") == 0 && argc == 3) {
         return cmd_hazard(argv[2]);
     }
-    fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | selftest\n");
+    if (strcmp(argv[1], "run") == 0) {
+        return cmd_run(argc, argv);
+    }
+    fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | run SEED MODE N U TICKS [hazard] | selftest\n");
     return 2;
 }

@@ -1,0 +1,19 @@
+DIAGNOSTIC ext01_n1 GPU later ticks. Not a frozen kill arm.
+GPU ticks=2 pinned
+run u0 final=586c9e717d04cefecbdf09d3bfd128a98242964c5c559c640768fe4af4d311a6 tape=1feb4a5d213ca7403abb68b94f9370db49156a92408aba2443c91a2bdf502492 hazard=0
+RESULT ok=1 u=1 hazard=0
+GPU ticks=2 rewind
+run u0 final=586c9e717d04cefecbdf09d3bfd128a98242964c5c559c640768fe4af4d311a6 tape=1feb4a5d213ca7403abb68b94f9370db49156a92408aba2443c91a2bdf502492 hazard=1
+RESULT ok=1 u=1 hazard=1
+GPU ticks=8 pinned
+run u0 final=645b6fc9e88732185301285a77548855b42896018e7f5c2865511a7cc48839e9 tape=3e4abd8fc5d86544075253a0929491f8ee82e0ebac9b0503d5ecfdc4bceb88d5 hazard=0
+RESULT ok=1 u=1 hazard=0
+GPU ticks=8 rewind
+run u0 final=645b6fc9e88732185301285a77548855b42896018e7f5c2865511a7cc48839e9 tape=3e4abd8fc5d86544075253a0929491f8ee82e0ebac9b0503d5ecfdc4bceb88d5 hazard=1
+RESULT ok=1 u=1 hazard=1
+GPU ticks=32 pinned
+run u0 final=8c689980eb587d7f7f4a941b76696f7444669fb48f561dee0221962b4dcc17cd tape=65136229c619aa2749592978d0da4a120c9e4cce6575eb7e858cc2fdbd130dac hazard=0
+RESULT ok=1 u=1 hazard=0
+GPU ticks=32 rewind
+run u0 final=cd7a8a56c0f3c33fce63bc32231898d20b73b30f1c2152f59828caa5a1af9d2f tape=9a6af7cd88713920ea6abbfda70f8a327499d29d21530786083455e02e577098 hazard=1
+RESULT ok=1 u=1 hazard=1

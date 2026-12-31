@@ -1,0 +1,7 @@
+[package]
+name = "spasim-cpu-ext"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+spasim-gpu = { path = "/home/proart/projects/tripartite-lfm/.research-cache/rnd/gpu-synergy/spasim-gpu" }

@@ -1,0 +1,12 @@
+accepted=true
+verdict=ACCEPT
+device: NVIDIA GeForce RTX 4050 Laptop GPU
+integer_reduction: bit-identical - 0 divergent of 100 launches; 1 distinct result(s) of 101 records
+integer_mma: bit-identical - 0 divergent of 100 launches; 1 distinct result(s) of 101 records
+float_control: bounded-agreement - 1 divergent of 101 launches; 2 distinct result(s) of 103 records
+claim class: bit-identical; the float control fires: true
+note: the integer reduction summed 1048576 elements over 100 launches; 0 of 100 launches diverged
+note: the INT8 MMA produced 128 int32 values per launch over 100 launches; 0 of 100 launches diverged
+note: the float control's two summation orders differ by 4 float32 ULPs; the upstream lane's own ULP metric printed 2.14748e+09 because it divides by the double-precision spacing
+note: the float control's relative error against the double-precision reference: 9.0935e-07 (fixed order) and 4.93898e-07 (chunked order), over a reference magnitude of 587.64961210498586
+note: the float control's FP16 MMA agreed bit for bit across accumulation granularities (0 differing results of 128 elements), while its largest absolute error against the double reference was 2.04781e+10 over a reference scale of 2.04781e+10
