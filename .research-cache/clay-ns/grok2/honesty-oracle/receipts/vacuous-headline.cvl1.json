@@ -1,0 +1,39 @@
+{
+ "version": "CVL1",
+ "fields": [
+  {
+   "name": "claim_count",
+   "kinds": [
+    "int"
+   ]
+  }
+ ],
+ "predicates": [],
+ "rights": [],
+ "constraints": [
+  {
+   "id": "C-HEADLINE-NO-DENOM",
+   "kind": "prohibition",
+   "guards": [
+    {
+     "declared": "claim_count"
+    }
+   ],
+   "forbids": [
+    {
+     "out_of_range": {
+      "field": "claim_count",
+      "min": 0,
+      "max": 0
+     }
+    }
+   ],
+   "requirements": [],
+   "predicate_forbids": [],
+   "group": null,
+   "failure_mode": null,
+   "witness": null,
+   "declared_unreachable": null
+  }
+ ]
+}

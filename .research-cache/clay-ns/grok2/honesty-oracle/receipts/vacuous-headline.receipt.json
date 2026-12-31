@@ -1,0 +1,32 @@
+{
+  "crate": "vacuous-headline",
+  "atlas": {
+    "present": false,
+    "status": "synthetic-fixture"
+  },
+  "sources": [
+    {
+      "path": "fixtures/claims/vacuous-headline/README.md",
+      "sha256": "f9dc7d720aa1078f83f723f7e75300c85eb3e9fdaed1cf8e9dc176715e13541e"
+    }
+  ],
+  "lint": {
+    "verdict": "REFUSE-INFEASIBLE (1 finding(s), 0 note(s))",
+    "findings": [
+      {
+        "disease": "D1",
+        "item": "C-HEADLINE-NO-DENOM",
+        "detail": "no constructible failure mode \u2014 the constraint names no failure mode; without one there is nothing for it to forbid, and no witness exists that could construct the failure it does not name"
+      }
+    ],
+    "exit": 1
+  },
+  "two_number": [],
+  "verdict": "Flagged",
+  "evidence_label": "[measured]",
+  "two_number_pair": {
+    "lint_findings": "1",
+    "two_number_flags": "0"
+  },
+  "cvl_sha256": "3180851878c8f63555ed6c45723b9387b4911605baeed2ab8ad1d847786123df"
+}

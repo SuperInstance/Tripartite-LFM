@@ -1,0 +1,49 @@
+{
+ "version": "CVL1",
+ "fields": [
+  {
+   "name": "claim_count",
+   "kinds": [
+    "int"
+   ]
+  }
+ ],
+ "predicates": [],
+ "rights": [],
+ "constraints": [
+  {
+   "id": "C-HEADLINE-RATE",
+   "kind": "prohibition",
+   "guards": [
+    {
+     "declared": "claim_count"
+    }
+   ],
+   "forbids": [
+    {
+     "out_of_range": {
+      "field": "claim_count",
+      "min": 0,
+      "max": 0
+     }
+    }
+   ],
+   "requirements": [],
+   "predicate_forbids": [],
+   "group": null,
+   "failure_mode": "a published certificate rate whose named failure count is nonzero",
+   "witness": {
+    "fields": [
+     {
+      "field": "claim_count",
+      "kind": "int",
+      "value": 1
+     }
+    ],
+    "predicates": [],
+    "rights": []
+   },
+   "declared_unreachable": null
+  }
+ ]
+}

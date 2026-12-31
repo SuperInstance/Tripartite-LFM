@@ -1,0 +1,35 @@
+{
+  "crate": "inverse-pull",
+  "atlas": {
+    "present": false,
+    "status": "UNMEASURED"
+  },
+  "sources": [
+    {
+      "path": "fixtures/claims/inverse-pull/README.md",
+      "sha256": "05e315ce8307df3ed81ad43d9060d2727d06702930db3095eddc8cce8b9c76f0"
+    },
+    {
+      "path": "fixtures/claims/inverse-pull/REGIME-TABLE.md",
+      "sha256": "c9173dc523a982249c436741b7e1cc8c6d5fcfb829c50c30b01133f9b84c8f3e"
+    }
+  ],
+  "lint": {
+    "verdict": "ACCEPT (0 finding(s), 0 note(s))",
+    "findings": [],
+    "exit": 0
+  },
+  "two_number": [
+    {
+      "rule": "T3",
+      "detail": "README prints 0 mismatches over 139361 decided; companion refused=780 overflow=263752; exact/all = 139361/403893 is absent from the README"
+    }
+  ],
+  "verdict": "Flagged",
+  "evidence_label": "[measured]",
+  "two_number_pair": {
+    "lint_findings": "0",
+    "two_number_flags": "1"
+  },
+  "cvl_sha256": "cf49ee1a3de4e2223826dc3c7e0fd22f880fb5478e0387e6519c446433a0c1de"
+}
