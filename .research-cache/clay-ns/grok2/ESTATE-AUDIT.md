@@ -74,3 +74,100 @@ The estate has a real certificate stack: integer interval enclosure, typed refus
 
 1. `ns-residual-cert` can wrap `interval-core` + `honest-core` once a 2D snapshot residual exists. The enclosure kernel is already `no_std`.
 2. `metal-step-replay` can emit a `determinism-cert` envelope today; the `f32`/`f64` abs gap `E070` has to be named in that demo.
+
+## Family notes landed after the first converge
+
+Access window for this fold: 2026-12-31T04:19Z–04:21Z. The first 76 lines stay as written. Rows below are from the family notes that had landed by 04:21Z, plus a parent re-fetch of the crates the first table omitted. Tests were not re-run.
+
+Landed notes:
+
+- `sources/audit-cert-core.md` — interval-core, honest-core, e-process, e-fixed, exact-units, continued-fractions, deterministic-transcendental
+- `sources/audit-cert-lean.md` — lean-trust-scan, claim-surface, no-exec-assert, statement-fidelity, lexer-conformance-corpus, lean-export-index
+- `sources/audit-cert-spectral.md` — certified-spectral-gap, spectral-gap, lll-certified, mpc-certified, mixing-certificates, info-geometry-cert, root-lattices, fleet-cert, weight-audit-kit
+- `sources/audit-metal.md` — thor-metal and the named metal/host crates
+- `sources/audit-cert-motion.md` — pose-band-cert, clipspan, fidelity-cert, bvh-canon, motion-replay-cert, deadband-link, weight-journal, verdict-weight, verdict-log
+
+Still in flight at 2026-12-31T04:22:48Z: `audit-hodge.md`, `audit-conservation-spectral.md`, `audit-fluids.md`. `audit-fluids.md` landed at 2026-12-31T04:23:35Z and is folded below. Hodge and conservation notes were still absent at that check.
+
+### Core fold `[verified-by-fetch]` from `audit-cert-core.md`
+
+- honest-core live version is 0.1.2 on GitHub and crates.io. The earlier estate pointer that said 0.1.1 is stale.
+- e-process GitHub Cargo remains 0.1.3; crates.io max remains 0.1.4. GitHub HEAD lacks the published 0.1.4 `ln_1p` guard.
+- RESULTS.md present on interval-core, exact-units, continued-fractions, deterministic-transcendental. Absent on honest-core, e-process, e-fixed.
+- Six of those seven crates are `no_std`. e-process is std + f64.
+- continued-fractions README says no floating point; `dyadic.rs` and `Rational::to_f64` use f64.
+
+### Lean-tool fold `[verified-by-fetch]` from `audit-cert-lean.md`
+
+| repo | GitHub version | crates.io | What the tool is |
+|---|---|---|---|
+| lean-trust-scan | 0.1.6 | 0.1.6 | heuristic lexer scan |
+| claim-surface | 0.1.6 | 0.1.6 | lexical extractor; no fidelity verdict |
+| no-exec-assert | 0.1.1 | HTTP 404 | heuristic source + NDJSON scan |
+| statement-fidelity | 0.2.0 Python | HTTP 404 | heuristic Python probe; no RESULTS.md |
+| lexer-conformance-corpus | 0.1.0 | 0.1.0 | golden token-diff harness |
+| lean-export-index | 0.1.5 | 0.1.6 | NDJSON index / capacity model |
+
+None of the six trees invoke `lean`, `lake`, or a kernel. lean-export-index GitHub HEAD is 0.1.5 while crates.io max is 0.1.6. The family note says the 0.1.6 crate CHANGELOG is documentation-only and the compared source files match HEAD.
+
+### Spectral / lattice / GGUF fold `[verified-by-fetch]` from `audit-cert-spectral.md`
+
+| repo | GitHub Cargo | crates.io | Certificate shape |
+|---|---|---|---|
+| certified-spectral-gap | 0.1.1 | 0.1.1 | f64 residual enclosure of an eigenvalue; RESULTS.md absent |
+| spectral-gap | 0.1.2 | 0.1.2 | Lanczos residual interval; no public verify; RESULTS.md absent |
+| lll-certified | 0.1.0 | 0.1.0 | exact i128 identity; f64 1e-6 reducedness |
+| mpc-certified | 0.1.0 | 0.1.0 | f64 KKT flag inside the solver; no independent verify |
+| mixing-certificates | 0.1.1 | 0.1.1 | Doeblin/Dobrushin or CannotCertify; f64 1e-9 |
+| info-geometry-cert | 0.1.0 | 0.1.0 | f64 residuals; README says not formal proofs |
+| root-lattices | 0.1.3 | 0.1.3 | CVP certificate; live membership sums are exact i128 |
+| fleet-cert | 0.1.0 | 0.1.0 | rational quantization-error enclosure |
+| weight-audit-kit | 0.1.0 | 0.1.0 | only crate in this nine with RESULTS.md |
+
+Graph λ₂ certificates in this family are discrete Laplacian residuals. They are not continuum operator certificates.
+
+### Metal fold `[verified-by-fetch]` from `audit-metal.md`
+
+thor-metal has on-device CUDA reports and no crate. lau-gpu-compute implements `CpuDevice` only. ternary-engine-q32 Cargo is 0.2.0, with M33 runtime marked unverified in its README. gguf-mmap Cargo is 0.3.0. None of the ten named metal lookups 404'd in that pass. No GPU code was run.
+
+### Motion fold `[verified-by-fetch]` from `audit-cert-motion.md`
+
+| crate | GitHub | crates.io | RESULTS | published count named in the note |
+|---|---|---|---|---|
+| pose-band-cert | 0.1.0 | 0.1.0 | RESULTS-L2.md | 46,261 violators, 0 accepted; 15,588 of 53,739 in-band refused |
+| clipspan | 0.1.1 | 0.1.1 | RESULTS-L5.md | 125 of 182 cells exclude nothing; 0 misses in 262,704 frame checks |
+| fidelity-cert | 0.1.1 | 0.1.1 | RESULTS.md, header still 0.1.0 | 3,200,000 elements, 0 enclosure violations |
+| bvh-canon | 0.1.0 | 0.1.0 | RESULTS-L1.md | 110,000 mutations, 0 disagreements |
+| motion-replay-cert | 0.1.0 | 0.1.0 | RESULTS-L3.md | 100,000 readings, 0 violations |
+| deadband-link | 0.1.3 | 0.1.4 | absent in tree and both tarballs | README simulation counts only |
+| weight-journal | 0.1.2 | 0.1.2 | RESULTS.md, header still 0.1.0 | 18,413 of 18,413 caught |
+| verdict-weight | 0.1.1 | 0.1.1 | RESULTS.md, header still 0.1.0 | 10 of 10 golden fixtures |
+| verdict-log | 0.1.4 | 0.1.4 | RESULTS.md, Stage-3 prototype | 8 checks: 5 pass / 1 pending / 2 no-verdict / 0 rejected |
+
+deadband-link is the only GitHub-vs-crates.io version split in that nine. clipspan RESULTS-L5.md:300 and motion-replay-cert RESULTS-L3.md:3 still say unpublished; live crates.io contradicts both lines. Local deadband-link `Cargo.toml` remains 0.1.0. Parent re-fetch at 04:18Z–04:20Z matched the GitHub and crates.io versions in this table.
+
+### Fluids / PDE fold `[verified-by-fetch]` from `audit-fluids.md`
+
+Access window on that note: 2026-12-31T04:15:19Z. Thirteen named fluid/PDE lookups returned HTTP 200. `RESULTS.md` was absent on every named and search-only repo. No fetched `src/` body implements 3D incompressible Navier–Stokes, `Grid3D`, `D3Q*`, or a third spatial index `nz`.
+
+| repo | version in fetched manifest | equation actually in src |
+|---|---|---|
+| lau-fluid-dynamics | 0.1.0 | 1D viscous Burgers; 2D collocated projection; 2D Euler; D2Q9 |
+| cfd-rs | crate `cfd-sim` 0.2.1 | same 1D/2D family |
+| fluid-sim | 0.1.0 | 2D Stam grid, `N=32`, `visc=0.0` |
+| ksim | 0.1.0 | 1D Kuramoto–Sivashinsky |
+| penrose-ks | 0.2.1 | Swift–Hohenberg on a Penrose graph; KS not implemented |
+| ternary-vortex | 0.1.0 | 2D static ternary vorticity; no time stepper |
+| quilt-fluidics | pyproject 0.1.0; `__version__` 0.3.0 | Lorenz ODEs; no spatial PDE |
+| lau-pde-agents | 0.1.0 | 1D/2D heat, wave, Laplace, Poisson, Schrödinger, RD, transport, 1D Burgers |
+| lau-numerical-pde | 0.1.0 | 1D heat/wave; 2D Poisson; 1D/2D advection–diffusion |
+| finite-difference-pde | 0.2.0 | same scalar family |
+| lattice-climate | 0.1.0 | 2D Ising / Potts; no fluid PDE |
+| lau-singular-spde | 0.1.2 | 1D periodic Laplacian + Euler–Maruyama |
+| ternary-electromagnetism | 0.1.0 | 2D Yee Maxwell |
+
+The four search-only hits (`flux-core`, `quilt-fold`, `flux`, `lau-numerical-agents`) are a VM, a fold toy, a VM, and 1D/2D scalar PDE helpers. `cargo test` was not run. crates.io was not queried on that fluids pass.
+
+### Still true after the fold
+
+No audited crate in the landed notes certifies a Navier–Stokes residual, a 3D Leray projection, or a continuum regularity statement. The fluids re-fetch found no 3D incompressible Navier–Stokes implementation in the named fluid/PDE trees. Tests were not re-run. RESULTS numbers remain crate self-reports. Hodge and conservation-spectral notes were still absent when this fold was written.

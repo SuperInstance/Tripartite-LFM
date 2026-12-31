@@ -52,7 +52,7 @@ Certificate-family honesty, from this pass’s source reads (full reports still 
 | e-process | B | README discloses peeking limits, power cost, and opt-in guard. GitHub Cargo is 0.1.3; earlier estate note recorded crates.io 0.1.4. |
 | statement-fidelity | B | First paragraph is a heuristics probe; splitter examples use ASCII `and`/`->` while code splits Unicode `∧`/`→`; `COULD-NOT-LOOK` is advertised and never constructed. |
 | no-exec-assert | A | README says heuristic triage, unpublished 0.1.1 prototype, clean scan is not a safety proof. `src/main.rs` uses `std::process::exit` only. |
-| lau-tensor-analysis | B | README says exact for known metrics and numerical otherwise; tensors store `Vec<f64>`. “Complete … general relativity” oversells an f64 toolkit. |
+| lau-tensor-analysis | C | README says numerical finite difference for arbitrary metrics; no finite-difference engine. `influence` uses `diff_j = agent_b - agent_b` (`src/agent_field.rs:78`). Singular metrics panic at `src/metric.rs:34`. Lie dispatch `unimplemented!` at `src/lie.rs:135-138`. |
 | lau-stochastic-processes | B | README separates samples from closed forms; `is_martingale` is an approximate single-path test and `nalgebra` is unused. |
 
 ## Three most overstated claims
