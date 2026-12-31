@@ -1,0 +1,30 @@
+HTTP 200
+Date: Thu, 31 Dec 2026 06:19:45 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 2790
+Cache-Control: private, max-age=60, s-maxage=60
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP,Accept-Encoding, Accept, X-Requested-With
+ETag: "313edcdace3b408947bde84b7380e38f84022726d4bb12389bbba702539e2cf3"
+Last-Modified: Sun, 12 Jul 2026 04:49:58 GMT
+X-OAuth-Scopes: gist, read:org, repo, workflow
+X-Accepted-OAuth-Scopes: 
+x-oauth-client-id: 178c6fc778ccc68e1d6a
+X-GitHub-Media-Type: github.v3; format=json
+x-github-api-version-selected: 2022-11-28
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+X-Frame-Options: deny
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Content-Security-Policy: default-src 'none'
+Server: github.com
+X-RateLimit-Limit: 5000
+X-RateLimit-Remaining: 4360
+X-RateLimit-Reset: 1798700285
+X-RateLimit-Used: 640
+X-RateLimit-Resource: core
+X-GitHub-Request-Id: D92D:158711:87A44F:D91F71:6B35F400
+x-github-edge-region: westus2
+connection: close

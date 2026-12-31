@@ -1,0 +1,3786 @@
+[
+  {
+    "name": "cudaclaw",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "kernels/main.cu",
+      "kernels/executor.cu",
+      "kernels/test_size.cu",
+      "kernels/smartcrdt.cuh",
+      "kernels/smart_crdt.cuh",
+      "kernels/crdt_engine.cuh",
+      "kernels/crdt_functions.cuh",
+      "kernels/smart_crdt_demo.cu",
+      "kernels/lock_free_queue.cuh",
+      "src/lib.rs",
+      "src/main.rs",
+      "src/ramify/mod.rs"
+    ],
+    "opened": [
+      {
+        "path": "kernels/main.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__main.cu"
+      },
+      {
+        "path": "kernels/executor.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__executor.cu"
+      },
+      {
+        "path": "kernels/test_size.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__test_size.cu"
+      },
+      {
+        "path": "kernels/smartcrdt.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__smartcrdt.cuh"
+      },
+      {
+        "path": "kernels/smart_crdt.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__smart_crdt.cuh"
+      },
+      {
+        "path": "kernels/crdt_engine.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__crdt_engine.cuh"
+      },
+      {
+        "path": "kernels/crdt_functions.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__crdt_functions.cuh"
+      },
+      {
+        "path": "kernels/smart_crdt_demo.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__smart_crdt_demo.cu"
+      },
+      {
+        "path": "kernels/lock_free_queue.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/kernels__lock_free_queue.cuh"
+      },
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/src__lib.rs"
+      },
+      {
+        "path": "src/main.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/src__main.rs"
+      },
+      {
+        "path": "src/ramify/mod.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cudaclaw/src__ramify__mod.rs"
+      }
+    ],
+    "pushed_at": "2026-12-26T05:10:21Z",
+    "language": "Rust",
+    "description": "\u26a1 GPU-accelerated SmartCRDT with persistent CUDA kernels \u2014 warp-level consensus.",
+    "tree_sha": "dbb3bb2acc3160a2635075ba8df905aca8602e5a",
+    "blob_count": 105,
+    "cuda_count": 9
+  },
+  {
+    "name": "plato-tile-spec-c",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/tile.c",
+      "src/tile.h",
+      "tests/test_tile.c",
+      "include/tile.h",
+      "include/plato_tile_spec.h"
+    ],
+    "opened": [
+      {
+        "path": "src/tile.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/plato-tile-spec-c/src__tile.c"
+      },
+      {
+        "path": "src/tile.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/plato-tile-spec-c/src__tile.h"
+      },
+      {
+        "path": "tests/test_tile.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/plato-tile-spec-c/tests__test_tile.c"
+      },
+      {
+        "path": "include/tile.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/plato-tile-spec-c/include__tile.h"
+      },
+      {
+        "path": "include/plato_tile_spec.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/plato-tile-spec-c/include__plato_tile_spec.h"
+      }
+    ],
+    "pushed_at": "2026-04-26T17:05:55Z",
+    "language": "C",
+    "description": "C binding \u2014 canonical tile struct, stack-allocatable, CUDA-compatible",
+    "tree_sha": "044f76b8fccea637a9fadfd50f9fef7472a4d2ea",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "eisenstein-cuda",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "test_eisenstein.cu",
+      "include/eisenstein.cuh"
+    ],
+    "opened": [
+      {
+        "path": "test_eisenstein.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/eisenstein-cuda/test_eisenstein.cu"
+      },
+      {
+        "path": "include/eisenstein.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/eisenstein-cuda/include__eisenstein.cuh"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:59:25Z",
+    "language": "Cuda",
+    "description": "Eisenstein integer constraint math for CUDA/C \u2014 norm, multiply, conjugate, disk check, XOR dual-path anomaly detection",
+    "tree_sha": "a1357243412cfe3960206b386a50207f38a8b312",
+    "blob_count": 5,
+    "cuda_count": 2
+  },
+  {
+    "name": "flx-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/flx_cuda.cu",
+      "src/flx_cuda.cuh",
+      "bindings/rust/src/lib.rs",
+      "src/flx_cuda_cpu.hpp",
+      "tests/test_flx_cuda.cpp",
+      "tests/test_flx_cuda_cpu.cpp",
+      "bindings/rust/tests/test_flx_cuda.rs",
+      "bindings/python/tests/test_flx_cuda.py",
+      "bindings/python/flx_cuda.py",
+      "benchmarks/bench_flx_cuda.cpp",
+      "bindings/rust/examples/demo.rs",
+      "bindings/rust/examples/bench.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/flx_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/src__flx_cuda.cu"
+      },
+      {
+        "path": "src/flx_cuda.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/src__flx_cuda.cuh"
+      },
+      {
+        "path": "bindings/rust/src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/bindings__rust__src__lib.rs"
+      },
+      {
+        "path": "src/flx_cuda_cpu.hpp",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/src__flx_cuda_cpu.hpp"
+      },
+      {
+        "path": "tests/test_flx_cuda.cpp",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/tests__test_flx_cuda.cpp"
+      },
+      {
+        "path": "tests/test_flx_cuda_cpu.cpp",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/tests__test_flx_cuda_cpu.cpp"
+      },
+      {
+        "path": "bindings/rust/tests/test_flx_cuda.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/bindings__rust__tests__test_flx_cuda.rs"
+      },
+      {
+        "path": "bindings/python/tests/test_flx_cuda.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/bindings__python__tests__test_flx_cuda.py"
+      },
+      {
+        "path": "bindings/python/flx_cuda.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/bindings__python__flx_cuda.py"
+      },
+      {
+        "path": "benchmarks/bench_flx_cuda.cpp",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/benchmarks__bench_flx_cuda.cpp"
+      },
+      {
+        "path": "bindings/rust/examples/demo.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/bindings__rust__examples__demo.rs"
+      },
+      {
+        "path": "bindings/rust/examples/bench.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flx-cuda/bindings__rust__examples__bench.rs"
+      }
+    ],
+    "pushed_at": "2026-09-15T01:38:37Z",
+    "language": "C++",
+    "description": "GPU-accelerated priority scheduler for cell-graph queues. The GPU sibling of MCPMempool.",
+    "tree_sha": "c227894cecac649e15ae4c5bec2ac55f2ca0a8d6",
+    "blob_count": 22,
+    "cuda_count": 2
+  },
+  {
+    "name": "tile-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "ptx/hash.ptx",
+      "ptx/softmax.ptx",
+      "src/tile_cuda.cu",
+      "src/svd_kernel.cu",
+      "src/hash_kernel.cu",
+      "tests/test_cuda.cu",
+      "ptx/dot_product.ptx",
+      "src/embed_kernel.cu",
+      "src/evolve_kernel.cu",
+      "src/search_kernel.cu",
+      "benches/bench_cuda.cu",
+      "tests/test_cross_language.cu"
+    ],
+    "opened": [
+      {
+        "path": "ptx/hash.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/ptx__hash.ptx"
+      },
+      {
+        "path": "ptx/softmax.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/ptx__softmax.ptx"
+      },
+      {
+        "path": "src/tile_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/src__tile_cuda.cu"
+      },
+      {
+        "path": "src/svd_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/src__svd_kernel.cu"
+      },
+      {
+        "path": "src/hash_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/src__hash_kernel.cu"
+      },
+      {
+        "path": "tests/test_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/tests__test_cuda.cu"
+      },
+      {
+        "path": "ptx/dot_product.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/ptx__dot_product.ptx"
+      },
+      {
+        "path": "src/embed_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/src__embed_kernel.cu"
+      },
+      {
+        "path": "src/evolve_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/src__evolve_kernel.cu"
+      },
+      {
+        "path": "src/search_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/src__search_kernel.cu"
+      },
+      {
+        "path": "benches/bench_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/benches__bench_cuda.cu"
+      },
+      {
+        "path": "tests/test_cross_language.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tile-cuda/tests__test_cross_language.cu"
+      }
+    ],
+    "pushed_at": "2026-06-13T08:49:37Z",
+    "language": "Cuda",
+    "description": "CUDA kernels for BLAKE2b hashing, position-aware embedding, cosine similarity search, score evolution, and batch SVD \u2014 targeting Ada Lovelace GPUs",
+    "tree_sha": "e2abdbf278dbdf90af46a303f0a0d61aebd9c964",
+    "blob_count": 26,
+    "cuda_count": 12
+  },
+  {
+    "name": "snapkit-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/reduce.cu",
+      "src/topology.cu",
+      "src/attention.cu",
+      "src/batch_snap.cu",
+      "tests/run_tests.cu",
+      "src/delta_detect.cu",
+      "src/snapkit_cuda.cu",
+      "tests/test_batch.cu",
+      "tests/test_delta.cu",
+      "benches/bench_snap.cu",
+      "src/eisenstein_snap.cu",
+      "ptx/eisenstein_snap.ptx"
+    ],
+    "opened": [
+      {
+        "path": "src/reduce.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/src__reduce.cu"
+      },
+      {
+        "path": "src/topology.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/src__topology.cu"
+      },
+      {
+        "path": "src/attention.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/src__attention.cu"
+      },
+      {
+        "path": "src/batch_snap.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/src__batch_snap.cu"
+      },
+      {
+        "path": "tests/run_tests.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/tests__run_tests.cu"
+      },
+      {
+        "path": "src/delta_detect.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/src__delta_detect.cu"
+      },
+      {
+        "path": "src/snapkit_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/src__snapkit_cuda.cu"
+      },
+      {
+        "path": "tests/test_batch.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/tests__test_batch.cu"
+      },
+      {
+        "path": "tests/test_delta.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/tests__test_delta.cu"
+      },
+      {
+        "path": "benches/bench_snap.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/benches__bench_snap.cu"
+      },
+      {
+        "path": "src/eisenstein_snap.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/src__eisenstein_snap.cu"
+      },
+      {
+        "path": "ptx/eisenstein_snap.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/ptx__eisenstein_snap.ptx"
+      }
+    ],
+    "pushed_at": "2026-05-22T18:57:58Z",
+    "language": "Cuda",
+    "description": "Extracted from forgemaster/snapkit-cuda \u2014 Cocapn fleet component",
+    "tree_sha": "f528121b8aca8e314c731e8f838afb6646974eb6",
+    "blob_count": 48,
+    "cuda_count": 31
+  },
+  {
+    "name": "flux-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/main.cu",
+      "src/flux_cuda.cu",
+      "include/flux_cuda.h"
+    ],
+    "opened": [
+      {
+        "path": "src/main.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-cuda/src__main.cu"
+      },
+      {
+        "path": "src/flux_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-cuda/src__flux_cuda.cu"
+      },
+      {
+        "path": "include/flux_cuda.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-cuda/include__flux_cuda.h"
+      }
+    ],
+    "pushed_at": "2026-05-05T03:37:50Z",
+    "language": "Cuda",
+    "description": "FLUX CUDA \u2014 GPU-accelerated bytecode VM. 1000 parallel agents on NVIDIA GPUs.",
+    "tree_sha": "37580430882616c7145403e7ddb8d9e1d424bba4",
+    "blob_count": 17,
+    "cuda_count": 2
+  },
+  {
+    "name": "holodeck-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "benchmark.cu",
+      "kernels/holodeck_gpu.cuh",
+      "kernels/holodeck_host.cu",
+      "kernels/holodeck_kernels.cu"
+    ],
+    "opened": [
+      {
+        "path": "benchmark.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/holodeck-cuda/benchmark.cu"
+      },
+      {
+        "path": "kernels/holodeck_gpu.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/holodeck-cuda/kernels__holodeck_gpu.cuh"
+      },
+      {
+        "path": "kernels/holodeck_host.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/holodeck-cuda/kernels__holodeck_host.cu"
+      },
+      {
+        "path": "kernels/holodeck_kernels.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/holodeck-cuda/kernels__holodeck_kernels.cu"
+      }
+    ],
+    "pushed_at": "2026-04-18T18:12:32Z",
+    "language": "Cuda",
+    "description": "\u26a1 GPU-resident holodeck \u2014 16K rooms, 65K agents, warp-level combat.",
+    "tree_sha": "342f12bc2bd1b50a917bf07e9306e1b935fc414b",
+    "blob_count": 8,
+    "cuda_count": 4
+  },
+  {
+    "name": "cuda-claw",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [],
+    "opened": [],
+    "pushed_at": "2026-04-14T10:19:06Z",
+    "language": null,
+    "description": "GPU-accelerated SmartCRDT orchestrator",
+    "tree_sha": "1862723f3ef7f8740f022042721d086d5222275a",
+    "blob_count": 4,
+    "cuda_count": 0
+  },
+  {
+    "name": "SuperInstance",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "fleet-metrics/src/lib.rs",
+      "fleet-metrics/src/main.rs",
+      "fleet-metrics/src/types.rs",
+      "fleet-metrics/src/realtime.rs",
+      "fleet-metrics/src/reporter.rs",
+      "fleet-metrics/src/aggregator.rs",
+      "RECIPES/verify/src/bin/11-tile-pipeline.rs",
+      "recipes/verify/src/bin/11-tile-pipeline.rs",
+      "RECIPES/verify/src/bin/12-fuel-metered-vm-job.rs",
+      "recipes/verify/src/bin/12-fuel-metered-vm-job.rs",
+      "RECIPES/verify/src/bin/01-bounded-control-loop.rs",
+      "recipes/verify/src/bin/01-bounded-control-loop.rs"
+    ],
+    "opened": [
+      {
+        "path": "fleet-metrics/src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/fleet-metrics__src__lib.rs"
+      },
+      {
+        "path": "fleet-metrics/src/main.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/fleet-metrics__src__main.rs"
+      },
+      {
+        "path": "fleet-metrics/src/types.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/fleet-metrics__src__types.rs"
+      },
+      {
+        "path": "fleet-metrics/src/realtime.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/fleet-metrics__src__realtime.rs"
+      },
+      {
+        "path": "fleet-metrics/src/reporter.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/fleet-metrics__src__reporter.rs"
+      },
+      {
+        "path": "fleet-metrics/src/aggregator.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/fleet-metrics__src__aggregator.rs"
+      },
+      {
+        "path": "RECIPES/verify/src/bin/11-tile-pipeline.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/RECIPES__verify__src__bin__11-tile-pipeline.rs"
+      },
+      {
+        "path": "recipes/verify/src/bin/11-tile-pipeline.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/recipes__verify__src__bin__11-tile-pipeline.rs"
+      },
+      {
+        "path": "RECIPES/verify/src/bin/12-fuel-metered-vm-job.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/RECIPES__verify__src__bin__12-fuel-metered-vm-job.rs"
+      },
+      {
+        "path": "recipes/verify/src/bin/12-fuel-metered-vm-job.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/recipes__verify__src__bin__12-fuel-metered-vm-job.rs"
+      },
+      {
+        "path": "RECIPES/verify/src/bin/01-bounded-control-loop.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/RECIPES__verify__src__bin__01-bounded-control-loop.rs"
+      },
+      {
+        "path": "recipes/verify/src/bin/01-bounded-control-loop.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/recipes__verify__src__bin__01-bounded-control-loop.rs"
+      }
+    ],
+    "pushed_at": "2026-12-30T12:38:38Z",
+    "language": "HTML",
+    "description": null,
+    "tree_sha": "fc28a5b1c589ffeaa5064e25f586cc098ec6074a",
+    "blob_count": 727,
+    "cuda_count": 0
+  },
+  {
+    "name": "cuda-constraint-checker",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/main.cu",
+      "src/constraint_checker.cu",
+      "include/constraint_checker.cuh",
+      "tests/test_correctness.py"
+    ],
+    "opened": [
+      {
+        "path": "src/main.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-checker/src__main.cu"
+      },
+      {
+        "path": "src/constraint_checker.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-checker/src__constraint_checker.cu"
+      },
+      {
+        "path": "include/constraint_checker.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-checker/include__constraint_checker.cuh"
+      },
+      {
+        "path": "tests/test_correctness.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-checker/tests__test_correctness.py"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:56:33Z",
+    "language": "Cuda",
+    "description": "Production CUDA constraint checker using constraint-theory-core lattice math",
+    "tree_sha": "e02d5737255e6221ddcc84d51511623ff4c72da4",
+    "blob_count": 7,
+    "cuda_count": 3
+  },
+  {
+    "name": "lau-math-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "test_main.cu",
+      "lau_dispatch.cu",
+      "lau_matrix_cuda.cu",
+      "lau_laplacian_cuda.cu",
+      "lau_agent_fleet_cuda.cu",
+      "lau_heat_kernel_cuda.cu",
+      "lau_conservation_cuda.cu",
+      "lau_dispatch.h"
+    ],
+    "opened": [
+      {
+        "path": "test_main.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/test_main.cu"
+      },
+      {
+        "path": "lau_dispatch.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/lau_dispatch.cu"
+      },
+      {
+        "path": "lau_matrix_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/lau_matrix_cuda.cu"
+      },
+      {
+        "path": "lau_laplacian_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/lau_laplacian_cuda.cu"
+      },
+      {
+        "path": "lau_agent_fleet_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/lau_agent_fleet_cuda.cu"
+      },
+      {
+        "path": "lau_heat_kernel_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/lau_heat_kernel_cuda.cu"
+      },
+      {
+        "path": "lau_conservation_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/lau_conservation_cuda.cu"
+      },
+      {
+        "path": "lau_dispatch.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-cuda/lau_dispatch.h"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:37:59Z",
+    "language": "Cuda",
+    "description": "GPU-accelerated Lau math primitives (CUDA)",
+    "tree_sha": "fbdb0cc48d070c3324b59518eb4650853ef46f1a",
+    "blob_count": 15,
+    "cuda_count": 7
+  },
+  {
+    "name": "grand-pattern-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/main.cu",
+      "src/tests.cu",
+      "src/kernels.cu",
+      "src/kernels.h"
+    ],
+    "opened": [
+      {
+        "path": "src/main.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/grand-pattern-cuda/src__main.cu"
+      },
+      {
+        "path": "src/tests.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/grand-pattern-cuda/src__tests.cu"
+      },
+      {
+        "path": "src/kernels.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/grand-pattern-cuda/src__kernels.cu"
+      },
+      {
+        "path": "src/kernels.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/grand-pattern-cuda/src__kernels.h"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:21:57Z",
+    "language": "Cuda",
+    "description": "Grand Pattern Fibonacci Dual-Direction Architecture \u2014 CUDA C++ Implementation",
+    "tree_sha": "b514ed225eaa3362dcbe73199d05cc77c5e60ce9",
+    "blob_count": 11,
+    "cuda_count": 3
+  },
+  {
+    "name": "ternary-cuda-kernels",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "kernels/ternary_jam.cu",
+      "kernels/ternary_jam.ptx",
+      "kernels/ternary_matmul_bench.cu",
+      "kernels/ternary_matmul_native.ptx",
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "kernels/ternary_jam.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels/kernels__ternary_jam.cu"
+      },
+      {
+        "path": "kernels/ternary_jam.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels/kernels__ternary_jam.ptx"
+      },
+      {
+        "path": "kernels/ternary_matmul_bench.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels/kernels__ternary_matmul_bench.cu"
+      },
+      {
+        "path": "kernels/ternary_matmul_native.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels/kernels__ternary_matmul_native.ptx"
+      },
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:46:30Z",
+    "language": "Cuda",
+    "description": "PTX kernels for ternary jam sessions, matmul, and harmony reduction on GPU. 16\u00d7 density over FP32. Rust host with CPU reference.",
+    "tree_sha": "8d5d5e80df5d22e2bad4d958e300e4f234aa032b",
+    "blob_count": 14,
+    "cuda_count": 4
+  },
+  {
+    "name": "lau-cudaclaw-bridge",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-cudaclaw-bridge/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:33:07Z",
+    "language": "Rust",
+    "description": "Bridge connecting the lau-* math library ecosystem (77+ crates) to CUDAclaw GPU dispatch system",
+    "tree_sha": "43878bffbf1c5c34c6ece5f0bfa796120da3cfc7",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "conservation-spectral-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/eigen.cu",
+      "src/tracker.cu",
+      "src/laplacian.cu",
+      "src/conservation.cu",
+      "tests/test_basic.cu",
+      "tests/test_chords.cu",
+      "benchmarks/bench_scale.cu",
+      "include/conservation_spectral_cuda.h"
+    ],
+    "opened": [
+      {
+        "path": "src/eigen.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/src__eigen.cu"
+      },
+      {
+        "path": "src/tracker.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/src__tracker.cu"
+      },
+      {
+        "path": "src/laplacian.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/src__laplacian.cu"
+      },
+      {
+        "path": "src/conservation.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/src__conservation.cu"
+      },
+      {
+        "path": "tests/test_basic.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/tests__test_basic.cu"
+      },
+      {
+        "path": "tests/test_chords.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/tests__test_chords.cu"
+      },
+      {
+        "path": "benchmarks/bench_scale.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/benchmarks__bench_scale.cu"
+      },
+      {
+        "path": "include/conservation_spectral_cuda.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-spectral-cuda/include__conservation_spectral_cuda.h"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:52:33Z",
+    "language": "Cuda",
+    "description": "GPU-accelerated spectral analysis of conservation graphs using CUDA, cuSOLVER, and cuSPARSE",
+    "tree_sha": "f477364ce814ec6088c00b714d6515c3cfa24c04",
+    "blob_count": 12,
+    "cuda_count": 7
+  },
+  {
+    "name": "cuda-constraint-engine",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/kernels.cu",
+      "src/kernels.cuh",
+      "src/statistics.cu",
+      "src/memory_pool.cu",
+      "src/stream_pool.cu",
+      "examples/hot_swap.cu",
+      "examples/quickstart.cu",
+      "examples/batch_check.cu",
+      "src/constraint_engine.cu",
+      "examples/stream_pipeline.cu",
+      "examples/eisenstein_narrows.cu",
+      "tests/test_engine.py"
+    ],
+    "opened": [
+      {
+        "path": "src/kernels.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/src__kernels.cu"
+      },
+      {
+        "path": "src/kernels.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/src__kernels.cuh"
+      },
+      {
+        "path": "src/statistics.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/src__statistics.cu"
+      },
+      {
+        "path": "src/memory_pool.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/src__memory_pool.cu"
+      },
+      {
+        "path": "src/stream_pool.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/src__stream_pool.cu"
+      },
+      {
+        "path": "examples/hot_swap.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/examples__hot_swap.cu"
+      },
+      {
+        "path": "examples/quickstart.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/examples__quickstart.cu"
+      },
+      {
+        "path": "examples/batch_check.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/examples__batch_check.cu"
+      },
+      {
+        "path": "src/constraint_engine.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/src__constraint_engine.cu"
+      },
+      {
+        "path": "examples/stream_pipeline.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/examples__stream_pipeline.cu"
+      },
+      {
+        "path": "examples/eisenstein_narrows.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/examples__eisenstein_narrows.cu"
+      },
+      {
+        "path": "tests/test_engine.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-constraint-engine/tests__test_engine.py"
+      }
+    ],
+    "pushed_at": "2026-08-30T14:40:11Z",
+    "language": "Cuda",
+    "description": "GPU constraint checking at 1B+ constraints/sec \u2014 CUDA library with C and Python APIs",
+    "tree_sha": "286cdcb2d13c846c5681ac9bc71291443a6496bd",
+    "blob_count": 19,
+    "cuda_count": 11
+  },
+  {
+    "name": "constraint-theory-core-cuda",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "src/cuda_ffi.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-theory-core-cuda/src__lib.rs"
+      },
+      {
+        "path": "src/cuda_ffi.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-theory-core-cuda/src__cuda_ffi.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:54:29Z",
+    "language": "Rust",
+    "description": "Preserved workspace artifact",
+    "tree_sha": "1a0619a7eb55a5a3233412dcf277a69832025de6",
+    "blob_count": 159,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-cuda-kernels-v2",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "kernels/ternary_jam.cu",
+      "kernels/ternary_jam.ptx",
+      "kernels/harmony_remap.ptx",
+      "kernels/voice_leading.ptx",
+      "kernels/groove_scheduler.cu",
+      "kernels/groove_scheduler.ptx",
+      "kernels/harmony_remap_kernel.cu",
+      "kernels/voice_leading_kernel.cu",
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "kernels/ternary_jam.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__ternary_jam.cu"
+      },
+      {
+        "path": "kernels/ternary_jam.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__ternary_jam.ptx"
+      },
+      {
+        "path": "kernels/harmony_remap.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__harmony_remap.ptx"
+      },
+      {
+        "path": "kernels/voice_leading.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__voice_leading.ptx"
+      },
+      {
+        "path": "kernels/groove_scheduler.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__groove_scheduler.cu"
+      },
+      {
+        "path": "kernels/groove_scheduler.ptx",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__groove_scheduler.ptx"
+      },
+      {
+        "path": "kernels/harmony_remap_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__harmony_remap_kernel.cu"
+      },
+      {
+        "path": "kernels/voice_leading_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/kernels__voice_leading_kernel.cu"
+      },
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-cuda-kernels-v2/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:46:31Z",
+    "language": "Cuda",
+    "description": "GPU-accelerated music cognition patterns \u2014 v2 with groove scheduling, voice leading, harmony remap",
+    "tree_sha": "1750f3f611cf132b0449e16952bbbd692898bfb9",
+    "blob_count": 16,
+    "cuda_count": 8
+  },
+  {
+    "name": "gpu-persistent-homology",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/union_find.cu",
+      "src/wasserstein.cu",
+      "src/h0_persistence.cu",
+      "src/h1_persistence.cu",
+      "src/distance_matrix.cu",
+      "tests/test_correctness.cu",
+      "include/persistent_homology.cuh"
+    ],
+    "opened": [
+      {
+        "path": "src/union_find.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/gpu-persistent-homology/src__union_find.cu"
+      },
+      {
+        "path": "src/wasserstein.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/gpu-persistent-homology/src__wasserstein.cu"
+      },
+      {
+        "path": "src/h0_persistence.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/gpu-persistent-homology/src__h0_persistence.cu"
+      },
+      {
+        "path": "src/h1_persistence.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/gpu-persistent-homology/src__h1_persistence.cu"
+      },
+      {
+        "path": "src/distance_matrix.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/gpu-persistent-homology/src__distance_matrix.cu"
+      },
+      {
+        "path": "tests/test_correctness.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/gpu-persistent-homology/tests__test_correctness.cu"
+      },
+      {
+        "path": "include/persistent_homology.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/gpu-persistent-homology/include__persistent_homology.cuh"
+      }
+    ],
+    "pushed_at": "2026-06-08T11:11:51Z",
+    "language": "Cuda",
+    "description": "CUDA-accelerated persistent homology for RTX 4050",
+    "tree_sha": "45ecb652ba1130a6412e83d83d57dba1e77cf937",
+    "blob_count": 14,
+    "cuda_count": 7
+  },
+  {
+    "name": "constraint-kernel-verify",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "verify.cu",
+      "falsify.cu",
+      "spec.h"
+    ],
+    "opened": [
+      {
+        "path": "verify.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-kernel-verify/verify.cu"
+      },
+      {
+        "path": "falsify.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-kernel-verify/falsify.cu"
+      },
+      {
+        "path": "spec.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-kernel-verify/spec.h"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:54:00Z",
+    "language": "Cuda",
+    "description": "Exhaustive verification + adversarial falsification for CUDA constraint kernels",
+    "tree_sha": "45e74d0389bfcd2487480c0999cb79b351d92b52",
+    "blob_count": 9,
+    "cuda_count": 2
+  },
+  {
+    "name": "constraint-bench-suite",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "gpu/cuda_bench.cu",
+      "gpu/drift_bench.cu",
+      "gpu/stream_bench.cu",
+      "cpu/avx512_bench.c",
+      "cpu/scalar_bench.c",
+      "cpu/scaling_bench.c"
+    ],
+    "opened": [
+      {
+        "path": "gpu/cuda_bench.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-bench-suite/gpu__cuda_bench.cu"
+      },
+      {
+        "path": "gpu/drift_bench.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-bench-suite/gpu__drift_bench.cu"
+      },
+      {
+        "path": "gpu/stream_bench.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-bench-suite/gpu__stream_bench.cu"
+      },
+      {
+        "path": "cpu/avx512_bench.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-bench-suite/cpu__avx512_bench.c"
+      },
+      {
+        "path": "cpu/scalar_bench.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-bench-suite/cpu__scalar_bench.c"
+      },
+      {
+        "path": "cpu/scaling_bench.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/constraint-bench-suite/cpu__scaling_bench.c"
+      }
+    ],
+    "pushed_at": "2026-05-09T22:45:56Z",
+    "language": "C",
+    "description": "AVX-512 + CUDA benchmark suite for Eisenstein integer constraint checking",
+    "tree_sha": "dfef718547aa8d48d0750c6a623ff1e62aa9dfb7",
+    "blob_count": 12,
+    "cuda_count": 3
+  },
+  {
+    "name": "bordercollie",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "tests/test_bordercollie_docs.py",
+      "__main__.py",
+      "bordercollie.py"
+    ],
+    "opened": [
+      {
+        "path": "tests/test_bordercollie_docs.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/bordercollie/tests__test_bordercollie_docs.py"
+      },
+      {
+        "path": "__main__.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/bordercollie/__main__.py"
+      },
+      {
+        "path": "bordercollie.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/bordercollie/bordercollie.py"
+      }
+    ],
+    "pushed_at": "2026-05-08T04:26:46Z",
+    "language": "Python",
+    "description": "herding 10,000 local cuda-based agents with memories and skills",
+    "tree_sha": "394ec35c50e91503ebe99483ee332e7d7f6d4a41",
+    "blob_count": 10,
+    "cuda_count": 0
+  },
+  {
+    "name": "crdt-bench",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "cuda/bench.cu",
+      "ptx/bench_ptx.cu",
+      "metal/crdt_merge.metal",
+      "c/bench.c",
+      "go/bench.go",
+      "rust/bench.rs",
+      "ptx/bench_ptx.c",
+      "metal/analyze.py",
+      "fortran/bench.f90",
+      "rust/bench_full.rs",
+      "rust/bench_real.rs"
+    ],
+    "opened": [
+      {
+        "path": "cuda/bench.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/cuda__bench.cu"
+      },
+      {
+        "path": "ptx/bench_ptx.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/ptx__bench_ptx.cu"
+      },
+      {
+        "path": "metal/crdt_merge.metal",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/metal__crdt_merge.metal"
+      },
+      {
+        "path": "c/bench.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/c__bench.c"
+      },
+      {
+        "path": "go/bench.go",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/go__bench.go"
+      },
+      {
+        "path": "rust/bench.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/rust__bench.rs"
+      },
+      {
+        "path": "ptx/bench_ptx.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/ptx__bench_ptx.c"
+      },
+      {
+        "path": "metal/analyze.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/metal__analyze.py"
+      },
+      {
+        "path": "fortran/bench.f90",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/fortran__bench.f90"
+      },
+      {
+        "path": "rust/bench_full.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/rust__bench_full.rs"
+      },
+      {
+        "path": "rust/bench_real.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/crdt-bench/rust__bench_real.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:55:57Z",
+    "language": "Cuda",
+    "description": "CRDT merge cross-language bake-off: C vs Rust vs CUDA vs PTX",
+    "tree_sha": "76eb2259fc73c89dbb5f3167a963728ab141dbb6",
+    "blob_count": 17,
+    "cuda_count": 2
+  },
+  {
+    "name": "jetsonclaw1",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [],
+    "opened": [],
+    "pushed_at": "2026-07-12T04:28:16Z",
+    "language": null,
+    "description": "JetsonClaw1 edge node \u2014 GPU compute, CUDA operations, hardware interface for the Cocapn fleet",
+    "tree_sha": "008c0edec2ef51442a49b73530e0d127b9247034",
+    "blob_count": 3,
+    "cuda_count": 0
+  },
+  {
+    "name": "device-router",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "npm/src/index.js",
+      "tests/test_cpu.py",
+      "tests/test_cuda.py",
+      "tests/test_router.py",
+      "tests/test_strategies.py",
+      "device_router/router.py",
+      "device_router/__init__.py",
+      "device_router/exceptions.py",
+      "device_router/strategies.py",
+      "device_router/detectors/cpu.py",
+      "device_router/detectors/npu.py",
+      "device_router/detectors/cuda.py"
+    ],
+    "opened": [
+      {
+        "path": "npm/src/index.js",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/npm__src__index.js"
+      },
+      {
+        "path": "tests/test_cpu.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/tests__test_cpu.py"
+      },
+      {
+        "path": "tests/test_cuda.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/tests__test_cuda.py"
+      },
+      {
+        "path": "tests/test_router.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/tests__test_router.py"
+      },
+      {
+        "path": "tests/test_strategies.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/tests__test_strategies.py"
+      },
+      {
+        "path": "device_router/router.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/device_router__router.py"
+      },
+      {
+        "path": "device_router/__init__.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/device_router____init__.py"
+      },
+      {
+        "path": "device_router/exceptions.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/device_router__exceptions.py"
+      },
+      {
+        "path": "device_router/strategies.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/device_router__strategies.py"
+      },
+      {
+        "path": "device_router/detectors/cpu.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/device_router__detectors__cpu.py"
+      },
+      {
+        "path": "device_router/detectors/npu.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/device_router__detectors__npu.py"
+      },
+      {
+        "path": "device_router/detectors/cuda.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/device-router/device_router__detectors__cuda.py"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:57:36Z",
+    "language": "Python",
+    "description": "Heterogeneous compute router \u2014 auto-detect CUDA, iGPU, CPU, NPU and route ML workloads optimally",
+    "tree_sha": "e09addffbf34d3820554a13d510b7c5ee7d372d1",
+    "blob_count": 21,
+    "cuda_count": 0
+  },
+  {
+    "name": "marine-gpu-edge",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "bench_monte_carlo.cu",
+      "src/fusion_pipeline.cu",
+      "src/sonar_beamformer.cu",
+      "benchmarks/bench_nmea.cu",
+      "src/adaptive_precision.cu",
+      "benchmarks/bench_fusion.cu",
+      "monte_carlo_uncertainty.cu",
+      "src/marine_sensor_fusion.cu",
+      "benchmarks/bench_scheduler.cu",
+      "benchmarks/bench_beamformer.cu",
+      "src/monte_carlo_uncertainty.cu",
+      "benchmarks/bench_monte_carlo.cu"
+    ],
+    "opened": [
+      {
+        "path": "bench_monte_carlo.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/bench_monte_carlo.cu"
+      },
+      {
+        "path": "src/fusion_pipeline.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/src__fusion_pipeline.cu"
+      },
+      {
+        "path": "src/sonar_beamformer.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/src__sonar_beamformer.cu"
+      },
+      {
+        "path": "benchmarks/bench_nmea.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/benchmarks__bench_nmea.cu"
+      },
+      {
+        "path": "src/adaptive_precision.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/src__adaptive_precision.cu"
+      },
+      {
+        "path": "benchmarks/bench_fusion.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/benchmarks__bench_fusion.cu"
+      },
+      {
+        "path": "monte_carlo_uncertainty.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/monte_carlo_uncertainty.cu"
+      },
+      {
+        "path": "src/marine_sensor_fusion.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/src__marine_sensor_fusion.cu"
+      },
+      {
+        "path": "benchmarks/bench_scheduler.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/benchmarks__bench_scheduler.cu"
+      },
+      {
+        "path": "benchmarks/bench_beamformer.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/benchmarks__bench_beamformer.cu"
+      },
+      {
+        "path": "src/monte_carlo_uncertainty.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/src__monte_carlo_uncertainty.cu"
+      },
+      {
+        "path": "benchmarks/bench_monte_carlo.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/marine-gpu-edge/benchmarks__bench_monte_carlo.cu"
+      }
+    ],
+    "pushed_at": "2026-08-21T16:43:01Z",
+    "language": "Cuda",
+    "description": "Novel GPU edge computing for marine sensor fusion \u2014 CUDA kernels, MEP protocol, constraint-aware scheduler",
+    "tree_sha": "7a0fede0a6e2caf6bbf507a93454f45701cc3095",
+    "blob_count": 24,
+    "cuda_count": 12
+  },
+  {
+    "name": "oxide-pipeline",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-pipeline/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-08-13T19:20:36Z",
+    "language": "Rust",
+    "description": "Full 5-layer pipeline simulation: Intent\u2192Pincher\u2192Flux\u2192cuda-oxide\u2192cudaclaw with conservation verification at each stage.",
+    "tree_sha": "12e067e0a1c581cb0b86e36adefa42bea33df0f8",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "tropical-attention-kernel",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "benchmark.cu",
+      "src/softmax_attention.cu",
+      "src/tropical_attention.cu",
+      "tests/test_correctness.cu",
+      "include/attention_kernels.cuh"
+    ],
+    "opened": [
+      {
+        "path": "benchmark.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tropical-attention-kernel/benchmark.cu"
+      },
+      {
+        "path": "src/softmax_attention.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tropical-attention-kernel/src__softmax_attention.cu"
+      },
+      {
+        "path": "src/tropical_attention.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tropical-attention-kernel/src__tropical_attention.cu"
+      },
+      {
+        "path": "tests/test_correctness.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tropical-attention-kernel/tests__test_correctness.cu"
+      },
+      {
+        "path": "include/attention_kernels.cuh",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/tropical-attention-kernel/include__attention_kernels.cuh"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:53:05Z",
+    "language": "Cuda",
+    "description": "CUDA kernels: tropical (max-plus) attention and numerically-stable online-softmax attention, benchmarked on RTX 4050 (sm_89)",
+    "tree_sha": "082e1d4103cb4e1f82e901e247779e13f8200867",
+    "blob_count": 9,
+    "cuda_count": 5
+  },
+  {
+    "name": "lau-math-opencl",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "test_main.c",
+      "lau_cl_fleet.c",
+      "lau_cl_fleet.h",
+      "lau_cl_matrix.c",
+      "lau_cl_matrix.h",
+      "lau_cl_platform.c",
+      "lau_cl_platform.h",
+      "lau_cl_laplacian.c",
+      "lau_cl_laplacian.h"
+    ],
+    "opened": [
+      {
+        "path": "test_main.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/test_main.c"
+      },
+      {
+        "path": "lau_cl_fleet.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_fleet.c"
+      },
+      {
+        "path": "lau_cl_fleet.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_fleet.h"
+      },
+      {
+        "path": "lau_cl_matrix.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_matrix.c"
+      },
+      {
+        "path": "lau_cl_matrix.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_matrix.h"
+      },
+      {
+        "path": "lau_cl_platform.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_platform.c"
+      },
+      {
+        "path": "lau_cl_platform.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_platform.h"
+      },
+      {
+        "path": "lau_cl_laplacian.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_laplacian.c"
+      },
+      {
+        "path": "lau_cl_laplacian.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/lau-math-opencl/lau_cl_laplacian.h"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:38:05Z",
+    "language": "C",
+    "description": "Hardware-agnostic GPU math layer using OpenCL 1.2 \u2014 matrix ops, Laplacian, spectral analysis, batched agent updates",
+    "tree_sha": "4b0c411be417300f41e4f4558f5d5a1016e83c09",
+    "blob_count": 16,
+    "cuda_count": 0
+  },
+  {
+    "name": "flux-hardware",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "cuda/flux_cuda_graphs.cu",
+      "cuda/flux_cuda_kernels.cu",
+      "cuda/flux_tensor_cores.cu",
+      "cuda/flux_cuda_advanced.cu",
+      "flux-cuda/test/test_cuda.cu",
+      "flux-cuda/src/flux_vm_kernel.cu",
+      "flux-cuda/src/host_interface.cu",
+      "sonar-vision-c/cuda/host_api.cu",
+      "sonar-vision-c/cuda/sonar_cuda.cu",
+      "flux-cuda/src/csp_solver_kernel.cu",
+      "flux-cuda/src/sonar_physics_kernel.cu",
+      "constraint-theory-core-cuda/src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "cuda/flux_cuda_graphs.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/cuda__flux_cuda_graphs.cu"
+      },
+      {
+        "path": "cuda/flux_cuda_kernels.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/cuda__flux_cuda_kernels.cu"
+      },
+      {
+        "path": "cuda/flux_tensor_cores.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/cuda__flux_tensor_cores.cu"
+      },
+      {
+        "path": "cuda/flux_cuda_advanced.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/cuda__flux_cuda_advanced.cu"
+      },
+      {
+        "path": "flux-cuda/test/test_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/flux-cuda__test__test_cuda.cu"
+      },
+      {
+        "path": "flux-cuda/src/flux_vm_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/flux-cuda__src__flux_vm_kernel.cu"
+      },
+      {
+        "path": "flux-cuda/src/host_interface.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/flux-cuda__src__host_interface.cu"
+      },
+      {
+        "path": "sonar-vision-c/cuda/host_api.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/sonar-vision-c__cuda__host_api.cu"
+      },
+      {
+        "path": "sonar-vision-c/cuda/sonar_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/sonar-vision-c__cuda__sonar_cuda.cu"
+      },
+      {
+        "path": "flux-cuda/src/csp_solver_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/flux-cuda__src__csp_solver_kernel.cu"
+      },
+      {
+        "path": "flux-cuda/src/sonar_physics_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/flux-cuda__src__sonar_physics_kernel.cu"
+      },
+      {
+        "path": "constraint-theory-core-cuda/src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/constraint-theory-core-cuda__src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-26T08:37:21Z",
+    "language": "C",
+    "description": "FLUX hardware backends: CUDA, AVX-512, Fortran, FPGA, eBPF, WebGPU, Vulkan, Coq. Three-tier constraint enforcement. Apache 2.0.",
+    "tree_sha": "660db8f6ba91b13ca1afd37b75aee79fc43b7e87",
+    "blob_count": 79,
+    "cuda_count": 11
+  },
+  {
+    "name": "jc1-ct-bridge",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "src/encoding_bridge.rs",
+      "src/rigidity_bridge.rs",
+      "src/consensus_bridge.rs",
+      "src/emergence_bridge.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/jc1-ct-bridge/src__lib.rs"
+      },
+      {
+        "path": "src/encoding_bridge.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/jc1-ct-bridge/src__encoding_bridge.rs"
+      },
+      {
+        "path": "src/rigidity_bridge.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/jc1-ct-bridge/src__rigidity_bridge.rs"
+      },
+      {
+        "path": "src/consensus_bridge.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/jc1-ct-bridge/src__consensus_bridge.rs"
+      },
+      {
+        "path": "src/emergence_bridge.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/jc1-ct-bridge/src__emergence_bridge.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:27:51Z",
+    "language": "Rust",
+    "description": "Constraint theory bridge replacing JC1 CUDA ML \u2014 470 lines vs 12,000+ lines, 100% accuracy via Laman rigidity and cohomology",
+    "tree_sha": "17b342e0ec046494996fb8e60aacfb02b17dbfd6",
+    "blob_count": 10,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-registry",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-registry/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-13T05:08:48Z",
+    "language": "Rust",
+    "description": "Capability and skill registry for construct-core integration",
+    "tree_sha": "f6d2307c0cd3fdeb2cf130f0cb74ac89b23d43cb",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-loadshed",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-loadshed/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-10T20:37:41Z",
+    "language": "Rust",
+    "description": "Load shedding for GPU job queues with ternary admission. Priority-based shedding, coordinated backoff, graceful recovery.",
+    "tree_sha": "be4d79dc1747ae9a6674080df76b0bce2b3f6925",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-capacity",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-capacity/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-10T20:37:33Z",
+    "language": "Rust",
+    "description": "GPU cluster capacity planning with ternary utilization signals. Bin packing, scale recommendations, trend prediction.",
+    "tree_sha": "d403aa060e080dc82b6a4c5d099fee16e1e7f3c1",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-inference-sim",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-inference-sim/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:48:18Z",
+    "language": "Rust",
+    "description": "Simulated ternary neural network inference. Ternary weight packing, batch inference, conservation verification.",
+    "tree_sha": "904198796e865a6986e1d99cd95bfde444f7440a",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-signal-flow",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-signal-flow/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:51:02Z",
+    "language": "Rust",
+    "description": "Experiment: ternary signal flow through GPU processing pipeline. Tests quantization, filtering, FFT-like transforms, and",
+    "tree_sha": "0dd2a96cac3ec6a5b1708cf6213960dd27b4e131",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-backpressure",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-backpressure/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:45:11Z",
+    "language": "Rust",
+    "description": "Backpressure management for GPU pipelines with ternary pressure signals. Adaptive flow control, congestion detection, weighted fairness.",
+    "tree_sha": "8429665276256b30e519168ccf1552a061bd854c",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-raft-log",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-raft-log/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T20:25:30Z",
+    "language": "Rust",
+    "description": "Raft-style replicated log for GPU cluster state with ternary entry status. Term conflicts, commit advancement, log compaction.",
+    "tree_sha": "bf8e2e33326e68a1e9dda11993e71088c67711bc",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-paxos",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "examples/readme_realworld.rs",
+      "examples/readme_quickstart.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-paxos/src__lib.rs"
+      },
+      {
+        "path": "examples/readme_realworld.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-paxos/examples__readme_realworld.rs"
+      },
+      {
+        "path": "examples/readme_quickstart.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-paxos/examples__readme_quickstart.rs"
+      }
+    ],
+    "pushed_at": "2026-07-13T05:08:29Z",
+    "language": "Rust",
+    "description": "Simplified Paxos consensus for GPU cluster decisions with ternary votes. Proposer/Acceptor/Learner roles, two-phase commit, quorum.",
+    "tree_sha": "4dda0019de7c2086c2b7e51b537855e81e94fa76",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-mirror",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-mirror/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-26T09:52:58Z",
+    "language": "Rust",
+    "description": "State mirroring for GPU cluster replication with ternary consistency. {+1=consistent, 0=lagging, -1=diverged}. Sync, divergence detection, repair.",
+    "tree_sha": "25192f015c6a78d410c637248571d25183d48f23",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-tenancy",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-tenancy/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-11T20:34:47Z",
+    "language": "Rust",
+    "description": "Multi-tenant GPU isolation with ternary quality signals. Fair-share scheduling, interference detection, quarantine, rebalancing.",
+    "tree_sha": "e8968b8673469dd2563c3a2ca463ee1ffcff1153",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "flux-vm-dispatch",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-vm-dispatch/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:09:43Z",
+    "language": "Rust",
+    "description": "Miniature Flux bytecode VM producing GPU command dispatches. Tests flux-core to cudaclaw synergy.",
+    "tree_sha": "f16d040b6ff066c807806198cca33043e24bc2a3",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-priority-queue",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-priority-queue/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:49:53Z",
+    "language": "Rust",
+    "description": "Priority queue for GPU kernel scheduling with ternary scoring. {-1=deprioritize, 0=normal, +1=prioritize}. O(1) classify, O(log n) ordering.",
+    "tree_sha": "1bfa088c067ae1f9c9081a9a335def7201c9e6fc",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "native-conservation-core",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/ternary_mac_kernel.cu",
+      "src/ternary_alu.c",
+      "src/conservation_core.c",
+      "python/test_conservation.py",
+      "python/__init__.py",
+      "include/ternary_alu.h",
+      "python/conservation.py",
+      "include/conservation_core.h"
+    ],
+    "opened": [
+      {
+        "path": "src/ternary_mac_kernel.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/src__ternary_mac_kernel.cu"
+      },
+      {
+        "path": "src/ternary_alu.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/src__ternary_alu.c"
+      },
+      {
+        "path": "src/conservation_core.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/src__conservation_core.c"
+      },
+      {
+        "path": "python/test_conservation.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/python__test_conservation.py"
+      },
+      {
+        "path": "python/__init__.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/python____init__.py"
+      },
+      {
+        "path": "include/ternary_alu.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/include__ternary_alu.h"
+      },
+      {
+        "path": "python/conservation.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/python__conservation.py"
+      },
+      {
+        "path": "include/conservation_core.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/native-conservation-core/include__conservation_core.h"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:50:41Z",
+    "language": "Python",
+    "description": "\u26a1 Bulletproof C/CUDA conservation law (\u03b3+\u03b7=C) with lock-free ring buffers, ternary MAC kernels, and Monte Carlo verification",
+    "tree_sha": "b77b4628a627096dc3d96e921242e2ba5db4951b",
+    "blob_count": 16,
+    "cuda_count": 1
+  },
+  {
+    "name": "ternary-intent-cache",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-intent-cache/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:48:19Z",
+    "language": "Rust",
+    "description": "Cache for intent\u2192bytecode compilations. Same intent = cached Flux bytecode. LRU eviction with compile-time savings.",
+    "tree_sha": "425daab48971f3f5f92cc0214c71d9dd61b9c642",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-watermark",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-watermark/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:52:09Z",
+    "language": "Rust",
+    "description": "Ternary watermarking for neural model provenance. Embed {-1,0,+1} fingerprints in weights that survive quantization. Verify ownership without full access.",
+    "tree_sha": "b81cad8e64ff32ea1cbc999c43f3c4cb7ddde9be",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-version",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-version/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-26T09:55:01Z",
+    "language": "Rust",
+    "description": "Version vectors with ternary comparison for distributed GPU state. Conflict detection, merge, dominance.",
+    "tree_sha": "1b6cb47a5e53e163615d2b712ed64bcfc651c3d1",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "warp-ternary-vote",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/warp-ternary-vote/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:53:35Z",
+    "language": "Rust",
+    "description": "Experiment: GPU warp-level ternary voting simulation. 32 threads with {-1,0,+1} values, warp reduce, warp ballot, majority voting.",
+    "tree_sha": "be2c177ece18168bf9df6b1b2706b2bfa17894f3",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-consensus",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "examples/worked_example.rs",
+      "examples/contract_example.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-consensus/src__lib.rs"
+      },
+      {
+        "path": "examples/worked_example.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-consensus/examples__worked_example.rs"
+      },
+      {
+        "path": "examples/contract_example.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-consensus/examples__contract_example.rs"
+      }
+    ],
+    "pushed_at": "2026-12-27T13:30:47Z",
+    "language": "Rust",
+    "description": "ternary-consensus  Consensus algorithms for distributed ternary agents",
+    "tree_sha": "82867c25252053318929bfa5c057a1642593e182",
+    "blob_count": 13,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-lease",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-lease/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:48:37Z",
+    "language": "Rust",
+    "description": "Distributed lease management for GPU resources with ternary states. {+1=held, 0=expired, -1=revoked}. Renewal, revocation, deadlock detection.",
+    "tree_sha": "a352ceef28dd807bff19cd1bca55a796341dd91e",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-gc",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-gc/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:47:47Z",
+    "language": "Rust",
+    "description": "Garbage collection for GPU memory with ternary marking. {+1=reachable, 0=maybe-reachable, -1=unreachable}. Mark-sweep with ternary precision.",
+    "tree_sha": "03ed9b35130d4ccea2aa84931bfb8eb67a281b3c",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-reassembly",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-reassembly/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:50:06Z",
+    "language": "Rust",
+    "description": "Message reassembly for GPU cluster communication with ternary fragment status. Gap detection, partial reassembly, TTL expiry.",
+    "tree_sha": "6c133163a55900e8db1b8dc23447dd5cd101b44c",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-checkpoint",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-checkpoint/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T20:40:39Z",
+    "language": "Rust",
+    "description": "GPU kernel execution checkpointing with ternary verification. Incremental snapshots, hash verification, rollback, chain compaction.",
+    "tree_sha": "f2ddc303995debed6cf540724e7bd9467f259202",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-canary",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-canary/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-11T20:34:39Z",
+    "language": "Rust",
+    "description": "Canary deployments for GPU kernel versions with ternary health verdict. Progressive rollout, automatic rollback, metric comparison.",
+    "tree_sha": "892c8c6666b4489dfaed2cdedc3aa26dac001c84",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-semaphore",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-semaphore/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-27T05:13:15Z",
+    "language": "Rust",
+    "description": "Ternary semaphore for GPU resource control. Permits as {-1=overcommitted, 0=at_capacity, +1=available}. Priority queue.",
+    "tree_sha": "8ba7df88efed6b3c45d282c05f2a4c9640058fb5",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-antidote",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-antidote/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:45:02Z",
+    "language": "Rust",
+    "description": "CRDTs for GPU cluster state with ternary merge outcomes. G-Counter, LWW-Register, OR-Set.",
+    "tree_sha": "63eec6a2d5f99de26e8eebcdc82e712bcf2a3ea7",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-chunk",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-chunk/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:10:12Z",
+    "language": "Rust",
+    "description": "GPU memory chunk management with ternary allocation status. Buddy splitting, coalescing, defragmentation, utilization stats.",
+    "tree_sha": "00a5fe91fb4dc24e011b58f74b8bd4beede19dfc",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-epoch",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-epoch/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T22:23:29Z",
+    "language": "Rust",
+    "description": "Epoch-based memory reclamation for GPU data structures with ternary epoch states. RAII guards, deferred free, bulk reclamation.",
+    "tree_sha": "2ae1cdaa08784e33a91434e1ed89939c2faaba66",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-topology",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-topology/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-28T14:06:43Z",
+    "language": "Rust",
+    "description": "ternary-topology  Persistent homology for ternary networks",
+    "tree_sha": "79917e9e58fe69e6cdaa683dc320b7355d24ea74",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-routing",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-routing/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-29T23:02:39Z",
+    "language": "Rust",
+    "description": "Self-optimizing request routing with ternary feedback. Routes converge to optimal distribution without central config.",
+    "tree_sha": "13d43ca7e7aa04dc533d3f72a5967d2772b833de",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-federation",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-federation/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-11T20:34:45Z",
+    "language": "Rust",
+    "description": "Multi-node GPU cluster federation with ternary health states. Gossip health, work stealing, quorum decisions, graceful degradation.",
+    "tree_sha": "197701888bfb72e3039dfe29c34f74dcdd7ccc00",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-shard",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-shard/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:50:54Z",
+    "language": "Rust",
+    "description": "Sharded ternary data for multi-GPU inference. Partitions weight matrices across nodes, merges via ternary reduce.",
+    "tree_sha": "9bcca4616226f9c852bee49b5d644b48718d5e0b",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-benchmark",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "src/game.rs",
+      "src/tests.rs",
+      "src/kernel.rs",
+      "src/report.rs",
+      "src/ecology.rs",
+      "src/scaling.rs",
+      "src/benchmark.rs",
+      "src/evolution.rs",
+      "src/exhaustive.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__lib.rs"
+      },
+      {
+        "path": "src/game.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__game.rs"
+      },
+      {
+        "path": "src/tests.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__tests.rs"
+      },
+      {
+        "path": "src/kernel.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__kernel.rs"
+      },
+      {
+        "path": "src/report.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__report.rs"
+      },
+      {
+        "path": "src/ecology.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__ecology.rs"
+      },
+      {
+        "path": "src/scaling.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__scaling.rs"
+      },
+      {
+        "path": "src/benchmark.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__benchmark.rs"
+      },
+      {
+        "path": "src/evolution.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__evolution.rs"
+      },
+      {
+        "path": "src/exhaustive.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-benchmark/src__exhaustive.rs"
+      }
+    ],
+    "pushed_at": "2026-07-13T05:10:09Z",
+    "language": "Rust",
+    "description": "ternary-benchmark  Standardized benchmarks for ternary agent systems \u2014 reproducible performance...",
+    "tree_sha": "c87c12da6e901a0d9a060ad91d0aa2cbb8904ffe",
+    "blob_count": 18,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-gate",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-gate/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:47:44Z",
+    "language": "Rust",
+    "description": "Gate for ternary systems \u2014 `gate`, `sidechain`, `duck`, `hysteresis`",
+    "tree_sha": "caf3249488f6c7edb46ebaa99c8df098cf1d4ae0",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-retry",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "tests/repair.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-retry/src__lib.rs"
+      },
+      {
+        "path": "tests/repair.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-retry/tests__repair.rs"
+      }
+    ],
+    "pushed_at": "2026-12-26T09:55:22Z",
+    "language": "Rust",
+    "description": "Retry policy for GPU kernel execution with ternary outcome. Exponential backoff, jitter, circuit breaking.",
+    "tree_sha": "64781c40a694217c4ba4669e0c0744541ba36bc4",
+    "blob_count": 10,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-workflow",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-workflow/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T22:23:30Z",
+    "language": "Rust",
+    "description": "GPU kernel workflow orchestration with ternary step states. DAG execution, retry on failure, rollback, progress tracking.",
+    "tree_sha": "c09be36030f7254e2ba62e4230de17681d980859",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-interpreter",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-interpreter/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:48:20Z",
+    "language": "Rust",
+    "description": "Ternary bytecode interpreter for GPU control flow. Balanced ternary VM with {-1,0,+1} ops, conditional branching, stack operations.",
+    "tree_sha": "835686da4ca39f9b6f89a311f1b9bb595f537fa8",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-sketch",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-sketch/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:51:06Z",
+    "language": "Rust",
+    "description": "Ternary sketch for approximate GPU workload analysis. Count-Min sketch with {-1,0,+1} counters for streaming frequency estimation.",
+    "tree_sha": "5548f205b5394cac40331be537c13479b8819b02",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-rate-limiter",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-rate-limiter/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:50:05Z",
+    "language": "Rust",
+    "description": "Rate limiter for GPU kernel submissions with ternary feedback. Token bucket with throttle/normal/speedup signals.",
+    "tree_sha": "d6944d71fb88eb08aa53520e43986b7d09eb5464",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-search-index",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-search-index/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:50:47Z",
+    "language": "Rust",
+    "description": "Ternary-weighted search index for GPU-accelerable retrieval. Negative demotes, positive promotes, compiles to XNOR+popcount.",
+    "tree_sha": "ae8365a55a763a75dd4d5e914ce465c641f5cba7",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "kev-substrate-competition",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "tests/test_gan.py",
+      "tests/test_wheel.py",
+      "tests/test_harness.py",
+      "gan/qd.py",
+      "gan/runner.py",
+      "gan/__init__.py",
+      "gan/mockbench.py",
+      "harness/gates.py",
+      "harness/score.py",
+      "gan/population.py",
+      "harness/replay.py",
+      "harness/witness.py"
+    ],
+    "opened": [
+      {
+        "path": "tests/test_gan.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/tests__test_gan.py"
+      },
+      {
+        "path": "tests/test_wheel.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/tests__test_wheel.py"
+      },
+      {
+        "path": "tests/test_harness.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/tests__test_harness.py"
+      },
+      {
+        "path": "gan/qd.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/gan__qd.py"
+      },
+      {
+        "path": "gan/runner.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/gan__runner.py"
+      },
+      {
+        "path": "gan/__init__.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/gan____init__.py"
+      },
+      {
+        "path": "gan/mockbench.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/gan__mockbench.py"
+      },
+      {
+        "path": "harness/gates.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/harness__gates.py"
+      },
+      {
+        "path": "harness/score.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/harness__score.py"
+      },
+      {
+        "path": "gan/population.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/gan__population.py"
+      },
+      {
+        "path": "harness/replay.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/harness__replay.py"
+      },
+      {
+        "path": "harness/witness.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/kev-substrate-competition/harness__witness.py"
+      }
+    ],
+    "pushed_at": "2026-09-22T18:04:20Z",
+    "language": "Python",
+    "description": "Cross-API CUDA/PTX native competition \u2014 challenge model APIs to compete on innovative methods for substrate interweave. Horizontal-abilities engineering per CUDACLAW doctrine.",
+    "tree_sha": "46c771eed552bfb6bf95ef43d2f0f316dfc70f44",
+    "blob_count": 22,
+    "cuda_count": 0
+  },
+  {
+    "name": "flux-tensor-midi",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "nqueens_cuda.cu",
+      "test_flux_cuda.cu",
+      "for-fleet/snap_test.cu",
+      "for-fleet/snap_final.cu",
+      "deadband-cuda/benchmark.cu",
+      "deadband-cuda/swarm_sim.cu",
+      "snapkit-cuda/src/reduce.cu",
+      "deadband-cuda/hpdf_batch.cu",
+      "flux-cuda/test/test_cuda.cu",
+      "deadband-cuda/hpdf_dither.cu",
+      "snapkit-cuda/src/topology.cu",
+      "deadband-cuda/benchmark_v2.cu"
+    ],
+    "opened": [
+      {
+        "path": "nqueens_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/nqueens_cuda.cu"
+      },
+      {
+        "path": "test_flux_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/test_flux_cuda.cu"
+      },
+      {
+        "path": "for-fleet/snap_test.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/for-fleet__snap_test.cu"
+      },
+      {
+        "path": "for-fleet/snap_final.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/for-fleet__snap_final.cu"
+      },
+      {
+        "path": "deadband-cuda/benchmark.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__benchmark.cu"
+      },
+      {
+        "path": "deadband-cuda/swarm_sim.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__swarm_sim.cu"
+      },
+      {
+        "path": "snapkit-cuda/src/reduce.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__src__reduce.cu"
+      },
+      {
+        "path": "deadband-cuda/hpdf_batch.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__hpdf_batch.cu"
+      },
+      {
+        "path": "flux-cuda/test/test_cuda.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-cuda__test__test_cuda.cu"
+      },
+      {
+        "path": "deadband-cuda/hpdf_dither.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__hpdf_dither.cu"
+      },
+      {
+        "path": "snapkit-cuda/src/topology.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__src__topology.cu"
+      },
+      {
+        "path": "deadband-cuda/benchmark_v2.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__benchmark_v2.cu"
+      }
+    ],
+    "pushed_at": "2026-10-19T03:43:49Z",
+    "language": "Python",
+    "description": "\ud83c\udfb5 4-dimensional tensor representation of MIDI events \u2014 6 languages (Python, Rust, C, CUDA, Fortran, JS). Room musicians, Eisenstein snap, INT8 saturation, side-channels.",
+    "tree_sha": "ffc5b5e77faabc22ea685aa2f75d349b6e3f6e84",
+    "blob_count": 6041,
+    "cuda_count": 244
+  },
+  {
+    "name": "conservation-compiler",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-compiler/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:09:26Z",
+    "language": "Rust",
+    "description": "Experiment: mini compiler that verifies energy conservation at each compilation step. Rejects transforms that violate ternary algebra invari",
+    "tree_sha": "3bbc1abd2692284bc6ff8c16d6e792ecec93de58",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "fleet-phase",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "src/main.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/fleet-phase/src__lib.rs"
+      },
+      {
+        "path": "src/main.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/fleet-phase/src__main.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:11:43Z",
+    "language": "Rust",
+    "description": "Fleet phase diagram \u2014 complete operating space of coupled agent fleets verified by 53 GPU experiments on RTX 4050",
+    "tree_sha": "e317cf3ede357bfd3b8a6922098f936d8cc3ef37",
+    "blob_count": 7,
+    "cuda_count": 0
+  },
+  {
+    "name": "federated-ternary",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/federated-ternary/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:12:08Z",
+    "language": "Rust",
+    "description": "Experiment: federated ternary learning. Multiple nodes train ternary weights locally, merge via element-wise majority vote (CRDT-style). Byz",
+    "tree_sha": "f45db745a027f53b1dc57e8409ed76a09c9292e3",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "flux-autoscale",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "tests/textbook_invariants.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-autoscale/src__lib.rs"
+      },
+      {
+        "path": "tests/textbook_invariants.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-autoscale/tests__textbook_invariants.rs"
+      }
+    ],
+    "pushed_at": "2026-12-27T16:18:55Z",
+    "language": "Rust",
+    "description": "Auto-scaling Flux bytecode execution based on workload demand. Scales up on backpressure, down on idle. More agents = more GPU streams.",
+    "tree_sha": "e84a5aad0f5f6d62301a05ef84900d83d9bbe364",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "construct-hotswap",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/construct-hotswap/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:12:06Z",
+    "language": "Rust",
+    "description": "Experiment: live construct hotswap with CRDT state sync. Tests loading GPU capabilities from git, deploying to persistent kernels, and hotswapping without stopping execution.",
+    "tree_sha": "c07d1d9f103eb4d91b415650ce2f0e74d66f1cef",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "construct-supply-chain",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/construct-supply-chain/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:09:29Z",
+    "language": "Rust",
+    "description": "Experiment: construct supply chain from git repos through validation, compilation, and deployment. Each stage has a queue, rejection rate, a",
+    "tree_sha": "ebfe87a8c82b5d73c586bc34c5756c61f18b3807",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "intent-flux-bridge",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/intent-flux-bridge/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:10:02Z",
+    "language": "Rust",
+    "description": "Experiment: maps natural-language GPU intent to Flux bytecode. Tests the pincher\u2192flux-core synergy where 'LLM as compiler' generates portable bytecode from intent.",
+    "tree_sha": "09b5a652cf181a812386fb59433a5bc6a4e01c90",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "construct-provenance",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/construct-provenance/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:09:27Z",
+    "language": "Rust",
+    "description": "Full provenance tracking for GPU constructs. Append-only log of compile\u2192deploy\u2192execute. Query: what version produced this result?",
+    "tree_sha": "7fed5e433c5ebc7e248fb344d5aee56772961397",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "conservation-languages",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "rust_ffi/src/lib.rs",
+      "rust_zero/src/main.rs",
+      "benchmark_all.py",
+      "c/zero_alloc_omp.c",
+      "julia/optimized.jl",
+      "julia/conservation.jl",
+      "k_sweep_experiment.py",
+      "c/zero_alloc_benchmark.c",
+      "fortran/conservation.f90",
+      "rust/zero_alloc_benchmark.rs",
+      "julia/zero_alloc_benchmark.jl"
+    ],
+    "opened": [
+      {
+        "path": "rust_ffi/src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/rust_ffi__src__lib.rs"
+      },
+      {
+        "path": "rust_zero/src/main.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/rust_zero__src__main.rs"
+      },
+      {
+        "path": "benchmark_all.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/benchmark_all.py"
+      },
+      {
+        "path": "c/zero_alloc_omp.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/c__zero_alloc_omp.c"
+      },
+      {
+        "path": "julia/optimized.jl",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/julia__optimized.jl"
+      },
+      {
+        "path": "julia/conservation.jl",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/julia__conservation.jl"
+      },
+      {
+        "path": "k_sweep_experiment.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/k_sweep_experiment.py"
+      },
+      {
+        "path": "c/zero_alloc_benchmark.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/c__zero_alloc_benchmark.c"
+      },
+      {
+        "path": "fortran/conservation.f90",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/fortran__conservation.f90"
+      },
+      {
+        "path": "rust/zero_alloc_benchmark.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/rust__zero_alloc_benchmark.rs"
+      },
+      {
+        "path": "julia/zero_alloc_benchmark.jl",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/julia__zero_alloc_benchmark.jl"
+      }
+    ],
+    "pushed_at": "2026-07-12T03:51:45Z",
+    "language": "Lean",
+    "description": "\ud83c\udf0d Conservation law \u03b3+\u03b7=C in 9+ languages: C, Rust, CUDA, Fortran, D, COBOL, Elixir, Julia, R, MATLAB/Octave \u2014 each paradigm reveals different properties",
+    "tree_sha": "203c1312f8e816801157bf367b4c796b25035755",
+    "blob_count": 38,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-gradient",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-gradient/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:06:59Z",
+    "language": "Rust",
+    "description": "Experiment: gradient-based GPU resource optimization via ternary search. Ternary {-1,0,+1} as gradient directions for block size, shared mem",
+    "tree_sha": "462af693aed46d86a00fc89db3e0a1a5a8e28544",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-health-monitor",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-health-monitor/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:07:00Z",
+    "language": "Rust",
+    "description": "GPU health monitoring with ternary status. Auto-failover redistributes work from failed nodes. CRDT sync across monitoring agents.",
+    "tree_sha": "f9bcedc60268d8ce300e167330e9be506b0a0788",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-slotmap",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-slotmap/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:07:18Z",
+    "language": "Rust",
+    "description": "Slot-based GPU resource allocation with ternary status. Generational indices, bulk alloc, defragmentation.",
+    "tree_sha": "a24e30d7e623c8f40f91c3770fd17a96b6242913",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-tombstone",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-tombstone/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T20:38:04Z",
+    "language": "Rust",
+    "description": "Tombstone-based deletion for GPU distributed data with ternary states. Lazy deletion, compaction, purge by watermark.",
+    "tree_sha": "6472094231df077388dabc3541df2de89dd77083",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-ring",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-ring/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:10:13Z",
+    "language": "Rust",
+    "description": "Ring buffer for GPU event logging with ternary overflow state. Lossless until overflow, then oldest dropped. Query by kind.",
+    "tree_sha": "8599937a237ce735a64a8d50436b8a3ff307f9bd",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-fault-tree",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-fault-tree/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:47:19Z",
+    "language": "Rust",
+    "description": "Fault tree analysis for GPU systems with ternary node states {+1=healthy, 0=degraded, -1=failed}. AND/OR/TERNARY_VOTE gates, minimal cut sets, Monte Carlo reliability.",
+    "tree_sha": "791a4cd03d772731e898afa830980847b45b8795",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-lease-grid",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-lease-grid/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:07:04Z",
+    "language": "Rust",
+    "description": "Grid-based lease matrix for multi-GPU allocation with ternary cells. 2D block allocation, fragmentation metrics, compaction.",
+    "tree_sha": "b0dcf6ff425d7c8a62c9fad81aabb8169eea04bb",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-bloom-filter",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs",
+      "tests/faults.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-bloom-filter/src__lib.rs"
+      },
+      {
+        "path": "tests/faults.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-bloom-filter/tests__faults.rs"
+      }
+    ],
+    "pushed_at": "2026-12-26T02:02:08Z",
+    "language": "Rust",
+    "description": "Ternary Bloom filter for GPU membership testing. {-1,0,+1} weighted bits: positive boosts, negative blocks. Packs 16 per u32.",
+    "tree_sha": "068d5057bb10d59a1d81cc89c137df3f63e53d5e",
+    "blob_count": 10,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-sandbox",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-sandbox/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:07:16Z",
+    "language": "Rust",
+    "description": "Experimental sandbox testing the full Flux\u2192MIR\u2192PTX compile path end-to-end. Validates that agent-generated bytecode can produce valid GPU kernel descriptions.",
+    "tree_sha": "c6ca607d27dd575e78c309a091fbc39f02748f9f",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-compile-cache",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-compile-cache/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:06:42Z",
+    "language": "Rust",
+    "description": "Content-addressed compilation cache for GPU kernels. Hash source \u2192 lookup PTX \u2192 skip recompile. LRU eviction, TTL, hit rate tracking.",
+    "tree_sha": "fe59bfbf1b403b589c45934a5be0078ceb8ebfb9",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-barrier",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-barrier/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:10:11Z",
+    "language": "Rust",
+    "description": "Synchronization barriers for GPU kernel phases with ternary arrival states. Counting, cyclic, and phase barriers.",
+    "tree_sha": "8e8b6eea8399d06931604942e2d96917c9fa7ff6",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-journal",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-journal/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:07:02Z",
+    "language": "Rust",
+    "description": "Write-ahead journal for GPU state mutations with ternary integrity. Replay, verify, checkpoint, compaction.",
+    "tree_sha": "ff15db9e7a0ea971aa4162dc1105dcb80d8fda6c",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-circuit-breaker",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-circuit-breaker/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-09T18:06:38Z",
+    "language": "Rust",
+    "description": "Circuit breaker pattern for GPU kernels. Track failure rates, trip on threshold, auto-failover to fallback. CRDT sync across fleet.",
+    "tree_sha": "2924b0282936675384b4333647c509eb35dcba40",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-dispatch",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-dispatch/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-07-12T04:46:41Z",
+    "language": "Rust",
+    "description": "Async dispatch of ternary-packed GPU kernels. Queue ordering, conservation verification, and throughput measurement.",
+    "tree_sha": "dd67ce3bd0640554f78ffc1a8656f9cc8233ffaf",
+    "blob_count": 8,
+    "cuda_count": 0
+  },
+  {
+    "name": "ternary-pack",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/ternary-pack/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-26T09:52:45Z",
+    "language": "Rust",
+    "description": "Experimental bit-packing of ternary {-1,0,+1} values for GPU memory efficiency. Tests 2-bit packing, XNOR+popcount matmul, and SIMD lane mapping.",
+    "tree_sha": "94f7229a6342b18973c6dda7a42c130d367985c9",
+    "blob_count": 13,
+    "cuda_count": 0
+  },
+  {
+    "name": "oxide-energy-balance",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/oxide-energy-balance/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-12-29T12:46:25Z",
+    "language": "Rust",
+    "description": "Experiment: energy conservation laws as runtime invariants for GPU workloads. Proves ternary operations preserve algebra",
+    "tree_sha": "719130f743d077e585655dd98ca2bb902a5d15ba",
+    "blob_count": 9,
+    "cuda_count": 0
+  },
+  {
+    "name": "mud-arena",
+    "repo_status": 200,
+    "default_branch": "main",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/mud_arena.cu",
+      "src/jc1_experiment_mud_arena.cu",
+      "src/evolve.py",
+      "src/server.py",
+      "src/wasm_mud.c",
+      "src/dashboard.py",
+      "src/tolerance.py",
+      "src/human_avatar.h",
+      "src/human_interface.py",
+      "src/mud_arena/agent.py",
+      "src/mud_arena/rooms.py",
+      "src/script_compiler.py"
+    ],
+    "opened": [
+      {
+        "path": "src/mud_arena.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__mud_arena.cu"
+      },
+      {
+        "path": "src/jc1_experiment_mud_arena.cu",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__jc1_experiment_mud_arena.cu"
+      },
+      {
+        "path": "src/evolve.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__evolve.py"
+      },
+      {
+        "path": "src/server.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__server.py"
+      },
+      {
+        "path": "src/wasm_mud.c",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__wasm_mud.c"
+      },
+      {
+        "path": "src/dashboard.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__dashboard.py"
+      },
+      {
+        "path": "src/tolerance.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__tolerance.py"
+      },
+      {
+        "path": "src/human_avatar.h",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__human_avatar.h"
+      },
+      {
+        "path": "src/human_interface.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__human_interface.py"
+      },
+      {
+        "path": "src/mud_arena/agent.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__mud_arena__agent.py"
+      },
+      {
+        "path": "src/mud_arena/rooms.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__mud_arena__rooms.py"
+      },
+      {
+        "path": "src/script_compiler.py",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/mud-arena/src__script_compiler.py"
+      }
+    ],
+    "pushed_at": "2026-08-21T23:05:31Z",
+    "language": "Python",
+    "description": "Flow-state engineering arena \u2014 agents run forward simulations, listen for spectral nudges, maintain conservation in Plato's cave. Conservation spectral framework meets live agent rooms.",
+    "tree_sha": "d8eace10ebb074053ce22352dd95df9f239b0552",
+    "blob_count": 63,
+    "cuda_count": 2
+  },
+  {
+    "name": "flux-importer",
+    "repo_status": 200,
+    "default_branch": "master",
+    "tree_status": 200,
+    "truncated": false,
+    "impl_paths": [
+      "src/lib.rs"
+    ],
+    "opened": [
+      {
+        "path": "src/lib.rs",
+        "status": 200,
+        "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-importer/src__lib.rs"
+      }
+    ],
+    "pushed_at": "2026-06-13T21:47:30Z",
+    "language": "Rust",
+    "description": "Flux bytecode \u2192 synthetic MIR bridge for cuda-oxide. Translates agent-native Flux bytecode into MIR compatible with the Rust-to-PTX compilation pipeline. First-class ternary ops, GPU addressing, construct imports.",
+    "tree_sha": "38ea7270a01118682cf664baaac6dbad71f7b517",
+    "blob_count": 10,
+    "cuda_count": 0
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "name": "bare-lattice",
+    "full_name": "SuperInstance/bare-lattice",
+    "pushed_at": "2026-12-30T17:29:18Z",
+    "language": "Rust",
+    "description": "no_std, zero-heap CRDT join cells, 64-byte CAN-FD frame codec and tear-free atomic snapshot for MCU/MPU hybrid boards",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "base60-lattice",
+    "full_name": "SuperInstance/base60-lattice",
+    "pushed_at": "2026-08-21T05:01:25Z",
+    "language": "TypeScript",
+    "description": null,
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "context-lattice",
+    "full_name": "SuperInstance/context-lattice",
+    "pushed_at": "2026-06-08T11:05:42Z",
+    "language": "TypeScript",
+    "description": "Multi-dimensional context organization across fleet",
+    "default_branch": "master",
+    "archived": false,
+    "fork": true
+  },
+  {
+    "name": "crystal-lattice",
+    "full_name": "SuperInstance/crystal-lattice",
+    "pushed_at": "2026-12-27T08:23:52Z",
+    "language": "Rust",
+    "description": "Crystal lattice simulation \u2014 part of the SuperInstance fleet ecosystem for distributed cognitive agent orchestration",
+    "default_branch": "master",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "fleet-holographic",
+    "full_name": "SuperInstance/fleet-holographic",
+    "pushed_at": "2026-05-09T11:40:48Z",
+    "language": "Rust",
+    "description": "Holographic distributed storage: every agent stores the whole pattern",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "Graphite",
+    "full_name": "SuperInstance/Graphite",
+    "pushed_at": "2026-06-08T11:00:21Z",
+    "language": "Rust",
+    "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
+    "default_branch": "master",
+    "archived": false,
+    "fork": true
+  },
+  {
+    "name": "graphite-geometric-algebra",
+    "full_name": "SuperInstance/graphite-geometric-algebra",
+    "pushed_at": "2026-12-28T10:25:34Z",
+    "language": "Rust",
+    "description": "Geometric algebra nodes for the Graphite editor \u2014 rotors, conformal embedding, reflections, and projections",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "hex-lattice-explorer",
+    "full_name": "SuperInstance/hex-lattice-explorer",
+    "pushed_at": "2026-07-12T04:25:36Z",
+    "language": "HTML",
+    "description": "Interactive hexagonal A\u2082 Eisenstein lattice visualization with Pythagorean48 direction overlay",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "hnf-lattice",
+    "full_name": "SuperInstance/hnf-lattice",
+    "pushed_at": "2026-12-27T15:13:45Z",
+    "language": "Rust",
+    "description": "Exact Hermite Normal Form of integer matrices with unimodular transform and independent certificate verification: lattice index, membership, canonical lattice fingerprint. i128 exact, zero dependencies.",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "holographic-storage",
+    "full_name": "SuperInstance/holographic-storage",
+    "pushed_at": "2026-07-12T04:25:58Z",
+    "language": "Rust",
+    "description": "0.1.0",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "homomorphic-hash",
+    "full_name": "SuperInstance/homomorphic-hash",
+    "pushed_at": "2026-12-27T11:05:04Z",
+    "language": "Rust",
+    "description": "Additively homomorphic hash functions, incremental hashing, multi-set hash in Rust",
+    "default_branch": "master",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "jev-lattice",
+    "full_name": "SuperInstance/jev-lattice",
+    "pushed_at": "2026-12-26T04:11:01Z",
+    "language": "JavaScript",
+    "description": null,
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "lattice-climate",
+    "full_name": "SuperInstance/lattice-climate",
+    "pushed_at": "2026-12-31T06:16:07Z",
+    "language": "Python",
+    "description": "Lattice climate modeling \u2014 discrete spacetime grids with spectral conservation for climate simulation",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "lattice-crypto",
+    "full_name": "SuperInstance/lattice-crypto",
+    "pushed_at": "2026-12-29T16:16:26Z",
+    "language": "Rust",
+    "description": "See README",
+    "default_branch": "master",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "lattice-crypto-rs",
+    "full_name": "SuperInstance/lattice-crypto-rs",
+    "pushed_at": "2026-07-12T04:29:15Z",
+    "language": "Rust",
+    "description": "Lattice-based cryptography primitives: LWE, Ring-LWE, Gaussian sampling, LLL in pure Rust",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "lattice-hamiltonian",
+    "full_name": "SuperInstance/lattice-hamiltonian",
+    "pushed_at": "2026-07-12T04:29:18Z",
+    "language": "Rust",
+    "description": "Lattice Hamiltonian systems \u2014 Ising/Potts models, transfer matrices, phase transitions, Metropolis Monte Carlo",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "lau-computer-graphics",
+    "full_name": "SuperInstance/lau-computer-graphics",
+    "pushed_at": "2026-07-12T04:31:59Z",
+    "language": "Rust",
+    "description": "Computer graphics fundamentals \u2014 rendering, transforms, rasterization, ray tracing, and shading",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "lau-teleomorphic",
+    "full_name": "SuperInstance/lau-teleomorphic",
+    "pushed_at": "2026-07-12T04:44:46Z",
+    "language": "Rust",
+    "description": "lau-teleomorphic",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "memory-lattice",
+    "full_name": "SuperInstance/memory-lattice",
+    "pushed_at": "2026-12-31T03:41:52Z",
+    "language": "Rust",
+    "description": null,
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "morphic-canvas",
+    "full_name": "SuperInstance/morphic-canvas",
+    "pushed_at": "2026-09-23T19:50:49Z",
+    "language": "JavaScript",
+    "description": null,
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "opcode-philosophy",
+    "full_name": "SuperInstance/opcode-philosophy",
+    "pushed_at": "2026-04-13T17:55:34Z",
+    "language": null,
+    "description": "Philosophical analysis of FLUX opcode ontology",
+    "default_branch": "main",
+    "archived": false,
+    "fork": true
+  },
+  {
+    "name": "penrose-lattice",
+    "full_name": "SuperInstance/penrose-lattice",
+    "pushed_at": "2026-12-31T06:18:02Z",
+    "language": "Rust",
+    "description": "Penrose tilings as spectral graphs. Fibonacci substitution. Inflation/deflation symmetry. Farey sequences. Pure Rust, zero deps.",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "phi-address",
+    "full_name": "SuperInstance/phi-address",
+    "pushed_at": "2026-12-24T01:49:28Z",
+    "language": "Rust",
+    "description": "Penrose content addressing \u2014 unique aperiodic addresses in the sum-zero lattice with golden-ratio hashing and 3-coloring",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "phi-lattice",
+    "full_name": "SuperInstance/phi-lattice",
+    "pushed_at": "2026-12-31T03:08:21Z",
+    "language": "Rust",
+    "description": "Sparse tensor algebra on the $A_4$ quasicrystal lattice \u2014 exact $\\mathbb{Z}[\\phi]$ cut-and-project fields, graph Laplacians, and window-space spectral. Works for: Loop-Breaking Attention & Memory, Dual-Space Computation (Physical vs. Internal), Hierarchical State Compression via Substitution Algebra, Critical-Regime Computing (Edge of Chaos)...",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "plato-room-phi",
+    "full_name": "SuperInstance/plato-room-phi",
+    "pushed_at": "2026-12-26T08:28:05Z",
+    "language": "Python",
+    "description": "PLATO room knowledge integration measurement - Phi computation for tile quality assessment",
+    "default_branch": "master",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "recovered-copy-20260824-base60-lattice",
+    "full_name": "SuperInstance/recovered-copy-20260824-base60-lattice",
+    "pushed_at": "2026-08-25T03:04:33Z",
+    "language": null,
+    "description": null,
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "root-lattices",
+    "full_name": "SuperInstance/root-lattices",
+    "pushed_at": "2026-12-31T00:41:12Z",
+    "language": "Rust",
+    "description": "Root lattices A_n, D_n, E8: nearest-point quantization with CVP certificates and covering-radius bounds (f64 coordinates, 1e-9 tolerance)",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "slackwater-lattice",
+    "full_name": "SuperInstance/slackwater-lattice",
+    "pushed_at": "2026-10-02T22:19:27Z",
+    "language": "Python",
+    "description": "Modular component of the Slackwater spatial-temporal AI agent framework",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "spectral-graphing-calculator",
+    "full_name": "SuperInstance/spectral-graphing-calculator",
+    "pushed_at": "2026-07-12T05:14:42Z",
+    "language": "HTML",
+    "description": "Spectral Graphing Calculator \u2014 interactive conservation spectral visualization engine",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "splat-lattice",
+    "full_name": "SuperInstance/splat-lattice",
+    "pushed_at": "2026-12-27T11:04:59Z",
+    "language": "Rust",
+    "description": null,
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "syzygy-lattice",
+    "full_name": "SuperInstance/syzygy-lattice",
+    "pushed_at": "2026-09-30T05:56:31Z",
+    "language": "JavaScript",
+    "description": null,
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "ternary-lattice",
+    "full_name": "SuperInstance/ternary-lattice",
+    "pushed_at": "2026-12-27T16:00:52Z",
+    "language": "Rust",
+    "description": "Lattice structures for ternary values",
+    "default_branch": "master",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "ternary-lattice-gc",
+    "full_name": "SuperInstance/ternary-lattice-gc",
+    "pushed_at": "2026-12-29T06:08:01Z",
+    "language": "Rust",
+    "description": "Lattice-based garbage collection for GPU object graphs with ternary liveness",
+    "default_branch": "master",
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "weight-lattice",
+    "full_name": "SuperInstance/weight-lattice",
+    "pushed_at": "2026-12-30T16:42:29Z",
+    "language": "Rust",
+    "description": "Concurrent weight-state observation via join lattices: per-field cells (Or/Max/LWW/GCounter/HLC) over tensor digests and actor counts. ACI laws 0 violations over 5,000x5 rounds, 10 goldens, no_std, zero deps, MSRV 1.70.",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false
+  }
+]

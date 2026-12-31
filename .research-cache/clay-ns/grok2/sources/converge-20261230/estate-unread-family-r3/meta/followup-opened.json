@@ -1,0 +1,1622 @@
+[
+  {
+    "name": "cuda-claw",
+    "path": "README.md",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-claw/README.md"
+  },
+  {
+    "name": "cuda-claw",
+    "path": "CHARTER.md",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-claw/CHARTER.md"
+  },
+  {
+    "name": "cuda-claw",
+    "path": "DOCKSIDE-EXAM.md",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/cuda-claw/DOCKSIDE-EXAM.md"
+  },
+  {
+    "name": "jetsonclaw1",
+    "path": "README.md",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/jetsonclaw1/README.md"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "lean/CONSERVATION_PROOF_SKETCH.lean",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/lean__CONSERVATION_PROOF_SKETCH.lean"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "chapel/conservation.chpl",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/chapel__conservation.chpl"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "cobol/CONSERVATION.cbl",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/cobol__CONSERVATION.cbl"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "elixir/lib/conservation.ex",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/elixir__lib__conservation.ex"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "elixir/lib/fleet_agent.ex",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/elixir__lib__fleet_agent.ex"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "matlab/conservation_law.m",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/matlab__conservation_law.m"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "r/conservation_law.R",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/r__conservation_law.R"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "PAPER.md",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/PAPER.md"
+  },
+  {
+    "name": "conservation-languages",
+    "path": "README.md",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/conservation-languages/README.md"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "benches/bench_comparison.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/benches__bench_comparison.cu"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "examples/batch_eisenstein.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/examples__batch_eisenstein.cu"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "examples/multi_stream.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/examples__multi_stream.cu"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "examples/stream_monitor.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/examples__stream_monitor.cu"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "examples/topology_compare.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/examples__topology_compare.cu"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/attention.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__attention.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/batch_snap.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__batch_snap.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/delta_detect.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__delta_detect.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/eisenstein_snap.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__eisenstein_snap.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/eisenstein_snap_optimal.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__eisenstein_snap_optimal.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/reduce.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__reduce.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/snapkit_cuda.h",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__snapkit_cuda.h"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "include/snapkit_cuda/topology.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/include__snapkit_cuda__topology.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "kernels/attention_weight_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/kernels__attention_weight_kernel.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "kernels/delta_threshold_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/kernels__delta_threshold_kernel.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "kernels/eisenstein_snap_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/kernels__eisenstein_snap_kernel.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "kernels/topology_snap_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/kernels__topology_snap_kernel.cuh"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "ptx/eisenstein_snap_sm89.ptx",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/ptx__eisenstein_snap_sm89.ptx"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "tests/test_correctness.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/tests__test_correctness.cu"
+  },
+  {
+    "name": "snapkit-cuda",
+    "path": "tests/test_eisenstein.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/snapkit-cuda/tests__test_eisenstein.cu"
+  },
+  {
+    "name": "flux-hardware",
+    "path": "flux-cuda/include/flux_cuda.h",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/flux-cuda__include__flux_cuda.h"
+  },
+  {
+    "name": "flux-hardware",
+    "path": "flux-isa-c/include/flux.h",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/flux-isa-c__include__flux.h"
+  },
+  {
+    "name": "flux-hardware",
+    "path": "sonar-vision-c/include/sonar_vision.h",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-hardware/sonar-vision-c__include__sonar_vision.h"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "ai-forest/cuda/penrose_cuda.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/ai-forest__cuda__penrose_cuda.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "ai-forest/cuda/penrose_cuda_v2.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/ai-forest__cuda__penrose_cuda_v2.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp01_warp_shuffle.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp01_warp_shuffle.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp02_shared_memory_bank.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp02_shared_memory_bank.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp03_tensor_cores.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp03_tensor_cores.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp04_bandwidth_bottleneck.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp04_bandwidth_bottleneck.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp05_memory_layouts.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp05_memory_layouts.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp06_multipass_strategies.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp06_multipass_strategies.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp07_vram_scaling.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp07_vram_scaling.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp08_fp16_precision.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp08_fp16_precision.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp09_quantization.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp09_quantization.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp10_int8_differential.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp10_int8_differential.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp11_int8_warp256.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp11_int8_warp256.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp12_atomic_aggregation.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp12_atomic_aggregation.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp13_streaming_monitoring.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp13_streaming_monitoring.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp14_async_pipeline.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp14_async_pipeline.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp15_multistream_domains.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp15_multistream_domains.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp16_edge_cases.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp16_edge_cases.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp17_power_efficiency.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp17_power_efficiency.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp18_mixed_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp18_mixed_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp19_adaptive_ordering.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp19_adaptive_ordering.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp20_production_kernel.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp20_production_kernel.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp22_power_measurement.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp22_power_measurement.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp23_sparse_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp23_sparse_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp24_timeseries_simulation.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp24_timeseries_simulation.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp25_warmstart_latency.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp25_warmstart_latency.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp26_error_localization.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp26_error_localization.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp27_multi_sensor_batch.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp27_multi_sensor_batch.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp28_hotswap_bounds.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp28_hotswap_bounds.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp29_pinned_memory.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp29_pinned_memory.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp30_incremental_update.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp30_incremental_update.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp31_saturation_semantics.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp31_saturation_semantics.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp32_production_validation.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp32_production_validation.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp33_cuda_graphs_production.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp33_cuda_graphs_production.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp34_reduction_strategy.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp34_reduction_strategy.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp35_multi_gpu_partitioning.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp35_multi_gpu_partitioning.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp36_const_memory.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp36_const_memory.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp37_occupancy_sweep.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp37_occupancy_sweep.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp38_aviation_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp38_aviation_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp39_nuclear_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp39_nuclear_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp40_automotive_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp40_automotive_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp41_space_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp41_space_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp42_multi_domain_fusion.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp42_multi_domain_fusion.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp43_cascade_detection.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp43_cascade_detection.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp44_timing_jitter.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp44_timing_jitter.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp45_wcet_bound.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp45_wcet_bound.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp46_multiindustry_fusion.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp46_multiindustry_fusion.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp47_wcet_determinism.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp47_wcet_determinism.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp48_cascade_propagation.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp48_cascade_propagation.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp49_power_efficiency.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp49_power_efficiency.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp50_long_duration_stability.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp50_long_duration_stability.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp51_csp_solver.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp51_csp_solver.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp52_temporal_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp52_temporal_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp53_streaming_incremental.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp53_streaming_incremental.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp54_multivariate_cross_sensor.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp54_multivariate_cross_sensor.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp55_spline_constraint_hybrid.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp55_spline_constraint_hybrid.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "archive/completed-experiments/gpu-experiments/exp58_energy_landscape.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/archive__completed-experiments__gpu-experiments__exp58_energy_landscape.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "constraint-cuda/constraint_cuda.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/constraint-cuda__constraint_cuda.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "deadband-cuda/deadband_check.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__deadband_check.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "deadband-cuda/eisenstein_snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__eisenstein_snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "deadband-cuda/horizontal_states.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__horizontal_states.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "deadband-cuda/mega_benchmark.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__mega_benchmark.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "deadband-cuda/optimized_kernels.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__optimized_kernels.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "deadband-cuda/swarm_shared.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/deadband-cuda__swarm_shared.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "experiments/cuda-bench/constraint_cuda.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/experiments__cuda-bench__constraint_cuda.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-cuda/src/csp_solver_kernel.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-cuda__src__csp_solver_kernel.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-cuda/src/flux_vm_kernel.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-cuda__src__flux_vm_kernel.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-cuda/src/host_interface.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-cuda__src__host_interface.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-cuda/src/sonar_physics_kernel.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-cuda__src__sonar_physics_kernel.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/bench_production_v2.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__bench_production_v2.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/experiments/exp50_long_duration_stability.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__experiments__exp50_long_duration_stability.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/experiments/exp52_temporal_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__experiments__exp52_temporal_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/experiments/exp53_streaming_incremental.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__experiments__exp53_streaming_incremental.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/experiments/exp54_multivariate_cross_sensor.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__experiments__exp54_multivariate_cross_sensor.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/flux_cuda_advanced.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__flux_cuda_advanced.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/flux_cuda_graphs.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__flux_cuda_graphs.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/flux_cuda_kernels.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__flux_cuda_kernels.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/flux_cuda_sm89.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__flux_cuda_sm89.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/flux_production_v2.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__flux_production_v2.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/cuda/flux_tensor_cores.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__cuda__flux_tensor_cores.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/src/cuda/incremental_update.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__src__cuda__incremental_update.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-hardware/src/cuda/production_kernel.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-hardware__src__cuda__production_kernel.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/include/flux_midi_cuda/clock.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__include__flux_midi_cuda__clock.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/include/flux_midi_cuda/ensemble.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__include__flux_midi_cuda__ensemble.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/include/flux_midi_cuda/flux.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__include__flux_midi_cuda__flux.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/include/flux_midi_cuda/harmony.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__include__flux_midi_cuda__harmony.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/include/flux_midi_cuda/snap.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__include__flux_midi_cuda__snap.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/src/clock.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__src__clock.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/src/ensemble.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__src__ensemble.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/src/flux.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__src__flux.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/src/harmony.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__src__harmony.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/src/snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__src__snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flux-tensor-midi/cuda/tests/test_batch.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flux-tensor-midi__cuda__tests__test_batch.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776202566.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776202566.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776202694.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776202694.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776202694_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776202694_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776203032.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776203032.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776203447.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776203447.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776203758.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776203758.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776209071.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776209071.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776209329.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776209329.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_000_1776209329_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_000_1776209329_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776202582.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776202582.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776202728.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776202728.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776203042.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776203042.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776203477.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776203477.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776203477_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776203477_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776203788.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776203788.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776209093.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776209093.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_001_1776209369.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_001_1776209369.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776202605.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776202605.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776202747.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776202747.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776203050.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776203050.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776203217.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776203217.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776203217_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776203217_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776203538.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776203538.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776203538_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776203538_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776203818.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776203818.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776209109.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776209109.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_002_1776209391.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_002_1776209391.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776202624.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776202624.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776202778.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776202778.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776202778_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776202778_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776203061.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776203061.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776203589.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776203589.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776203589_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776203589_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776203846.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776203846.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776203846_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776203846_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776209130.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776209130.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776209130_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776209130_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_003_1776209415.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_003_1776209415.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776202636.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776202636.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776202816.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776202816.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776202816_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776202816_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776203076.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776203076.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776203660.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776203660.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776203884.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776203884.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776209164.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776209164.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_004_1776209440.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_004_1776209440.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776203084.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776203084.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776203680.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776203680.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776203680_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776203680_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776203911.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776203911.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776203911_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776203911_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776209183.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776209183.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776209183_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776209183_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_005_1776209456.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_005_1776209456.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776203091.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776203091.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776203358.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776203358.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776203358_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776203358_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776203717.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776203717.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776203939.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776203939.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776203939_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776203939_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776209225.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776209225.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776209225_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776209225_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_006_1776209468.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_006_1776209468.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_007_1776203100.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_007_1776203100.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_007_1776203397.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_007_1776203397.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_007_1776203733.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_007_1776203733.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_007_1776203968.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_007_1776203968.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_007_1776209252.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_007_1776209252.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_007_1776209497.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_007_1776209497.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_008_1776203108.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_008_1776203108.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_008_1776203749.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_008_1776203749.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_008_1776203976.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_008_1776203976.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_008_1776209265.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_008_1776209265.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_008_1776209523.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_008_1776209523.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_009_1776203114.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_009_1776203114.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_009_1776203114_retry.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_009_1776203114_retry.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_009_1776203761.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_009_1776203761.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_009_1776203988.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_009_1776203988.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_009_1776209277.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_009_1776209277.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "flywheel/experiments/flywheel_009_1776209533.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/flywheel__experiments__flywheel_009_1776209533.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp31_saturation_semantics.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp31_saturation_semantics.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp32_production_validation.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp32_production_validation.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp33_cuda_graphs_production.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp33_cuda_graphs_production.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp34_reduction_strategy.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp34_reduction_strategy.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp35_multi_gpu_partitioning.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp35_multi_gpu_partitioning.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp36_const_memory.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp36_const_memory.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp37_occupancy_sweep.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp37_occupancy_sweep.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp38_aviation_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp38_aviation_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-experiments/exp39_nuclear_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-experiments__exp39_nuclear_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-kernels/bench_production_v2.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-kernels__bench_production_v2.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-kernels/exp50_long_duration_stability.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-kernels__exp50_long_duration_stability.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-kernels/exp52_temporal_constraints.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-kernels__exp52_temporal_constraints.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-kernels/exp53_streaming_incremental.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-kernels__exp53_streaming_incremental.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-kernels/exp54_multivariate_cross_sensor.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-kernels__exp54_multivariate_cross_sensor.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "gpu-kernels/flux_production_v2.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/gpu-kernels__flux_production_v2.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/ct-cuda-prep/snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__ct-cuda-prep__snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/ct-learned-gpu/learned_snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__ct-learned-gpu__learned_snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/ct-learned-gpu/learned_v2.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__ct-learned-gpu__learned_v2.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/ct-learned-gpu/sternbrocot_snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__ct-learned-gpu__sternbrocot_snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/ct_snap_gpu_v3.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__ct_snap_gpu_v3.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/cuda-live/snap_final.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__cuda-live__snap_final.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/cuda-live/test_snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__cuda-live__test_snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/cuda-snap-v2/cuda_snap_v2.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__cuda-snap-v2__cuda_snap_v2.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/cuda-v2/clean.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__cuda-v2__clean.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/cuda-v2/measure.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__cuda-v2__measure.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/cuda-v2/precise.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__cuda-v2__precise.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/cuda_kernel.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__cuda_kernel.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "memory/gpu-experiments/plato_phi_gpu.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/memory__gpu-experiments__plato_phi_gpu.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "research/XOR-ISOMORPHISM-PROOF.lean",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/research__XOR-ISOMORPHISM-PROOF.lean"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/benches/bench_comparison.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__benches__bench_comparison.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/benches/bench_snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__benches__bench_snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/examples/batch_eisenstein.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__examples__batch_eisenstein.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/examples/multi_stream.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__examples__multi_stream.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/examples/stream_monitor.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__examples__stream_monitor.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/examples/topology_compare.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__examples__topology_compare.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/include/snapkit_cuda/attention.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__include__snapkit_cuda__attention.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/include/snapkit_cuda/batch_snap.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__include__snapkit_cuda__batch_snap.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/include/snapkit_cuda/delta_detect.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__include__snapkit_cuda__delta_detect.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/include/snapkit_cuda/eisenstein_snap.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__include__snapkit_cuda__eisenstein_snap.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/include/snapkit_cuda/eisenstein_snap_optimal.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__include__snapkit_cuda__eisenstein_snap_optimal.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/include/snapkit_cuda/reduce.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__include__snapkit_cuda__reduce.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/include/snapkit_cuda/topology.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__include__snapkit_cuda__topology.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/kernels/attention_weight_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__kernels__attention_weight_kernel.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/kernels/delta_threshold_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__kernels__delta_threshold_kernel.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/kernels/eisenstein_snap_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__kernels__eisenstein_snap_kernel.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/kernels/topology_snap_kernel.cuh",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__kernels__topology_snap_kernel.cuh"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/ptx/eisenstein_snap.ptx",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__ptx__eisenstein_snap.ptx"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/ptx/eisenstein_snap_sm89.ptx",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__ptx__eisenstein_snap_sm89.ptx"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/src/attention.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__src__attention.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/src/batch_snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__src__batch_snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/src/delta_detect.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__src__delta_detect.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/src/eisenstein_snap.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__src__eisenstein_snap.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/src/snapkit_cuda.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__src__snapkit_cuda.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/tests/run_tests.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__tests__run_tests.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/tests/test_batch.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__tests__test_batch.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/tests/test_correctness.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__tests__test_correctness.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/tests/test_delta.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__tests__test_delta.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "snapkit-cuda/tests/test_eisenstein.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/snapkit-cuda__tests__test_eisenstein.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "sonar-vision-c/cuda/host_api.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/sonar-vision-c__cuda__host_api.cu"
+  },
+  {
+    "name": "flux-tensor-midi",
+    "path": "sonar-vision-c/cuda/sonar_cuda.cu",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/flux-tensor-midi/sonar-vision-c__cuda__sonar_cuda.cu"
+  },
+  {
+    "name": "SuperInstance",
+    "path": "README.md",
+    "status": 200,
+    "saved": "/home/proart/projects/tripartite-lfm/.research-cache/clay-ns/grok2/sources/converge-20261230/estate-unread-family-r2/raw/SuperInstance/README.md"
+  }
+]

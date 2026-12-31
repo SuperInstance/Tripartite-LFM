@@ -1,0 +1,19 @@
+[package]
+name = "fleet-consciousness"
+version = "0.1.0"
+edition = "2021"
+description = "Integrated Information Theory (IIT) applied to fleet dynamics — Phi, causal density, and attention matrices for multi-agent systems."
+authors = ["Forgemaster <forgemaster@superinstance.ai>"]
+license = "MIT"
+
+repository = "https://github.com/SuperInstance/fleet-consciousness"
+homepage = "https://github.com/SuperInstance/fleet-consciousness"
+documentation = "https://docs.rs/fleet-consciousness"
+readme = "README.md"
+keywords = ["fleet", "consciousness", "mathematics", "rust"]
+categories = ["mathematics", "science"]
+[dependencies]
+
+[lib]
+name = "fleet_consciousness"
+path = "src/lib.rs"
