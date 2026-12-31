@@ -37,6 +37,14 @@ budget-meter dispatched (MiniMax, bg_6982f557). ternary-electromagnetism README 
 (c5deae4). v1-spec delivered+verified. README sweep: grok2 drafting C-grade (queued
 behind its 8 family audits), MiniMax docs worker on B-grade.
 
+UPDATE ~20:20 AKST: **TICK-0 RAN — P2 FALSIFIED.** polis-tick0 0.1.0 published+repo:
+P1 law-sedimentation HOLDS, P2 trust rate-asymmetry FAILS (0.349x vs 2x, structural 8
+seeds, tripwire-guarded, not re-tuned), P3 redemption HOLDS (14 paths). The constitution
+is empirically partial now. See research/nightshift/TICK0-EMPIRICAL-VERDICT.md. budget-meter
+0.1.0 published+repo (57 tests, kill fires, escrow-budget 0.1.1 composed; DISCOVERY: honest-core
+needs partially-admitted verdict). B-grade docs sweep DONE (12 repos, bd9e462). receipt-explorer
+dispatched (MiniMax). policy-chain repo live (CI green). Alibaba still billing-dead; MiniMax routing.
+
 PURPOSE: survives context compaction. This file + git log + runner (258 tasks) + docs/PUBLICATIONS.md + research/nightshift/*.md = complete restore point. READ ME FIRST after compaction, then research/nightshift/ROADMAP-ROUNDS.md (forward rounds + model routing) and .research-cache/plans/MODEL-POLICY.md.
 
 ## FLEET TRUTH (API-swept today)

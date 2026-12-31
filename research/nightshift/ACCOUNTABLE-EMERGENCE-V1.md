@@ -64,9 +64,13 @@ sound-but-incomplete — one-step arg-insensitive unfolding, `% FAILURE:` is a r
 proxy not a correctness proof, phrase-based emergence tripwire, and it cannot run the spec.
 The spec remains **empirically unverified until tick-0 runs** (polis-tick0, in flight).
 
-## Next
+## Empirical leg — RAN (see TICK0-EMPIRICAL-VERDICT.md)
 
-- tick-0 simulation (polis-tick0) confirms/refutes the three minimal predictions: law
-  sediments from conflict over the commons; trust edges show rate asymmetry; exclusion
-  finds the redemption path. A failed prediction is a deliverable.
+The tick-0 simulation (polis-tick0 0.1.0, published) ran: **P1 law-sedimentation HOLDS,
+P2 trust RATE-asymmetry FAILS** (0.349× vs the 2× bar, structural across 8 seeds, not
+re-tuned, tripwire-guarded), **P3 redemption HOLDS** (14 replay-verified paths). The
+constitution is now empirically partial: two predictions confirmed, one falsified. P2's
+failure is a deliverable; the ideator decides whether to narrow P2 to magnitude asymmetry
+(which holds) or revise the micro-rules and re-run — a receipted spec amendment, not a
+re-tune. The v1 lint gates the spec's form; tick-0 gates its empirical content. Both exist.
 - Deeper semantic vacuity needs a model-finder/review (documented in DISCOVERY-v1.md).
