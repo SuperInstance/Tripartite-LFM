@@ -921,6 +921,105 @@ static int cmd_hazard(const char *goldens) {
     return (honest_ok && tick1_diverged) ? 0 : 1;
 }
 
+// F_1 = sha256(SSGPU1 bytes after tick 1 || rng_state little-endian u64).
+static void finer_digest(const uint8_t *canon, int canon_len, uint64_t rng, uint8_t out[32]) {
+    Sha256 s;
+    sha_init(&s);
+    sha_update(&s, canon, (size_t)canon_len);
+    uint8_t le[8];
+    for (int i = 0; i < 8; i++) le[i] = (uint8_t)((rng >> (8 * i)) & 0xffu);
+    sha_update(&s, le, 8);
+    sha_final(&s, out);
+}
+
+// Tick-1 D_1, post-tick RNG state, and F_1. hazard!=0 rewinds after init.
+static void run_tick1_obs(uint64_t seed, int mode, int N, int U, int hazard,
+                          uint8_t d1[][32], uint64_t rng_out[], uint8_t f1[][32]) {
+    Dev d = dev_alloc(U, N, mode, seed, 0);
+    uint8_t *host = (uint8_t *)malloc((size_t)U * (size_t)d.canon_len);
+    if (!host) { fprintf(stderr, "host alloc\n"); exit(2); }
+
+    k_init<<<(U + 63) / 64, 64>>>(d);
+    ck(cudaGetLastError(), "init");
+    ck(cudaDeviceSynchronize(), "sync init");
+    if (hazard) {
+        k_rewind_rng<<<(U + 63) / 64, 64>>>(d);
+        ck(cudaGetLastError(), "rewind");
+        ck(cudaDeviceSynchronize(), "sync rewind");
+    }
+    k_phase_a<<<(U + 63) / 64, 64>>>(d);
+    ck(cudaGetLastError(), "A");
+    int total = U * N;
+    k_phase_b<<<(total + 255) / 256, 256>>>(d);
+    ck(cudaGetLastError(), "B");
+    k_phase_c<<<(U + 63) / 64, 64>>>(d);
+    ck(cudaGetLastError(), "C");
+    k_phase_d<<<(U + 63) / 64, 64>>>(d);
+    ck(cudaGetLastError(), "D");
+    ck(cudaDeviceSynchronize(), "sync tick");
+    snapshot(d, host);
+    uint64_t rng_host[64];
+    ck(cudaMemcpy(rng_host, d.rng, (size_t)U * sizeof(uint64_t), cudaMemcpyDeviceToHost), "D2H rng");
+    for (int u = 0; u < U; u++) {
+        Sha256 one;
+        sha_init(&one);
+        sha_update(&one, host + (size_t)u * (size_t)d.canon_len, (size_t)d.canon_len);
+        sha_final(&one, d1[u]);
+        rng_out[u] = rng_host[u];
+        finer_digest(host + (size_t)u * (size_t)d.canon_len, d.canon_len, rng_host[u], f1[u]);
+    }
+    free(host);
+    dev_free(&d);
+}
+
+// Strengthened S2 observable: tick-1 F_1 plus spec tape over TICKS.
+static int cmd_s2fine(int argc, char **argv) {
+    if (argc != 7) {
+        fprintf(stderr, "usage: spasim_sm89 s2fine SEED MODE N U TICKS\n");
+        return 2;
+    }
+    uint64_t seed = strtoull(argv[2], NULL, 10);
+    int mode = atoi(argv[3]);
+    int N = atoi(argv[4]);
+    int U = atoi(argv[5]);
+    int ticks = atoi(argv[6]);
+    if (N < 1 || N > 4096 || U < 1 || U > 64 || ticks < 1 || mode < 0 || mode > 2) {
+        fprintf(stderr, "s2fine bounds: mode 0..2, N 1..4096, U 1..64, ticks >= 1\n");
+        return 2;
+    }
+    warmup();
+    uint8_t p_d1[64][32], r_d1[64][32], p_f1[64][32], r_f1[64][32];
+    uint64_t p_rng[64], r_rng[64];
+    uint8_t p_final[64][32], r_final[64][32], p_tape[64][32], r_tape[64][32];
+    run_tick1_obs(seed, mode, N, U, 0, p_d1, p_rng, p_f1);
+    run_tick1_obs(seed, mode, N, U, 1, r_d1, r_rng, r_f1);
+    run_gpu_at(seed, mode, N, U, 0, ticks, 0, p_final, p_tape);
+    run_gpu_at(seed, mode, N, U, 0, ticks, 1, r_final, r_tape);
+    int f1_caught = 0, tape_caught = 0, d1_caught = 0;
+    for (int u = 0; u < U; u++) {
+        char pd1[65], rd1[65], pf1[65], rf1[65], pfin[65], rfin[65], pt[65], rt[65];
+        hex32(p_d1[u], pd1); hex32(r_d1[u], rd1);
+        hex32(p_f1[u], pf1); hex32(r_f1[u], rf1);
+        hex32(p_final[u], pfin); hex32(r_final[u], rfin);
+        hex32(p_tape[u], pt); hex32(r_tape[u], rt);
+        int d1_div = memcmp(p_d1[u], r_d1[u], 32) != 0;
+        int f1_div = memcmp(p_f1[u], r_f1[u], 32) != 0;
+        int tape_div = memcmp(p_tape[u], r_tape[u], 32) != 0;
+        d1_caught += d1_div;
+        f1_caught += f1_div;
+        tape_caught += tape_div;
+        printf("s2fine u%d pinned_D1=%s rewind_D1=%s D1_diverged=%d pinned_rng=%llu rewind_rng=%llu pinned_F1=%s rewind_F1=%s F1_diverged=%d\n",
+               u, pd1, rd1, d1_div,
+               (unsigned long long)p_rng[u], (unsigned long long)r_rng[u],
+               pf1, rf1, f1_div);
+        printf("s2tape u%d ticks=%d pinned_final=%s rewind_final=%s pinned_tape=%s rewind_tape=%s tape_diverged=%d\n",
+               u, ticks, pfin, rfin, pt, rt, tape_div);
+    }
+    printf("RESULT scored=%d d1_caught=%d f1_caught=%d tape_caught=%d\n",
+           U, d1_caught, f1_caught, tape_caught);
+    return 0;
+}
+
 // Host runner for shapes outside the golden file.
 // hazard 0: pinned order. hazard 1: rewind the stream after init.
 static int cmd_run(int argc, char **argv) {
@@ -955,7 +1054,7 @@ static int cmd_run(int argc, char **argv) {
 
 int main(int argc, char **argv) {
     if (argc < 2) {
-        fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | run SEED MODE N U TICKS [hazard] | selftest\n");
+        fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | run SEED MODE N U TICKS [hazard] | s2fine SEED MODE N U TICKS | selftest\n");
         return 2;
     }
     if (strcmp(argv[1], "selftest") == 0) {
@@ -973,6 +1072,9 @@ int main(int argc, char **argv) {
     if (strcmp(argv[1], "run") == 0) {
         return cmd_run(argc, argv);
     }
-    fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | run SEED MODE N U TICKS [hazard] | selftest\n");
+    if (strcmp(argv[1], "s2fine") == 0) {
+        return cmd_s2fine(argc, argv);
+    }
+    fprintf(stderr, "usage: spasim_sm89 gate GOLDENS [KATNAME] | hazard GOLDENS | run SEED MODE N U TICKS [hazard] | s2fine SEED MODE N U TICKS | selftest\n");
     return 2;
 }

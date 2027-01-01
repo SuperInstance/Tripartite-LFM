@@ -1,0 +1,40 @@
+tick 24 pinned consumes draw index 29 (6 init + 24 phaseA - 1)
+tick 24 rewind consumes draw index 23
+t=1 pinned_draw[6]=be75dc01fffeab93 r&7=3 mut=0 new_intent=2 | rewind_draw[0]=2a88e55abb688341 r&7=1 mut=0 new_intent=8
+t=2 pinned_draw[7]=fe693c0f644cced5 r&7=5 mut=0 new_intent=10 | rewind_draw[1]=751340cf59d0d05e r&7=6 mut=0 new_intent=11
+t=3 pinned_draw[8]=ff9d3b430e54c6ec r&7=4 mut=0 new_intent=13 | rewind_draw[2]=13bcfe501141854b r&7=3 mut=0 new_intent=9
+t=4 pinned_draw[9]=76dab44078c3f456 r&7=6 mut=0 new_intent=10 | rewind_draw[3]=7e376be080445b02 r&7=2 mut=0 new_intent=0
+t=5 pinned_draw[10]=f04e06d74ef0e193 r&7=3 mut=0 new_intent=2 | rewind_draw[4]=45951bbb0eaa83ba r&7=2 mut=0 new_intent=7
+t=6 pinned_draw[11]=3da38f21de2c5981 r&7=1 mut=0 new_intent=0 | rewind_draw[5]=df2fc9a30660c392 r&7=2 mut=0 new_intent=2
+t=7 pinned_draw[12]=502b60e40a8fb3b4 r&7=4 mut=0 new_intent=6 | rewind_draw[6]=be75dc01fffeab93 r&7=3 mut=0 new_intent=2
+t=8 pinned_draw[13]=556d5dd28cfd2164 r&7=4 mut=0 new_intent=12 | rewind_draw[7]=fe693c0f644cced5 r&7=5 mut=0 new_intent=10
+t=9 pinned_draw[14]=d0aa4dfb0034de9f r&7=7 mut=0 new_intent=3 | rewind_draw[8]=ff9d3b430e54c6ec r&7=4 mut=0 new_intent=13
+t=10 pinned_draw[15]=d7517251788e1771 r&7=1 mut=0 new_intent=14 | rewind_draw[9]=76dab44078c3f456 r&7=6 mut=0 new_intent=10
+t=11 pinned_draw[16]=2878a5db9ee7e35e r&7=6 mut=0 new_intent=11 | rewind_draw[10]=f04e06d74ef0e193 r&7=3 mut=0 new_intent=2
+t=12 pinned_draw[17]=2be874d1298327ff r&7=7 mut=0 new_intent=15 | rewind_draw[11]=3da38f21de2c5981 r&7=1 mut=0 new_intent=0
+t=13 pinned_draw[18]=a752c28b2910f1c3 r&7=3 mut=0 new_intent=8 | rewind_draw[12]=502b60e40a8fb3b4 r&7=4 mut=0 new_intent=6
+t=14 pinned_draw[19]=ba71cf09ce79e2cd r&7=5 mut=0 new_intent=9 | rewind_draw[13]=556d5dd28cfd2164 r&7=4 mut=0 new_intent=12
+t=15 pinned_draw[20]=eb7d6e31b6a8869c r&7=4 mut=0 new_intent=3 | rewind_draw[14]=d0aa4dfb0034de9f r&7=7 mut=0 new_intent=3
+t=16 pinned_draw[21]=317db7db773e2e11 r&7=1 mut=0 new_intent=2 | rewind_draw[15]=d7517251788e1771 r&7=1 mut=0 new_intent=14
+t=17 pinned_draw[22]=6c7352289d8825bd r&7=5 mut=0 new_intent=7 | rewind_draw[16]=2878a5db9ee7e35e r&7=6 mut=0 new_intent=11
+t=18 pinned_draw[23]=6c5e1216bcda631f r&7=7 mut=0 new_intent=3 | rewind_draw[17]=2be874d1298327ff r&7=7 mut=0 new_intent=15
+t=19 pinned_draw[24]=66db187ac6587cf9 r&7=1 mut=0 new_intent=15 | rewind_draw[18]=a752c28b2910f1c3 r&7=3 mut=0 new_intent=8
+t=20 pinned_draw[25]=3f053b782664bd07 r&7=7 mut=0 new_intent=0 | rewind_draw[19]=ba71cf09ce79e2cd r&7=5 mut=0 new_intent=9
+t=21 pinned_draw[26]=b4c2ccdf1e8b8b05 r&7=5 mut=0 new_intent=0 | rewind_draw[20]=eb7d6e31b6a8869c r&7=4 mut=0 new_intent=3
+t=22 pinned_draw[27]=712e8c3bb395ba2c r&7=4 mut=0 new_intent=5 | rewind_draw[21]=317db7db773e2e11 r&7=1 mut=0 new_intent=2
+t=23 pinned_draw[28]=766ec0636f7fd1fb r&7=3 mut=0 new_intent=15 | rewind_draw[22]=6c7352289d8825bd r&7=5 mut=0 new_intent=7
+t=24 pinned_draw[29]=b690db6a9ffda6a0 r&7=0 mut=1 new_intent=4 | rewind_draw[23]=6c5e1216bcda631f r&7=7 mut=0 new_intent=3
+t=25 pinned_draw[30]=e4d4844a5335e4b1 r&7=1 mut=0 new_intent=6 | rewind_draw[24]=66db187ac6587cf9 r&7=1 mut=0 new_intent=15
+t=26 pinned_draw[31]=f0b920e902ffeb1d r&7=5 mut=0 new_intent=3 | rewind_draw[25]=3f053b782664bd07 r&7=7 mut=0 new_intent=0
+t=27 pinned_draw[32]=14529e479ac94322 r&7=2 mut=0 new_intent=4 | rewind_draw[26]=b4c2ccdf1e8b8b05 r&7=5 mut=0 new_intent=0
+t=28 pinned_draw[33]=017ef30995611395 r&7=5 mut=0 new_intent=2 | rewind_draw[27]=712e8c3bb395ba2c r&7=4 mut=0 new_intent=5
+t=29 pinned_draw[34]=568a87b5f68ccdd5 r&7=5 mut=0 new_intent=10 | rewind_draw[28]=766ec0636f7fd1fb r&7=3 mut=0 new_intent=15
+t=30 pinned_draw[35]=76a9023857a30847 r&7=7 mut=0 new_intent=8 | rewind_draw[29]=b690db6a9ffda6a0 r&7=0 mut=1 new_intent=4
+t=31 pinned_draw[36]=ca93f459dfcd8a77 r&7=7 mut=0 new_intent=14 | rewind_draw[30]=e4d4844a5335e4b1 r&7=1 mut=0 new_intent=6
+t=32 pinned_draw[37]=f7081027abb1840a r&7=2 mut=0 new_intent=1 | rewind_draw[31]=f0b920e902ffeb1d r&7=5 mut=0 new_intent=3
+--- N=1 seeds where tick-1 D equal but not both nomut ---
+seed=3237998287 init_intent=6 draw0=67153cae5801fcb0 r&7=0 mut=1 new=6 | draw6=d49d709653533857 r&7=7 mut=0 new=10 after_intent_p=6 after_intent_r=6 D_eq=1
+seed=3237998322 init_intent=15 draw0=ac24445677de0278 r&7=0 mut=1 new=15 | draw6=a0380d03a463d12b r&7=3 mut=0 new=5 after_intent_p=15 after_intent_r=15 D_eq=1
+ext01 post_seed_rng=6360158856779681996 after_one_draw=12872851170621405557
+ext01 post_init_rng=8480507629607610170
+ext01 pinned after tick1 rng=17040554631502511215

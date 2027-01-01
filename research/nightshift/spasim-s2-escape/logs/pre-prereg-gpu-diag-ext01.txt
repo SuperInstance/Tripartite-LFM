@@ -1,0 +1,25 @@
+DIAGNOSTIC ext01_n1 GPU ticks around first CPU D divergence. Not a frozen kill arm.
+GPU ticks=1 pinned
+run u0 final=f0ec5bf4d899dbda2b2ea222dda6bc8b7c585ab97af97b53d98ea35cae8053f4 tape=9e2986ede71f9208c04e1006ef4dbe84509446f617bd1831994730c15cc15f75 hazard=0
+RESULT ok=1 u=1 hazard=0
+GPU ticks=1 rewind
+run u0 final=f0ec5bf4d899dbda2b2ea222dda6bc8b7c585ab97af97b53d98ea35cae8053f4 tape=9e2986ede71f9208c04e1006ef4dbe84509446f617bd1831994730c15cc15f75 hazard=1
+RESULT ok=1 u=1 hazard=1
+GPU ticks=23 pinned
+run u0 final=5fd5a7e5bbfd4ac1c95260a88af3741a58a10b0c9ac06ff960c6f0df1c0d7517 tape=e4851d3ea7b31372132d4882dd1d10c172fa553abe0bcbd3b8601836a59098f9 hazard=0
+RESULT ok=1 u=1 hazard=0
+GPU ticks=23 rewind
+run u0 final=5fd5a7e5bbfd4ac1c95260a88af3741a58a10b0c9ac06ff960c6f0df1c0d7517 tape=e4851d3ea7b31372132d4882dd1d10c172fa553abe0bcbd3b8601836a59098f9 hazard=1
+RESULT ok=1 u=1 hazard=1
+GPU ticks=24 pinned
+run u0 final=0d3d2d0616358ac9fa2db0fae2ee564b774c5f8468958bf1b9a163547820a7c1 tape=11fcde10346e5db3b0461177623bfd256f5aeb2b729105bd0d99ffa4f215c250 hazard=0
+RESULT ok=1 u=1 hazard=0
+GPU ticks=24 rewind
+run u0 final=dc144186e9e35abb9dd79e2896102b8a59e5238902d277dca034ad9155565ef3 tape=5146a50a54b92f601ac2f88eb06961bf960cfd1e6d8a5db875b21c5899fe4b4f hazard=1
+RESULT ok=1 u=1 hazard=1
+GPU ticks=32 pinned
+run u0 final=8c689980eb587d7f7f4a941b76696f7444669fb48f561dee0221962b4dcc17cd tape=65136229c619aa2749592978d0da4a120c9e4cce6575eb7e858cc2fdbd130dac hazard=0
+RESULT ok=1 u=1 hazard=0
+GPU ticks=32 rewind
+run u0 final=cd7a8a56c0f3c33fce63bc32231898d20b73b30f1c2152f59828caa5a1af9d2f tape=9a6af7cd88713920ea6abbfda70f8a327499d29d21530786083455e02e577098 hazard=1
+RESULT ok=1 u=1 hazard=1
