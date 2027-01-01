@@ -1,15 +1,39 @@
-# Reference leg + verdict machinery (PROTOCOL §4-§6): BVH -> bvh-canon ->
-# declared mapping -> quantize Q16 -> MotionProgram; comparison, fingerprints,
-# band declaration, AgreementReport verdicts, controls.
 [package]
 name = "drift-harness"
 version = "0.1.0"
 edition = "2021"
+rust-version = "1.70"
 publish = false
+description = "Reference leg and verdict machinery for the engine-drift study: BVH reading through bvh-canon, declared mapping, Q16 quantization, and motion-replay-cert agreement reports."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/drift-harness"
+homepage = "https://github.com/SuperInstance/drift-harness"
+readme = "README.md"
+keywords = ["animation", "replay", "certificate", "bvh", "agreement"]
+categories = ["game-development", "algorithms"]
+
+include = [
+    "Cargo.toml",
+    "README.md",
+    "RESULTS.md",
+    "CHANGELOG.md",
+    "PRE-REGISTRATION.md",
+    "PRE-REGISTRATION.sha256",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    "src/**",
+    "tests/**",
+]
 
 [dependencies]
-bvh-canon = { workspace = true }
-motion-replay-cert = { workspace = true }
-honest-core = { workspace = true }
-serde = { workspace = true }
-serde_json = { workspace = true }
+bvh-canon = "=0.1.0"
+motion-replay-cert = "=0.1.0"
+honest-core = "=0.1.1"
+
+[lib]
+name = "drift_harness"
+path = "src/lib.rs"
+
+[[bin]]
+name = "drift-harness"
+path = "src/main.rs"
