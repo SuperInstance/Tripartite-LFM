@@ -1,0 +1,123 @@
+# Ready-to-apply CI matrix for bare-lattice.
+# Host stable stays UNPINNED so clippy drift remains detectable (pub-CI2).
+# Thumb legs are compile/check only: no hardware WCET is claimed.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  host:
+    name: Host test, clippy, fmt
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Cache cargo artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run tests
+        run: cargo test --locked --all-targets
+
+      - name: Run doctests
+        run: cargo test --locked --doc
+
+      - name: Run tests (all features)
+        run: cargo test --locked --all-targets --all-features
+
+      - name: Run doctests (all features)
+        run: cargo test --locked --doc --all-features
+
+      - name: Run clippy
+        run: cargo clippy --locked --all-targets -- -D warnings
+
+      - name: Run clippy (all features)
+        run: cargo clippy --locked --all-targets --all-features -- -D warnings
+
+      - name: Check formatting
+        run: cargo fmt --check
+
+  msrv:
+    name: MSRV 1.79
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install MSRV toolchain
+        uses: dtolnay/rust-toolchain@1.79.0
+
+      - name: Cache cargo artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run tests on MSRV
+        run: cargo test --locked --all-targets
+
+      - name: Run doctests on MSRV
+        run: cargo test --locked --doc
+
+      - name: Run tests on MSRV (all features)
+        run: cargo test --locked --all-targets --all-features
+
+      - name: Run doctests on MSRV (all features)
+        run: cargo test --locked --doc --all-features
+
+  thumbv6m:
+    name: thumbv6m-none-eabi check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: thumbv6m-none-eabi
+
+      - name: Cache cargo artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Check default
+        run: cargo check --locked --target thumbv6m-none-eabi
+
+      - name: Check critical-section
+        run: cargo check --locked --target thumbv6m-none-eabi --features critical-section
+
+  thumbv7em:
+    name: thumbv7em-none-eabihf build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: thumbv7em-none-eabihf
+
+      - name: Cache cargo artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Release build
+        run: cargo build --locked --release --target thumbv7em-none-eabihf
+
+  thumbv8m:
+    name: thumbv8m.main-none-eabihf build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: thumbv8m.main-none-eabihf
+
+      - name: Cache cargo artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Release build
+        run: cargo build --locked --release --target thumbv8m.main-none-eabihf
