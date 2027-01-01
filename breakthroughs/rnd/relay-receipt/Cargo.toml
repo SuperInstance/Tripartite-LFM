@@ -1,0 +1,46 @@
+[package]
+name = "relay-receipt"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.70"
+publish = true
+autotests = false
+license = "MIT OR Apache-2.0"
+description = "Provenance chains for relayed statements: records how a fact drifted across tellers. Origin-centric relay with per-hop perspective filters, chain-bound receipts, and a view-from-nowhere kill."
+readme = "README.md"
+keywords = ["provenance", "relay", "audit", "hash-chain", "verdict"]
+categories = ["cryptography", "algorithms"]
+
+[lib]
+name = "relay_receipt"
+path = "src/lib.rs"
+
+[[test]]
+name = "relay"
+path = "tests/relay.rs"
+
+[[test]]
+name = "negative"
+path = "tests/negative.rs"
+
+[[test]]
+name = "golden"
+path = "tests/golden.rs"
+
+[[test]]
+name = "determinism"
+path = "tests/determinism.rs"
+
+[[test]]
+name = "stage2"
+path = "tests/stage2.rs"
+
+[[test]]
+name = "kills_stage2"
+path = "tests/kills_stage2.rs"
+
+[dependencies.honest-core]
+version = "=0.1.2"
+
+[dependencies.receipt-ledger]
+version = "=0.1.0"
