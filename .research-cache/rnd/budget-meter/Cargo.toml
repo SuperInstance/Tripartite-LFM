@@ -1,0 +1,21 @@
+[package]
+name = "budget-meter"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.70"
+publish = true
+description = "Receipt-backed metering with a hierarchical budget: worker <= crew <= orchestrator, over-budget dispatches refused with a receipt, every receipt a line item."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/budget-meter"
+homepage = "https://crates.io/crates/budget-meter"
+documentation = "https://docs.rs/budget-meter"
+keywords = ["budget", "metering", "receipt", "audit-log", "governance"]
+categories = ["cryptography", "algorithms"]
+
+[dependencies]
+receipt-ledger = "0.1.0"
+honest-core = "0.1.3"
+escrow-budget = "0.1.1"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
