@@ -168,4 +168,17 @@ fn the_020_certificate_rederives() {
     assert!(summary.contains("8/21"), "{summary}");
     assert!(summary.contains("/2"), "{summary}");
     assert!(summary.contains("CouldNotLook"), "{summary}");
+    let profile = if cfg!(debug_assertions) {
+        "debug"
+    } else {
+        "release"
+    };
+    assert!(
+        summary.contains(&format!("testfloat profile: {profile}")),
+        "{summary}"
+    );
+    assert!(
+        summary.contains("software observer; hardware fenv [design]"),
+        "{summary}"
+    );
 }

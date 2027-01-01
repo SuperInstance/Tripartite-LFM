@@ -194,8 +194,13 @@ fn summarise(d: &Derivation) -> String {
     out.push_str(&crate::r2::summary_line(&r2));
     out.push('\n');
     if let Ok(tf) = crate::testfloat::compare() {
+        let profile = if cfg!(debug_assertions) {
+            "debug"
+        } else {
+            "release"
+        };
         out.push_str(&format!(
-            "testfloat_result_bits_agree / cases_checked = {}; testfloat_flag_agree / cases_checked = {}\n",
+            "testfloat profile: {profile}; testfloat_result_bits_agree / cases_checked = {}; testfloat_flag_agree / cases_checked = {} (software observer; hardware fenv [design])\n",
             tf.bits_agree.as_ratio(),
             tf.flags_agree.as_ratio()
         ));

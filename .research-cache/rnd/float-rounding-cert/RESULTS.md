@@ -23,9 +23,12 @@ Claim B is not the result.
 |---|---|
 | `cargo test --locked` on stable rustc 1.99.1 | 33 / 33 (2 unit, 20 published integration, 9 additive, 2 doctest) |
 | published suite inside that run | 24 / 24 |
+| `cargo test --locked --release` on stable rustc 1.99.1 | 33 / 33 |
 | `cargo +1.75.0 test --locked` | 33 / 33 |
 | MSRV debug TestFloat bits | 46464 / 46464 |
 | MSRV debug TestFloat flags | 46464 / 46464 |
+| release TestFloat bits, stable | 46398 / 46464 |
+| release TestFloat flags, stable | 46464 / 46464 |
 | `cargo +1.101.0 clippy --all-targets --locked -- -D warnings` | clean |
 | `cargo +1.101.0 fmt --check` | clean |
 | lock format | v3 |
@@ -122,8 +125,17 @@ The release disagreements were NaN payloads: 66 / 46464. Non-NaN
 disagreements: 0 / 46464. The planted wrong vector, case 0 with the
 expected low bit flipped, FAILed 1 / 1.
 
+Same-profile issue and verify accepted 2 / 2: debug on debug, and
+release on release. Cross-profile verify was refused 2 / 2: a debug
+certificate checked by a release process, and a release certificate
+checked by a debug process. The refusal detail was that the stored
+TestFloat rates disagree with the re-derived comparison. The verifier
+was not loosened.
+
 Flag agreement uses a software observer of the default IEEE flags implied
 by the operands. Safe Rust does not expose hardware exception flags.
+Hardware `fenv` stays [design]. The summary line names the compiled
+profile and labels the flag rate as a software observer.
 
 ## 5. FLOP counts
 
@@ -167,8 +179,9 @@ No GPU bits were invented. CPU O0/O1 bits match the recorded GPU pair
 K-LEGACY 24 / 24. K-CTRL 8 / 21 and 6 / 21, both denominators printed.
 K-WRONG planted FAIL 1 / 1, forged PASS refused 1 / 1. K-FLOP identical
 re-derivations 2 / 2. K-R2 orders decided 2 / 2, rates 1 / 2 and 2 / 2.
-K-TF debug bits 46464 / 46464, flags 46464 / 46464, planted vector FAIL
-1 / 1. K-GPU CouldNotLook. The 0.1.0 kills K-O1, K-O2, K-O3, K-O4, K-R1,
+K-TF debug bits 46464 / 46464, flags 46464 / 46464, release bits
+46398 / 46464, release flags 46464 / 46464, planted vector FAIL
+1 / 1. Cross-profile verify refused 2 / 2. K-GPU CouldNotLook. The 0.1.0 kills K-O1, K-O2, K-O3, K-O4, K-R1,
 K-S1, K-S2, K-S3, K-S4, K-A1 stayed NOT TRIGGERED on the genuine record.
 
 ## 10. Fmt and clippy

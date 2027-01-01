@@ -21,12 +21,18 @@ fn main() {
     println!("{}", float_rounding_cert::r2::summary_line(&r2));
     match float_rounding_cert::testfloat_compare() {
         Ok(tf) => {
+            let profile = if cfg!(debug_assertions) {
+                "debug"
+            } else {
+                "release"
+            };
+            println!("testfloat profile: {profile}");
             println!(
                 "testfloat_result_bits_agree / cases_checked = {}",
                 tf.bits_agree.as_ratio()
             );
             println!(
-                "testfloat_flag_agree / cases_checked = {}",
+                "testfloat_flag_agree / cases_checked = {} (software observer; hardware fenv [design])",
                 tf.flags_agree.as_ratio()
             );
         }

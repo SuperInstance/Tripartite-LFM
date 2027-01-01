@@ -1162,6 +1162,7 @@ fn verify_inner(document: &Json) -> Result<Derivation, RefusalInfo> {
                 hex8(RECORDED_FIXED_BITS),
                 hex8(RECORDED_CHUNKED_BITS)
             ),
+            "TestFloat bit rates are profile-bound; a checker compiled in the other profile refuses a stored rate it cannot re-derive".into(),
         ],
     })
 }

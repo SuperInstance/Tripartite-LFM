@@ -83,14 +83,16 @@ residual: orderings_differing_from_reference / orderings_tested = 8/21; distinct
 enclosure: [-2523938684928, -2523936063488] scale 2^-32; rounding_bound_width 217909857390564 scale units
 claim A work units: orderings re-derived 21/21
 R2 seed a11ce000f10a7002: A 44f6c418 B 44f6c41d; r2_orders_differing_from_reference / 2 = 1/2; r2_distinct_bit_patterns / 2 = 2/2
-testfloat_result_bits_agree / cases_checked = 46464/46464; testfloat_flag_agree / cases_checked = 46464/46464
+testfloat profile: debug; testfloat_result_bits_agree / cases_checked = 46464/46464; testfloat_flag_agree / cases_checked = 46464/46464 (software observer; hardware fenv [design])
 gpu E4 replay: CouldNotLook
 honest default: claim A: validity / reproducibility-per-FLOP; a stranger re-derives the verdict
 ```
 
-The TestFloat line above is the `cargo test` debug measurement. A release
-build of the same comparison is a separate measurement, recorded in
-RESULTS.md.
+The TestFloat line above is the `cargo test` debug measurement. The same
+line names the compiled profile and says the flag rate is a software
+observer. A release build of the same comparison is a separate
+measurement, recorded in RESULTS.md. A certificate issued in one profile
+is refused by a checker compiled in the other profile.
 
 ```text
 cargo run --example summary
@@ -132,10 +134,14 @@ Under the debug profile used by `cargo test`, on stable and on MSRV 1.75:
 - testfloat_flag_agree / cases_checked: **46464 / 46464**
 
 The flag comparison uses a software observer of the default IEEE flags.
-Safe Rust does not read hardware exception flags. A release build of the
-same vectors agreed on **46398 / 46464** result bits: 66 / 46464 cases
-were NaN-payload disagreements, and 0 / 46464 were non-NaN disagreements.
-Those 66 cases stay in the denominator.
+Safe Rust does not read hardware exception flags. Hardware `fenv` stays
+[design]. A release build of the same vectors agreed on **46398 / 46464**
+result bits: 66 / 46464 cases were NaN-payload disagreements, and
+0 / 46464 were non-NaN disagreements. Those 66 cases stay in the
+denominator. Same-profile verify accepted **2 / 2**. Cross-profile
+verify, debug certificate on a release checker and release certificate
+on a debug checker, was refused **2 / 2**, because the re-derived bit
+rate changed.
 
 [measured] Exact addition counts:
 
@@ -198,7 +204,10 @@ MSRV is 1.75, inherited from `determinism-cert` 0.1.4.
 - TestFloat agreement is a measurement of these pinned `f32_add` cases.
   It is not a claim about schedules the vectors do not name. A release
   build disagreed with TestFloat on 66 / 46464 NaN payloads.
-- Hardware exception flags were not read.
+- Hardware exception flags were not read. The printed flag rate is a
+  software observer.
+- A certificate is bound to the profile that issued it. Cross-profile
+  verify was refused 2 / 2.
 - GPU E4 replay was CouldNotLook.
 - Understanding-per-compute is not claimed. The default is claim A.
 
