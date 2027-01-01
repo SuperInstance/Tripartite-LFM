@@ -1,0 +1,1360 @@
+{
+  "pass": "github-markdown",
+  "universe": 92,
+  "flagged_over_scored": "35/92",
+  "clean_over_scored": "54/92",
+  "unknown_over_scored": "3/92",
+  "receipts": [
+    {
+      "crate": "pose-band-cert",
+      "version": "0.1.1",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: Tolerance-band certificates for motion and pose edits. An edit to a declared"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: Tolerance-band certificates for motion and pose edits. An edit to a declared\nquantised motion stream is **certified to stay inside a declared per-channel\nband**\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:4: quantised motion stream is **certified to stay inside a declared per-channel",
+          "detail": "paragraph publishes a rate with no denominator: Tolerance-band certificates for motion and pose edits. An edit to a declared"
+        }
+      ]
+    },
+    {
+      "crate": "bvh-canon",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "ternary-engine-q32",
+      "version": "0.3.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: Descriptors cross targets as bytes, never as memory. `wire::AlgebraSpec`"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: Descriptors cross targets as bytes, never as memory. `wire::AlgebraSpec`\nis 56 bytes: little-endian, fixed-width fields, reserved bits zero,\nidentical on 32- an\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:207: - **[design]** sigmoid/tanh are piecewise-linear approximations (max abs error ~1.2%",
+          "detail": "paragraph publishes a rate with no denominator: Descriptors cross targets as bytes, never as memory. `wire::AlgebraSpec`"
+        }
+      ]
+    },
+    {
+      "crate": "plato-room-core",
+      "version": "0.1.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "clipspan",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: The claim is *certified containment inside a declared band*. It is not"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: The claim is *certified containment inside a declared band*. It is not\n\"deterministic animation\", it is not a reachability claim, and it is not a\nphysical toler\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:10: The claim is *certified containment inside a declared band*. It is not",
+          "detail": "paragraph publishes a rate with no denominator: The claim is *certified containment inside a declared band*. It is not"
+        }
+      ]
+    },
+    {
+      "crate": "forget-cert",
+      "version": "0.2.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "continuity-cert",
+      "version": "0.1.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: - `Identity` / `IdentityId` \u2014 a persistent identity: a public-key-like"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: - `Identity` / `IdentityId` \u2014 a persistent identity: a public-key-like\n  identifier (SHA-256 of declared key material) plus the receipt-chain\n  lineage root. No\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:105: `Severed(NoEvidence)` -> `Refuse(UncertifiedClaim)`;",
+          "detail": "paragraph publishes a rate with no denominator: - `Identity` / `IdentityId` \u2014 a persistent identity: a public-key-like"
+        }
+      ]
+    },
+    {
+      "crate": "origin-receipt",
+      "version": "0.1.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: - **Honest** \u2014 its logical timestamp is strictly later than the origin it"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: - **Honest** \u2014 its logical timestamp is strictly later than the origin it\n  references AND it carries the post-hoc marker. Maps to\n  `honest_core::Verdict::Acce\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:44: `Refuse(UncertifiedClaim)`.",
+          "detail": "paragraph publishes a rate with no denominator: - **Honest** \u2014 its logical timestamp is strictly later than the origin it"
+        }
+      ]
+    },
+    {
+      "crate": "witness-receipt",
+      "version": "0.1.0",
+      "verdict": "Unknown",
+      "flags": [],
+      "fetch_readme": 0,
+      "reason": "GitHub README HTTP 0"
+    },
+    {
+      "crate": "relay-receipt",
+      "version": "0.2.1",
+      "verdict": "Unknown",
+      "flags": [],
+      "fetch_readme": 0,
+      "reason": "GitHub README HTTP 0"
+    },
+    {
+      "crate": "policy-chain",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "budget-meter",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "polis-tick0",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Vacuous",
+      "diseases": [
+        "D1"
+      ],
+      "stdout": "verdict: Flagged\nlint: Vacuous\ndiseases: D1\n",
+      "citations": []
+    },
+    {
+      "crate": "polyglot-conformance",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "constraint-vacuity-lint",
+      "version": "0.1.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "receipt-explorer",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "memory-lattice",
+      "version": "0.2.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: A tombstone can bind a `forget-cert` erasure receipt. Binding stores the"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: A tombstone can bind a `forget-cert` erasure receipt. Binding stores the\ncanonical receipt bytes. Certified erasure is a separate verdict:\n`verify_delete` asks \n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:126: canonical receipt bytes. Certified erasure is a separate verdict:",
+          "detail": "paragraph publishes a rate with no denominator: A tombstone can bind a `forget-cert` erasure receipt. Binding stores the"
+        }
+      ]
+    },
+    {
+      "crate": "constraint-gate",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "receipt-ledger",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "ramsey-cert",
+      "version": "0.1.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "cyclotomic-exact",
+      "version": "0.1.2",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "phi-lattice",
+      "version": "0.6.4",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "splat-lattice",
+      "version": "0.2.1",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: **Pruning by conservation budget.** A splat's claim on the image is its"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: **Pruning by conservation budget.** A splat's claim on the image is its\nopacity mass, `opacity \u00d7 projected area` \u2014 its share of the total opacity\nbudget. Rankin\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:23: G(\u2124\u00b2) = 1/12 \u2248 0.083333 \u2014 3.77% lower MSE (0.167 dB) at *identical density*,",
+          "detail": "paragraph publishes a rate with no denominator: **Pruning by conservation budget.** A splat's claim on the image is its"
+        }
+      ]
+    },
+    {
+      "crate": "udg-verifier",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "T4",
+          "detail": "mutation paragraph prints 100,000/100,000 rejected and 0 false accepts with no valid-case denominator on that paragraph"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nT4: mutation paragraph prints 100,000/100,000 rejected and 0 false accepts with no valid-case denominator on that paragraph\n",
+      "citations": [
+        {
+          "rule": "T4",
+          "citation": "README.md:120: panics on the first false accept. Measured: 100,000/100,000 rejected,",
+          "detail": "mutation paragraph prints 100,000/100,000 rejected and 0 false accepts with no valid-case denominator on that paragraph"
+        }
+      ]
+    },
+    {
+      "crate": "honest-core",
+      "version": "0.1.4",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "chess-core",
+      "version": "0.1.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "matrix-sim",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "motion-replay-cert",
+      "version": "0.1.1",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: | situation | verdict |"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: | situation | verdict |\n|---|---|\n| an offset in the solved set explains both logs, and the programs agree within the declared band | `ACCEPT` |\n| no offset exp\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:138: | the programs differ and no bound was declared | `REFUSE-UNCERTIFIED-CLAIM` |",
+          "detail": "paragraph publishes a rate with no denominator: | situation | verdict |"
+        }
+      ]
+    },
+    {
+      "crate": "csfl-sync",
+      "version": "0.3.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "deadband-link",
+      "version": "0.1.4",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "claim-surface",
+      "version": "0.1.6",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "lexer-conformance-corpus",
+      "version": "0.1.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "lean-trust-scan",
+      "version": "0.1.6",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "verdict-log",
+      "version": "0.1.4",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "lean-export-index",
+      "version": "0.1.6",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: # Reproduce con-ron's 69.0% accepted boundary as a calibrated arena-capacity prediction"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: # Reproduce con-ron's 69.0% accepted boundary as a calibrated arena-capacity prediction\n./target/release/lean-export-index capacity logs/export-head-8MiB.idx --\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:61: # Reproduce con-ron's 69.0% accepted boundary as a calibrated arena-capacity prediction",
+          "detail": "paragraph publishes a rate with no denominator: # Reproduce con-ron's 69.0% accepted boundary as a calibrated arena-capacity prediction"
+        }
+      ]
+    },
+    {
+      "crate": "lean-export-shard",
+      "version": "0.1.3",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G2",
+          "detail": "README prints a success rate; companion skipped=18 is absent from the README"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG2: README prints a success rate; companion skipped=18 is absent from the README\n",
+      "citations": [
+        {
+          "rule": "G2",
+          "citation": "README.md:59: **1,598,150 of 2,314,919 declarations = 69.0%** and declined at",
+          "detail": "README prints a success rate; companion skipped=18 is absent from the README"
+        }
+      ]
+    },
+    {
+      "crate": "rational-rotations",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: ## Theory in one paragraph"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: ## Theory in one paragraph\nRational points on the unit circle are parametrized by rational slope\nt = tan(theta/2): cos = (1-t^2)/(1+t^2), sin = 2t/(1+t^2). They\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:56: but not all angles \u2014 that is the honest price of exactness. In 3-D,",
+          "detail": "paragraph publishes a rate with no denominator: ## Theory in one paragraph"
+        }
+      ]
+    },
+    {
+      "crate": "manski-bounds",
+      "version": "0.1.3",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "pythagorean-hodograph",
+      "version": "0.2.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: Pythagorean-hodograph curves with **certified exactness**: planar and"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: Pythagorean-hodograph curves with **certified exactness**: planar and\nspatial PH curves from public pre-images, all Hermite branches\nreturned, exact arc length \n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:3: Pythagorean-hodograph curves with **certified exactness**: planar and",
+          "detail": "paragraph publishes a rate with no denominator: Pythagorean-hodograph curves with **certified exactness**: planar and"
+        }
+      ]
+    },
+    {
+      "crate": "sensitivity-uq",
+      "version": "0.1.2",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "synthetic-tabular",
+      "version": "0.1.2",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "root-lattices",
+      "version": "0.1.3",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: ## What goes with this"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: ## What goes with this\n`lll-certified` (reduce a general basis first), `gaussian-eisenstein`\n(A2 = Eisenstein integers), `certified-spectral-gap`, `entropy-esti\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:66: see `lll-certified` for reduction; generic CVP is NP-hard and this crate",
+          "detail": "paragraph publishes a rate with no denominator: ## What goes with this"
+        }
+      ]
+    },
+    {
+      "crate": "factor-graph-core",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: - Full SLAM (landmarks, data association, 3-D, IMU preintegration):"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: - Full SLAM (landmarks, data association, 3-D, IMU preintegration):\n  use a real system (GTSAM, g2o, basalt); this crate will not grow one.\n- Thousands of poses\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:69: poses-only by design; `mpc-certified` covers box-QP control,",
+          "detail": "paragraph publishes a rate with no denominator: - Full SLAM (landmarks, data association, 3-D, IMU preintegration):"
+        }
+      ]
+    },
+    {
+      "crate": "partial-identification-lp",
+      "version": "0.1.2",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "eisenstein",
+      "version": "0.4.3",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "aabb-collision",
+      "version": "0.2.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "account-model",
+      "version": "0.2.2",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "spreadsheet-engine",
+      "version": "0.2.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "bare-lattice",
+      "version": "0.3.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "constraint-schedule",
+      "version": "0.2.2",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "deterministic-transcendental",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: **Every transcendental here is an *approximation*.** The crate guarantees *determinism*"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: **Every transcendental here is an *approximation*.** The crate guarantees *determinism*\n(same bits everywhere) and *enclosure* (an interval that contains the tr\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:27: *exactness*. Nothing here proves or reproduces any theorem, and no simulation that uses it",
+          "detail": "paragraph publishes a rate with no denominator: **Every transcendental here is an *approximation*.** The crate guarantees *determinism*"
+        }
+      ]
+    },
+    {
+      "crate": "constraint-theory-core",
+      "version": "0.3.3",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "camel-exact",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "camel-guard",
+      "version": "0.1.1",
+      "verdict": "Flagged",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Vacuous",
+      "diseases": [
+        "D1"
+      ],
+      "stdout": "verdict: Flagged\nlint: Vacuous\ndiseases: D1\n",
+      "citations": []
+    },
+    {
+      "crate": "camel-codec",
+      "version": "0.1.3",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "camel-cam-core",
+      "version": "0.1.4",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: - The crate verifies pairs. It does not generate toolpaths, and it does not import G-code or CL."
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: - The crate verifies pairs. It does not generate toolpaths, and it does not import G-code or CL.\n- Not certified: tool radius, arcs and helices, 3D / B-rep / NU\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:79: - Not certified: tool radius, arcs and helices, 3D / B-rep / NURBS, robot IK, dynamics, material removal, controller post-processing.",
+          "detail": "paragraph publishes a rate with no denominator: - The crate verifies pairs. It does not generate toolpaths, and it does not import G-code or CL."
+        }
+      ]
+    },
+    {
+      "crate": "weight-journal",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "T5",
+          "detail": "README attaches exact-record-index detection to 18,413/18,413; companion ledger puts exact-index on 64/64 and 17/17; the 18,413 row is decode/verify rejection"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nT5: README attaches exact-record-index detection to 18,413/18,413; companion ledger puts exact-index on 64/64 and 17/17; the 18,413 row is decode/verify rejection\n",
+      "citations": [
+        {
+          "rule": "T5",
+          "citation": "README.md:4: encoding is detected by verification at the exact record index \u2014 measured: 18,413 of",
+          "detail": "README attaches exact-record-index detection to 18,413/18,413; companion ledger puts exact-index on 64/64 and 17/17; the 18,413 row is decode/verify rejection"
+        }
+      ]
+    },
+    {
+      "crate": "camel",
+      "version": "0.1.3",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "continued-fractions",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "manifest-audit-verifier",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "weight-audit-kit",
+      "version": "0.2.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: The weightloom fleet started as a set of leaves: small crates that each"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: The weightloom fleet started as a set of leaves: small crates that each\nsolve one problem of live weight editing and each refuse to solve two. The\nproblem was n\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:20: region can become a certified block, that a certified block can become a",
+          "detail": "paragraph publishes a rate with no denominator: The weightloom fleet started as a set of leaves: small crates that each"
+        }
+      ]
+    },
+    {
+      "crate": "weight-lattice",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "determinism-harness",
+      "version": "0.1.1",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "T2",
+          "detail": "README cites whole-log mutation reliability; companion ledger splits localized 2,779 / decode-rejected 3,192 / machine-refused 29; README omits those companions"
+        },
+        {
+          "rule": "G2",
+          "detail": "README prints a success rate; companion refused=10000 is absent from the README"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nT2: README cites whole-log mutation reliability; companion ledger splits localized 2,779 / decode-rejected 3,192 / machine-refused 29; README omits those companions\nG2: README prints a success rate; companion refused=10000 is absent from the README\n",
+      "citations": [
+        {
+          "rule": "T2",
+          "citation": "README.md:9: mis-localized and 0 undetected faults across 6,000 whole-log mutations.",
+          "detail": "README cites whole-log mutation reliability; companion ledger splits localized 2,779 / decode-rejected 3,192 / machine-refused 29; README omits those companions"
+        },
+        {
+          "rule": "G2",
+          "citation": "README.md:5: anywhere in that log is caught and blamed on the exact step that owns it \u2014",
+          "detail": "README prints a success rate; companion refused=10000 is absent from the README"
+        }
+      ]
+    },
+    {
+      "crate": "tensor-region-merge",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "verdict-weight",
+      "version": "0.1.1",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: A live weight edit is only worth keeping if you can answer, months later,"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: A live weight edit is only worth keeping if you can answer, months later,\n*which bytes was this verdict about?* A write journal answers \"what changed\".\nA decisi\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:15: edit can be certified. `verdict-weight` joins them: it takes the summary of",
+          "detail": "paragraph publishes a rate with no denominator: A live weight edit is only worth keeping if you can answer, months later,"
+        }
+      ]
+    },
+    {
+      "crate": "fidelity-cert",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: | Module | What it does |"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: | Module | What it does |\n|---|---|\n| `format` | The block layouts: `Q4_0`, `Q4_1`, `Q5_0`, `Q5_1`, `Q8_0`, as public format facts; `DestFormat` for the format \n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:3: **Claim (falsifiable):** the certified interval for a quantized block",
+          "detail": "paragraph publishes a rate with no denominator: | Module | What it does |"
+        }
+      ]
+    },
+    {
+      "crate": "interval-core",
+      "version": "0.1.4",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: **Checked `i128` interval arithmetic with outward rounding \u2014 enclosure and"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: **Checked `i128` interval arithmetic with outward rounding \u2014 enclosure and\ndeterminism, not exactness.** 0-dependency, `#![no_std]`,\n`#![forbid(unsafe_code)]`. \n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:4: determinism, not exactness.** 0-dependency, `#![no_std]`,",
+          "detail": "paragraph publishes a rate with no denominator: **Checked `i128` interval arithmetic with outward rounding \u2014 enclosure and"
+        }
+      ]
+    },
+    {
+      "crate": "exact-units",
+      "version": "0.1.2",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: **Only `ExactByDefinition` catalog entries are exact.** One entry (`psi`) ships as"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: **Only `ExactByDefinition` catalog entries are exact.** One entry (`psi`) ships as\n`ConventionalApprox`: 6894.757 Pa is the conventional rounded value, not the \n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:26: `Quantity::convert_to_f64`) are approximate by construction. Exactness claims apply to",
+          "detail": "paragraph publishes a rate with no denominator: **Only `ExactByDefinition` catalog entries are exact.** One entry (`psi`) ships as"
+        }
+      ]
+    },
+    {
+      "crate": "plato-demo",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "polis-tick1",
+      "version": "0.1.0",
+      "verdict": "Flagged",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Vacuous",
+      "diseases": [
+        "D1"
+      ],
+      "stdout": "verdict: Flagged\nlint: Vacuous\ndiseases: D1\n",
+      "citations": []
+    },
+    {
+      "crate": "mpc-certified",
+      "version": "0.1.1",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: # mpc-certified \u2014 receding-horizon control with a checkable solve"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: # mpc-certified \u2014 receding-horizon control with a checkable solve\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:1: # mpc-certified \u2014 receding-horizon control with a checkable solve",
+          "detail": "paragraph publishes a rate with no denominator: # mpc-certified \u2014 receding-horizon control with a checkable solve"
+        }
+      ]
+    },
+    {
+      "crate": "first-life",
+      "version": "0.1.2",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "integer-island-cert",
+      "version": "0.1.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "dna-snap",
+      "version": "0.1.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: | | exactness |"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: | | exactness |\n|---|---|\n| the snap | exact. Integer decision, integer deviation bound. |\n| basin membership | exact. Integer interval containment. |\n| the hel\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:85: | | exactness |",
+          "detail": "paragraph publishes a rate with no denominator: | | exactness |"
+        }
+      ]
+    },
+    {
+      "crate": "life-replay-cert",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "recognition-cert",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "niche-lineage",
+      "version": "0.1.0",
+      "verdict": "Flagged",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Vacuous",
+      "diseases": [
+        "D1"
+      ],
+      "stdout": "verdict: Flagged\nlint: Vacuous\ndiseases: D1\n",
+      "citations": []
+    },
+    {
+      "crate": "spasim-gpu",
+      "version": "0.1.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "determinism-cert",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "dianoia",
+      "version": "0.3.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: All are deterministic functions of their seeds. See `RESULTS.md` for the"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: All are deterministic functions of their seeds. See `RESULTS.md` for the\nmeasured learning curves of each \u2014 the bandit mind climbs from \u221217.6 to\n+33 (optimal +3\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:81: +33 (optimal +32), the sequence mind from 12.5% chance to ~44% accuracy",
+          "detail": "paragraph publishes a rate with no denominator: All are deterministic functions of their seeds. See `RESULTS.md` for the"
+        }
+      ]
+    },
+    {
+      "crate": "escrow-budget",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "actor-clocks",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "dyadic-exact",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "gguf-mmap",
+      "version": "0.3.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "spasim",
+      "version": "0.5.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "tick-tape",
+      "version": "0.1.1",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "claim-sufficiency-cert",
+      "version": "0.2.0",
+      "verdict": "Clean",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Clean\nlint: Clean\n",
+      "citations": []
+    },
+    {
+      "crate": "proof-verification-receipt",
+      "version": "0.1.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: - The crate packages a receipt over the implemented stages above."
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: - The crate packages a receipt over the implemented stages above.\n- A clean `lean-trust-scan` is heuristic triage. Findings are recorded.\n- `lean-export-index` \n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:72: `UncertifiedClaim`.",
+          "detail": "paragraph publishes a rate with no denominator: - The crate packages a receipt over the implemented stages above."
+        }
+      ]
+    },
+    {
+      "crate": "float-rounding-cert",
+      "version": "0.2.0",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: A kernel is certified against a **named spec**, never against the word"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: A kernel is certified against a **named spec**, never against the word\n\"IEEE\" alone. The spec names the format, the rounding attribute, the FMA\ncontract, the re\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:14: A kernel is certified against a **named spec**, never against the word",
+          "detail": "paragraph publishes a rate with no denominator: A kernel is certified against a **named spec**, never against the word"
+        }
+      ]
+    },
+    {
+      "crate": "packaging-hygiene-lint",
+      "version": "0.1.3",
+      "verdict": "Flagged",
+      "flags": [],
+      "fetch_readme": 200,
+      "lint": "Vacuous",
+      "diseases": [
+        "D1"
+      ],
+      "stdout": "verdict: Flagged\nlint: Vacuous\ndiseases: D1\n",
+      "citations": []
+    },
+    {
+      "crate": "adoption-gate",
+      "version": null,
+      "verdict": "Unknown",
+      "flags": [],
+      "reason": "crates.io API HTTP 404"
+    },
+    {
+      "crate": "e-process",
+      "version": "0.1.4",
+      "verdict": "Flagged",
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: The fix shipped in 0.1.3 is a **bet cap** for outside e-values:"
+        }
+      ],
+      "fetch_readme": 200,
+      "lint": "Clean",
+      "diseases": [],
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: The fix shipped in 0.1.3 is a **bet cap** for outside e-values:\n`EValue::guarded(eps)` replaces each factor `e` by `(1 \u2212 \u03b5)\u00b7e + \u03b5 \u2265 \u03b5`,\nso one bad sample can co\n",
+      "citations": [
+        {
+          "rule": "G1",
+          "citation": "README.md:20: 2.00 dex at `\u03b5 = 0.01`, an in-distribution cost of 0.82% of final",
+          "detail": "paragraph publishes a rate with no denominator: The fix shipped in 0.1.3 is a **bet cap** for outside e-values:"
+        }
+      ]
+    }
+  ]
+}

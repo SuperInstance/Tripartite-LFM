@@ -1,0 +1,59 @@
+{
+  "pass": "github-retry",
+  "receipts": [
+    {
+      "crate": "witness-receipt",
+      "crates_api": 200,
+      "version": "0.1.0",
+      "repository_api": "",
+      "tries": [
+        {
+          "url": "https://raw.githubusercontent.com/SuperInstance/witness-receipt/HEAD/README.md",
+          "http": 200,
+          "bytes": 5527
+        }
+      ],
+      "retry_url": "https://raw.githubusercontent.com/SuperInstance/witness-receipt/HEAD/README.md",
+      "retry_bytes": 5527,
+      "results_http": 200,
+      "exit": 1,
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator:    Each maps onto the family verdict vocabulary (`honest-core`): Accept /\n   CouldNotLook / Refuse(UncertifiedClaim).\n3. **MIRROR** \u2014 the actor's model of the w\n",
+      "verdict": "Flagged",
+      "lint": "Clean",
+      "diseases": [],
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator:    Each maps onto the family verdict vocabulary (`honest-core`): Accept /"
+        }
+      ]
+    },
+    {
+      "crate": "relay-receipt",
+      "crates_api": 200,
+      "version": "0.2.1",
+      "repository_api": "",
+      "tries": [
+        {
+          "url": "https://raw.githubusercontent.com/SuperInstance/relay-receipt/HEAD/README.md",
+          "http": 200,
+          "bytes": 6766
+        }
+      ],
+      "retry_url": "https://raw.githubusercontent.com/SuperInstance/relay-receipt/HEAD/README.md",
+      "retry_bytes": 6766,
+      "results_http": 200,
+      "exit": 1,
+      "stdout": "verdict: Flagged\nlint: Clean\nG1: paragraph publishes a rate with no denominator: A fact presented as shared/objective with **no** origin-relay chain verifies\n`ViewFromNowhere` \u2014 never `Relayed`, never accepted. A hop missing its\npredecessor \n",
+      "verdict": "Flagged",
+      "lint": "Clean",
+      "diseases": [],
+      "flags": [
+        {
+          "rule": "G1",
+          "detail": "paragraph publishes a rate with no denominator: A fact presented as shared/objective with **no** origin-relay chain verifies"
+        }
+      ]
+    }
+  ]
+}

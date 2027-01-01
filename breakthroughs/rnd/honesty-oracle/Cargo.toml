@@ -1,0 +1,28 @@
+[package]
+name = "honesty-oracle"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = true
+description = "Two-number honesty oracle: lint published crate claims with constraint-vacuity-lint and flag rates that hide their denominator."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/honesty-oracle"
+repository = "https://github.com/SuperInstance/honesty-oracle"
+homepage = "https://crates.io/crates/honesty-oracle"
+keywords = ["honesty", "lint", "claims", "denominator", "vacuity"]
+categories = ["development-tools", "algorithms"]
+exclude = [".github/", "python/", "scale-run/", "PRE-REGISTRATION.hashed-at"]
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "honesty-oracle"
+path = "src/bin/honesty-oracle.rs"
+
+[dependencies]
+constraint-vacuity-lint = "0.1.0"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
