@@ -29,27 +29,43 @@ IS_URL = re.compile(r"^https?://")
 USER_AGENT = "tripartite-lfm-ledger-check (crates.io ledger verification)"
 
 
-def ledger_rows(path: str) -> list[tuple[str, str, list[str]]]:
+YANKED = re.compile(r"^(.*?)\s*\(yanked\)$")
+
+
+def ledger_rows(path: str) -> list[tuple[str, str, list[str], list[str]]]:
+    """Rows of (crate, newest version, live versions, yanked versions).
+
+    A version written as "1.0.0 (yanked)" is one the registry has
+    yanked; the ledger has to say so, because a yanked version and a
+    version that never existed are different facts.
+    """
     rows = []
     for line in open(path, encoding="utf-8").read().splitlines():
         m = ROW.match(line)
         if m:
-            versions = [v.strip() for v in m.group(3).split(",") if v.strip()]
-            if IS_URL.match(versions[0] if versions else ""):
+            entries = [v.strip() for v in m.group(3).split(",") if v.strip()]
+            if IS_URL.match(entries[0] if entries else ""):
                 continue
-            rows.append((m.group(1), m.group(2), versions))
+            live, yanked = [], []
+            for entry in entries:
+                y = YANKED.match(entry)
+                if y:
+                    yanked.append(y.group(1).strip())
+                else:
+                    live.append(entry)
+            rows.append((m.group(1), m.group(2), live, yanked))
     return rows
 
 
 def registry_versions(name: str) -> tuple[list[str], list[str], str]:
-    """Return (all versions, non-yanked versions, newest version)."""
+    """Return (live versions, yanked versions, newest version)."""
     url = "https://crates.io/api/v1/crates/" + name
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=30) as response:
         data = json.load(response)
-    all_versions = [v["num"] for v in data["versions"]]
-    live_versions = [v["num"] for v in data["versions"] if not v.get("yanked")]
-    return all_versions, live_versions, data["crate"]["newest_version"]
+    live_versions = sorted(v["num"] for v in data["versions"] if not v.get("yanked"))
+    yanked_versions = sorted(v["num"] for v in data["versions"] if v.get("yanked"))
+    return live_versions, yanked_versions, data["crate"]["newest_version"]
 
 
 def main() -> int:
@@ -64,27 +80,32 @@ def main() -> int:
         return 1
 
     problems = []
-    for name, newest, versions in rows:
+    for name, newest, versions, yanked in rows:
         try:
-            _, live, registry_newest = registry_versions(name)
+            live, registry_yanked, registry_newest = registry_versions(name)
         except Exception as error:  # noqa: BLE001 - report, do not crash the sweep
             problems.append(f"{name}: registry lookup failed: {error}")
             continue
 
-        if sorted(versions) != sorted(live):
+        if sorted(versions) != live:
             missing = [v for v in live if v not in versions]
             extra = [v for v in versions if v not in live]
             problems.append(
-                f"{name}: ledger versions {sorted(versions)} != registry {sorted(live)}"
+                f"{name}: ledger live versions {sorted(versions)} != registry {live}"
                 + (f" (missing {missing})" if missing else "")
                 + (f" (extra {extra})" if extra else "")
+            )
+        if sorted(yanked) != registry_yanked:
+            problems.append(
+                f"{name}: ledger yanked versions {sorted(yanked)} != registry {registry_yanked}"
             )
         if newest != registry_newest:
             problems.append(
                 f"{name}: ledger max version {newest} != registry newest {registry_newest}"
             )
         if not args.quiet:
-            print(f"{name}: ledger {newest} ({len(versions)} versions) matches the registry")
+            note = f" (+{len(yanked)} yanked)" if yanked else ""
+            print(f"{name}: ledger {newest} ({len(versions)} live versions{note}) matches the registry")
         time.sleep(args.delay)
 
     if problems:
