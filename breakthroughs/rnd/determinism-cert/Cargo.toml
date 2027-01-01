@@ -1,0 +1,67 @@
+[package]
+name = "determinism-cert"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Rust issuer/verifier for cert-envelope v2 determinism certificates (in-toto Statement v1 + DSSE): claim-classed cross-device consistency with re-derived verdicts"
+readme = "README.md"
+keywords = [
+    "determinism",
+    "attestation",
+    "in-toto",
+    "certificates",
+    "reproducibility",
+]
+categories = [
+    "cryptography::cryptocurrencies",
+    "data-structures",
+]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/determinism-cert"
+
+[features]
+default = []
+sig = []
+
+[dependencies]
+dyadic-exact = "0.1.0"
+
+[lib]
+name = "determinism_cert"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dcert"
+path = "src/main.rs"
+
+[[test]]
+name = "canonical_vectors"
+path = "tests/canonical_vectors.rs"
+
+[[test]]
+name = "friction_0_1_2"
+path = "tests/friction_0_1_2.rs"
+
+[[test]]
+name = "real_fixtures"
+path = "tests/real_fixtures.rs"
+
+[[test]]
+name = "tape_interop"
+path = "tests/tape_interop.rs"
+
+[[test]]
+name = "goldens_014"
+path = "tests/goldens_014.rs"
+
+[[test]]
+name = "abs_f32_f64"
+path = "tests/abs_f32_f64.rs"
+
+[[test]]
+name = "sig_kills"
+path = "tests/sig_kills.rs"
+required-features = ["sig"]
+
+[profile.release]
+lto = true
