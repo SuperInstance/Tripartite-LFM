@@ -1,0 +1,43 @@
+[package]
+name = "claim-sufficiency-cert"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.75"
+publish = true
+description = "Issue and verify a certificate that a declared claim class is recomputable from retained evidence and that the retained evidence covers a committed manifest. The verifier re-derives every claim verdict; the stored verdict is checked and never trusted."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/claim-sufficiency-cert"
+homepage = "https://crates.io/crates/claim-sufficiency-cert"
+documentation = "https://docs.rs/claim-sufficiency-cert"
+keywords = ["certificate", "receipts", "sufficiency", "coverage", "reproducibility"]
+categories = ["cryptography", "science"]
+readme = "README.md"
+
+[dependencies]
+# Our published crates, by version. This crate COMPOSES them: it does not
+# duplicate the hash chain, the refusal vocabulary, or the cert envelope.
+receipt-ledger = { version = "=0.2.0" } # chain, receipts, payload digest, first-bad index, OK-UNANCHORED, from_bytes
+honest-core = { version = "=0.1.2" } # Verdict, closed refusals, SHA-256 studs
+determinism-cert = { version = "=0.1.3" } # cert-envelope v2, V020 stored-verdict check, device-agreement arm
+
+# MSRV: determinism-cert 0.1.3 declares rust-version = "1.75", so this
+# crate inherits 1.75. receipt-ledger 0.2.0 and honest-core 0.1.2 declare 1.70.
+
+[lib]
+name = "claim_sufficiency_cert"
+path = "src/lib.rs"
+
+[[example]]
+name = "summary"
+path = "examples/summary.rs"
+
+[[test]]
+name = "battery"
+path = "tests/battery.rs"
+
+[[test]]
+name = "refine"
+path = "tests/refine.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
