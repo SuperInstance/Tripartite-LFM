@@ -1,7 +1,7 @@
 # Publications — crates.io ledger
 
 Crates published to crates.io from this research line, verified against the crates.io API on
-2026-12-30 UTC. This file is a record of what is live; the tracked design documents remain a
+2027-01-01 UTC. This file is a record of what is live; the tracked design documents remain a
 plan, not an implementation (see root README). Evidence labels: [measured] = checked on
 crates.io on the date above.
 
@@ -17,8 +17,8 @@ crates.io on the date above.
 | `forget-cert` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | verifiable erasure (constitutional-stack forgetting/rights organ, GDPR Art17): logical vs cryptographic deletion receipts a regulator verifies, 4 verdicts (ErasedLogical/ErasedCryptographic/NotErased/Forged), 7 forgery controls rejected, modes never cross-verify; composes weight-journal+honest-core by version; 36 tests MSRV 1.70; honest threat-model (chain-bound erasure, not disk/backup; stage-1 toy crypto disclosed) |
 | `continuity-cert` | **0.2.0** | 0.1.0, 0.2.0 | yes | provable identity continuity (constitutional-stack lineage organ, Ship of Theseus): three-valued Continues/Drifts/Severed, change-without-evidence verifies Severed even against a perfect successor chain, consent never launders forgery; Identity = pubkey-like id + lineage root (never a URL); composes receipt-ledger+honest-core; 32 tests MSRV 1.70 |
 | `origin-receipt` | **0.1.0** | 0.1.0 | yes | anti-confabulation receipts (constitutional-stack answerability organ): four cognition kinds in fixed causal order (origin/ownership/justification/surprise) on a receipt-ledger hash chain; lateness oracle Honest/Confabulated/NoOrigin (a justification is Honest only if strictly later than its origin AND post-hoc marked); storage permissive verdicts strict; backdating made detectable via NonMonotonicTimestamp (the detectable half of the capability partition); 29 tests MSRV 1.70 |
-| `witness-receipt` | **0.1.0** | 0.1.0 | yes | the recognition organ (an act is not complete until received): Witnessed/Unwitnessed/ForgedWitness keyed-commitment receptions bound to the act's chain head, Mirror dispositions Accept/Resist/Internalize (never overwrite); witness receipt is the witness's avowal (no seal/erase surface), verify_social binds identity+digest not payload so sealing ends causal activity not interpretability; Unwitnessed->CouldNotLook; 36 tests MSRV 1.70 |
-| `relay-receipt` | **0.2.1** | 0.1.0, 0.1.1, 0.2.0, 0.2.1 | yes | provenance chains for relayed statements (the telephone game as ontology): Relayed/ViewFromNowhere/BrokenChain, drift recorded not hidden (per-hop perspective filters + per-edge trust), content-based fact digests so faithful verbatim relays measure content_changed==false; a shared fact with no provenance is ViewFromNowhere never Relayed (kill); composes honest-core+receipt-ledger; 26 tests MSRV 1.70 |
+| `witness-receipt` | **0.1.1** | 0.1.0, 0.1.1 | yes | the recognition organ (an act is not complete until received): Witnessed/Unwitnessed/ForgedWitness keyed-commitment receptions bound to the act's chain head, Mirror dispositions Accept/Resist/Internalize (never overwrite); witness receipt is the witness's avowal (no seal/erase surface), verify_social binds identity+digest not payload so sealing ends causal activity not interpretability; Unwitnessed->CouldNotLook; 36 tests MSRV 1.70 |
+| `relay-receipt` | **0.2.2** | 0.1.0, 0.1.1, 0.2.0, 0.2.1, 0.2.2 | yes | provenance chains for relayed statements (the telephone game as ontology): Relayed/ViewFromNowhere/BrokenChain, drift recorded not hidden (per-hop perspective filters + per-edge trust), content-based fact digests so faithful verbatim relays measure content_changed==false; a shared fact with no provenance is ViewFromNowhere never Relayed (kill); composes honest-core+receipt-ledger; 26 tests MSRV 1.70 |
 | `policy-chain` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | sequence-aware governance (constitutional-stack jurisdiction/answerability organ): rules over action SEQUENCES, Clear/Open/Breach three-valued (Open = prefix landed, refuse-closed, the third value single-action gates never need); governance decision beside action receipts (evidence never destroyed), dissent preserved on-chain (contest is permission to disagree, not power over the record); kill fires — a violating sequence is caught though every step is Admit under constraint-gate; composes receipt-ledger+constraint-gate+honest-core; 65 tests MSRV 1.70 |
 | `budget-meter` | **0.2.0** | 0.1.0, 0.2.0 | yes | receipt-backed metering + hierarchical budget (constitutional-stack stake organ): orchestrator->crew->worker ceilings, a dispatch draws down every scope (tightest headroom binds the refusal), Admitted/Degraded/Refused three-valued (Refused default); over-budget dispatch refused with a receipt naming the overspend, nothing drawn; conservation line-items==scope-counters==escrow buckets (integer, no float); composes receipt-ledger+honest-core+escrow-budget 0.1.1; 57 tests MSRV 1.70 |
 | `polis-tick0` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | deterministic tick-0 simulation of an accountable-emergence polis (world-state is a fold over a hash-chained journal): the constitution's first empirical test — P1 law-sedimentation HOLDS, P2 trust RATE-asymmetry FAILS (0.349x vs 2x bar, structural across 8 seeds, not re-tuned, tripwire-guarded), P3 redemption HOLDS (14 replay-verified paths); pre-registration frozen before measurement; composes honest-core+receipt-ledger; 57 tests MSRV 1.70 |
@@ -30,38 +30,38 @@ crates.io on the date above.
 | `receipt-ledger` | **0.2.3** | 0.1.0, 0.2.0, 0.2.2, 0.2.3 | yes | provable human-readable audit ledger (constitutional-stack temporality organ): hash-chained receipts composing honest-core 0.1.2 Chain/Verifier + weight-journal 0.1.2 Hlc by version, first-bad-record localization (4336/4336 bit-flips exact), replay determinism, RCPT1 canonical encoding, plain-language audit lines; 29 tests MSRV 1.70, zero third-party deps |
 | `ramsey-cert` | **0.1.0** | 0.1.0 | yes | dependency-free Ramsey witness-graph re-verifier (R(5,5) family): canonical edge-list/2-coloring parser, deterministic branch-and-bound K-free search with full tree journal, FNV-1a128 fingerprint; Exoo 1989 K42 (5,5)-witness independently re-verified (428+433 edges, both colors K5-free), 861/861 Lean cross-check; 39 tests MSRV 1.70 |
 | `cyclotomic-exact` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | exact Q(zeta_n) arithmetic (Hadwiger-Nelson substrate): ring/quotient ops, conjugation, norm-to-Q, Mobius-built Phi_n (30 sympy goldens), no-transcendence unit-distance decision; 115,500 property cases |
-| `phi-lattice` | **0.6.4** | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.3.0, 0.4.0, 0.5.0, 0.5.1, 0.5.2, 0.6.0, 0.6.1, 0.6.2, 0.6.3, 0.6.4 | - | A4 quasicrystal Z[phi] cut-and-project tensor algebra (PRE-EXISTING, backfilled 2026-12-30 after blind-lens cross-check found it live but unlisted) |
-| `splat-lattice` | **0.2.1** | 0.2.1 | - | splat-weave paper mechanisms crate (conservation pruning, snap-triggering, t-minus scoring; PRE-EXISTING, backfilled same sweep) |
+| `phi-lattice` | **0.6.5** | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.3.0, 0.4.0, 0.5.0, 0.5.1, 0.5.2, 0.6.0, 0.6.1, 0.6.2, 0.6.3, 0.6.4, 0.6.5 | - | A4 quasicrystal Z[phi] cut-and-project tensor algebra (PRE-EXISTING, backfilled 2026-12-30 after blind-lens cross-check found it live but unlisted) |
+| `splat-lattice` | **0.2.2** | 0.2.1, 0.2.2 | - | splat-weave paper mechanisms crate (conservation pruning, snap-triggering, t-minus scoring; PRE-EXISTING, backfilled same sweep) |
 | `udg-verifier` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | drift-free unit-distance graph verifier (Hadwiger-Nelson family artifact 2): byte-exact G418 record-graph reproduction via cyclotomic-exact, 100,000/100,000 mutation rejection with exact difference certificates, MAV2-pinned reports |
-| `honest-core` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | yes | shared studs for honest building blocks: per-clock stamps, typed certificates, closed refusal vocabulary, domain-separated SHA-256 record chain (PRE-EXISTING crate; 0.1.2 additive measurement locus published 2026-12-30 from the 0.2 RFC lane after a 9-point gate battery: strictly additive API 74->77, consumer goldens byte-identical) |
+| `honest-core` | **0.1.5** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5 | yes | shared studs for honest building blocks: per-clock stamps, typed certificates, closed refusal vocabulary, domain-separated SHA-256 record chain (PRE-EXISTING crate; 0.1.2 additive measurement locus published 2026-12-30 from the 0.2 RFC lane after a 9-point gate battery: strictly additive API 74->77, consumer goldens byte-identical) |
 | `chess-core` | **0.1.0** | 0.1.0 | yes | chess position/rule core (PLATO chess line): strict move gen, SAN, FEN; behavior-preserving clippy-1.101 rewrites at publish |
 | `matrix-sim` | **0.1.1** | 0.1.0, 0.1.1 | yes | monochrome-matrix simulation renderer (E5 line): deterministic frame model, consumed by spasim-matrix |
 | `motion-replay-cert` | **0.1.1** | 0.1.0, 0.1.1 | yes | animation replay-agreement contracts (motion program L3): declared Q motion-program type + digest, outward-rounding float-to-Q adapter, admissible clock-offset-set reports built on tick-tape/honest-core/actor-clocks; no_std+alloc |
 | `csfl-sync` | **0.3.1** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.2.0, 0.3.0, 0.3.1 | yes | CRDT-style lattice sync + LT fountain coding for radio links (zero-dep, no_std core, `PROTOCOL_VERSION` 2); 0.2.0/0.3.0 published by sibling work [measured via API 2026-12-31] |
-| `deadband-link` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | yes | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
+| `deadband-link` | **0.1.5** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5 | yes | sensor/telemetry gating link with integrity trailer (CRC-16/CCITT-FALSE), reconnect, transmit-order seq; `forbid(unsafe_code)` |
 | `claim-surface` | **0.1.6** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6 | | yes | Lean 4 claim-surface extractor (declarations, clauses, resolution; 122 tests; 0.1.6 adds corpus conformance tests — dev-dep only, runtime deps still zero) |
 | `lexer-conformance-corpus` | **0.1.0** | 0.1.0 | yes | zero-dependency Lean 4 golden token corpus (10 snippets) + token-diff conformance harness |
 | `lean-trust-scan` | **0.1.7** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6, 0.1.7 | yes | Lean hazard scanner (sorry / axiom / option / env-mutation); 0.1.6 adds corpus conformance tests (dev-dep only, runtime deps still zero) |
 | `verdict-log` | **0.1.5** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5 | | yes | verdict + coverage log tools (schema `verdict-log/run/v1`) |
 | `lean-export-index` | **0.1.6** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.1.5, 0.1.6 | | yes | index/shard planner over Lean export prefixes; 0.1.5: clippy 1.101 `needless_range_loop` rewrite, behavior-preserving |
 | `lean-export-shard` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | | yes | shard partitioner for lean-export-index |
-| `rational-rotations` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | exact rational rotations from Pythagorean triples; checked overflow (fix-now R1) |
-| `manski-bounds` | **0.1.3** | 0.1.1, 0.1.2, 0.1.3 | yes | Manski partial-identification bounds; additive `ate_sensitivity_bounded` / `ate_mtr_mts_checked` (fix-now M1) |
-| `pythagorean-hodograph` | **0.2.2** | 0.1.0, 0.2.0, 0.2.1, 0.2.2 | yes | Pythagorean-hodograph curves with certified exactness; preimage predicate docs (fix-now P1) |
-| `sensitivity-uq` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | Sobol/Morris sensitivity + uncertainty; `diagnostics()` + CI (fix-now S1) |
-| `synthetic-tabular` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | Gaussian-copula synthetic tabular data; binary-column diagnostics (fix-now T1) |
-| `root-lattices` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | root lattice A_n/D_n/E8 quantization; honest f64 tolerance, additive exact membership (fix-now L1) |
-| `factor-graph-core` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | 2-D pose-graph optimisation; README/metadata fixed (MET) |
-| `partial-identification-lp` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | partial identification LP; docs + rust-version (MET) |
-| `eisenstein` | **0.4.3** | 0.1.0, 0.1.1, 0.2.0, 0.3.0, 0.3.1, 0.4.0, 0.4.1, 0.4.2, 0.4.3 | yes | Eisenstein integers / A2 lattice; docs/metadata fixes (MET) |
-| `aabb-collision` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | 2D/3D AABB collision with real sweep-and-prune, validation API, docs + proof-of-work examples |
-| `account-model` | **0.2.2** | 0.1.0, 0.2.0, 0.2.1, 0.2.2 | | yes | illustrative account-based world state: checked arithmetic, gas, logs, contract creation, snapshots |
-| `ackermann_function` | **0.2.2** | 0.1.0, 0.2.0, 0.2.1, 0.2.2 | | yes | Ackermann function: fixed the 0.1.0 binary hang, library API with closed forms and overflow-aware values |
-| `spreadsheet-engine` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | living AI spreadsheet engine; deps cleaned, warnings fixed, docs + proof-of-work examples |
+| `rational-rotations` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | exact rational rotations from Pythagorean triples; checked overflow (fix-now R1) |
+| `manski-bounds` | **0.1.4** | 0.1.1, 0.1.2, 0.1.3, 0.1.4 | yes | Manski partial-identification bounds; additive `ate_sensitivity_bounded` / `ate_mtr_mts_checked` (fix-now M1) |
+| `pythagorean-hodograph` | **0.2.3** | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.2.3 | yes | Pythagorean-hodograph curves with certified exactness; preimage predicate docs (fix-now P1) |
+| `sensitivity-uq` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | Sobol/Morris sensitivity + uncertainty; `diagnostics()` + CI (fix-now S1) |
+| `synthetic-tabular` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | Gaussian-copula synthetic tabular data; binary-column diagnostics (fix-now T1) |
+| `root-lattices` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | yes | root lattice A_n/D_n/E8 quantization; honest f64 tolerance, additive exact membership (fix-now L1) |
+| `factor-graph-core` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | 2-D pose-graph optimisation; README/metadata fixed (MET) |
+| `partial-identification-lp` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | partial identification LP; docs + rust-version (MET) |
+| `eisenstein` | **0.4.4** | 0.1.0, 0.1.1, 0.2.0, 0.3.0, 0.3.1, 0.4.0, 0.4.1, 0.4.2, 0.4.3, 0.4.4 | yes | Eisenstein integers / A2 lattice; docs/metadata fixes (MET) |
+| `aabb-collision` | **0.2.2** | 0.1.0, 0.2.0, 0.2.1, 0.2.2 | yes | 2D/3D AABB collision with real sweep-and-prune, validation API, docs + proof-of-work examples |
+| `account-model` | **0.2.3** | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.2.3 | | yes | illustrative account-based world state: checked arithmetic, gas, logs, contract creation, snapshots |
+| `ackermann_function` | **0.2.3** | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.2.3 | | yes | Ackermann function: fixed the 0.1.0 binary hang, library API with closed forms and overflow-aware values |
+| `spreadsheet-engine` | **0.2.2** | 0.1.0, 0.2.0, 0.2.1, 0.2.2 | yes | living AI spreadsheet engine; deps cleaned, warnings fixed, docs + proof-of-work examples |
 | `bare-lattice` | **0.3.0** | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.2.3, 0.3.0 | | yes | 0.2.3: clippy 1.101 `needless_range_loop` rewrite, behavior-preserving; no_std zero-heap CRDT join cells, wire v2: delta/join_changed, const-generic `Table<N>` router, Min/PN/Quota/G/HLC/Snapshot cells, streaming decoder + rich `DecodeError`, golden conformance vectors (independently CRC-verified), 896 bit-flips 0 corrupt accepts; 57 tests + 2 doctests, MSRV 1.79 verified, thumbv8m `ldaex/stlex` asm evidence |
-| `constraint-schedule` | **0.2.2** | 0.1.0, 0.2.0, 0.2.1, 0.2.2 | yes (0.2.1) | ob-07 fix-now R2: additive `check_complete_schedule`, `check_assignment_at`, deterministic `optimize_seeded`, `find_overlaps`; deps 4->2 runtime (thiserror removed, serde_json dev-only) |
+| `constraint-schedule` | **0.2.3** | 0.1.0, 0.2.0, 0.2.1, 0.2.2, 0.2.3 | yes (0.2.1) | ob-07 fix-now R2: additive `check_complete_schedule`, `check_assignment_at`, deterministic `optimize_seeded`, `find_overlaps`; deps 4->2 runtime (thiserror removed, serde_json dev-only) |
 | `deterministic-transcendental` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | | yes | interval-bounded pinned-rounding Q64.64 sin/cos/exp/ln/pow + exact Pythagorean rotation; 0 deps, no_std, forbid(unsafe); 24 tests; 12,000 oracle checks 0 violations; NOT exact transcendentals |
-| `constraint-theory-core` | **0.3.3** | 0.1.0, 0.1.1, 0.2.0, 0.3.0, 0.3.1, 0.3.2, 0.3.3 | yes (0.3.3) | ob-07 fix-now R1+P1+D1: F1 real `queen_diag` diagonal check, F2 pairwise Binary diagonal table (n=12 7,810,798 -> 404 nodes, 9,070 -> 0.95 ms), F3 flags honoured, additive `_n`/`try_*` APIs, F9 backtracks, F10 partial-map fix, docs/metadata; 1.0.0-2.2.1 exist but are YANKED [measured] |
+| `constraint-theory-core` | **0.3.4** | 0.1.0, 0.1.1, 0.2.0, 0.3.0, 0.3.1, 0.3.2, 0.3.3, 0.3.4, 1.0.0, 1.0.1, 2.0.0, 2.1.0, 2.2.0, 2.2.1 | yes (0.3.3) | ob-07 fix-now R1+P1+D1: F1 real `queen_diag` diagonal check, F2 pairwise Binary diagonal table (n=12 7,810,798 -> 404 nodes, 9,070 -> 0.95 ms), F3 flags honoured, additive `_n`/`try_*` APIs, F9 backtracks, F10 partial-map fix, docs/metadata; 1.0.0-2.2.1 exist but are YANKED [measured] |
 | `camel-exact` | **0.3.0** | 0.1.0, 0.1.1, 0.1.2, 0.2.0, 0.3.0 | | yes | checked exact i128 rational arithmetic + 2D geometric predicates (orient, segment intersect, point-in-polygon, simple-polygon); no float, no_std, zero deps, forbid(unsafe); MSRV 1.70 verified; Camel D1 kernel |
 | `camel-guard` | **0.1.1** | 0.1.0, 0.1.1 | yes | single-word exact guard snapshots + seqlock (tag16/tag64): exhaustive 252-interleaving proof 0 torn accepts vs 2/6 torn for naive two-word, 2M-publish stress 0 torn, T-minus trigger table 0-lost over 10,287 rows + 100/100 fixture conversion; no_std zero deps, 5 cross-targets, MSRV 1.70 |
 | `camel-codec` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | camel/path-codec@0 tolerance-labelled macro codec (exact line/arc/pt, deterministic expansion, exact deviation): arc families 100% point-exact at 7.0-7.5k tokens, honest negative on 40x median threshold (19.1x, distribution NOT re-tuned), i128 arc-run bounds documented; MSRV 1.70; 0.1.1: clippy 1.101 `needless_range_loop` rewrite, behavior-preserving |
@@ -78,7 +78,7 @@ crates.io on the date above.
 | `fidelity-cert` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | per-element interval certificates for GGUF quant blocks (Q4_0/Q4_1/Q5_0/Q5_1/Q8_0): 100k blocks / 3.2M elements 0 enclosure violations vs independent exact-rational harness, bound/true median 1.000002, 0 blocks over one format step; no_std, forbid(unsafe), MSRV 1.70, thumbv6m+v7em; first consumer of interval-core; 0.1.2 G4 honesty fix: format-step (>1.00) escapes 14,231/100,000 blocks (code gate >1.01: 0/100,000) — the '0 blocks over one format step' claim above is corrected, assertion gate unchanged |
 | `interval-core` | **0.1.4** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4 | yes | no_std zero-dep interval arithmetic with checked i128 wide-int endpoints and directed rounding: 2,634 conformance ops vs exact-rational reference 0 containment violations, 5,000 property rounds, MSRV 1.70 verified, thumbv7em build; integer quantization limits documented; 0.1.3 README honesty fix: containment denominators are the ops actually compared vs the exact-rational reference — conformance 0/1,949, property 0/14,277 (no code/test change) |
 | `exact-units` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | | yes | exact rational unit conversion + dimensional checks: 147-unit catalog (146 exact-by-definition, psi flagged conventional), 1752-pair roundtrip 0 violations, typed overflow, thumbv7em build; no_std, zero deps, MSRV 1.79 |
-| `plato-demo` | **0.1.1** | 0.1.0, 0.1.1 | yes | PLATO HN demo binary: 59 seed tiles -> 2,500+ tiles -> 4-specialist DCS fleet -> trust routing -> belief tiers -> ghost afterlife; the `SuperInstance/plato-demo` HEAD is a *different* demo (claim drift, see staging/pub-E1-report.md) |
+| `plato-demo` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | PLATO HN demo binary: 59 seed tiles -> 2,500+ tiles -> 4-specialist DCS fleet -> trust routing -> belief tiers -> ghost afterlife; the `SuperInstance/plato-demo` HEAD is a *different* demo (claim drift, see staging/pub-E1-report.md) |
 | `polis-tick1` | **0.1.0** | 0.1.0 | yes | law-sedimentation organ (tick-1: a later shortage counts as conflict even under law; every adopted rule kept on a stack): P1-S HOLDS — 43 disputes / 42 under law / 43 co-signed adoptions / 4 distinct quotas / 43 load-bearing layers, 0/8 robustness-seed failures (kill frozen §0, never re-tuned); honest limit: 43 layers ≠ 43 distinct laws (mostly re-ratification, sedimentation depth 4), 5/6 agents ended excluded; composes honest-core+receipt-ledger; 26 tests MSRV 1.70 |
 | `mpc-certified` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | certified MPC solve with independently checkable certificates (D2 fix): verify() recomputes gradient-mapping residual + box violation OUTSIDE the solve, refuses ResidualMismatch/ForgedCertified/FlagMismatch (0.1.0 certified flag was self-graded; a forged Certificate was accepted); kill fires (forged-kkt-flag + zero-inputs-certified controls rejected); honest limit: verify proves neither the power-iteration Lipschitz upper bound nor step-refusal of uncertified solves; 11 tests MSRV 1.70 |
 | `first-life` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | one verifiable life of a developing integer mind (reproducible-civilization flagship): dianoia mind in a bandit niche (seed 1, 20 sessions), every session a receipt on a hash chain (20 receipts, 2445 bytes); identity a0d182b1→41a07f86, reward −142→230, 19 concepts from 0, 1240/1280 steps concept-referential; VoiceRecognized vs frozen control 0 concepts, K1–K4 HOLD, byte-exact cross-process replay; honest limit: cross-hardware replay rests on the integer island [inferred]; 0.1.1 docs-additive (ARCHITECTURE/VERIFY/MILESTONE); 8 tests MSRV 1.77 |
@@ -87,15 +87,15 @@ crates.io on the date above.
 | `life-replay-cert` | **0.1.1** | 0.1.0, 0.1.1 | yes | whole-life cross-device certificate: re-derives the first-life bandit chain on CPU and certifies the GPU's (RTX 4050) 100 launches reproduced it byte-exact — 20/20 receipts GPU-certified, 0/100 divergent launches, claim class bit-identical; frozen eval (−142 blank / 230 trained) + 1240/1280 concept-referential tally stay CPU-only (eval over-claim REFUSED); honest limits: one card, one sequential integer kernel, no throughput claim, not a second-physical-machine replay; 18 tests MSRV 1.77 |
 | `recognition-cert` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | claim-classed recognition certificate (VoiceRecognized/GenericPreference/InsufficientEvidence): re-derives the verdict by re-running first_life::recognize(bandit); frozen control must stay at 0 concepts vs developing mind 19 (control fires); N6 cross-model voice scoped OUT, over-claim refused; honest limit: within-architecture only, N6 unverified (recognition instrument battery v2 NOT-ACCEPTED — position bias persists); 24 tests MSRV 1.77 |
 | `niche-lineage` | **0.1.0** | 0.1.0 | yes | rooms v2 N3/N4 spine: niche as receipt-chain context, recognition density a fold over recognition receipts, sedimentation gated on a pre-registered threshold (5 distinct seeds in 3 niches; sha256 850953ea… frozen before first test, not re-tuned); kill did not fire — K-LOW 1 seed → BelowThreshold no adapter, K-HIGH 5/5 seeds 3 niches → sedimented 1 adapter; controls C-TAP (5 Tap favorites → distinct_seeds 0, tap_excluded 5), C-CRON (100 ticks no adapter), C-CRON-GATE (Cron trigger → SedimentRefused); composes receipt-ledger+origin-receipt+relay-receipt+policy-chain+budget-meter by version; zero third-party deps, forbid(unsafe), MSRV 1.70; root gate 14/14 stable+1.70; bounded prototype |
-| `spasim-gpu` | **0.1.0** | 0.1.0 | yes | digest-defined simulation: frozen spasim-gpu-spec/v1 + zero-dep CPU reference + golden-KAT harness (10/10 bit-exact; CUDA sm_110a existence proof); dyadic universe — N≤4096 entities, 2D torus, i64 fixed-point @2^16, four pinned phases/tick, splitmix64 seeding + xorshift64* streams, no floats in the update loop; a disagreeing kernel is a DIFFERENT universe (divergence digest recorded); ground floor of a GPU-kernel competition arena (gate → rank) |
+| `spasim-gpu` | **0.1.1** | 0.1.0, 0.1.1 | yes | digest-defined simulation: frozen spasim-gpu-spec/v1 + zero-dep CPU reference + golden-KAT harness (10/10 bit-exact; CUDA sm_110a existence proof); dyadic universe — N≤4096 entities, 2D torus, i64 fixed-point @2^16, four pinned phases/tick, splitmix64 seeding + xorshift64* streams, no floats in the update loop; a disagreeing kernel is a DIFFERENT universe (divergence digest recorded); ground floor of a GPU-kernel competition arena (gate → rank) |
 | `determinism-cert` | **0.2.0** | 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.4, 0.2.0 | yes | zero-dep Rust issuer/verifier for cert-envelope v2 determinism certificates (in-toto Statement v1 + DSSE): claim-classed cross-device consistency with re-derived verdicts — the stored verdict is checked, never trusted; MSRV 1.75; the Rust organ composed by integer-island-cert / claim-sufficiency-cert / float-rounding-cert / life-replay-cert / recognition-cert (the PyPI section's determinism-cert is the Python sibling of the same name — a different package on a different registry, both live) |
 | `dianoia` | **0.3.1** | 0.2.0, 0.3.0, 0.3.1 | yes | plug-and-play deterministic developing mind: one library + one command showing a mind developing understanding, with the component crates underneath for tighter builds; the mind organ first-life 0.1.1 composes (0.2.0) |
-| `escrow-budget` | **0.1.1** | 0.1.0, 0.1.1 | yes | fault-tolerant budget conservation for distributed multi-agent delegation: exclusive quantized escrow credits, pre-dispatch reservation, quarantine of uncertain effects, six machine-checked invariants; composed by budget-meter 0.1.0 |
-| `actor-clocks` | **0.1.1** | 0.1.0, 0.1.1 | yes | per-actor sourced time windows (per-clock offsets known only within a range) + sourced ordering constraints, solved exactly as one integer simple temporal network; reports exactly which offsets stay consistent; deterministic radical-inverse sampling (same k gives the same sample anywhere); no_std+alloc |
+| `escrow-budget` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | fault-tolerant budget conservation for distributed multi-agent delegation: exclusive quantized escrow credits, pre-dispatch reservation, quarantine of uncertain effects, six machine-checked invariants; composed by budget-meter 0.1.0 |
+| `actor-clocks` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | per-actor sourced time windows (per-clock offsets known only within a range) + sourced ordering constraints, solved exactly as one integer simple temporal network; reports exactly which offsets stay consistent; deterministic radical-inverse sampling (same k gives the same sample anywhere); no_std+alloc |
 | `dyadic-exact` | **0.2.0** | 0.1.0, 0.2.0 | yes | zero-dep exact dyadic-rational arithmetic (integer fixed-point over powers of two) for bit-exact low-precision NN math: FP16/BF16/FP8-E4M3/E5M2/NVFP4-E2M1/E2M3/E3M2 conversions, exact dots + NVFP4 GEMM recompute with sha256 digests, correctly-rounded downcasts; the fleet's cross-device exactness witness |
 | `gguf-mmap` | **0.3.1** | 0.1.0, 0.1.1, 0.1.2, 0.2.0, 0.2.1, 0.3.0, 0.3.1 | yes | zero-dep GGUF reader + validated repack writer, witnessed in-place tensor patcher with undo journal, /proc/pid/mem live-edit locator for running llama.cpp processes; ledger record only — HANDOFF-THOR lists it as another agent's do-not-touch |
 | `spasim` | **0.5.0** | 0.5.0 | yes | SPASIM (1974 PLATO/TUTOR) reverse-engineered into a dependency-free, agent-native Rust training ground; repository field points at github.com/jabowery/spasim (the crate's declared home; no SuperInstance mirror) |
-| `tick-tape` | **0.1.1** | 0.1.0, 0.1.1 | yes | fixed-step simulation clock kept apart from rendering: integer microsecond accumulator runs every owed tick, render-only alpha, hashed checkpoints, rewind by snapshot + input tape, checkpoint-log comparison proves two runs identical; works the same for recorded sensor input; no_std+alloc |
+| `tick-tape` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | fixed-step simulation clock kept apart from rendering: integer microsecond accumulator runs every owed tick, render-only alpha, hashed checkpoints, rewind by snapshot + input tape, checkpoint-log comparison proves two runs identical; works the same for recorded sensor input; no_std+alloc |
 | `claim-sufficiency-cert` | **0.2.0** | 0.1.0, 0.2.0 | yes | per-claim sufficiency (recomputable from retained evidence) + coverage (records cover the committed manifest) certificate; verify re-derives every verdict, stored verdict checked never trusted; PASS/INVALID/INCONCLUSIVE per claim, PASS qualified verified_only_within_committed_manifest; 11 fault shapes + 8 benign controls + ablation, pre-registered kills hold (sha d3a9d657…); composes receipt-ledger 0.1.0 + honest-core 0.1.2 + determinism-cert 0.1.3; MSRV 1.75; gate 30/30 stable+1.75 |
 | `proof-verification-receipt` | **0.1.1** | 0.1.0, 0.1.1 | yes | bounded MOCK-corpus Lean proof receipt — hazard-scan, ingested axiom-audit, MAV2 pins, byte-exact mock-export rebuild a stranger re-walks; 15 pre-registered kills fire (K-SORRY names sorryAx, K-AXIOM names cheat_ax, K-TOOLCHAIN refuses non-pin, K-TAMPER names first bad record); live Lean CouldNotLook, export is mock PVR-EXPORT1; composes receipt-ledger =0.1.0 + honest-core =0.1.2 + manifest-audit-verifier =0.1.1 + lean-trust-scan =0.1.6; MSRV 1.70; gate 20/20 stable+1.70 |
 | `float-rounding-cert` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | one-float-reduction certificate against a NAMED spec (never 'IEEE' alone): determined-by-construction (pinned schedule/format/rounding/FMA) vs residual-bounded ((1+u)^d−1)Σ|xᵢ| enclosure in a named scaled integer domain; E4 order-sensitive control MUST discriminate (1,048,576 seeded binary32, two documented orders differ; 8/21 orderings campaign); claim A honest default; GPU E4 replay CouldNotLook, TestFloat Arm T unrun, FLOPs unmeasured; composes determinism-cert 0.1.3 + fidelity-cert 0.1.2 + interval-core 0.1.3 + honest-core 0.1.2; MSRV 1.75; gate 24/24 stable+1.75 |
@@ -104,7 +104,7 @@ crates.io on the date above.
 | `p3109-format-cert` | **0.1.0** | 0.1.0 | yes | Named-format receipt for IEEE P3109 draft arithmetic formats (bitwidth K, precision P, signedness, domain, saturation vs overflow, conversion to a named IEEE format); a draft-format receipt, not a compliance stamp |
 | `training-order-cert` | **0.1.1** | 0.1.0, 0.1.1 | yes | Pre-registered training-example-order commitments with per-step batch receipts; catches post-hoc fabricated provenance through the origin-receipt lateness oracle; certifies the commitment, not the statistical test |
 | `certain-memory-cert` | **0.1.0** | 0.1.0 | yes | Certificate over a memory-lattice store: a query returns a value only when every preferred repair under a declared partial priority agrees, otherwise NotDetermined with the disagreeing version digests on the receipt chain |
-| `spectro-core` | **0.1.0** | 0.1.0 | yes | Tier-0 lexical spectrograph: echo-masked accord, exact-value mismatch, and honest verdicts for N free-text answers; no_std + alloc, forbid(unsafe_code); registry repository field points at this repo (SuperInstance/Tripartite-LFM) |
+| `spectro-core` | **0.1.1** | 0.1.0, 0.1.1 | yes | Tier-0 lexical spectrograph: echo-masked accord, exact-value mismatch, and honest verdicts for N free-text answers; no_std + alloc, forbid(unsafe_code); registry repository field points at this repo (SuperInstance/Tripartite-LFM) |
 | `certisum` | **0.2.1** | 0.1.0, 0.2.0, 0.2.1 | yes | CPU-reference certificate for an exact MX block reduction: MXFP4, MXFP6 and MXFP8 sums with a sha256 digest; native exactness is claimed only against the named CPU reference when the exact bound holds |
 | `proof-statement-cert` | **0.1.0** | 0.1.0 | yes | Classifies an inference-proof statement by claim kind and refuses to collapse a statistical score, a tamper check, or attester evidence into a stronger verdict (briefed as `proof-statement`; that name is still free on crates.io) |
 | `mx-block-exact` | **0.1.0** | 0.1.0 | yes | MX block exactness certificate: decode OCP MX v1.1 blocks into dyadic-exact values, apply the CertiSum T-bar bound, and recompute the outputs the bound does not certify (briefed as `mx-block`; that name is still free) |
@@ -113,17 +113,17 @@ crates.io on the date above.
 | `folding-claim-a` | **0.1.0** | 0.1.0 | yes | Pre-registered spike for claim A of the exact-substrate thesis: does snapping torsions onto the dna-snap rotamer-basin codebook remove a class of geometric constraint violation at no validity cost |
 | `drift-harness` | **0.1.1** | 0.1.0, 0.1.1 | yes | Reference leg and verdict machinery for the engine-drift study: BVH reading through bvh-canon, declared mapping, Q16 quantization, and motion-replay-cert agreement reports |
 | `honesty-oracle` | **0.1.0** | 0.1.0 | yes | Two-number honesty oracle: lints published crate claims with constraint-vacuity-lint and flags rates that hide their denominator |
-| `camel-3d` | **0.1.0** | 0.1.0 | yes | Staged 3D orientation predicate for integer points: an f64 filter with a certified error bound, an exact i128 expansion, and a typed overflow report; no dependencies, no unsafe code |
+| `camel-3d` | **0.1.1** | 0.1.0, 0.1.1 | yes | Staged 3D orientation predicate for integer points: an f64 filter with a certified error bound, an exact i128 expansion, and a typed overflow report; no dependencies, no unsafe code |
 | `fiat-shamir-binding-lint` | **0.1.0** | 0.1.0 | yes | no_std transcript-binding hygiene lint for Fiat-Shamir transcripts: re-derives the domain-separated hash chain and refuses a transcript where a public claim is not bound before the challenges that depend on it |
 | `quorum-cert` | **0.1.0** | 0.1.0 | yes | no_std re-derivable verifier for BFT quorum and commitment certificates: exact 2f+1 threshold, no equivocation, view/round monotonicity, value binding, predecessor chaining; stage-1 keyed commitments, not real signatures |
 | `scitt-lineage-receipt` | **0.1.0** | 0.1.0 | yes | Re-derives a weight-journal lineage verdict and an RFC 9942 inclusion receipt from a DSSE statement; a valid signature is not a lineage pass |
 | `origami-deviation-cert` | **0.1.0** | 0.1.0 | yes | Strict canonical parser and exact outward-rounded deviation certificate for lattice DNA-origami blueprints |
 | `audio-render-cert` | **0.1.1** | 0.1.0, 0.1.1 | yes | CPU-reference deterministic audio render certificate: named fixture to PCM, sha256 digest, 7-bit MIDI battery across 128 regimes, 16-bit exhaustive scaling |
-| `gcode-diff` | **0.1.0** | 0.1.0 | yes | Re-derivable exact diff of a named G-code subset: canonical rational moves, digest-stable added/removed/changed records, malformed lines refused by line number |
+| `gcode-diff` | **0.1.1** | 0.1.0, 0.1.1 | yes | Re-derivable exact diff of a named G-code subset: canonical rational moves, digest-stable added/removed/changed records, malformed lines refused by line number |
 | `hermes-gap-matrix` | **0.1.0** | 0.1.0 | yes | Typed gap matrix (P01-P03 -> Hermes sensors) with executable audit checks: drift, fleet-budget, kurtosis, Reynolds and normalization-stability detectors, pre-registered kills, honest implemented-vs-design partition |
 | `missing-heartbeat` | **0.1.0** | 0.1.0 | yes | Conformance-led Missing Heartbeat slice: a simulated sensor room goes quiet; watchman, expert and greenhorn distinguish sleep, network loss, stale state and sensor failure under explicit authority, replay and revocable receipts |
 | `attempt-complete` | **0.1.0** | 0.1.0 | yes | Zero-dep attempt-completeness packer: emits a pack manifest only if the post-prereg log range contains every attempt, fail and abort; refuses chain breaks (10), ordering-law violations (20) and dropped-attempt gaps (21) |
-| `bitplane-ternary` | **0.1.1** | 0.1.0, 0.1.1 | yes | Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical to ternary-engine-q32 0.2.0, with the 0.1.0 parity kept as a regression fixture; no_std + alloc, forbid(unsafe_code), zero runtime deps |
+| `bitplane-ternary` | **0.1.2** | 0.1.0, 0.1.1, 0.1.2 | yes | Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical to ternary-engine-q32 0.2.0, with the 0.1.0 parity kept as a regression fixture; no_std + alloc, forbid(unsafe_code), zero runtime deps |
 | `cert-telemetry` | **0.1.0** | 0.1.0 | yes | Spike: do honest-core certificate rows survive deadband-link's deadband coalescing without losing the rare first-divergence row |
 | `fabric-mcp-core` | **0.1.0** | 0.1.0 | yes | Temporal event-driven core for fabric-mcp: FabricClock, ring-buffer EventBus with EventFilter queries, CommitmentEngine promise state machine, AgentRegistry heartbeats; std-only, zero deps |
 | `hermes-invariant-audit` | **0.1.0** | 0.1.0 | yes | Executable audits of the P56-60 verification checklist: closed-form invariants as tests plus an F-1..F-9 code-smell scanner, with pass-fail reports and denominators |
@@ -532,6 +532,14 @@ wave.
   own repos, and `bitplane-ternary` carries no `repository` field at all.
   Each is a one-line manifest change and a patch publish when the owner
   wants it.
+- **CORRECTION [measured 2027-01-01]:** the parenthetical above
+  claiming that "both license files ship in 16/16 sampled tarballs" is
+  **false** and is withdrawn. Root re-downloaded every MIT-only crate's
+  published tarball and counted its license files: 18 of the 24 ship
+  exactly one `LICENSE` (MIT text) and **5 ship no license file at all**
+  (`aabb-collision`, `account-model`, `ackermann_function`,
+  `spreadsheet-engine`, `plato-demo`); only `eisenstein` ships two, and
+  both carry MIT text. The license conformance wave below repaired all 24.
 - **Live, owned, and deliberately parked outside this ledger's rows: 17
   names.** `axis-animate`, `axis-slice`, `axis-space`, `delta-slot-cross-hw`,
   `devils-seat`, `erised-exocortex`, `erised-seq`, `exoj`, `exoj-core`,
@@ -544,3 +552,160 @@ wave.
   `delta-slot-cross-hw` is the sharpest case: its own README says
   `publish = false`, yet it is live on crates.io — a sibling-lane decision
   that this line did not make and did not audit.
+
+## Reconciliation note 5 (2027-01-01, metadata conformance wave)
+
+[measured 2027-01-01, root] Every crate in this ledger was re-checked
+against the crates.io API for `repository`, `rust_version` and `license`,
+and every defect was repaired by a patch publish. Each publish was gated
+by the crate's own CI on the house toolchain, and the published tarball
+was re-downloaded and inspected afterwards.
+
+### What was wrong, measured
+
+| defect | crates | repair |
+|---|---:|---|
+| `repository` absent | 3 | `witness-receipt`, `relay-receipt`, `bitplane-ternary` now point at their own repository |
+| `repository` pointing at the umbrella repo | 3 | `spectro-core`, `camel-3d`, `gcode-diff` now point at their own repository |
+| `repository` pointing at a third party's repository | 1 | `spasim` -> `github.com/jabowery/spasim`; **held for an owner decision, not published in this wave** |
+| no declared `rust_version` | 10 | each now declares the measured house MSRV |
+| `license = "MIT"` only | 24 | each now ships `LICENSE-MIT` + `LICENSE-APACHE` and declares `MIT OR Apache-2.0` |
+| no license file in the published tarball | 5 | `aabb-collision`, `account-model`, `ackermann_function`, `spreadsheet-engine`, `plato-demo` now ship both files |
+| a v4 lockfile in a crate declaring MSRV < 1.78 | 11 | the lock is now v3, which cargo 1.70 can read at all |
+
+The three `dianoia-*` crates that point at `SuperInstance/dianoia` are
+correct: that repository is their home, and their registry fields were
+left alone.
+
+### The MSRV rule actually applied
+
+Each declared MSRV is the **measured floor**: the smallest toolchain on
+which that crate's own test suite compiles. It is never lower than the
+MSRV the crate already declared. The floors measured in this wave:
+
+| MSRV | crates |
+|---:|---|
+| 1.85 | `aabb-collision`, `ackermann_function` (edition 2024) |
+| 1.81 | `pythagorean-hodograph` (its own declared value, kept) |
+| 1.77 | `constraint-theory-core` (its test code uses `f64::round_ties_even`, stabilized in 1.77) |
+| 1.75 | `eisenstein` (its own declared value, kept) |
+| 1.71 | `constraint-schedule`, `spreadsheet-engine` (a dependency declares 1.71) |
+| 1.70 | the remaining sixteen |
+
+### The lockfile format is part of the MSRV claim
+
+A published crate always ships a `Cargo.lock`, and cargo 1.70 cannot read
+a v4 lock at all ("lock file version `4` was found, but this version of
+Cargo does not understand this lock file"). Four crates declared MSRV
+1.70 while tracking a v4 lock, and four more shipped a v4 lock in the
+tarball without tracking one. Under the house rule (v3 below MSRV 1.78)
+all eleven now carry a v3 lock, and the seven crates that tracked no
+lock at all now track one so that CI's `--locked` MSRV job is real.
+
+### Three crates ship a curated file list, and the license files were not in it
+
+`actor-clocks`, `honest-core` and `tick-tape` declare an `include` list, so
+cargo decides the tarball contents from that list and **ignores** the
+`exclude` list entirely. The list named the old single `LICENSE` and not the
+two new files, so the first publish of `actor-clocks` 0.1.2 and `tick-tape`
+0.1.2 shipped without them. Both were repaired and published again as
+**0.1.3**, and the rule is now in the publisher: a curated list must name
+both license files.
+
+### Every crate's CI now runs the house gate
+
+A crate whose CI only ran tests was never gating clippy at all. Each of the
+24 crates' workflows now carries a `house-gate` job that installs the house
+toolchain (1.101.0) **with** the clippy and rustfmt components, runs clippy
+with `-D warnings`, checks formatting, runs the tests and the doctests, and
+then tests on the declared MSRV. Three crates publish a lockfile below
+MSRV 1.78, so their MSRV job is a real `--locked` build.
+
+### Code changes the gate required
+
+- `pythagorean-hodograph` `src/bern.rs`: a range loop over `self.coeffs`
+  rewritten as an iterator.
+- `constraint-theory-core` `src/tile.rs` and `src/golden/turn.rs`: the
+  same rewrite for the holonomy matrix and the room table.
+- `constraint-theory-core` `tests/snap_determinism.rs`: `repeat(v).take(9)`
+  rewritten as a range map, because `repeat_n` is Rust 1.82 and this
+  crate declares 1.77.
+- `constraint-theory-core`'s examples had a redundant `.clone()` on a
+  `Copy` type, an unnecessary `i32` cast and an unused import. All three
+  were removed.
+- `sensitivity-uq`'s own battery pins the manifest's version string; the
+  pin was moved to the new version.
+
+No behaviour changed: each crate's tests, doctests and golden files pass
+unchanged.
+
+### One dev-dependency tree pinned, on purpose
+
+`constraint-theory-core`'s benchmark dependency (`criterion`) pulls a tree
+whose newest versions need edition 2024, which would have dragged the
+crate's floor from 1.77 to 1.85. `clap` was pinned to 4.5.41, `rayon` to
+1.10.0, `rayon-core` to 1.12.1 and `half` to 2.4.1, so the crate keeps the
+MSRV it can actually support and the whole tree builds on 1.77.
+
+### Root's own defects in this wave, disclosed
+
+- The first manifest rewriter **dropped the original `include` and
+  `autotests` fields**. `honest-core`'s gate caught it (a dormant
+  `fleet_evidence_bridge` test file was auto-discovered and needs a
+  `fleet-evidence` feature the crate does not have), and a tarball
+  comparison caught the packaging side. Both fixers now carry the
+  original `include`, `build`, `autolib`, `autobins`, `autoexamples`,
+  `autotests` and `autobenches` fields forward.
+- The second fix still missed the **boolean** manifest fields, because
+  the field parser only matched quoted strings and arrays. Fixed and
+  re-gated.
+- The CI-wait helper treated this `gh` version's empty-string
+  `conclusion` on an in-progress run as a failure. Fixed before any
+  publish.
+- **Three of the crates use `master`, not `main`** (`aabb-collision`,
+  `spreadsheet-engine`, `plato-demo`). Every restore step addressed
+  `origin/main`, so it silently did nothing for them and their manifests
+  were left in a half-rewritten state. Root found this by diffing each
+  manifest against its base and rebuilt all twenty-four crates in clean
+  clones of their own repositories.
+- A helper that read the manifest's `[package]` section with a
+  look-ahead for the next `[` returned nothing when `[package]` was the
+  last section; `plato-demo`'s reported version came back null. Fixed
+  and re-measured.
+- The MSRV floor search ran the test suite rather than compiling it, so
+  `sensitivity-uq` failed on its own version assertion before the
+  manifest had been bumped. The floor is now measured by compiling.
+- A first publish attempt failed on all twenty-four crates because the
+  driver stripped the leading space off the first `git status` line and
+  mangled `.github/workflows/ci.yml` into a path that does not exist.
+  Nothing was committed, pushed or published in that attempt; the path
+  parsing was fixed and the wave re-run.
+- The first version of the house-gate CI job **had no checkout step**, so
+  it failed with "could not find `Cargo.toml`". Caught by `constraint-
+  theory-core`'s CI; fixed before its publish.
+- The gate toolchain step did not always install the **clippy and rustfmt
+  components**, so a `cargo clippy` step in the same job failed with
+  "`cargo-clippy` is not installed for the toolchain '1.101.0'". Caught
+  by `splat-lattice`'s CI; every gate step now installs the components.
+- The publisher reset the working branch to the remote base before
+  committing, which **silently discarded** a patch the same wave had
+  already committed on that branch (the working tree looked clean, so the
+  crate was published with no change at all). The branch is now built on
+  the tree's own base commit and never reset.
+- The CI wait read the newest run **on the branch**, so a leftover run from
+  an earlier attempt was read as this patch's verdict. It now matches the
+  run whose head SHA is the commit that was pushed.
+- The lockfile-un-ignore rule matched the line `Cargo.lock` but not
+  `/Cargo.lock`, which is how `phi-lattice` spelled it; that crate's CI
+  failed with "cannot create the lock file ... because --locked was
+  passed". Fixed, and the crate was published with its lock tracked.
+- Every crate published in this wave ran its full local gate (tests,
+  doctests, fmt, clippy with `-D warnings`) and then its repository's CI
+  on the 1.101 gate toolchain **before** the version was uploaded, and
+  the published tarball was re-downloaded and checked afterwards.
+
+### What this wave does not claim
+
+It claims the registry metadata now matches the repositories and the
+house rules. It does not re-run any crate's measurement battery, and it
+does not change any frozen pre-registration, kill or threshold.
