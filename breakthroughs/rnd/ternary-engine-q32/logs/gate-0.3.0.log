@@ -1,0 +1,272 @@
+=== freeze ===
+953260e6364b99e63e8e667a9aa4ce27efb3d393314cd89ad24a75fc97fccf50  PRE-REGISTRATION.md
+=== cargo fmt --check ===
+FMT_EXIT:0
+=== cargo +1.101.0 clippy --all-targets -- -D warnings ===
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s
+CLIPPY_EXIT:0
+=== cargo test --locked -- --nocapture ===
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.03s
+     Running unittests src/lib.rs (target/debug/deps/ternary_engine-80b097f4752586e6)
+
+running 25 tests
+test pull::tests::accepted_tile_recovers_seed_exactly ... ok
+test pull::tests::bad_specs_are_typed ... ok
+test pull::tests::lift_overflow_typed ... ok
+test pull::tests::outside_band_rejects ... ok
+test pull::tests::boundary_refusal_gap_zero ... ok
+test pull::tests::round_to_i32_ties_away_from_zero_both_signs ... ok
+test pull::tests::refuse_band_carries_exact_gap ... ok
+test pull::tests::checked_q32_matches_published_wrapping_in_range ... ok
+test pull::tests::deep_deflate_overflow_is_typed_with_depth ... ok
+test ring::tests::deflate_from_unit_stops_one_fibonacci_index_ahead ... ok
+test ring::tests::lattice_entry_overflow_is_typed ... ok
+test ring::tests::op_counts_and_delta_words ... ok
+test ring::tests::ternary_delta_and_magnitude ... ok
+test ring::tests::wrap_depth_golden_phi ... ok
+test wire::tests::encoding_depends_only_on_field_values ... ok
+test wire::tests::golden_phi_descriptor_hex_is_pinned ... ok
+test wire::tests::invalid_descriptors_are_typed ... ok
+test wire::tests::negative_control_usize_divergence_is_detectable ... ok
+test wire::tests::limit_constants_match_ring_arrays ... ok
+test wire::tests::primitive_codecs_roundtrip_values ... ok
+test wire::tests::reserved_and_beyond_deg_must_be_zero ... ok
+test wire::tests::short_buffers_are_typed_errors_not_panics ... ok
+test wire::tests::seeded_roundtrip_determinism ... ok
+test ring::tests::roundtrip_seeded_i64 ... ok
+test ring::tests::roundtrip_seeded_i32 ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/fnv_negative_control.rs (target/debug/deps/fnv_negative_control-1825e9e46286de47)
+
+running 4 tests
+test dropped_carry_term_changes_the_digest ... ok
+test limb_algorithm_matches_u128_definition_on_pinned_inputs ... ok
+test mutated_prime_changes_the_digest ... ok
+test seeded_sweep_matches_independent_definition ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/golden.rs (target/debug/deps/golden-39d96d0d21cca269)
+
+running 5 tests
+test fnv1a128_gridclaw_wire_delta_slot_reference ... ok
+test fnv1a128_receipt_matches_de03 ... ok
+test fnv1a128_standard_vectors ... ok
+test golden_slot_field_layout_is_canonical ... ok
+test golden_slot_matches_de03_byte_for_byte ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/golden_files.rs (target/debug/deps/golden_files-7193aa0504dfdcac)
+
+running 3 tests
+test de03_slot_file_matches_recompute ... ok
+test mlp_file_matches_recompute_and_digest ... ok
+test matvec_file_matches_recompute_and_digest ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gru.rs (target/debug/deps/gru-788360a4860406c7)
+
+running 2 tests
+test gru_is_deterministic_and_stable ... ok
+test zero_weight_gru_halves_hidden_state_exactly ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lin.rs (target/debug/deps/lin-964155fce664e87d)
+
+running 9 tests
+test gen_q8_is_deterministic_and_in_half_range ... ok
+test linear_forward_matches_i128_reference ... ok
+test linear_forward_relu_matches_reference ... ok
+test relu_is_exact ... ok
+test requant_rounds_half_away_from_zero_and_saturates ... ok
+test tanh_is_odd_and_bounded ... ok
+test sigmoid_is_monotone_symmetric_and_bounded ... ok
+test sigmoid_max_error_bounded_vs_f64 ... ok
+test requant_matches_i128_reference ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/q32.rs (target/debug/deps/q32-b58d3592a2348d15)
+
+running 6 tests
+test constants_have_documented_values ... ok
+test ordering_and_sign ... ok
+test add_sub_frac_match_u64_oracle ... ok
+test wrapping_add_sub_neg_are_limb_two_complement ... ok
+test mul_frac_matches_oracle ... ok
+test mul_matches_i128_oracle ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/reserved_code.rs (target/debug/deps/reserved_code-fd4d89631caf47a3)
+
+running 3 tests
+test code_to_weight_and_mag_word_split_stays_published ... valid tile words accepted: 64/64
+ok
+test valid_tile_words_are_accepted_and_match_wrapping_matvec ... ok
+reserved-code refused: 10000/10000
+wrapping reserved-code words matched: 10000/10000
+test reserved_code_words_are_refused_by_strict_decode ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ternary.rs (target/debug/deps/ternary-11a8367476052ffb)
+
+running 6 tests
+test code_to_weight_is_canonical ... ok
+test matvec_is_deterministic_and_alpha_scales ... ok
+test matvec_matches_i64_oracle ... ok
+test tile_word_is_deterministic_and_never_emits_reserved_code ... ok
+test mag_word_counts_nonzero_trits ... ok
+test project_matches_u64_oracle_across_tiles_and_steps ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ternary_engine
+
+running 2 tests
+test src/lib.rs - ReadmeDoctests (line 202) ... ok
+test src/lib.rs - ReadmeDoctests (line 174) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+STABLE_EXIT:0
+=== cargo +1.70.0 test --locked -- --nocapture ===
+warning: unused manifest key: package.autolib
+    Finished test [unoptimized + debuginfo] target(s) in 0.07s
+     Running unittests src/lib.rs (target/debug/deps/ternary_engine-60fecb859bf9cf53)
+
+running 25 tests
+test pull::tests::accepted_tile_recovers_seed_exactly ... ok
+test pull::tests::boundary_refusal_gap_zero ... ok
+test pull::tests::bad_specs_are_typed ... ok
+test pull::tests::checked_q32_matches_published_wrapping_in_range ... ok
+test pull::tests::deep_deflate_overflow_is_typed_with_depth ... ok
+test pull::tests::outside_band_rejects ... ok
+test pull::tests::lift_overflow_typed ... ok
+test pull::tests::refuse_band_carries_exact_gap ... ok
+test ring::tests::deflate_from_unit_stops_one_fibonacci_index_ahead ... ok
+test pull::tests::round_to_i32_ties_away_from_zero_both_signs ... ok
+test ring::tests::op_counts_and_delta_words ... ok
+test ring::tests::lattice_entry_overflow_is_typed ... ok
+test ring::tests::ternary_delta_and_magnitude ... ok
+test ring::tests::wrap_depth_golden_phi ... ok
+test wire::tests::encoding_depends_only_on_field_values ... ok
+test wire::tests::golden_phi_descriptor_hex_is_pinned ... ok
+test wire::tests::invalid_descriptors_are_typed ... ok
+test wire::tests::limit_constants_match_ring_arrays ... ok
+test wire::tests::negative_control_usize_divergence_is_detectable ... ok
+test wire::tests::primitive_codecs_roundtrip_values ... ok
+test wire::tests::reserved_and_beyond_deg_must_be_zero ... ok
+test wire::tests::short_buffers_are_typed_errors_not_panics ... ok
+test wire::tests::seeded_roundtrip_determinism ... ok
+test ring::tests::roundtrip_seeded_i64 ... ok
+test ring::tests::roundtrip_seeded_i32 ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/fnv_negative_control.rs (target/debug/deps/fnv_negative_control-da042acac6e12ae2)
+
+running 4 tests
+test dropped_carry_term_changes_the_digest ... ok
+test limb_algorithm_matches_u128_definition_on_pinned_inputs ... ok
+test mutated_prime_changes_the_digest ... ok
+test seeded_sweep_matches_independent_definition ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/golden.rs (target/debug/deps/golden-4368e53fa730637c)
+
+running 5 tests
+test fnv1a128_gridclaw_wire_delta_slot_reference ... ok
+test fnv1a128_standard_vectors ... ok
+test fnv1a128_receipt_matches_de03 ... ok
+test golden_slot_field_layout_is_canonical ... ok
+test golden_slot_matches_de03_byte_for_byte ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/golden_files.rs (target/debug/deps/golden_files-b8eac7c8688e4ec3)
+
+running 3 tests
+test de03_slot_file_matches_recompute ... ok
+test mlp_file_matches_recompute_and_digest ... ok
+test matvec_file_matches_recompute_and_digest ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gru.rs (target/debug/deps/gru-4ff37f8ec01343e3)
+
+running 2 tests
+test gru_is_deterministic_and_stable ... ok
+test zero_weight_gru_halves_hidden_state_exactly ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lin.rs (target/debug/deps/lin-3091022a90ef58d5)
+
+running 9 tests
+test gen_q8_is_deterministic_and_in_half_range ... ok
+test linear_forward_relu_matches_reference ... ok
+test linear_forward_matches_i128_reference ... ok
+test relu_is_exact ... ok
+test requant_rounds_half_away_from_zero_and_saturates ... ok
+test tanh_is_odd_and_bounded ... ok
+test sigmoid_is_monotone_symmetric_and_bounded ... ok
+test sigmoid_max_error_bounded_vs_f64 ... ok
+test requant_matches_i128_reference ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/q32.rs (target/debug/deps/q32-19623aaca4b66735)
+
+running 6 tests
+test constants_have_documented_values ... ok
+test ordering_and_sign ... ok
+test wrapping_add_sub_neg_are_limb_two_complement ... ok
+test add_sub_frac_match_u64_oracle ... ok
+test mul_frac_matches_oracle ... ok
+test mul_matches_i128_oracle ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/reserved_code.rs (target/debug/deps/reserved_code-b3373d5cf5579774)
+
+running 3 tests
+test code_to_weight_and_mag_word_split_stays_published ... ok
+valid tile words accepted: 64/64
+test valid_tile_words_are_accepted_and_match_wrapping_matvec ... ok
+reserved-code refused: 10000/10000
+wrapping reserved-code words matched: 10000/10000
+test reserved_code_words_are_refused_by_strict_decode ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ternary.rs (target/debug/deps/ternary-c242d6f9d7379422)
+
+running 6 tests
+test code_to_weight_is_canonical ... ok
+test matvec_is_deterministic_and_alpha_scales ... ok
+test matvec_matches_i64_oracle ... ok
+test tile_word_is_deterministic_and_never_emits_reserved_code ... ok
+test mag_word_counts_nonzero_trits ... ok
+test project_matches_u64_oracle_across_tiles_and_steps ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ternary_engine
+
+running 2 tests
+test src/lib.rs - ReadmeDoctests (line 174) ... ok
+test src/lib.rs - ReadmeDoctests (line 202) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+
+MSRV_EXIT:0
+=== freeze after ===
+953260e6364b99e63e8e667a9aa4ce27efb3d393314cd89ad24a75fc97fccf50  PRE-REGISTRATION.md
