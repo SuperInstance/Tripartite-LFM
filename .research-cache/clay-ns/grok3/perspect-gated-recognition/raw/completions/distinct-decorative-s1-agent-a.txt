@@ -1,3 +1,0 @@
-```json
-{"chosen": "prose/night-log-the-night-the-instrument-disagreed", "reason": "The 'Night-Log' provides a more evocative and potentially intriguing narrative for the next agent to explore, especially with the instrument's disagreement adding a layer of mystery and potential conflict."}
-``` 

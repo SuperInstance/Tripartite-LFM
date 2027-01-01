@@ -1,3 +1,0 @@
-```json
-{"chosen": "collections/the-screen-is-small-on-purpose", "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the room's limitations, focusing on letting go of excess and finding the most relevant information. It emphasizes the importance of walking the shelves and finding the piece that fits the task at hand, rather than trying to consume the entire library."}
-```

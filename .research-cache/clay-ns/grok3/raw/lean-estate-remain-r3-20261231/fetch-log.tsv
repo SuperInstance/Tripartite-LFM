@@ -1,9 +1,0 @@
-name	utc	http	curl_exit	size	host	kind	url
-openai-repo-api	2026-12-31T06:58:12Z	200	0	6611	api.github.com	gh-api	https://api.github.com/repos/openai/NavierStokesAndEuler
-openai-lean-toolchain	2026-12-31T06:58:13Z	200	0	29	raw.githubusercontent.com	raw	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/lean-toolchain
-openai-formalization-yaml	2026-12-31T06:58:14Z	200	0	4555	raw.githubusercontent.com	raw	https://raw.githubusercontent.com/openai/NavierStokesAndEuler/HEAD/formalization.yaml
-buckmaster-repo-api	2026-12-31T06:58:15Z	200	0	5692	api.github.com	gh-api	https://api.github.com/repos/tristanbuckmaster/navier-stokes
-buckmaster-README	2026-12-31T06:58:16Z	200	0	2394	raw.githubusercontent.com	raw	https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/HEAD/README.md
-shoal-navier-stokes-api	2026-12-31T06:58:17Z	404	0	118	api.github.com	gh-api	https://api.github.com/repos/shoal/navier-stokes
-bigospeedrun-verifier-api	2026-12-31T06:58:18Z	200	0	6507	api.github.com	gh-api	https://api.github.com/repos/bigospeedrun/verifier
-clay-ns-problem	2026-12-31T06:58:19Z	200	0	204107	www.claymath.org	web	https://www.claymath.org/millennium/navier-stokes-equation/

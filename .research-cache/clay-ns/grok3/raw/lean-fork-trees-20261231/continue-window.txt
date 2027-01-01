@@ -1,8 +1,0 @@
-start=2026-12-31T05:33:55Z
-end=2026-12-31T05:35:27Z
-fetches=4
-http_403=0
-http_404=0
-http_200=4
-http_000=0
-other=0

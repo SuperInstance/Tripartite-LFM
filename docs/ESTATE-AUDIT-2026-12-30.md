@@ -136,7 +136,7 @@ keep the outsider voice, and state honest limits rather than delete them. Negati
 
 ## Update 2026-12-31 — grok findings banked
 
-Full bank: [research/nightshift/GROK-METRIC-SCAFFOLDING-AND-FRONTIER.md](../research/nightshift/GROK-METRIC-SCAFFOLDING-AND-FRONTIER.md)
+Full bank: [research/nightshift/GROK-METRIC-SCAFFOLDING-AND-FRONTIER.md](https://github.com/SuperInstance/tripartite-lfm-workspace-archive/blob/main/research/nightshift/GROK-METRIC-SCAFFOLDING-AND-FRONTIER.md)
 (metric-scaffolding corrections, next-audit frontier, 36-row live-version table fetched ~06:38Z).
 
 **Metric-scaffolding (phenomenon vs enforcement-loop rate):** five live crates publish a headline

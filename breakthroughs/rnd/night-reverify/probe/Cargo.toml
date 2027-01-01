@@ -1,9 +1,0 @@
-[package]
-name = "phi-window-probe"
-version = "0.1.0"
-edition = "2021"
-
-[dependencies]
-phi-lattice = { path = "../crates/phi-lattice-0.6.3" }
-
-[workspace]

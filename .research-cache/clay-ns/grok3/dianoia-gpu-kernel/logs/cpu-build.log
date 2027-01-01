@@ -1,7 +1,0 @@
-In file included from /home/proart/grok-desk/wt/grok3/.research-cache/clay-ns/grok3/dianoia-gpu-kernel/cpu_life.c:5:
-/home/proart/grok-desk/wt/grok3/.research-cache/clay-ns/grok3/dianoia-gpu-kernel/dianoia_life.h:212:20: warning: ‘obs_get’ defined but not used [-Wunused-function]
-  212 | LIFE_HD static int obs_get(const Obs* o, int i) {
-      |                    ^~~~~~~
-/home/proart/grok-desk/wt/grok3/.research-cache/clay-ns/grok3/dianoia-gpu-kernel/dianoia_life.h:132:20: warning: ‘life_eq’ defined but not used [-Wunused-function]
-  132 | LIFE_HD static int life_eq(const void* a, const void* b, uint32_t n) {
-      |                    ^~~~~~~
