@@ -1,25 +1,30 @@
-# THIS IS A SPIKE CRATE. publish = true. Zero third-party runtime deps.
+# Zero third-party runtime deps. 0.1.0 is live on crates.io.
+# This tree is the 0.1.1 candidate. This lane does not publish.
 
 [package]
 name = "bitplane-ternary"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.70"
-description = "Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical to ternary-engine-q32 0.1.0. no_std + alloc, forbid(unsafe_code), zero runtime deps."
+description = "Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical to ternary-engine-q32 0.2.0, with the 0.1.0 parity kept as a regression fixture. no_std + alloc, forbid(unsafe_code), zero runtime deps."
 license = "MIT OR Apache-2.0"
 publish = true
 keywords = ["ternary", "bitplane", "swar", "no-std", "fixed-point"]
 categories = ["algorithms", "no-std"]
 
 [dependencies]
-# ZERO third-party runtime dependencies. The published crate is a DEV dependency
-# only: it is the parity oracle for tests/, never linked into the library.
+# ZERO third-party runtime dependencies. The published oracle crates are
+# DEV dependencies only: they are the parity oracles for tests/, never
+# linked into the library.
 
 [dev-dependencies]
-# Version-pinned parity oracle (crates.io, never a path dependency).
-# Registry source: https://static.crates.io/crates/ternary-engine-q32/ternary-engine-q32-0.1.0.crate
+# Live parity oracle (crates.io, never a path dependency).
+# Registry source: https://static.crates.io/crates/ternary-engine-q32/ternary-engine-q32-0.2.0.crate
+# sha256: fbc5bcf4bdbf5a2fc52beae1a9d42c789215bb68d583ed9fb0f55dd5f13f8753
+ternary-engine-q32 = "=0.2.0"
+# Regression fixture: the 0.1.0 oracle the 0.1.0 crate was gated against.
 # sha256: 81ace589bce57af06686f1f50e36e07b267a3c55d19a3f306b0190f1025944ac
-ternary-engine-q32 = "0.1.0"
+ternary-engine-q32-v010 = { package = "ternary-engine-q32", version = "=0.1.0" }
 
 [lib]
 name = "bitplane_ternary"
