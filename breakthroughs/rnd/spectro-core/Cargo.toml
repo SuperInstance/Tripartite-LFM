@@ -1,0 +1,25 @@
+[package]
+name = "spectro-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Tier-0 lexical spectrograph: echo-masked accord, exact-value mismatch, and honest verdicts for N free-text answers. no_std + alloc, forbid(unsafe_code)."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/Tripartite-LFM"
+homepage = "https://github.com/SuperInstance/Tripartite-LFM"
+documentation = "https://docs.rs/spectro-core"
+readme = "README.md"
+keywords = ["ensemble", "agreement", "no-std", "lexical", "verdict"]
+categories = ["no-std", "algorithms", "text-processing"]
+publish = true
+exclude = ["target"]
+
+[dependencies]
+honest-core = { version = "=0.1.4", default-features = false }
+
+[lib]
+name = "spectro_core"
+path = "src/lib.rs"
+
+[profile.test]
+opt-level = 2
