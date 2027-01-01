@@ -1,0 +1,15 @@
+[package]
+name = "camel-exact"
+version = "0.1.1"
+edition = "2021"
+description = "Checked exact rational (i128-backed) arithmetic and 2D geometric predicates: orient, segment intersection, point-in-polygon, simple-polygon — no floating point, forbid(unsafe_code)."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["geometry", "exact-arithmetic", "rational", "predicates", "cad"]
+categories = ["mathematics", "no-std"]
+rust-version = "1.70"
+repository = "https://github.com/SuperInstance/camel-exact"
+documentation = "https://docs.rs/camel-exact"
+homepage = "https://crates.io/crates/camel-exact"
+
+[dependencies]

@@ -1,0 +1,29 @@
+[package]
+name = "camel-codec"
+version = "0.1.2"
+edition = "2021"
+rust-version = "1.70"
+description = "camel/path-codec@0: tolerance-labelled macro-primitive + residual codec (exact line, exact rational-parametrised arc, residual waypoint) with deterministic expansion and exact integer/rational deviation measurement. No floating point, forbid(unsafe_code)."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/camel-codec"
+repository = "https://github.com/SuperInstance/camel-codec"
+homepage = "https://crates.io/crates/camel-codec"
+keywords = ["cad", "cam", "codec", "exact-arithmetic", "toolpath"]
+categories = ["development-tools", "mathematics"]
+exclude = [".github/"]
+
+[lib]
+name = "camel_codec"
+path = "src/lib.rs"
+
+[[bin]]
+name = "camel-codec"
+path = "src/bin/camel-codec.rs"
+
+[[bin]]
+name = "codec-bench"
+path = "src/bin/codec-bench.rs"
+
+[dependencies]
+camel-exact = { path = "../camel-exact", version = "0.1.0" }
