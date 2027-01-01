@@ -43,9 +43,9 @@ behavior-preserving and disclosed below.
 
 | ID | Observed | Verdict |
 | --- | --- | --- |
-| K1 | Published suite re-fired: 24/24 published unit tests inside the 28/28 library run, 7/7 exhaustive, 3/3 rounding_oracle. Fleet dump absent, so `kat_real` printed the published skip. `tests/data/f16_oracle.txt` stayed byte-identical. | held on test results |
+| K1 | Published suite re-fired: 24/24 published unit tests inside the 28/28 library run, 7/7 exhaustive, 3/3 rounding_oracle. Fleet dump absent, so `kat_real` printed the published skip. `tests/data/f16_oracle.txt` stayed byte-identical. After `cargo fmt`, `kat_real.rs` was no longer byte-identical. | failed the frozen byte-identical row |
 | K2 | MXFP4 `4080/4080`; MXFP8-E4M3 `64770/64770`; MXFP8-E5M2 `63240/63240`; MXFP6-E2M3 `16320/16320`; MXFP6-E3M2 `16320/16320`. NaN scale refused 16/16, 64/64, 64/64, 256/256, 256/256. | held |
-| K3 | `wrong-scale digest changed: 64/64` | held on the re-run |
+| K3 | First run failed at case 11. After the planted band changed, the re-run printed `wrong-scale digest changed: 64/64`. | failed; the re-run does not cure the first miss |
 
 ### Negative: first K3 run
 
@@ -127,7 +127,9 @@ checksum `cf7088850c79cad2e428d5470ccf2d92a3b5d5b374206e050f6a3053cb10f07a`:
 
 ## Readiness
 
-The recorded gate passed on stable and on MSRV 1.74. K2 held. K3 held
-on the re-run after the first overflow miss. The published consumer
-re-gated 19/19 against this tree in scratch. Root still has to review
-the K1 byte-identical miss caused by the fmt repair, and root publishes.
+NOT-READY. The recorded gate commands passed on stable and on MSRV 1.74,
+and K2 held. The frozen K1 row required `kat_real` to stay byte-identical,
+and the fmt repair broke that row. The first K3 run failed, and changing
+the planted scale band afterward does not cure that miss. ANY failure of
+K1, K2, or K3 stops the release. The published consumer re-gated 19/19
+against this tree in scratch. This lane does not publish.
