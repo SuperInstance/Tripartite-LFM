@@ -183,3 +183,152 @@ Run on 2026-12-30 in this directory after adding the bench:
 - `Cargo.toml`: added `[[bench]] name = "orient3d_timing" harness = false`. No new dependencies.
 - `src/` (lib.rs, filter.rs, exact.rs): **unchanged** — the predicate was not rewritten.
 
+---
+
+# camel-3d — 0.1.0 publish-candidate results
+
+Date: 2027-01-01. Scope: package the Stage 1+2 spike as an unpublished
+publish candidate, and ship a same-language adaptive baseline. `publish`
+stays `false`. This lane does not publish.
+
+PRE-REGISTRATION.md sha256
+`9f654b48dfa86678ecdb99c08b0dd9aafdaf410f5a0fee413159c528fe804f0e`,
+frozen 2027-01-01T03:48:52Z, before the first `cargo test` of this
+candidate. The freeze file was not edited after measuring.
+
+Crate name `camel-3d`: crates.io HTTP 404, crate does not exist
+[verified-by-fetch]. camel-exact 0.2.0 is live (checksum
+`1f8e3ff77b21d751b4833a1ae4822b7e8612292c73ae9120989322fff6a9dd93`,
+rust-version 1.70) [verified-by-fetch]. This crate does not depend on
+camel-exact.
+
+## 9. What stayed open
+
+The literal C++ CGAL EPICK timing half of the original kill stays
+**OPEN / [unverified]**. Re-probe on 2027-01-01T03:48Z: CGAL 6.2.1
+imports in Python; `pkg-config CGAL` fails; `/usr/include/CGAL`,
+`/usr/include/boost`, and `/usr/include/gmp.h` are absent [measured].
+No CGAL parity is claimed. The >2× CGAL kill was not tested and did
+not pass. Python CGAL timings from Stage 2 remain binding-overhead
+numbers, not predicate cost. They were not re-measured this pass.
+
+The same-language baseline below does not close that leg.
+
+## 10. Same-language baseline [design + measured]
+
+`baseline_adaptive.rs` is outside the library. It does not call the
+crate predicates.
+
+- Filter: f64 interval arithmetic, one-ulp outward enclosure.
+- Exact stage: Shewchuk-style expansion, sign read by exact dyadic
+  accumulation of the expansion components.
+- Scope: exact only when every coordinate and every translated
+  difference is an exact f64. Otherwise typed out-of-scope. Full i64
+  exactness is not claimed. No bigint fallback.
+
+K3, Stage 2 streams, N = 1_000_000 per distribution [measured]:
+
+| distribution | matched / compared | out_of_scope / N | baseline filter / N | baseline exact fallthrough / N |
+|---|---|---|---|---|
+| uniform_cube | 1_000_000/1_000_000 | 0/1_000_000 | 1_000_000/1_000_000 | 0/1_000_000 |
+| clustered | 1_000_000/1_000_000 | 0/1_000_000 | 665_941/1_000_000 | 334_059/1_000_000 |
+| integer_grid | 1_000_000/1_000_000 | 0/1_000_000 | 1_000_000/1_000_000 | 0/1_000_000 |
+| cad_realistic | 1_000_000/1_000_000 | 0/1_000_000 | 1_000_000/1_000_000 | 0/1_000_000 |
+
+All distributions: matched `4_000_000/4_000_000`. Same counts on stable
+1.99.1 and rustc 1.70.0.
+
+## 11. Kill verdicts [measured]
+
+| ID | Result | Denominators |
+|---|---|---|
+| K1 | HELD | Stage 1 disagreements `0/400_000`. Stage 2 disagreements `0/4_000_000`. Stage 1 pins re-fired: path-exact `0/100_000`, `33_341/100_000`, `0/100_000`, `0/100_000`. Stage 2 pins re-fired, including clustered filter-decided `665_941/1_000_000` and exact-fallthrough `334_059/1_000_000`. |
+| K2 | HELD | Stage 1 overflows `0/100_000` on each of 4 distributions. Stage 2 overflows `0/1_000_000` on each of 4 distributions. Each rate is `<= 1%`. No bigint fallback exists. |
+| K3 | HELD | Baseline matched `4_000_000/4_000_000`. Out of scope `0/4_000_000`. |
+| K4 | OPEN | C++ CGAL EPICK not evaluated. Not a pass. |
+| K5 | HELD | Family `20_008`. Certified `19_989/20_008`. certified_wrong `0/19_989`. Fallthrough `19/20_008`. Exact overflow `0/20_008`. |
+
+K5 did not fire, so `src/filter.rs` and `src/exact.rs` stayed the Stage 2
+sources. The filter still admits coordinates by `|v| <= 2^53` and does
+not separately test whether each translated difference is an exact f64.
+That written precondition gap remains [design]. K5 found no wrong
+certified sign on the frozen family; that is not a proof for every
+`|v| <= 2^53` input.
+
+## 12. Timing re-measure [measured]
+
+Release, N = 1_000_000, one warmup, median of 7. These numbers are not
+pins and were not retuned. They are slower than the 2026-12-30 Stage 2
+table (staged then about 16.9–24.7 ns/op). The historical table stays
+historical.
+
+`benches/orient3d_timing.rs`:
+
+| distribution | staged ns/op | exact ns/op | filter hit % | overflows |
+|---|---|---|---|---|
+| uniform_cube | 39.29 | 65.42 | 100.00 | 0/1_000_000 |
+| clustered | 60.67 | 68.41 | 66.59 | 0/1_000_000 |
+| integer_grid | 54.12 | 120.83 | 100.00 | 0/1_000_000 |
+| cad_realistic | 63.45 | 116.94 | 100.00 | 0/1_000_000 |
+
+`benches/baseline_timing.rs`, same harness discipline, separate process:
+
+| distribution | crate ns/op | baseline ns/op | baseline filter / N | out_of_scope / N |
+|---|---|---|---|---|
+| uniform_cube | 27.56 | 381.07 | 1_000_000/1_000_000 | 0/1_000_000 |
+| clustered | 48.85 | 806.17 | 665_941/1_000_000 | 0/1_000_000 |
+| integer_grid | 30.62 | 301.55 | 1_000_000/1_000_000 | 0/1_000_000 |
+| cad_realistic | 46.32 | 426.55 | 1_000_000/1_000_000 | 0/1_000_000 |
+
+The two benches disagree on crate ns/op. Both rows are reported. Neither
+row is a CGAL comparison. A faster crate time against this baseline is
+not evidence about CGAL EPICK.
+
+## 13. Gates [measured]
+
+Local `Cargo.lock` is version 3, generated by `cargo +1.70.0
+generate-lockfile`. The repository ignores `**/Cargo.lock`.
+
+- `cargo test --locked` stable 1.99.1: 11 integration tests + 1 README
+  doctest passed, 0 failed. Split: pred_tests 5, timing_golden 1,
+  candidate_kills 2, baseline_agreement 2, filter_diff_rounding 1,
+  doctest 1. Library unit tests 0.
+- `cargo +1.70.0 test --locked`: same 11 + 1 doctest passed, 0 failed.
+- `cargo +1.101.0 clippy --all-targets -- -D warnings`: clean.
+- `cargo +1.101.0 fmt --check`: clean.
+- `cargo package --locked --allow-dirty --no-verify`: 26 files,
+  under the 10 MiB upload cap. Compressed size is recorded after the
+  final RESULTS text in the lane report.
+
+## 16. Readiness
+
+READY-WITH-DISCLOSURE for root review. The package is unpublished.
+K4 stays OPEN. The same-language baseline does not close the CGAL
+timing kill. Timing re-measures are disclosed and are not CGAL
+comparisons. The filter difference-representability gap stays [design].
+
+`src/lib.rs` crate docs now include the README so the outsider doctest
+runs. Predicate bodies in `filter.rs` and `exact.rs` are unchanged.
+Existing golden test bodies are unchanged.
+
+## 14. Blast radius
+
+No `Cargo.toml` depends on `camel-3d` [measured by search]. camel-exact
+consumers exist in the gitignored camel tree (`camel-codec` and
+`camel-cam-core` path-depend on `camel-exact`). This candidate does not
+depend on camel-exact and does not change camel-exact, so those
+consumers were not re-gated. A scratch consumer under `/home/proart/tmp`
+compiled against this candidate on rustc 1.70.0 and printed
+`orient3d=-1` for the unit tetrahedron. No estate tree was edited.
+
+## 15. Remainders [design] / [unverified]
+
+- C++ CGAL EPICK timing: [unverified], K4 OPEN.
+- Bigint fallback: not implemented.
+- Full i64 exactness: not claimed.
+- Filter difference-representability precondition: [design] gap, K5
+  family held.
+- Same-language baseline exactness outside f64-representable
+  differences: out of scope.
+
+

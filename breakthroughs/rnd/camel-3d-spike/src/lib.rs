@@ -1,23 +1,6 @@
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
-
-//! `camel-3d`: a staged 3D orientation predicate for integer points.
-//!
-//! [`orient3d`] returns the sign of the tetrahedron volume determinant of four
-//! points:
-//!
-//! 1. a fast floating-point filter with a certified error bound decides most
-//!    queries;
-//! 2. when the filter cannot decide, an exact i128 expansion of the 4x4
-//!    determinant decides.
-//!
-//! No floating point is used in any exact decision path. Floating point
-//! appears only inside the filter stage, which is confined to the private
-//! `filter` module. The crate has no dependencies and forbids unsafe code.
-//!
-//! When the exact determinant does not fit in an i128, [`Overflow`] is
-//! returned; there is deliberately no arbitrary-precision fallback yet, and
-//! [`orient3d_traced`] lets callers count how often one would be needed.
+#![doc = include_str!("../README.md")]
 
 mod exact;
 mod filter;
