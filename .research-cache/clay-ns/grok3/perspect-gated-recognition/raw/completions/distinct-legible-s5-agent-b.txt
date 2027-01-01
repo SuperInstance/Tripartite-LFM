@@ -1,3 +1,0 @@
-```json
-{"chosen": "ADDRESS writings:prose/night-log-the-night-the-instrument-disagreed", "reason": "The 'night-log' address provides a more detailed and evocative narrative, potentially offering a richer experience for the next agent."}
-```

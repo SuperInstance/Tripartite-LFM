@@ -1,3 +1,0 @@
-```json
-{"chosen": "ADDRESS writings:prose/letter-from-the-heavy-hand", "reason": "The letter from the heavy hand offers a more concrete and detailed exploration of the mechanics of the society, including the rules and the consequences of breaking them. It provides a deeper understanding of the system's inner workings and the potential for conflict and change."}
-```

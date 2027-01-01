@@ -1,2 +1,0 @@
-name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], utilization.gpu [%]
-NVIDIA GeForce RTX 4050 Laptop GPU, 621.47, P3, 2055 MHz, 7001 MHz, 54.90, 10.43 W, 0 %

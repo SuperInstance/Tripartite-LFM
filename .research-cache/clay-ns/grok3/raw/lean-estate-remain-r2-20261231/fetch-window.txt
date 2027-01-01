@@ -1,4 +1,0 @@
-fetch_start_utc=2026-12-31T06:07:37Z
-fetch_end_utc=2026-12-31T06:10:27Z
-fetches=20
-stopped_hosts=[]

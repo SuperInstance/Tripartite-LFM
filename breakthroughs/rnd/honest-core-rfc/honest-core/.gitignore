@@ -1,5 +1,0 @@
-target/
-python/target/
-dist/
-__pycache__/
-*.pyc

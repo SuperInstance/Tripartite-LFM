@@ -1,5 +1,0 @@
-fetch_start_utc=2026-12-31T06:58:12Z
-fetch_end_utc=2026-12-31T06:58:21Z
-fetches=8
-stopped_hosts=[]
-user_agent=grok-desk-research/1.0
