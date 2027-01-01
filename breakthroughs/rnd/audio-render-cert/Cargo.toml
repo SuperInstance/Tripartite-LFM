@@ -1,0 +1,39 @@
+[package]
+name = "audio-render-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86"
+publish = true
+description = "CPU-reference deterministic audio render certificate: named fixture to PCM, sha256 digest, 7-bit MIDI battery across 128 regimes, 16-bit exhaustive scaling."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+documentation = "https://docs.rs/audio-render-cert"
+repository = "https://github.com/SuperInstance/audio-render-cert"
+homepage = "https://crates.io/crates/audio-render-cert"
+keywords = ["audio", "certificate", "midi", "determinism", "sha256"]
+categories = ["multimedia::audio", "algorithms"]
+exclude = ["target"]
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "audio-render-cert"
+path = "src/bin/audio-render-cert.rs"
+
+[dependencies]
+bitplane-ternary = "=0.1.1"
+deterministic-transcendental = "=0.1.2"
+dyadic-exact = "=0.2.0"
+fidelity-cert = "=0.1.1"
+honest-core = "=0.1.1"
+pose-band-cert = { version = "=0.1.1", features = ["std"] }
+ternary-engine-q32 = "=0.3.0"
+
+[workspace]
+
+[profile.release]
+overflow-checks = true
+
+[profile.test]
+overflow-checks = true

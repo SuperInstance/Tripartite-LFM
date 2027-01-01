@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  host:
+    name: Host test, clippy, fmt
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Run tests
+        run: cargo test --locked --all-targets
+      - name: Run doctests
+        run: cargo test --locked --doc
+      - name: Run clippy
+        run: cargo clippy --locked --all-targets -- -D warnings
+      - name: Check formatting
+        run: cargo fmt --check
+
+  msrv:
+    name: MSRV 1.86
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install MSRV toolchain
+        uses: dtolnay/rust-toolchain@1.86.0
+      - name: Run tests on MSRV
+        run: cargo test --locked --all-targets
+      - name: Run doctests on MSRV
+        run: cargo test --locked --doc
