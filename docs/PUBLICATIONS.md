@@ -94,7 +94,7 @@ crates.io on the date above.
 | `actor-clocks` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | per-actor sourced time windows (per-clock offsets known only within a range) + sourced ordering constraints, solved exactly as one integer simple temporal network; reports exactly which offsets stay consistent; deterministic radical-inverse sampling (same k gives the same sample anywhere); no_std+alloc |
 | `dyadic-exact` | **0.2.0** | 0.1.0, 0.2.0 | yes | zero-dep exact dyadic-rational arithmetic (integer fixed-point over powers of two) for bit-exact low-precision NN math: FP16/BF16/FP8-E4M3/E5M2/NVFP4-E2M1/E2M3/E3M2 conversions, exact dots + NVFP4 GEMM recompute with sha256 digests, correctly-rounded downcasts; the fleet's cross-device exactness witness |
 | `gguf-mmap` | **0.3.1** | 0.1.0, 0.1.1, 0.1.2, 0.2.0, 0.2.1, 0.3.0, 0.3.1 | yes | zero-dep GGUF reader + validated repack writer, witnessed in-place tensor patcher with undo journal, /proc/pid/mem live-edit locator for running llama.cpp processes; ledger record only — HANDOFF-THOR lists it as another agent's do-not-touch |
-| `spasim` | **0.5.0** | 0.5.0 | yes | SPASIM (1974 PLATO/TUTOR) reverse-engineered into a dependency-free, agent-native Rust training ground; repository field points at github.com/jabowery/spasim (the crate's declared home; no SuperInstance mirror) |
+| `spasim` | **0.5.1** | 0.5.0, 0.5.1 | yes | SPASIM (1974 PLATO/TUTOR) reverse-engineered into a dependency-free, agent-native Rust training ground; repository field points at github.com/SuperInstance/spasim (the source now has a public home of its own; the 1974 original's listing is kept as historical provenance in HISTORY.md) |
 | `tick-tape` | **0.1.3** | 0.1.0, 0.1.1, 0.1.2, 0.1.3 | yes | fixed-step simulation clock kept apart from rendering: integer microsecond accumulator runs every owed tick, render-only alpha, hashed checkpoints, rewind by snapshot + input tape, checkpoint-log comparison proves two runs identical; works the same for recorded sensor input; no_std+alloc |
 | `claim-sufficiency-cert` | **0.2.0** | 0.1.0, 0.2.0 | yes | per-claim sufficiency (recomputable from retained evidence) + coverage (records cover the committed manifest) certificate; verify re-derives every verdict, stored verdict checked never trusted; PASS/INVALID/INCONCLUSIVE per claim, PASS qualified verified_only_within_committed_manifest; 11 fault shapes + 8 benign controls + ablation, pre-registered kills hold (sha d3a9d657…); composes receipt-ledger 0.1.0 + honest-core 0.1.2 + determinism-cert 0.1.3; MSRV 1.75; gate 30/30 stable+1.75 |
 | `proof-verification-receipt` | **0.1.1** | 0.1.0, 0.1.1 | yes | bounded MOCK-corpus Lean proof receipt — hazard-scan, ingested axiom-audit, MAV2 pins, byte-exact mock-export rebuild a stranger re-walks; 15 pre-registered kills fire (K-SORRY names sorryAx, K-AXIOM names cheat_ax, K-TOOLCHAIN refuses non-pin, K-TAMPER names first bad record); live Lean CouldNotLook, export is mock PVR-EXPORT1; composes receipt-ledger =0.1.0 + honest-core =0.1.2 + manifest-audit-verifier =0.1.1 + lean-trust-scan =0.1.6; MSRV 1.70; gate 20/20 stable+1.70 |
@@ -308,7 +308,7 @@ float-rounding-cert 0.1.0 [measured 2026-12-31, this line]: the one-float-reduct
 [measured 2026-12-31] Second reconciliation against the grok6 owner-wide sweep (`/home/proart/tmp/grok6-sweep-report.md`, read-only). Every version field touched in this pass was re-fetched live from `https://crates.io/api/v1/crates/<name>` on 2026-12-31 (User-Agent `nightshift-ledger`); the API results matched the sweep report exactly, no discrepancy.
 
 - **Owner scale [measured]:** crates.io owner user_id 398500 carries **1149 crates**; **1066** are absent from this ledger (480 sibling-wave, 581 unrelated, 5 this-line — the 5 this-line crates are the rows added above). **0 dead names** (every ledger crates.io name returns HTTP 200). **5 stale version fields fixed.**
-- **5 rows added** to the summary table: `actor-clocks` **0.1.1** (0.1.0, 0.1.1), `dyadic-exact` **0.1.0** (0.1.0), `gguf-mmap` **0.3.0** (0.1.0, 0.1.1, 0.1.2, 0.2.0, 0.2.1, 0.3.0), `spasim` **0.5.0** (API currently lists only 0.5.0), `tick-tape` **0.1.1** (0.1.0, 0.1.1). `spasim`'s repository field points at github.com/jabowery/spasim (the crate's declared home; no SuperInstance mirror). `gguf-mmap` is a ledger record only — HANDOFF-THOR lists it as another agent's do-not-touch.
+- **5 rows added** to the summary table: `actor-clocks` **0.1.1** (0.1.0, 0.1.1), `dyadic-exact` **0.1.0** (0.1.0), `gguf-mmap` **0.3.0** (0.1.0, 0.1.1, 0.1.2, 0.2.0, 0.2.1, 0.3.0), `spasim` **0.5.0** (API currently lists only 0.5.0), `tick-tape` **0.1.1** (0.1.0, 0.1.1). `spasim`'s repository field points at github.com/SuperInstance/spasim (the source now has a public home of its own; the 1974 original's listing is kept as historical provenance in HISTORY.md). `gguf-mmap` is a ledger record only — HANDOFF-THOR lists it as another agent's do-not-touch.
 - **5 stale rows fixed** (existing summary text kept; correction clauses appended where noted): `splat-lattice` versions → 0.2.1 only (the old 0.1.0-0.2.1 range was wrong — the API lists only 0.2.1); `csfl-sync` max → **0.3.0**, versions + 0.2.0, 0.3.0 (published by sibling work); `eisenstein` versions → full list 0.1.0, 0.1.1, 0.2.0, 0.3.0, 0.3.1, 0.4.0, 0.4.1, 0.4.2, 0.4.3; `constraint-schedule` versions + 0.1.0; `constraint-theory-core` versions → full non-yanked list 0.1.0, 0.1.1, 0.2.0, 0.3.0, 0.3.1, 0.3.2, 0.3.3 (1.0.0-2.2.1 exist but are YANKED).
 - **Count [measured 2026-12-31, counted after this pass]:** the summary table now holds **87 rows / 87 unique crate names** (82 before this pass + 5 added; no duplicate names found). With the stray `packaging-hygiene-lint` 0.1.3 row outside the summary table, the ledger carries **88 unique crates.io names + 2 PyPI packages** (`adoption-gate`, `determinism-cert`) = **90 verified artifacts**. The "All 37 crates" line under the table and the earlier dated count notes are historical snapshots, superseded by this count.
 - **Mid-publish, deliberately NOT rows yet:** `claim-sufficiency-cert`, `proof-verification-receipt`, `float-rounding-cert` are mid-publish (root gated); their rows will be added on publish confirmation. **Superseded by note 3 [measured 2026-12-31]:** all three published tonight (23:00:42Z / 23:10:43Z / 23:20:53Z root publish log) and now carry summary-table rows + prose entries.
@@ -556,10 +556,12 @@ wave.
 ## Reconciliation note 5 (2027-01-01, metadata conformance wave)
 
 [measured 2027-01-01, root] Every crate in this ledger was re-checked
-against the crates.io API for `repository`, `rust_version` and `license`,
-and every defect was repaired by a patch publish. Each publish was gated
-by the crate's own CI on the house toolchain, and the published tarball
-was re-downloaded and inspected afterwards.
+against the crates.io API for `repository`, `rust_version` and `license`.
+Every defect found was repaired by a patch publish, each gated by the
+crate's own CI on the house toolchain, with the published tarball
+re-downloaded and inspected afterwards. The one exception is named in the
+table below: `spasim`, whose repository field pointed at a third party's
+repository, was held for the owner and then given a public repository of its own.
 
 ### What was wrong, measured
 
@@ -567,7 +569,7 @@ was re-downloaded and inspected afterwards.
 |---|---:|---|
 | `repository` absent | 3 | `witness-receipt`, `relay-receipt`, `bitplane-ternary` now point at their own repository |
 | `repository` pointing at the umbrella repo | 3 | `spectro-core`, `camel-3d`, `gcode-diff` now point at their own repository |
-| `repository` pointing at a third party's repository | 1 | `spasim` -> `github.com/jabowery/spasim`; **held for an owner decision, not published in this wave** |
+| `repository` pointing at a third party's repository | 1 | `spasim` -> `github.com/SuperInstance/spasim`: the crate's source now has a public home of its own |
 | no declared `rust_version` | 10 | each now declares the measured house MSRV |
 | `license = "MIT"` only | 24 | each now ships `LICENSE-MIT` + `LICENSE-APACHE` and declares `MIT OR Apache-2.0` |
 | no license file in the published tarball | 5 | `aabb-collision`, `account-model`, `ackermann_function`, `spreadsheet-engine`, `plato-demo` now ship both files |
@@ -586,7 +588,7 @@ MSRV the crate already declared. The floors measured in this wave:
 | MSRV | crates |
 |---:|---|
 | 1.85 | `aabb-collision`, `ackermann_function` (edition 2024) |
-| 1.81 | `pythagorean-hodograph` (its own declared value, kept) |
+| 1.81 | `pythagorean-hodograph` (its own declared value, kept), `spasim` (its declared 1.70 was false: the code uses `core::error::Error`, stabilized in 1.81) |
 | 1.77 | `constraint-theory-core` (its test code uses `f64::round_ties_even`, stabilized in 1.77) |
 | 1.75 | `eisenstein` (its own declared value, kept) |
 | 1.71 | `constraint-schedule`, `spreadsheet-engine` (a dependency declares 1.71) |
@@ -601,6 +603,24 @@ Cargo does not understand this lock file"). Four crates declared MSRV
 tarball without tracking one. Under the house rule (v3 below MSRV 1.78)
 all eleven now carry a v3 lock, and the seven crates that tracked no
 lock at all now track one so that CI's `--locked` MSRV job is real.
+
+### `spasim` got a repository of its own
+
+The one crate this wave held back was `spasim`: crates.io pointed its
+source at `github.com/jabowery/spasim`, a third party's listing of the
+1974 original. The owner chose to build the repository as well, so the
+crate's source now lives at `github.com/SuperInstance/spasim`, built from
+the estate's staged tree. That tree was checked against the published
+0.5.0 tarball first: **31 of its 34 files are byte-identical**, the
+differences being cargo's normalized `Cargo.toml`, the `README.md` and
+`HISTORY.md` (which the old tarball left out). The 1974 listing is kept
+as historical provenance in `HISTORY.md` and
+`docs/REVERSE_ENGINEERING.md`, and is never a source link again.
+
+Building the repository also exposed that `spasim`'s declared MSRV of 1.70
+was **false**: the code uses `core::error::Error`, stabilized in Rust 1.81,
+so the crate does not build on 1.70. The measured floor is 1.81, which is
+what 0.5.1 now declares, and its CI tests on that toolchain.
 
 ### Three crates ship a curated file list, and the license files were not in it
 
@@ -703,6 +723,16 @@ MSRV it can actually support and the whole tree builds on 1.77.
   doctests, fmt, clippy with `-D warnings`) and then its repository's CI
   on the 1.101 gate toolchain **before** the version was uploaded, and
   the published tarball was re-downloaded and checked afterwards.
+
+### The estate's CI after the wave
+
+[measured 2027-01-01, root] All 300 SuperInstance repositories were re-scanned
+for their latest workflow run: **258 green, 6 red, 33 with no run at all, 3
+still running**. Every crate named in this note is green. The six red
+repositories (`SmartCRDT`, `casting-call`, `open-vectors`, `quilt-core-os`,
+`quilt-k3s`, `vera`) are outside this line's crates — they carry sibling-lane
+or unrelated signatures — so they are reported here rather than silently
+folded into this line's record.
 
 ### What this wave does not claim
 
