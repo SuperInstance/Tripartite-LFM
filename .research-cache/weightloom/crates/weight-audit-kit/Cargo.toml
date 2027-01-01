@@ -1,0 +1,48 @@
+[package]
+name = "weight-audit-kit"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.70"
+description = "End-to-end weight-edit audit pipeline: journal concurrent editor lanes, merge their regions with provenance, certify quantization fidelity, emit a verdict-log/run/v1 record and seal the artifacts in a MAV2 manifest."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["weights", "audit", "pipeline", "manifest", "quantization"]
+categories = ["cryptography", "command-line-utilities", "science"]
+documentation = "https://docs.rs/weight-audit-kit"
+repository = "https://github.com/SuperInstance/weight-audit-kit"
+homepage = "https://crates.io/crates/weight-audit-kit"
+
+[lib]
+name = "weight_audit_kit"
+path = "src/lib.rs"
+
+[[bin]]
+name = "weight-audit-demo"
+path = "src/bin/weight-audit-demo.rs"
+
+[features]
+default = ["std"]
+std = []
+# Optional: read a real GGUF file through another team's crate. The kit
+# never patches and never writes; the hook is read-only and marked
+# [design-pending] in the README.
+live-gguf = ["dep:gguf-mmap"]
+
+[dependencies]
+# This is the composition crate of the fleet: it consumes the zero-dependency
+# leaves by their published crates.io versions. The requirements are exact
+# on purpose: the MAV2 manifest this crate emits names an exact upstream
+# version, so the compiled-in version and the claimed version must be the
+# same version. See README "Why the pins are exact".
+weight-journal = "=0.1.2"
+tensor-region-merge = "=0.1.1"
+fidelity-cert = "=0.1.2"
+verdict-weight = "=0.1.1"
+manifest-audit-verifier = "=0.1.1"
+interval-core = "=0.1.3"
+# Another team's crate, consumed as a black box by version only.
+# Widened to the live 0.3 line; the hook remains read-only.
+gguf-mmap = { version = "0.3", optional = true }
+
+[profile.release]
+overflow-checks = true
