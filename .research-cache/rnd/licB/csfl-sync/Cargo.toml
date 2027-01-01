@@ -1,0 +1,33 @@
+[package]
+name = "csfl-sync"
+description = "Causal Semantic Fountain & Lattice Sync — radio-agnostic state convergence for extreme-range, lossy, low-bandwidth links"
+version = "0.3.1"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/csfl-sync"
+documentation = "https://docs.rs/csfl-sync"
+homepage = "https://crates.io/crates/csfl-sync"
+authors = ["SuperInstance"]
+readme = "README.md"
+rust-version = "1.87"
+categories = ["network-programming", "embedded", "no-std", "algorithms", "no-std::no-alloc"]
+keywords = ["crdt", "erasure-coding", "fountain-code", "mesh-networking", "wireless"]
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = []
+# Enables `std`-only conveniences (currently: nothing beyond tests). The core is `no_std` by default.
+std = []
+# Ed25519 public-key signatures (RFC 8032) + SHA-512, for a signed mode.
+# Off by default: it costs a few KiB of flash, which not every node needs.
+signing = []
+# CAN FD link profile (64-byte SDU, ISO 11898-1 bit-timing model) — the bridge
+# to bare-lattice's 64-byte CAN frames. Off by default: it adds a `Phy`
+# variant, so downstream exhaustive matches on `link::Phy` see it only when
+# they opt in.
+canfd = []
+
+[dependencies]
+# Intentionally empty. The core is `core`-only: no serde, no rand, no heapless, no libm.

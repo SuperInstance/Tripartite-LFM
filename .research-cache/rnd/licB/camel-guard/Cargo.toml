@@ -1,0 +1,23 @@
+[package]
+name = "camel-guard"
+version = "0.1.1"
+edition = "2021"
+description = "camel/guard@0: tear-free guard state (single packed 64-bit word with a computed receipt tag, plus a seqlock snapshot for wider guard state) and an explicit T-minus trigger table that retains every (move, action, lead) row. no_std, zero runtime dependencies, forbid(unsafe_code), no floating point."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["cad", "cam", "concurrency", "lock-free", "no-std"]
+categories = ["development-tools", "no-std", "concurrency"]
+rust-version = "1.70"
+repository = "https://github.com/SuperInstance/camel-guard"
+homepage = "https://crates.io/crates/camel-guard"
+documentation = "https://docs.rs/camel-guard"
+
+[features]
+default = []
+
+[dependencies]
+# zero runtime dependencies
+
+[dev-dependencies]
+# Host-only test support. Never linked into the library.
+camel-cam-core = "0.1.2"
