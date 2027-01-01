@@ -1,0 +1,36 @@
+[package]
+name = "origami-deviation-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86"
+publish = true
+description = "Strict canonical parser and exact outward-rounded deviation certificate for lattice DNA-origami blueprints."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/origami-deviation-cert"
+homepage = "https://crates.io/crates/origami-deviation-cert"
+documentation = "https://docs.rs/origami-deviation-cert"
+keywords = ["dna-origami", "certificate", "lattice", "determinism", "cadnano"]
+categories = ["science", "parser-implementations"]
+exclude = ["target"]
+readme = "README.md"
+
+[dependencies]
+dna-snap = { version = "=0.1.0" }
+interval-core = { version = "=0.1.4" }
+deterministic-transcendental = { version = "=0.1.2" }
+camel-exact = { version = "=0.2.0" }
+receipt-ledger = { version = "=0.2.2" }
+manifest-audit-verifier = { version = "=0.1.1" }
+determinism-cert = { version = "=0.2.0" }
+# honest-core is not pinned directly. receipt-ledger 0.2.2 requires honest-core =0.1.2,
+# and crates.io current honest-core is 0.1.4. The lockfile therefore resolves 0.1.2.
+
+[lib]
+name = "origami_deviation_cert"
+path = "src/lib.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
+
+[profile.release]
+overflow-checks = true
