@@ -1,0 +1,18 @@
+[package]
+name = "gcode-diff"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Re-derivable exact diff of a named G-code subset: canonical rational moves, digest-stable added/removed/changed records, malformed lines refused by line number."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/Tripartite-LFM"
+exclude = ["target"]
+
+[dependencies]
+camel-codec = "0.1.3"
+camel-exact = "0.2.0"
+continued-fractions = "0.1.2"
+
+[workspace]
