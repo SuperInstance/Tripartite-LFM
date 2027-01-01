@@ -1,0 +1,27 @@
+[package]
+name = "scitt-lineage-receipt"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+publish = true
+description = "Re-derive a weight-journal lineage verdict and an RFC 9942 inclusion receipt from a DSSE statement. A valid signature is not a lineage pass."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/scitt-lineage-receipt"
+readme = "README.md"
+keywords = ["scitt", "lineage", "receipt", "transparency", "audit"]
+categories = ["cryptography", "authentication"]
+exclude = ["target"]
+
+[features]
+default = ["sig"]
+sig = ["determinism-cert/sig"]
+
+[dependencies]
+determinism-cert = "=0.2.0"
+manifest-audit-verifier = "=0.1.1"
+receipt-ledger = "=0.2.2"
+weight-journal = "=0.2.0"
+
+[lib]
+name = "scitt_lineage_receipt"
+path = "src/lib.rs"
