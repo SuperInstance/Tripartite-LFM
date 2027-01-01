@@ -60,3 +60,12 @@ fixture conversion found fixtures and lost 0 triggers.
 - Local camel workspace member depends on path crates; workspace camel-exact
   compiled as 0.1.1. The published standalone lock pins camel-exact 0.1.2.
 - crates.io reverse dependencies of camel-guard: 0/0 at the freeze fetch.
+
+## Self-containment fix (0.1.1, root packaging repair)
+
+The published 0.1.0 tests/common/trigger.rs read ../../fixtures/valid —
+outside the package, so the published crate failed 2/13 tests standalone
+(pre-existing; the workspace context masked it). 0.1.1 ships the 100
+valid .pair fixtures (564K) at tests/fixtures/valid and points the test
+there. Test-only change; src/ byte-identical to 0.1.0. Standalone suite
+now 13/13.
