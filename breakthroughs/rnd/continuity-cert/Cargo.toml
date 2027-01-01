@@ -1,0 +1,31 @@
+[package]
+name = "continuity-cert"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Provable identity continuity across instantiations (the Ship of Theseus): continuity evidence records link a predecessor identity to a successor via chain roots, and three-valued verification (Continues/Drifts/Severed) makes a change without evidence verify Severed, never silently Continues."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/continuity-cert"
+homepage = "https://crates.io/crates/continuity-cert"
+documentation = "https://docs.rs/continuity-cert"
+keywords = ["identity", "hash-chain", "tamper-evident", "audit", "verdict"]
+categories = ["cryptography"]
+publish = true
+
+[features]
+default = []
+sig = ["dep:determinism-cert"]
+
+[dependencies]
+receipt-ledger = { version = "=0.1.0" }
+honest-core = { version = "=0.1.2", default-features = false }
+determinism-cert = { version = "0.2.0", optional = true, default-features = false, features = ["sig"] }
+
+[lib]
+name = "continuity_cert"
+path = "src/lib.rs"
+
+[[test]]
+name = "signed"
+path = "tests/signed.rs"
+required-features = ["sig"]
