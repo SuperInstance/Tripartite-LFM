@@ -134,6 +134,7 @@ crates.io on the date above.
 | `dianoia-host` | **0.3.1** | 0.1.0, 0.2.0, 0.3.0, 0.3.1 | yes | The dianoia host binaries: run one session, write JSONL datasets of a developing mind, report the census of what a mind file understands, and measure the learning curve and the decision budget |
 
 | `zk-field-exact` | **0.1.0** | 0.1.0 | yes | Exact modular arithmetic for the four small prime fields modern STARK/sumcheck provers use (Mersenne31, BabyBear, KoalaBear, Goldilocks): canonical little-endian encoding, checked boundaries, Montgomery form where the pinned Plonky3 reference uses it, and a retained 9876-operation conformance corpus pinned by a MAV2 manifest; field correctness is NOT proof soundness |
+| `mst-sync-cert` | **0.1.0** | 0.1.0 | yes | Zero-dep `no_std` verifier for AT Protocol Merkle Search Tree authenticated sync: re-derive the MST root from a key/value record set, verify inclusion and exclusion proofs against a committed root (the path is derived from the key, never trusted), certify that a sync delta applied to a baseline yields the claimed root, and expose the same set as an order-independent MAV2 tree digest; reproduces the official atproto MST Interop golden vectors byte-exact and carries stage-1 hash links, NOT signatures |
 
 All 37 crates in this table were verified live via `https://crates.io/api/v1/crates/<name>` on 2026-12-30 [measured] (the four pub-CI2 republishes were re-verified against the same API the same day).
 
@@ -400,6 +401,39 @@ never edited and their sha256 sidecar is re-verified in CI in place of a formatt
 3988/3988, K-B 12/12, K-C 304/304, K-D 562/562, 0 violations accepted; three conformance arms (this crate, a camel-exact 0.3.0
 checked-i128 rational oracle, a u128 native-mod oracle) agree on 9876/9876 ops each.
 
+`mst-sync-cert` 0.1.0 [measured 2027-01-01, this line]: zero-dep no_std verifier for AT Protocol Merkle Search Tree
+authenticated sync, pinned to IETF draft-holmgren-at-repository-01 (draft-not-standard). It re-derives the MST
+root from a key/value record set, verifies inclusion and exclusion proofs against a committed root (the path is
+DERIVED from the key rather than taken on trust from the prover), certifies that a sync delta applied to a baseline
+yields the claimed root, and exposes the same record set as an order-independent MAV2 tree digest — a
+cross-commitment that does not go through the MST encoding. Registry: max_version 0.1.0, rust-version 1.70,
+license MIT OR Apache-2.0, tarball sha256 4c145c7d73f358fed4d2e02570a07d0e635f3018885f6708a17440d8b70ec31f, published 2027-01-01T08:00:42.05645Z. CI: run 53110277073 (SuperInstance/mst-sync-cert).
+
+Stage-1 **hash links, not signatures**: a `RootMatches` verdict means "this record set re-derives to the committed
+root", never "the repository owner signed it". Frozen kills (never re-tuned): G1 golden vectors 9/9 (the official
+atproto MST Interop vectors `empty`, `trivial`, `singlelayer2`, `simple`, `trim-l1`, `trim-l0`, `split-l1`,
+`split-l2`, `split-back`, byte-exact), K1a tamper 11/11, K1b forged inclusion refused 9/9 and valid exclusion
+accepted 3/3, K2 unicity 12/12 insertion orders, 11/11 named negatives, 0 violations accepted; anti-vacuity is
+measured, not assumed (honest inclusion 11/11, honest exclusion 3/3). An independent Python oracle (a faithful port
+of the atproto reference MST) agrees with the crate on 68/68 record sets, including seeded random sets up to 128
+records and trees reaching layer 6.
+
+**Three real defects were found by the first test run and all are disclosed in the crate's
+`PRE-REGISTRATION-ERRATUM-1.md`, not folded silently into the source.** (E1) The golden-vector fixture concatenated
+every rkey of a vector into ONE key and built ONE record, so the official vectors were never actually exercised —
+the crate's own root was already byte-identical to the oracle's; only the fixture was wrong. (E2) The frozen clause
+C02 `layer(key) <= root_layer`, read literally, REFUSED a valid exclusion proof for a key whose layer is above the
+root layer — such a key is provably absent, so the frozen kill K1b ("a valid exclusion proof MUST verify") and that
+clause collided; the implementation now settles the claim at the node where the key's layer exceeds the node's
+layer, refusing an inclusion with `KeyAbsent` and accepting an exclusion, which is the reading K1b demands. Two other
+models were consulted on that resolution through `llm_call.py` (deepinfra/anthropic/claude-haiku-4-5 and
+deepinfra/google/gemini-3.5-flash, keys never printed) and both independently answered sound and complete with no
+hole, including the empty-repo, wrong-`root_layer`, key-at-exactly-`root_layer` and key-at-`root_layer + 2` cases.
+(E3) C06's "every child key inside the parent slot bounds" was not fully implemented; it now is, and a new arm of N8
+crafts exactly the tree that violates it and is refused with `BadKeyRange`. The frozen `PRE-REGISTRATION.md` was
+never edited (digest `5f3e34ee…954b`, re-verified in CI), and the kill definitions in its section 6 are restated
+verbatim in the crate's `KILLS.md`, pinned by `kills.sha256` alongside `tests/kills.rs` — both digest checks run in CI.
+
 ## Reconciliation note 4 (2027-01-01, consolidated pass after the 24-crate wave)
 
 [measured 2027-01-01] One consolidated pass over the whole ledger after the
@@ -467,11 +501,12 @@ wave.
   the false claim. The older versions that carried the false sentence remain
   on crates.io as historical artifacts — that is a registry fact and is not
   editable from here.
-- **Count [measured 2027-01-01]:** the summary table now holds **123 rows /
-  123 unique crate names** (90 before this pass + 33 added). With the stray
+- **Count [measured 2027-01-01]:** the summary table now holds **124 rows /
+  124 unique crate names** (90 before this pass + 33 added + `mst-sync-cert`, which
+  landed after this note was written). With the stray
   `packaging-hygiene-lint` 0.1.3 row outside the summary table, the ledger
-  carries **124 unique crates.io names + 2 PyPI packages** (`adoption-gate`,
-  `determinism-cert`) = **126 verified artifacts**. This supersedes note 3's
+  carries **125 unique crates.io names + 2 PyPI packages** (`adoption-gate`,
+  `determinism-cert`) = **127 verified artifacts**. This supersedes note 3's
   count (90 rows / 91 names / 93 artifacts). The "All 37 crates" line under
   the table and the dated 2026-12-30/31 count notes above are historical
   snapshots, superseded by this count.
@@ -481,8 +516,10 @@ wave.
   instead of retrying into the wall: `honesty-oracle` 0.1.0 at 07:10:44Z
   (attempt 8) and `camel-3d` 0.1.0 at 07:20:42Z (attempt 2) closed the
   wave; `drift-harness` 0.1.0 landed at 07:00:43Z on attempt 28.
-- **One crate published after the wave:** `zk-field-exact` 0.1.0 landed at
-  07:40:43Z. Its first test run hung (a non-terminating Goldilocks
+- **Two crates published after the wave:** `zk-field-exact` 0.1.0 landed at
+  07:40:43Z, and `mst-sync-cert` 0.1.0 landed later the same morning (both
+  published by this line, both with their frozen pre-registrations intact and
+  their post-freeze defects disclosed in-crate). Its first test run hung (a non-terminating Goldilocks
   reduction fold) and two further defects surfaced in the same run; all
   three are disclosed in the crate itself rather than folded silently into
   the source, and the frozen kill battery was never edited.
