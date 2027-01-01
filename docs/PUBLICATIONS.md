@@ -739,3 +739,127 @@ folded into this line's record.
 It claims the registry metadata now matches the repositories and the
 house rules. It does not re-run any crate's measurement battery, and it
 does not change any frozen pre-registration, kill or threshold.
+
+## Reconciliation note 6 (2027-01-01, estate CI sweep)
+
+[measured 2027-01-01, root] This note records a sweep of the estate's **CI
+quality**, not of any crate's behaviour. No crate was re-measured, no
+pre-registration was touched, and no version was published or republished.
+The sweep started from a full re-scan of all 300 SuperInstance
+repositories and worked down the failures it found.
+
+### What the scan found
+
+[measured 2027-01-01, root] Two independent scans of the same 300
+repositories:
+
+- A run-based scan (latest workflow run per repository): **161 green, 3
+  red, 34 with no run at all, 102 still queued or running**.
+- A file-based scan (does `.github/workflows/` contain anything): **58
+  repositories have no workflow file at all** — 35 Rust, 10 JavaScript,
+  5 Python, 4 Ruby, 1 TypeScript, and 3 with no detectable language.
+
+The difference between "no run" and "no workflow file" is the point: a
+repository can have runs without having a gate, and it can have a gate
+whose file GitHub cannot parse, in which case the run exists and has
+**zero jobs**.
+
+### The Rust crates that had no gate at all
+
+[measured 2027-01-01, root] Thirty-two of the thirty-five Rust
+repositories without a workflow are single-crate repositories in the
+house shape (edition 2021, declared MSRV 1.70–1.77, `unsafe_code =
+"forbid"`, both license files). Each was cloned, given the house gate
+(tests, doctests, `cargo clippy --all-targets --locked -- -D warnings`
+on the 1.101 toolchain, `cargo fmt --all -- --check`, and a test pass on
+the declared MSRV), and had the whole gate run locally with the same
+toolchain the CI uses before a branch was pushed.
+
+| repository | MSRV | what the gate found |
+|---|---|---|
+| `act-replay`, `axis-echogram`, `axis-sheet`, `call-card`, `claim-kind`, `consensus-watch`, `devils-seat`, `disagree-keep`, `dual-surprise`, `e-process`, `gsa-void`, `heading-kind`, `key-lines`, `layout-receipt`, `mean-refuse`, `nmea-hdm`, `nmea-rot`, `nmea-rsa`, `nmea-vbw`, `pass-scope`, `scale-sense`, `snap-receipt`, `speed-kind`, `tminus-refine`, `verdict-bind`, `view-axes`, `wire-letter` | 1.70–1.77 | clean; only rustfmt differences, which the same commit fixes |
+| `cell-shift`, `error-demand` | 1.77 | `clippy::needless_range_loop` on a fixed-size array; rewritten to iterate the array's elements (behaviour-preserving) |
+| `gsv-group` | 1.77 | `clippy::too_many_arguments` on the `sat` test fixture; documented `allow` |
+| `fleet-cell` | 1.74 | a test asserted the cell address `box.thor.state`, but the address carries the **host's** box label, so the test could only pass on a machine named `thor`; it now pins the label with `--cell` |
+| `kv-tier` | 1.74 | the crate's syscall layer is raw **aarch64** (`svc #0` with `x0..x8`), so it does not compile on x86_64 at all; the gate runs on `ubuntu-24.04-arm` |
+
+[measured 2027-01-01, root] The `Cargo.lock` of each of these crates is
+now committed as version 3 — the format the declared MSRV can read —
+because the repositories' own `.gitignore` files excluded it.
+
+### The other repositories the sweep reached
+
+- `vera` — a five-crate Rust workspace with **no workflow at all**.
+  `vera-core` did not compile: sha2 0.11 returns its digest as
+  `Array<u8, U32>`, which has no `LowerHex`, so `format!("{:x}", …)`
+  failed. It now uses `hex::encode`, the crate `vera-ledger` already
+  depends on. The declared MSRV of 1.85 was also false — sha2 0.11.3
+  requires rustc 1.88 — and the floor was measured by compiling the
+  workspace's own test suite on each candidate toolchain (1.86 and 1.87
+  fail, 1.88 compiles and its test run passes), so the declared MSRV is
+  now 1.88. Nothing is published from this workspace: the crates.io
+  names `vera` and `vera-core` already belong to another publisher.
+- `quilt-k3s` — PR #17 fixed a `chaos-exit-code` output name that made
+  the workflow file unparseable; **the same file had a second parse
+  error**, this time a `+` string concatenation inside a `${{ }}`
+  expression, which the expression parser rejects ("Unexpected symbol:
+  '+'"). A workflow file that cannot be parsed produces runs with zero
+  jobs, so every push to `main` was recorded as a failure in which
+  nothing had run. The message is built with `format()` now.
+- `quilt-core-os` — the snap build had three separate causes. The app
+  declared `command-chain: [bin/hooks-pre]`, a file that has never
+  existed in that repository (never committed, and no commit deletes it
+  either), which snapcraft 9.3.0 refuses: *"The command-chain item
+  'bin/hooks-pre' defined in app 'quilt-core' does not exist or is not
+  executable."* The manifest also pointed its icon at
+  `src/assets/quilt-core.svg`, which is not in the repository. And
+  `lxc network set` was given `dns.nameservers 8.8.8.8 1.1.1.1` instead
+  of `key=value`, which lxc rejects. The jobs that need a model signing
+  key, a model assertion per board, and snap-store credentials — none of
+  which this repository has — now say so and skip, so a green run means
+  "the inputs were there and the thing was built".
+- `DMLogn8n` — an archive snapshot whose CI could not run for four
+  reasons that had nothing to do with the code: `monitoring.yml` was
+  **invalid YAML** (embedded python snippets written at column 0 inside
+  a `run: |` block, which ends the block scalar), so GitHub rejected the
+  whole workflow; the CodeQL action was pinned at v2, which the runners
+  now reject; `setup-node` was told to cache npm against lock files that
+  are not in the repository ("Some specified paths were not resolved,
+  unable to cache dependencies"); and the test job installed a root
+  `requirements.txt` that is not in the tree. The steps that read
+  `source_code/` — an empty submodule pointer, so the application
+  sources are not in this repository — now say so and skip.
+- `Tripartite-LFM` (this repository) — it had **no workflow at all**,
+  and it keeps a claim about what is live on crates.io: 126 crates, each
+  with a newest version and a full version list. `scripts/check_ledger.py`
+  asks crates.io for every crate the ledger names and compares; a
+  mismatch is an error that names the crate. The workflow runs that
+  check on pushes, on pull requests, and daily.
+
+### What the sweep does not claim
+
+It claims that the gates above are in place and that each of them was
+run locally with the same toolchain the CI uses before the branch was
+pushed. It does **not** claim that a published crate's measurement
+battery was re-run, that any frozen pre-registration, kill or threshold
+was touched, or that any of the defects listed here were product bugs —
+each one was a gate that could not see the code it was written for.
+
+### Sweep tooling defects, recorded
+
+- `gh pr checks` in this `gh` version has no `--json` flag, so the
+  first merge watcher read every pull request as having no checks and
+  merged nothing. The watcher now reads `gh pr view --json
+  statusCheckRollup`.
+- `gh repo clone <repo> -- --depth 1 <dir>` passes the directory to git
+  as a git argument, and every clone in the first sweep pass failed. The
+  correct form is `gh repo clone <repo> <dir> -- --depth 1`.
+- The gate's first CI run failed on the very first crate with *"cannot
+  create the lock file … because --locked was passed to prevent this"*:
+  those repositories' `.gitignore` files exclude `Cargo.lock`, so the
+  lock has to be force-added. Eleven of them also had rustfmt
+  differences, which the same commit fixes.
+- A poll of the pull-request checks at a four-minute interval is what
+  the estate's API budget allows; a faster poll exhausted the hourly
+  rate limit mid-sweep, which is why the first watcher had to be
+  replaced.
