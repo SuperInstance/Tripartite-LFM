@@ -1,6 +1,6 @@
 [package]
 name = "camel-codec"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2021"
 rust-version = "1.70"
 description = "camel/path-codec@0: tolerance-labelled macro-primitive + residual codec (exact line, exact rational-parametrised arc, residual waypoint) with deterministic expansion and exact integer/rational deviation measurement. No floating point, forbid(unsafe_code)."
