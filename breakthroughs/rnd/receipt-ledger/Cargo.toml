@@ -1,6 +1,6 @@
 [package]
 name = "receipt-ledger"
-version = "0.2.2"
+version = "0.2.3"
 readme = "README.md"
 edition = "2021"
 rust-version = "1.70"
@@ -14,9 +14,14 @@ keywords = ["audit-log", "hash-chain", "tamper-evident", "reproducibility", "ver
 categories = ["cryptography", "algorithms"]
 exclude = ["target"]
 
+[features]
+default = []
+sig = ["dep:determinism-cert", "determinism-cert?/sig"]
+
 [dependencies]
 honest-core = "=0.1.2"
 weight-journal = { version = "=0.1.2", default-features = false }
+determinism-cert = { version = "=0.2.0", optional = true, default-features = false }
 
 [[test]]
 name = "decode"
@@ -41,6 +46,11 @@ path = "tests/tamper.rs"
 [[test]]
 name = "vlog"
 path = "tests/vlog.rs"
+
+[[test]]
+name = "sig"
+path = "tests/sig.rs"
+required-features = ["sig"]
 
 # Standalone: never pulled into a parent workspace.
 [workspace]
