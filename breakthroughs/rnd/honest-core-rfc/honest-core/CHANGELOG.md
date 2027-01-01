@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.1.3 (2027-01-01)
+
+Additive: a partially-admitted verdict. `Verdict` and its four published
+codes are unchanged. Every 0.1.x consumer that matches `Verdict`
+exhaustively recompiles unchanged.
+
+- New `Admission`: `Decided(Verdict)` or `PartiallyAdmitted { admitted,
+  refused, why }`. The partial case names the admitted certificate, the
+  refused certificate, and the refusal kind. Its wire code is
+  `PARTIALLY-ADMITTED`. It is never an acceptance, and it does not
+  collapse into `Accept` or into a bare refusal.
+- `Verdict` is not marked `#[non_exhaustive]` and gains no variant.
+- Python wire shapes (SPEC §6) are unchanged. A partial admission is not
+  yet a Python shape.
+- This release does not put evidence on `Accept` and does not add a drift
+  code distinct from `CouldNotLook`.
+
 ## 0.1.2 (2026-12-30)
 
 Additive: the measurement locus. No existing type, signature or wire code

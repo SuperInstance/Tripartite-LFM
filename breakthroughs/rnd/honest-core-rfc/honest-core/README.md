@@ -7,7 +7,7 @@ alone; blocks mesh because they agree on seven things, all defined here:
 |---|---|---|
 | time | `Stamp`, `Window`, `ClockId` | A reading belongs to one clock. Readings on different clocks do not compare (`since` returns `None`). A sourced time is a window, never a point. |
 | bounds | `Cert`, `Value`, `Rule` | Certificates are typed (kind, unit, exact rational bound) and have no `+`. Combining them needs a named `Rule`, and the result carries the rule's id. |
-| decisions | `Verdict`, `Refusal` | Four outcomes, never merged: accept, refuse, inconclusive (looked, could not decide), could not look. Refusals come from a closed set with stable wire codes. |
+| decisions | `Verdict`, `Refusal`, `Admission` | `Verdict` stays four outcomes, never merged: accept, refuse, inconclusive (looked, could not decide), could not look. Refusals come from a closed set with stable wire codes. `Admission` adds a partial admission: the admitted portion, the refused portion, and why that portion was refused. A partial admission is never an acceptance. |
 | provenance | `Provenance`, `Claim` | Every claim is `DRAWN`, `SIMULATED`, `SHADOWED` or `REAL`. A claim derived from several takes the least real. |
 | places | `Address`, `Visibility`, `Autonomy`, `HeldBy` | Rooms are addresses; talk stays in the room it was said in (W1); an NPC's rung on the fixture-shopkeeper-guard-tutor-officer ladder says what it may start (`REFUSE-RUNG` otherwise); a seat says who holds it. |
 | records | `Chain`, `Row`, `Anchor` | Every row lands on one domain-separated SHA-256 chain. |
@@ -38,6 +38,18 @@ assert!(bad.is_err());
 let refused = Verdict::refuse(Refusal::Stale);
 assert_eq!(refused.code(), "REFUSE-STALE");
 assert_eq!(Verdict::CouldNotLook.code(), "COULD-NOT-LOOK");
+
+// a partial admission names both portions; it is not an acceptance
+use honest_core::{Admission, Cert, Value};
+let partial = Admission::partial(
+    Cert::new("budget-meter/charged", "quanta", Value::int(100)),
+    Cert::new("budget-meter/overspend", "quanta", Value::int(100)),
+    Refusal::Budget,
+)
+.unwrap();
+assert_eq!(partial.code(), "PARTIALLY-ADMITTED");
+assert!(!partial.accepted());
+assert_eq!(partial.as_verdict(), None);
 let measured = Claim::new(21.5f32, Provenance::Real);
 let modelled = Claim::new(0.5f32, Provenance::Simulated);
 assert_eq!(measured.zip_with(modelled, |a, b| a + b).provenance(), Provenance::Simulated);

@@ -8,7 +8,7 @@
 //! |---|---|---|
 //! | time | [`Stamp`], [`Window`], [`ClockId`] | a reading belongs to one clock; readings on different clocks do not compare; a sourced time is a window, never a point |
 //! | bounds | [`Cert`], [`Value`], [`Rule`] | certificates are typed and never summed; combining needs a named rule |
-//! | decisions | [`Verdict`], [`Refusal`] | accept, refuse (from a closed vocabulary with stable wire codes), inconclusive, or could not look: four outcomes, never merged |
+//! | decisions | [`Verdict`], [`Refusal`], [`Admission`] | [`Verdict`] stays four outcomes, never merged: accept, refuse (from a closed vocabulary with stable wire codes), inconclusive, or could not look. [`Admission`] adds a partial admission that names the admitted portion, the refused portion, and the refusal kind; a partial admission is never an acceptance |
 //! | provenance | [`Provenance`], [`Claim`] | every claim is DRAWN, SIMULATED, SHADOWED or REAL; a derived claim takes the least real of its inputs |
 //! | places | [`Address`], [`Visibility`], [`Autonomy`], [`HeldBy`] | rooms are addresses; talk stays in the room it was said in; an NPC's rung says what it may start |
 //! | records | [`Chain`], [`Row`], [`Anchor`] | every row lands on one domain-separated SHA-256 chain |
@@ -42,6 +42,7 @@
 #[cfg(feature = "std")]
 extern crate std;
 
+pub mod admission;
 pub mod cert;
 pub mod chain;
 pub mod locus;
@@ -51,6 +52,7 @@ pub mod sha256;
 pub mod time;
 pub mod verdict;
 
+pub use admission::{Admission, PartialFault};
 pub use cert::{Cert, ComposeError, Rule, Value};
 pub use chain::{
     flip_campaign, genesis_head, next_head, Anchor, CampaignMiss, Chain, Fault, FaultKind, Outcome,
