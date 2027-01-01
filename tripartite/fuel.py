@@ -6,6 +6,8 @@ import json
 import time
 from pathlib import Path
 
+from tripartite.lock import var_lock
+
 
 class FuelLedger:
     def __init__(self, path: Path, budget_j: float = 50_000.0):
@@ -22,7 +24,8 @@ class FuelLedger:
             self._save()
 
     def _save(self) -> None:
-        self.path.write_text(json.dumps(self.state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        with var_lock(self.path.parent):
+            self.path.write_text(json.dumps(self.state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
     @property
     def remaining_j(self) -> float:
@@ -31,18 +34,30 @@ class FuelLedger:
     def can_afford(self, forecast_j: float) -> bool:
         return forecast_j <= self.remaining_j
 
-    def debit(self, joules: float, request_id: str, measured: bool) -> dict:
-        joules = max(0.0, float(joules))
-        entry = {
-            "request_id": request_id,
-            "joules": round(joules, 4),
-            "measured": measured,
-            "at": time.time(),
-        }
-        self.state["spent_j"] = float(self.state["spent_j"]) + joules
-        self.state["entries"].append(entry)
-        self._save()
-        return entry
+    def debit(
+        self,
+        joules: float,
+        request_id: str,
+        measured: bool,
+        sample_count: int | None = None,
+    ) -> dict:
+        with var_lock(self.path.parent):
+            joules = max(0.0, float(joules))
+            if sample_count is not None:
+                sample_count = int(sample_count)
+                measured = sample_count >= 2
+            entry = {
+                "request_id": request_id,
+                "joules": round(joules, 4),
+                "measured": measured,
+                "at": time.time(),
+            }
+            if sample_count is not None:
+                entry["sample_count"] = sample_count
+            self.state["spent_j"] = float(self.state["spent_j"]) + joules
+            self.state["entries"].append(entry)
+            self._save()
+            return entry
 
     def summary(self) -> dict:
         return {

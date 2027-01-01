@@ -7,6 +7,8 @@ import json
 import time
 from pathlib import Path
 
+from tripartite.lock import var_lock
+
 
 GENESIS = "0" * 64
 
@@ -42,18 +44,42 @@ class WitnessChain:
         return rows[-1]["hash"] if rows else GENESIS
 
     def append(self, kind: str, body: dict) -> dict:
-        prev = self.tip()
-        payload = {
-            "kind": kind,
-            "prev_hash": prev,
-            "recorded_at": time.time(),
-            "body": body,
-        }
-        record = dict(payload)
-        record["hash"] = digest(prev, payload)
-        with self.path.open("a", encoding="utf-8") as fh:
-            fh.write(json.dumps(record, sort_keys=True) + "\n")
-        return record
+        with var_lock(self.path.parent):
+            prev = self.tip()
+            payload = {
+                "kind": kind,
+                "prev_hash": prev,
+                "recorded_at": time.time(),
+                "body": body,
+            }
+            record = dict(payload)
+            record["hash"] = digest(prev, payload)
+            with self.path.open("a", encoding="utf-8") as fh:
+                fh.write(json.dumps(record, sort_keys=True) + "\n")
+            return record
+
+    def has_request(self, request_id: str) -> bool:
+        if not request_id:
+            return False
+        for record in self._records():
+            if record.get("kind") not in {"answer", "refuse"}:
+                continue
+            body = record.get("body") or {}
+            if body.get("request_id") == request_id:
+                return True
+        return False
+
+    def recent_request_ids(self, limit: int = 20) -> list[str]:
+        ids: list[str] = []
+        for record in reversed(self._records()):
+            if record.get("kind") not in {"answer", "refuse"}:
+                continue
+            request_id = (record.get("body") or {}).get("request_id")
+            if request_id and request_id not in ids:
+                ids.append(str(request_id))
+            if len(ids) >= limit:
+                break
+        return ids
 
     def verify(self) -> dict:
         prev = GENESIS

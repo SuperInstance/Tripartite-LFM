@@ -7,6 +7,9 @@ import re
 import time
 from pathlib import Path
 
+from tripartite import probe
+from tripartite.lock import var_lock
+
 
 def contains_check(content: str, needle: str) -> bool:
     """Match a declared needle. A bare token does not match inside a longer token."""
@@ -26,7 +29,14 @@ class Ethos:
     def observe_machine(self, snapshot: dict) -> None:
         self._last_snapshot = snapshot
 
-    def publish(self, trunk_id: str, max_tokens: int, fuel_remaining_j: float, rail_mw: float | None) -> dict:
+    def publish(
+        self,
+        trunk_id: str,
+        max_tokens: int,
+        fuel_remaining_j: float,
+        rail_mw: float | None,
+        device: str = "cpu",
+    ) -> dict:
         snap = self._last_snapshot or {}
         admission = self._policy["admission"]
         reasons = []
@@ -39,8 +49,9 @@ class Ethos:
         n = self._cost.observations(trunk_id)
         open_priors = n < admission["min_observations_before_forecast"]
         budget = min(int(max_tokens), admission["probe_max_tokens"]) if open_priors else int(max_tokens)
+        contended = probe.contended_for_trunk(snap, device)
         degraded = False
-        if snap.get("contended") and not open_priors and budget > admission["probe_max_tokens"]:
+        if contended and not open_priors and budget > admission["probe_max_tokens"]:
             budget = max(admission["probe_max_tokens"], budget // 2)
             degraded = budget < int(max_tokens)
         forecast = self._cost.forecast(trunk_id, budget, rail_mw)
@@ -57,8 +68,10 @@ class Ethos:
             "reasons": reasons,
             "token_budget": budget,
             "forecast": forecast,
-            "contended": bool(snap.get("contended")),
+            "contended": contended,
             "degraded": degraded or budget < int(max_tokens),
+            "gpu_utilization_pct": probe.gpu_utilization_pct(snap),
+            "device": device,
         }
 
 
@@ -113,7 +126,8 @@ class Logos:
         record = {"verdict": verdict, "reasons": reasons, "at": time.time()}
         self._history.append(record)
         self._history = self._history[-200:]
-        self.path.write_text(json.dumps({"history": self._history}, indent=2) + "\n", encoding="utf-8")
+        with var_lock(self.path.parent):
+            self.path.write_text(json.dumps({"history": self._history}, indent=2) + "\n", encoding="utf-8")
         return {"verdict": verdict, "reasons": reasons, "content": content}
 
 
@@ -126,16 +140,41 @@ class Pathos:
         if path.exists():
             self._state = json.loads(path.read_text(encoding="utf-8"))
         else:
-            self._state = {"audience": "unknown", "events": [], "counts": {}}
+            self._state = {
+                "audience": "unknown",
+                "audience_declared": False,
+                "events": [],
+                "counts": {},
+                "requests": {},
+            }
             self._save()
+        self._state.setdefault("audience_declared", self._state.get("audience") in {"human", "agent"})
+        self._state.setdefault("requests", {})
+        self._state.setdefault("events", [])
+        self._state.setdefault("counts", {})
 
     def _save(self) -> None:
-        self.path.write_text(json.dumps(self._state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        with var_lock(self.path.parent):
+            self.path.write_text(json.dumps(self._state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
     def observe_request(self, audience: str | None) -> None:
         if audience in {"human", "agent"}:
             self._state["audience"] = audience
+            self._state["audience_declared"] = True
             self._save()
+
+    def remember_request(self, request_id: str, audience: str | None = None) -> None:
+        if not request_id:
+            raise ValueError("request id is required")
+        declared = audience if audience in {"human", "agent"} else None
+        self._state.setdefault("requests", {})[request_id] = {
+            "audience": declared or self._state.get("audience") or "unknown",
+            "declared": bool(declared) or bool(self._state.get("audience_declared")),
+        }
+        self._save()
+
+    def knows_request(self, request_id: str) -> bool:
+        return bool(request_id) and request_id in (self._state.get("requests") or {})
 
     def present(self, content: str, verdict: str) -> dict:
         audience = self._state.get("audience") or "unknown"
@@ -158,17 +197,21 @@ class Pathos:
     def consume(self, request_id: str, behaviour: str) -> dict:
         if behaviour not in {"used", "edited", "reasked", "ignored"}:
             raise ValueError("behaviour must be used, edited, reasked, or ignored")
+        if not self.knows_request(request_id):
+            raise ValueError("unknown request id")
         self._state["counts"][behaviour] = int(self._state["counts"].get(behaviour, 0)) + 1
         event = {"request_id": request_id, "behaviour": behaviour, "at": time.time()}
         self._state["events"].append(event)
         self._state["events"] = self._state["events"][-500:]
-        # Audience correction from consumption, form only. Two agent-like uses
-        # in a row move the guess; a human edit moves it back.
-        recent = [e["behaviour"] for e in self._state["events"][-3:]]
-        if recent.count("edited") >= 1:
-            self._state["audience"] = "human"
-        elif recent.count("used") >= 2 and "edited" not in recent:
-            self._state["audience"] = "agent"
+        recorded = (self._state.get("requests") or {}).get(request_id) or {}
+        declared = bool(recorded.get("declared")) or bool(self._state.get("audience_declared"))
+        # A declared audience stays. Consumption may guess only when the ask omitted one.
+        if not declared:
+            recent = [e["behaviour"] for e in self._state["events"][-3:]]
+            if recent.count("edited") >= 1:
+                self._state["audience"] = "human"
+            elif recent.count("used") >= 2 and "edited" not in recent:
+                self._state["audience"] = "agent"
         self._save()
         return {"audience": self._state["audience"], "counts": dict(self._state["counts"])}
 

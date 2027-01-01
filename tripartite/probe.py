@@ -159,6 +159,150 @@ KNOWN_ENDPOINTS = (
     "http://127.0.0.1:11434/api/tags",
 )
 
+# CPU-trunk degrade inputs. GPU utilization is published and used only for a GPU trunk.
+CPU_LOAD_FACTOR = 0.7
+GPU_UTIL_DEGRADE_PCT = 50.0
+DEGRADE_MEM_AVAILABLE_MB = 2048
+DEGRADE_JUNCTION_C = 80.0
+DEGRADE_CPU_SOC_MW = 45000
+
+
+def gpu_utilization_pct(snapshot: dict) -> float | None:
+    gpu = snapshot.get("gpu") or {}
+    value = gpu.get("utilization_pct")
+    if value is None:
+        value = snapshot.get("gpu_utilization_pct")
+    if value is None:
+        value = (snapshot.get("tegrastats") or {}).get("gpu_util_pct")
+    if value is None:
+        return None
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def cpu_load_high(snapshot: dict) -> bool:
+    load = snapshot.get("loadavg") or {}
+    load1 = load.get("1") if isinstance(load, dict) else snapshot.get("load1")
+    try:
+        load1 = float(load1 or 0)
+    except (TypeError, ValueError):
+        load1 = 0.0
+    cpus = snapshot.get("cpu_count") or os.cpu_count() or 1
+    return load1 >= float(cpus) * CPU_LOAD_FACTOR
+
+
+def cpu_pressure_reasons(snapshot: dict) -> list[str]:
+    reasons: list[str] = []
+    if cpu_load_high(snapshot):
+        reasons.append("cpu_load")
+    mem = snapshot.get("mem_available_mb")
+    if mem is not None and float(mem) < DEGRADE_MEM_AVAILABLE_MB:
+        reasons.append("available_memory")
+    junction = snapshot.get("junction_c")
+    if junction is not None and float(junction) >= DEGRADE_JUNCTION_C:
+        reasons.append("junction")
+    cpu_soc = (snapshot.get("tegrastats") or {}).get("cpu_soc_mw")
+    if cpu_soc is None:
+        cpu_soc = snapshot.get("cpu_soc_mw")
+    if isinstance(cpu_soc, (int, float)) and float(cpu_soc) >= DEGRADE_CPU_SOC_MW:
+        reasons.append("cpu_soc_rail")
+    return reasons
+
+
+def contended_for_trunk(snapshot: dict, device: str) -> bool:
+    """CPU trunks ignore GPU utilization. GPU trunks treat GPU load as contention."""
+    if cpu_pressure_reasons(snapshot):
+        return True
+    if device == "gpu":
+        util = gpu_utilization_pct(snapshot)
+        return util is not None and util >= GPU_UTIL_DEGRADE_PCT
+    return False
+
+
+def _ina3221_hwmon() -> Path | None:
+    base = Path("/sys/class/hwmon")
+    if not base.exists():
+        return None
+    for hwmon in sorted(base.glob("hwmon*")):
+        if _read(str(hwmon / "name")) == "ina3221":
+            return hwmon
+    return None
+
+
+def _hwmon_rail_mw(hwmon: Path, label: str) -> int | None:
+    for label_path in hwmon.glob("in*_label"):
+        if _read(str(label_path)) != label:
+            continue
+        idx = label_path.name[2 : -len("_label")]
+        volt = _read(str(hwmon / f"in{idx}_input"))
+        curr = _read(str(hwmon / f"curr{idx}_input"))
+        if volt is None or curr is None:
+            return None
+        try:
+            # hwmon reports millivolts and milliamps.
+            return int(round(int(volt) * int(curr) / 1000.0))
+        except ValueError:
+            return None
+    return None
+
+
+def _tegrastats_first_line(timeout_s: float = 0.4) -> str | None:
+    """One tegrastats line. Stops after the first sample instead of waiting 1.2 s."""
+    try:
+        proc = subprocess.Popen(
+            ["tegrastats", "--interval", "50"],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+            text=True,
+        )
+    except FileNotFoundError:
+        return None
+    line = None
+    try:
+        if proc.stdout is not None:
+            deadline = time.monotonic() + timeout_s
+            while time.monotonic() < deadline:
+                ready = proc.stdout.readline()
+                if ready and ready.strip():
+                    line = ready.strip()
+                    break
+                if proc.poll() is not None:
+                    break
+                time.sleep(0.01)
+    finally:
+        proc.terminate()
+        try:
+            proc.wait(timeout=0.4)
+        except subprocess.TimeoutExpired:
+            proc.kill()
+            proc.wait(timeout=0.4)
+    return line
+
+
+def rail_power_mw() -> dict:
+    """Chosen-rail milliwatts without a full snapshot, nvidia-smi, or endpoints."""
+    hwmon = _ina3221_hwmon()
+    if hwmon is not None:
+        cpu = _hwmon_rail_mw(hwmon, "VDD_CPU_SOC_MSS")
+        gpu = _hwmon_rail_mw(hwmon, "VDD_GPU")
+        vin_sys = _hwmon_rail_mw(hwmon, "VIN_SYS_5V0")
+        if isinstance(cpu, int) and cpu > 0:
+            return {
+                "cpu_soc_mw": cpu,
+                "gpu_mw": gpu,
+                "vin_sys_mw": vin_sys,
+                "source": "ina3221",
+                "measured_at": time.time(),
+            }
+    parsed = _parse_tegrastats(_tegrastats_first_line())
+    if parsed.get("cpu_soc_mw") or parsed.get("gpu_mw"):
+        parsed["source"] = "tegrastats"
+        parsed["measured_at"] = time.time()
+        return parsed
+    return {"source": None, "measured_at": time.time()}
+
 
 def snapshot(probe_endpoints: bool = True) -> dict:
     mem = _meminfo()
@@ -187,14 +331,16 @@ def snapshot(probe_endpoints: bool = True) -> dict:
         "junction_c": junction,
         "thermal_c": temps,
         "power_mw": power_mw,
+        "cpu_count": os.cpu_count() or 1,
         "gpu": smi,
+        "gpu_utilization_pct": smi.get("utilization_pct")
+        if smi.get("utilization_pct") is not None
+        else tegra.get("gpu_util_pct"),
         "tegrastats": {k: v for k, v in tegra.items() if k != "raw"},
         "disk": _disk("/"),
-        "contended": bool(
-            (smi.get("utilization_pct") or 0) >= 50
-            or load1 >= (os.cpu_count() or 1) * 0.7
-        ),
     }
+    # Default trunk is CPU. GPU utilization stays a published fact.
+    snap["contended"] = contended_for_trunk(snap, "cpu")
     if probe_endpoints:
         snap["endpoints"] = [_endpoint(url) for url in KNOWN_ENDPOINTS]
     return snap
