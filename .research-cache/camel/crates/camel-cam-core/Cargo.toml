@@ -1,0 +1,28 @@
+[package]
+name = "camel-cam-core"
+version = "0.1.3"
+edition = "2021"
+description = "camel/cam-pair@0 schema: strict parser, canonical encoding, pure-Rust SHA-256 digest, exact 2.5D CAM pair verifier returning Accepted(Certificate) or named violations. Includes camel-verify CLI. No floating point, forbid(unsafe_code)."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["cam", "verification", "sha256", "exact-arithmetic", "cad"]
+categories = ["development-tools", "mathematics"]
+rust-version = "1.70"
+repository = "https://github.com/SuperInstance/camel-cam-core"
+documentation = "https://docs.rs/camel-cam-core"
+homepage = "https://crates.io/crates/camel-cam-core"
+
+[[bin]]
+name = "camel-verify"
+path = "src/bin/camel-verify.rs"
+
+[[bin]]
+name = "bench-verify"
+path = "src/bin/bench-verify.rs"
+
+[[bin]]
+name = "canon-dump"
+path = "src/bin/canon-dump.rs"
+
+[dependencies]
+camel-exact = { path = "../camel-exact", version = "0.1.0" }
