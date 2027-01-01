@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # The ledger claims what is live on crates.io; re-check it daily.
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+jobs:
+  harness:
+    name: Harness invariants
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Run the harness invariants
+        run: python -m unittest discover -s tests -v
+
+  ledger:
+    name: Ledger vs crates.io
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Check every ledger row against the registry
+        run: python scripts/check_ledger.py
