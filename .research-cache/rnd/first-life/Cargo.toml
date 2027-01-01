@@ -1,0 +1,21 @@
+[package]
+name = "first-life"
+version = "0.1.2"
+edition = "2021"
+rust-version = "1.77"
+publish = true
+description = "One verifiable life of a developing integer mind: a dianoia mind grows in a niche, every session is a receipt on a hash chain, recognition is measured against a frozen control, and the whole life replays byte-exactly."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/first-life"
+homepage = "https://github.com/SuperInstance/first-life"
+documentation = "https://docs.rs/first-life"
+keywords = ["deterministic", "receipts", "development", "mind", "replay"]
+categories = ["simulation", "science"]
+readme = "README.md"
+
+[dependencies]
+dianoia = "0.2.0"
+receipt-ledger = "0.2.0"
+honest-core = "0.1.2"
+
+[workspace]
