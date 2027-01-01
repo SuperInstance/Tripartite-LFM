@@ -70,9 +70,8 @@ pointer to be checked against code, not as the finding itself.
 The triad's names follow the estate's canon: **Ethos** is the hardware-centric
 mind, **Logos** the application-centric mind, **Pathos** the user-centric mind.
 Vision §2.11 records that this is a decision, and that the document was first
-written against the inverted mnemonic. What is still open is where the **veto**
-lives: `sunset-ecosystem` puts it in Logos, `synesis` in Ethos, and §7 has to
-state this design's own.
+written against the inverted mnemonic. For the reference harness the **veto** is
+external: no mind holds it. See [docs/ADR-001-veto.md](docs/ADR-001-veto.md).
 
 ## The test that decides it
 

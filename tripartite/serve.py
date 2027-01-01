@@ -7,10 +7,42 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
 
-from tripartite.runtime import Runtime
+from tripartite.runtime import DEFAULT_MAX_TOKENS, Runtime
 
 
 CONSOLE = Path(__file__).with_name("console.html")
+
+
+def console_ask_body(
+    prompt: str,
+    *,
+    exact: str | None = None,
+    must_include: list[str] | None = None,
+    must_not_include: list[str] | None = None,
+    json_check: bool = False,
+    veto: str | None = None,
+    audience: str | None = "human",
+    max_tokens: int = DEFAULT_MAX_TOKENS,
+) -> dict:
+    """Build the console /v1/ask body, including the Logos checks and veto."""
+    checks: dict = {}
+    if exact is not None and str(exact).strip() != "":
+        checks["exact"] = str(exact)
+    if must_include:
+        checks["must_include"] = list(must_include)
+    if must_not_include:
+        checks["must_not_include"] = list(must_not_include)
+    if json_check:
+        checks["json"] = True
+    body = {
+        "prompt": prompt,
+        "audience": audience,
+        "max_tokens": int(max_tokens),
+        "checks": checks or None,
+    }
+    if veto:
+        body["veto"] = veto
+    return body
 
 
 def make_handler(runtime: Runtime):
@@ -45,7 +77,7 @@ def make_handler(runtime: Runtime):
                 self._json(200, runtime.status())
                 return
             if path == "/v1/witness":
-                self._json(200, runtime.witness.verify())
+                self._json(200, runtime.witness_report())
                 return
             self._json(404, {"error": "not found"})
 
@@ -62,7 +94,7 @@ def make_handler(runtime: Runtime):
                     prompt,
                     checks=payload.get("checks"),
                     audience=payload.get("audience"),
-                    max_tokens=int(payload.get("max_tokens") or 128),
+                    max_tokens=int(payload["max_tokens"]) if payload.get("max_tokens") is not None else DEFAULT_MAX_TOKENS,
                     trunk_id=payload.get("trunk"),
                     allow_gpu=bool(payload.get("allow_gpu")),
                     veto=payload.get("veto"),
