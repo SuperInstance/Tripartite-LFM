@@ -6,7 +6,8 @@
 //!
 //! Line 0 describes the ledger. Each later line describes one receipt.
 //! An unanchored consistent ledger is `no_verdict`, and the diagnostic
-//! says `OK-UNANCHORED`. It is never `pass`.
+//! says `OK-UNANCHORED`. It is never `pass`. An empty ledger is status
+//! `not_run`.
 
 use honest_core::{Anchor, Outcome, Sha256, Verdict};
 use weight_journal::record::Hlc;
@@ -183,7 +184,7 @@ fn run_check(ledger: &Ledger, anchor: Option<&Anchor>) -> CheckRun {
     let total = ledger.len() as u64;
     let (status, cause, checked, diagnostic) = match view {
         ChainView::Empty => (
-            "no_verdict",
+            "not_run",
             Some("not_run"),
             0,
             "empty ledger: no records; 0/0; not_run".to_string(),
@@ -333,7 +334,7 @@ fn record_check(
             }
         }
         ChainView::Empty => (
-            "no_verdict",
+            "not_run",
             Some("not_run"),
             0,
             "empty ledger: no records; 0/0; not_run".to_string(),

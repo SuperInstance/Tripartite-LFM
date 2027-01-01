@@ -104,8 +104,9 @@ Runtime labels are interned for the life of the process.
   line is the ledger. Each later line is one receipt. The emitter does
   not depend on the `verdict-log` crate, whose current MSRV is above this
   crate's. Without an anchor the run is `no_verdict` and the diagnostic
-  says `OK-UNANCHORED`. A tampered record is named at its exact index.
-  Merge of concurrent ledgers is not part of this stage.
+  says `OK-UNANCHORED`. An empty ledger is status `not_run`. A tampered
+  record is named at its exact index. Merge of concurrent ledgers is not
+  part of this stage.
 
 ```rust
 use receipt_ledger::{payload_sha256, Hlc, Ledger, Receipt, Verdict};

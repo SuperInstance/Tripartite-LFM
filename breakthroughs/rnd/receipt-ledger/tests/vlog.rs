@@ -1,4 +1,5 @@
-//! 0.2.1 plants from PRE-REGISTRATION-0.2.1.md.
+//! Verdict-log plants. V1–V4 and V6 stay the 0.2.1 plants.
+//! V5 follows PRE-REGISTRATION-0.2.2.md: empty ledger status `not_run`.
 //!
 //! The 0.2.0 suite stays in the existing test files and is not edited here.
 
@@ -9,7 +10,10 @@ use receipt_ledger::{
     reemit_verdict_log, replay, rfc3339_from_ms, Ledger, Verdict, DEFAULT_GENESIS, TARGET_SCHEMA,
 };
 
-const PREREG_SHA256: &str = "918ec283482bf35f78696cb72d74450bb339cd492fbd612957d8e8ef1ee70107";
+const PREREG_0_2_1_SHA256: &str =
+    "918ec283482bf35f78696cb72d74450bb339cd492fbd612957d8e8ef1ee70107";
+const PREREG_0_2_2_SHA256: &str =
+    "c5440bfe1da2a58f9255465ca93c5b91ad9b8cc50926f83c3d6a5f9da7001df3";
 
 fn run_line(stream: &str) -> &str {
     stream.lines().next().expect("run line")
@@ -24,9 +28,16 @@ fn preregistration_hash_is_unchanged() {
     let bytes = std::fs::read("PRE-REGISTRATION-0.2.1.md").expect("PRE-REGISTRATION-0.2.1.md");
     let digest = receipt_ledger::payload_sha256(&bytes);
     let hex: String = digest.iter().map(|b| format!("{b:02x}")).collect();
-    assert_eq!(hex, PREREG_SHA256);
+    assert_eq!(hex, PREREG_0_2_1_SHA256);
     let recorded = std::fs::read_to_string("PRE-REGISTRATION-0.2.1.sha256").expect("sha256 file");
-    assert!(recorded.starts_with(PREREG_SHA256));
+    assert!(recorded.starts_with(PREREG_0_2_1_SHA256));
+
+    let bytes = std::fs::read("PRE-REGISTRATION-0.2.2.md").expect("PRE-REGISTRATION-0.2.2.md");
+    let digest = receipt_ledger::payload_sha256(&bytes);
+    let hex: String = digest.iter().map(|b| format!("{b:02x}")).collect();
+    assert_eq!(hex, PREREG_0_2_2_SHA256);
+    let recorded = std::fs::read_to_string("PRE-REGISTRATION-0.2.2.sha256").expect("sha256 file");
+    assert!(recorded.starts_with(PREREG_0_2_2_SHA256));
 }
 
 #[test]
@@ -162,8 +173,9 @@ fn v5_empty_ledger_is_not_run() {
     let stream = ledger.verdict_log_stream(None);
     assert_eq!(stream.lines().count(), 1);
     let run = run_line(&stream);
-    assert!(run.contains("\"status\":\"no_verdict\""), "{run}");
+    assert!(run.contains("\"status\":\"not_run\""), "{run}");
     assert!(run.contains("\"cause\":\"not_run\""), "{run}");
+    assert!(!run.contains("\"status\":\"no_verdict\""), "{run}");
     assert!(run.contains("0/0"), "{run}");
     let again = reemit_verdict_log(&stream).unwrap();
     assert_eq!(again, stream);
