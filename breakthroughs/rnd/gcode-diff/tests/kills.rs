@@ -1,4 +1,4 @@
-//! Pre-registered kills for gcode-diff 0.1.0.
+//! Pre-registered kills for gcode-diff 0.1.0, corrected freeze.
 
 use gcode_diff::{diff_programs, parse_program, Record};
 
@@ -39,8 +39,46 @@ N50 G2 X5.0 Y5.0 I5.0 J0
 N60 G1 X-15.0 Y-10.25 Z-5
 ";
 
+const K6_RIGHT: &str = "\
+G21 G90 G17
+G0 X0 Y0 Z5
+G1 X10.0 Y0 Z5 F100
+G1 X10.0 Y5.25 Z5
+G2 X15.0 Y10.25 I5.00 J0
+G1 X0 Y0 Z0
+";
+
+const K7_RIGHT: &str = "\
+G21 G90 G17
+G0 X0 Y0 Z5
+G1 X10.0 Y0 Z5 F100
+G1 X10.0 Y5.25 Z5
+G2 X15.0 Y10.25 I6.0 J0
+G1 X0 Y0 Z0
+";
+
+const K2_LINE4: &str = "changed left_line=4 right_line=4 linear x=10/1 y=21/4 z=5/1 cx=- cy=- feed=100/1 -> linear x=10/1 y=11/2 z=5/1 cx=- cy=- feed=100/1";
+const K2_LINE5: &str = "changed left_line=5 right_line=5 arc_cw x=15/1 y=41/4 z=5/1 cx=15/1 cy=21/4 feed=100/1 -> arc_cw x=15/1 y=41/4 z=5/1 cx=15/1 cy=11/2 feed=100/1";
+const K7_LINE5: &str = "changed left_line=5 right_line=5 arc_cw x=15/1 y=41/4 z=5/1 cx=15/1 cy=21/4 feed=100/1 -> arc_cw x=15/1 y=41/4 z=5/1 cx=16/1 cy=21/4 feed=100/1";
+
 fn delta(diff: &gcode_diff::Diff) -> usize {
     diff.records.len()
+}
+
+fn named_changed(diff: &gcode_diff::Diff, left_line: usize, right_line: usize) -> usize {
+    diff.records
+        .iter()
+        .filter(|r| {
+            matches!(
+                r,
+                Record::Changed {
+                    left_line: l,
+                    right_line: rr,
+                    ..
+                } if *l == left_line && *rr == right_line
+            )
+        })
+        .count()
 }
 
 #[test]
@@ -57,29 +95,27 @@ fn k1_identical_programs_empty_diff() {
 }
 
 #[test]
-fn k2_planted_edit_localized() {
+fn k2_planted_edit_propagates_to_arc_centre() {
     let diff = diff_programs(K1, K2_RIGHT).expect("K2 parse");
-    let localized = diff
-        .records
-        .iter()
-        .filter(|r| {
-            matches!(
-                r,
-                Record::Changed {
-                    left_line: 4,
-                    right_line: 4,
-                    ..
-                }
-            )
-        })
-        .count();
+    let named_line4 = named_changed(&diff, 4, 4);
+    let named_line5 = named_changed(&diff, 5, 5);
     eprintln!(
-        "K2 localized={}/1 records={}",
-        localized,
-        diff.records.len()
+        "K2 records={}/2 named_line4={}/1 named_line5={}/1",
+        diff.records.len(),
+        named_line4,
+        named_line5
     );
-    assert_eq!(diff.records.len(), 1);
-    assert_eq!(localized, 1);
+    assert_eq!(diff.records.len(), 2);
+    assert_eq!(named_line4, 1);
+    assert_eq!(named_line5, 1);
+    assert!(
+        diff.canonical.contains(K2_LINE4),
+        "K2 missing frozen line-4 record"
+    );
+    assert!(
+        diff.canonical.contains(K2_LINE5),
+        "K2 missing frozen line-5 centre record"
+    );
 }
 
 #[test]
@@ -108,6 +144,32 @@ fn k5_modal_rewrite_empty_diff() {
     eprintln!("K5 changed+added+removed={}/{}", delta(&diff), moves);
     assert_eq!(moves, 5);
     assert_eq!(delta(&diff), 0);
+}
+
+#[test]
+fn k6_equivalent_ij_rewrite_does_not_move_centre() {
+    let diff = diff_programs(K1, K6_RIGHT).expect("K6 parse");
+    let moves = parse_program(K1).expect("K6 moves").moves.len();
+    eprintln!("K6 changed+added+removed={}/{}", delta(&diff), moves);
+    assert_eq!(moves, 5);
+    assert_eq!(delta(&diff), 0);
+}
+
+#[test]
+fn k7_numeric_ij_edit_moves_centre() {
+    let diff = diff_programs(K1, K7_RIGHT).expect("K7 parse");
+    let named_line5 = named_changed(&diff, 5, 5);
+    eprintln!(
+        "K7 records={}/1 named_line5={}/1",
+        diff.records.len(),
+        named_line5
+    );
+    assert_eq!(diff.records.len(), 1);
+    assert_eq!(named_line5, 1);
+    assert!(
+        diff.canonical.contains(K7_LINE5),
+        "K7 missing frozen centre move"
+    );
 }
 
 #[test]
