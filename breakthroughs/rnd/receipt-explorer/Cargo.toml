@@ -1,0 +1,53 @@
+[package]
+name = "receipt-explorer"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.70"
+publish = true
+description = "Forensic time-travel debugger over receipt chains: reconstruct fleet state at any tick, diff two runs to their first divergence."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/receipt-explorer"
+homepage = "https://crates.io/crates/receipt-explorer"
+documentation = "https://docs.rs/receipt-explorer"
+keywords = ["audit-log", "replay", "diff", "debugger", "determinism"]
+categories = ["development-tools::debugging", "cryptography"]
+
+[dependencies]
+receipt-ledger = "=0.2.0"
+honest-core = "=0.1.2"
+determinism-harness = "=0.1.1"
+
+[lib]
+name = "receipt_explorer"
+path = "src/lib.rs"
+
+[[test]]
+name = "determinism"
+path = "tests/determinism.rs"
+
+[[test]]
+name = "genesis"
+path = "tests/genesis.rs"
+
+[[test]]
+name = "golden"
+path = "tests/golden.rs"
+
+[[test]]
+name = "kill"
+path = "tests/kill.rs"
+
+[[test]]
+name = "reconstruct"
+path = "tests/reconstruct.rs"
+
+[[test]]
+name = "vacuity"
+path = "tests/vacuity.rs"
+
+[[test]]
+name = "persist"
+path = "tests/persist.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
