@@ -1,0 +1,32 @@
+[package]
+name = "folding-claim-a"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86"
+publish = false
+description = "A pre-registered spike for claim A of the exact-substrate thesis: does snapping torsions onto the dna-snap rotamer-basin codebook remove a class of geometric constraint violation at no validity cost?"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/folding-claim-a"
+readme = "README.md"
+keywords = ["dna", "geometry", "rotamer", "fixed-point", "falsification"]
+categories = ["science", "algorithms"]
+
+# The library and the binary have no third-party dependencies: every number in
+# the measurement path is integer or fixed-point arithmetic from this crate.
+[dependencies]
+
+# The published dna-snap crate is composed *by version* as a dev-dependency
+# only, so that the test suite can check this crate's re-implementation of the
+# Svozil 2008 codebook and of the snap semantics against the published one.
+[dev-dependencies]
+dna-snap = "0.1"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
+
+[[bin]]
+name = "folding-claim-a-spike"
+path = "src/main.rs"
+
+[profile.release]
+overflow-checks = true
