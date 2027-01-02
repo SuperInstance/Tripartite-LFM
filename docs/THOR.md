@@ -10,12 +10,14 @@ They replace the design notes that quoted a different JetPack and a round 128 GB
 | GPU | NVIDIA Thor, driver 595.113, compute capability 11.0 |
 | Memory | 125686 MB reported by `/proc/meminfo` and tegrastats |
 | Power mode | MAXN |
-| `nvcc -arch=sm_110` and `sm_110a` | both compiled a trivial kernel; neither kernel was launched |
-| NVFP4 grouped-GEMM rate | not measured; the GPU was at 97% with other servers resident |
+| `nvcc -arch=sm_110` and `sm_110a` | both compiled a trivial kernel; a tiny `sm_110` integer checksum later launched with mismatches 0 |
+| NVFP4 grouped-GEMM rate | not measured |
 
-## What was already running
+## Occupancy rechecked 2026-12-30T18:48:03-0900
 
-The GPU was contended. Resident servers included Qwen3-Coder-30B on port 8001, Qwen3-VL-30B on port 8002, and Dory2-4B on port 8099. The harness therefore defaults to `LFM2-350M-Q4_K_M` on CPU, port 8792, and does not place another model on the GPU unless the caller sets `allow_gpu`.
+Ports 8001, 8002, 8099, 8791, and 8792 were down. Ports 11434 and 8188 were listening. `nvidia-smi` reported GPU util 98%, 57 C, 23.61 W, graphics clock 1575 MHz, driver 595.113. Compute apps were `thor_math_queue.py` pid 2578 at 6223 MiB, ComfyUI pid 2170 at 102 MiB, Godot pid 122602 at 593 MiB, and an ollama `llama-server` pid 527016 at 6898 MiB serving `qwen3.5:9b`. The GPU was contended. The harness therefore defaults to `LFM2-350M-Q4_K_M` on CPU, port 8792, and does not place another model on the GPU unless the caller sets `allow_gpu`.
+
+At this recheck ports 8001, 8002 and 8099 were down, so `python3 -m tripartite doctor --idle` exited 1 under the rule it had then. Idle no longer requires those GPU servers; `docs/RUN.md` has the current rule.
 
 The only LFM weights present were that 219 MB GGUF. `LFM2-1.2B` and `LFM3-Audio-2B` were empty stubs. LFM2-8B-A1B was not on the machine.
 

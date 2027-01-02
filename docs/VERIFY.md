@@ -58,14 +58,23 @@ adoption-gate demo --negative-control            # must exit nonzero: the gate m
 ## Reference harness (this repository, stdlib only)
 
 ```bash
+python3 -m tripartite doctor --idle
 python3 -m unittest tests.test_harness -v
+python3 -m pytest -q tests/test_harness.py
+python3 -m unittest tests.test_ablation -v
 python3 -m tripartite probe
 python3 -m tripartite verify
+python3 -m tripartite ablate --out /tmp/ablation-receipt-skeleton.json
 ```
 
 The unit tests check the witness chain, the fuel debit, the forecast scores, the
 arbitration order, and the rule that Pathos cannot change content. They do not
-call a model. A live request needs the trunk in [RUN.md](RUN.md).
+call a model. `python3 -m tripartite doctor --idle` is the read-only preflight:
+it does not bind 8791 or 8792 and it does not generate. A live request needs the
+trunk in [RUN.md](RUN.md). The sealed private-state ablation has not been run.
+`python3 -m tripartite ablate` reads the pre-registration, writes a receipt
+skeleton, and exits because trained private state is absent. A harness play-test
+receipt cannot be loaded as an ablation arm.
 
 ## Harness scripts (repo-tracked, stdlib only)
 

@@ -38,8 +38,11 @@ anywhere in the estate.
 commensurable. Vision §2.8.
 
 **Veto / `NotReached`** — in the estate's engines, `NotReached` still ships the
-Logos output; only a veto blocks. Where the veto lives is open: `synesis` puts it
-in Ethos, `sunset-ecosystem` in Logos. Vision §7, design §8.1.
+Logos output; only a veto blocks. For the reference harness the veto is external:
+no mind holds it. Ethos can refuse on hardware feasibility and Logos can fail a
+declared check; neither refusal is the veto. See `docs/ADR-001-veto.md`. The
+older engines still disagree with each other; that disagreement is historical.
+Vision §7, design §8.1.
 
 **Synthesizer** — the component that combines the three minds; the design models
 it as a sheaf diffusion. It has no counterpart in any repository. Design §2.2–2.3,

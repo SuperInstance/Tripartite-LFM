@@ -57,6 +57,7 @@ def discover(trunks: tuple[dict, ...] = DEFAULT_TRUNKS) -> list[dict]:
 
 
 def choose(found: list[dict], requested: str | None, allow_gpu: bool) -> dict | None:
+    """Pick a trunk. A default ask stays on CPU. A GPU trunk needs an id and allow_gpu."""
     reachable = [t for t in found if t["reachable"]]
     if requested:
         for trunk in reachable:
@@ -65,14 +66,12 @@ def choose(found: list[dict], requested: str | None, allow_gpu: bool) -> dict | 
                     return None
                 return trunk
         return None
-    preferred = [t for t in reachable if t.get("prefer") and (allow_gpu or t["device"] != "gpu")]
+    preferred = [t for t in reachable if t.get("prefer") and t["device"] != "gpu"]
     if preferred:
         return preferred[0]
     cpu = [t for t in reachable if t["device"] != "gpu"]
     if cpu:
         return cpu[0]
-    if allow_gpu and reachable:
-        return reachable[0]
     return None
 
 

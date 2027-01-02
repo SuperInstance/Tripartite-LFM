@@ -24,7 +24,8 @@
     button.secondary { background: #3d4a44; margin-left: 6px; }
     pre { white-space: pre-wrap; background: #f3efe6; padding: 10px; border-radius: 6px; min-height: 4em; }
     .verdict { font-weight: 700; }
-    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } dl { grid-template-columns: 1fr; } }
+    .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; }
+    @media (max-width: 720px) { .grid, .checks { grid-template-columns: 1fr; } dl { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -45,14 +46,33 @@
       <h2>Ask</h2>
       <label for="prompt">Prompt</label>
       <textarea id="prompt">Name the machine you are running on, in one sentence.</textarea>
-      <label for="must">Must include (optional Logos check)</label>
-      <input id="must" value="Thor">
+      <div class="checks">
+        <div>
+          <label for="must">Must include (optional Logos check)</label>
+          <input id="must" value="Thor">
+        </div>
+        <div>
+          <label for="mustnot">Must not include</label>
+          <input id="mustnot" value="">
+        </div>
+        <div>
+          <label for="exact">Exact answer</label>
+          <input id="exact" value="">
+        </div>
+        <div>
+          <label for="veto">External veto</label>
+          <input id="veto" value="">
+        </div>
+      </div>
+      <label><input id="json" type="checkbox"> Require JSON content</label>
       <label for="audience">Audience</label>
       <select id="audience">
         <option value="human">human</option>
         <option value="agent">agent</option>
         <option value="">unknown</option>
       </select>
+      <label for="recent">Recent request</label>
+      <select id="recent"></select>
       <button id="ask" type="button">Ask LFM2-350M</button>
       <button id="refresh" class="secondary" type="button">Refresh status</button>
       <p>Verdict: <span class="verdict" id="verdict">—</span></p>
@@ -76,6 +96,49 @@
       dd.textContent = value == null ? "—" : String(value);
       dl.append(dt, dd);
     }
+    function splitNeedles(value) {
+      return value.split(",").map((part) => part.trim()).filter(Boolean);
+    }
+    function askBody() {
+      const must = splitNeedles($("must").value);
+      const mustNot = splitNeedles($("mustnot").value);
+      const exact = $("exact").value.trim();
+      const veto = $("veto").value.trim();
+      const checks = {};
+      if (exact) checks.exact = exact;
+      if (must.length) checks.must_include = must;
+      if (mustNot.length) checks.must_not_include = mustNot;
+      if ($("json").checked) checks.json = true;
+      const body = {
+        prompt: $("prompt").value,
+        audience: $("audience").value || null,
+        max_tokens: 96,
+        checks: Object.keys(checks).length ? checks : null
+      };
+      if (veto) body.veto = veto;
+      return body;
+    }
+    function fillRecent(ids) {
+      const select = $("recent");
+      const previous = lastId;
+      select.replaceChildren();
+      (ids || []).forEach((id) => {
+        const option = document.createElement("option");
+        option.value = id;
+        option.textContent = id;
+        select.append(option);
+      });
+      if (previous && (ids || []).includes(previous)) {
+        select.value = previous;
+        lastId = previous;
+      } else if ((ids || []).length) {
+        lastId = ids[0];
+        select.value = lastId;
+      } else {
+        lastId = null;
+      }
+      $("consume").hidden = !lastId;
+    }
     async function refresh() {
       const seq = ++refreshSeq;
       const status = await fetch("/v1/status").then((r) => r.json());
@@ -86,6 +149,7 @@
       row(machine, "Memory free", status.machine.mem_available_mb + " MiB");
       row(machine, "Junction", status.machine.junction_c + " C");
       row(machine, "Power", status.machine.power_mw + " mW");
+      row(machine, "GPU util", status.machine.gpu_utilization_pct + " %");
       row(machine, "Contended", status.machine.contended);
       row(machine, "Disk free", status.machine.disk_free_gb + " GB");
       const lfm = (status.trunks || []).find((t) => t.id === "lfm2-350m");
@@ -95,22 +159,22 @@
       row(ledger, "Policy", status.policy_version);
       row(ledger, "Fuel left", status.fuel.remaining_j + " J");
       row(ledger, "Witness", status.witness.ok ? status.witness.count + " records" : "BROKEN");
+      row(ledger, "Learner step", status.learner ? status.learner.step : "—");
       row(ledger, "Forecasts", status.scores.n || 0);
       row(ledger, "Mean Brier", status.scores.mean_brier_on_time);
       row(ledger, "Audience", status.pathos.audience);
       row(ledger, "Trained triad", status.trained_triad);
+      fillRecent(status.recent_request_ids || []);
     }
     $("refresh").onclick = refresh;
+    $("recent").onchange = () => {
+      lastId = $("recent").value || null;
+      $("consume").hidden = !lastId;
+    };
     $("ask").onclick = async () => {
       $("verdict").textContent = "running";
       $("answer").textContent = "Ethos is measuring, then the trunk runs.";
-      const must = $("must").value.trim();
-      const body = {
-        prompt: $("prompt").value,
-        audience: $("audience").value || null,
-        max_tokens: 96,
-        checks: must ? { must_include: [must] } : null
-      };
+      const body = askBody();
       const result = await fetch("/v1/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then((r) => r.json());
       lastId = result.request_id;
       $("verdict").textContent = result.verdict + (result.decision && result.decision.reason ? " — " + result.decision.reason : "");
