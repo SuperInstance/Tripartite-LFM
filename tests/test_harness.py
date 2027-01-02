@@ -446,6 +446,31 @@ class CliParseTests(unittest.TestCase):
 
 
 class DoctorIdleTests(unittest.TestCase):
+    def setUp(self):
+        # A witness, weights file and trunk list of our own, so the result does
+        # not depend on this machine's var/, models or open ports.
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        (self.root / "var").mkdir()
+        WitnessChain(self.root / "var" / "witness.jsonl")
+        weights = self.root / "weights.gguf"
+        weights.write_bytes(b"test")
+        for target, name, value in (
+            (doctor, "WEIGHTS", weights),
+            (doctor.trunk, "discover", lambda: []),
+        ):
+            patcher = patch.object(target, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def test_idle_fails_when_the_witness_is_missing(self):
+        (self.root / "var" / "witness.jsonl").unlink()
+        with patch.object(doctor, "port_listening", side_effect=self._ports({})):
+            receipt = doctor.report(root=self.root, idle=True)
+        self.assertFalse(receipt["ok"])
+        self.assertEqual(receipt["reasons"], ["witness did not verify"])
+
     def _ports(self, listening):
         def fake(port, host="127.0.0.1", timeout=0.4):
             return bool(listening.get(port, False))
@@ -455,7 +480,7 @@ class DoctorIdleTests(unittest.TestCase):
     def test_idle_succeeds_when_gpu_servers_are_down(self):
         listening = {8791: False, 8792: False, 8001: False, 8002: False, 8099: False}
         with patch.object(doctor, "port_listening", side_effect=self._ports(listening)):
-            receipt = doctor.report(root=ROOT, idle=True)
+            receipt = doctor.report(root=self.root, idle=True)
         self.assertTrue(receipt["ok"], receipt)
         self.assertTrue(receipt["idle_and_safe"], receipt)
         self.assertFalse(receipt["gpu_servers_listening"])
@@ -471,7 +496,7 @@ class DoctorIdleTests(unittest.TestCase):
     def test_idle_still_publishes_gpu_listen_state_when_those_ports_are_up(self):
         listening = {8791: False, 8792: False, 8001: True, 8002: True, 8099: True}
         with patch.object(doctor, "port_listening", side_effect=self._ports(listening)):
-            receipt = doctor.report(root=ROOT, idle=True)
+            receipt = doctor.report(root=self.root, idle=True)
         self.assertTrue(receipt["ok"], receipt)
         self.assertTrue(receipt["gpu_servers_listening"])
         published = {row["port"]: row["listening"] for row in receipt["ports"]}
@@ -482,20 +507,20 @@ class DoctorIdleTests(unittest.TestCase):
     def test_idle_fails_when_console_or_cpu_trunk_is_listening(self):
         listening = {8791: True, 8792: False, 8001: False, 8002: False, 8099: False}
         with patch.object(doctor, "port_listening", side_effect=self._ports(listening)):
-            receipt = doctor.report(root=ROOT, idle=True)
+            receipt = doctor.report(root=self.root, idle=True)
         self.assertFalse(receipt["ok"])
         self.assertIn("console port 8791 is listening", receipt["reasons"])
 
         listening = {8791: False, 8792: True, 8001: False, 8002: False, 8099: False}
         with patch.object(doctor, "port_listening", side_effect=self._ports(listening)):
-            receipt = doctor.report(root=ROOT, idle=True)
+            receipt = doctor.report(root=self.root, idle=True)
         self.assertFalse(receipt["ok"])
         self.assertIn("CPU trunk port 8792 is listening", receipt["reasons"])
 
     def test_default_doctor_still_requires_cpu_trunk(self):
         listening = {8791: False, 8792: False, 8001: False, 8002: False, 8099: False}
         with patch.object(doctor, "port_listening", side_effect=self._ports(listening)):
-            receipt = doctor.report(root=ROOT, idle=False)
+            receipt = doctor.report(root=self.root, idle=False)
         self.assertFalse(receipt["ok"])
         self.assertIn("default CPU trunk on 8792 is down", receipt["reasons"])
 
