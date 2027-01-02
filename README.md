@@ -36,6 +36,16 @@ this Thor is in [docs/RUN.md](docs/RUN.md). What the first run measured is in
 | How to run the harness on Thor | [docs/RUN.md](docs/RUN.md) |
 | What this Thor measured | [docs/THOR.md](docs/THOR.md) |
 
+## What moved out
+
+On 2027-01-01 the workspace material that had collected here was split out: the
+crate spikes (`breakthroughs/rnd/`), the nightshift operation's log
+(`research/nightshift/`) and the committed working cache (`.research-cache/`). They
+live, with their history and at the same paths, in the private repository
+`SuperInstance/tripartite-lfm-workspace-archive`. Every spike that became a published
+crate also has its own repository, built from the published tarball. Older paths
+quoted in `docs/` and `research/` resolve there.
+
 ## What the evidence changed
 
 The design began as three content experts mixed by a router. The evidence forced

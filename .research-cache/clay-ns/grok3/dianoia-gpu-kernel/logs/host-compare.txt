@@ -1,6 +1,0 @@
-rust-vs-cpu chain EQUAL 2445/2445
-rust-vs-cpu root EQUAL 32/32
-rust-vs-cpu id-before EQUAL 32/32
-rust-vs-cpu id-after EQUAL 32/32
-host-oracle agreement 4/4
-session traces 20/20 equal on reward, concepts, steps, identity, transcript

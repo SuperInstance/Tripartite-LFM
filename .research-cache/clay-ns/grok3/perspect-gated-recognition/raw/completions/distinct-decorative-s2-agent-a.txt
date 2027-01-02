@@ -1,3 +1,0 @@
-```json
-{"chosen": "ADDRESS writings:prose/letter-from-the-heavy-hand", "reason": "The letter's more intricate structure and the use of 'heavy-hand' imagery suggest a more nuanced and potentially impactful message, making it a better choice for a limited budget."}
-``` 

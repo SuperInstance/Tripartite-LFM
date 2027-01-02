@@ -1,3 +1,0 @@
-```json
-{"chosen": "ADDRESS writings:ten-forward/the-address-is-a-promise", "reason": "The 'ten-forward' address offers a more intricate and visually engaging pattern, potentially appealing to a user seeking a more complex and visually stimulating experience."}
-``` 

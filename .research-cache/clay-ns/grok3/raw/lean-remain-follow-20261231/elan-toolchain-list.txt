@@ -1,5 +1,0 @@
-utc=2026-12-31T05:23:11Z
-=== elan toolchain list ===
-no installed toolchains
-=== elan show ===
-no active toolchain

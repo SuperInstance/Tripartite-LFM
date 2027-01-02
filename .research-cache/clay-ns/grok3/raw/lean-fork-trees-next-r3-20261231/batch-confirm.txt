@@ -1,7 +1,0 @@
-source=raw/lean-fork-trees-next-r2-20261231/remaining-unwalked.txt
-first=Retr0z999/NavierStokesAndEuler
-count=20
-in_remain186=yes
-overlap_sample=0
-overlap_next20=0
-overlap_r2=0

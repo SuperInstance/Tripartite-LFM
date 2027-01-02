@@ -90,9 +90,16 @@ never ran. The configured deepinfra key authenticates — `GET /v1/models` retur
 model was used. Re-running needs balance on the account behind that key, not a
 code change.
 
+## Moved out of this repository (2027-01-01)
+
+The nightshift operation's log (`research/nightshift/`), the crate spikes
+(`breakthroughs/rnd/`) and the committed working cache (`.research-cache/`) now live,
+with their history and at the same paths, in the private repository
+`SuperInstance/tripartite-lfm-workspace-archive`. Where a report below or a document
+in `docs/` cites one of those paths, read it there.
+
 ## Known noise
 
-- `err.txt` — an empty file, committed by accident.
 - `ideation/Qwen-Qwen3-8-Max.md`, `ideation/moonshotai-Kimi-K3-1-Pro.md`,
   `ideation/zai-org-GLM-5-4.md` — three-line stubs recording a 402 for models
   outside the two this project is allowed to use.

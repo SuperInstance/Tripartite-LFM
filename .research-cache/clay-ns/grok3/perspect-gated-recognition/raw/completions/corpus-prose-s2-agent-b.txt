@@ -1,3 +1,0 @@
-```json
-{"chosen": "An Address Is a Promise", "reason": "This piece feels most aligned with the prompt's request for a concise message for a next agent, leaving a lasting impression. It focuses on the essence of the room's promise and the impact of that promise on the next agent's experience."}
-```

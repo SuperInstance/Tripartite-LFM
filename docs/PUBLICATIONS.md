@@ -153,7 +153,7 @@ All 37 crates in this table were verified live via `https://crates.io/api/v1/cra
   charges gas; `ackermann_function` 0.2.0 fixed a hanging binary).
 - The crates named in the *outside-fix* batch were published by this line as patch releases
   inside a closed-loop outside-builder loop (fix -> publish -> the same builder project re-tests
-  the published version; see [research/nightshift/outside-fix-loop.md](../research/nightshift/outside-fix-loop.md)).
+  the published version; see [research/nightshift/outside-fix-loop.md](https://github.com/SuperInstance/tripartite-lfm-workspace-archive/blob/main/research/nightshift/outside-fix-loop.md)).
   Additive fixes leave the legacy APIs unchanged, so retest verdicts there are often *partial*,
   not fully resolved.
 - `eisenstein` 0.4.2: README images point at published raw URLs; the pre-existing 8 unresolved

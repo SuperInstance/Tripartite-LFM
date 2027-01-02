@@ -113,7 +113,7 @@ gitignored; tracked release summaries are in `research/nightshift/`.
   scope; 0 regressions in each retested builder. ob-02 has no closed-loop retest
   recorded. All additive-only fixes leave legacy paths unchanged, and fix-later
   items stay open. See
-  [research/nightshift/outside-fix-loop.md](../research/nightshift/outside-fix-loop.md).
+  [research/nightshift/outside-fix-loop.md](https://github.com/SuperInstance/tripartite-lfm-workspace-archive/blob/main/research/nightshift/outside-fix-loop.md).
 
 ## Blocked on resources
 
